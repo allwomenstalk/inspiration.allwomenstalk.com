@@ -1,12 +1,12 @@
 ---
-title: "Busy ⏱ Girl's Guide to Being Thankful on Thanksgiving 🦃 ..."
+title: "Busy Girl's Guide to Being Thankful on Thanksgiving ..."
 description: "Do Something Spiritual; Write down What You’re Thankful for in a Gratitude Journal; Simply Thank Someone Who Does Something Nice for You"
 url: "https://inspiration.allwomenstalk.com/how-to-stay-thankful-around-thanksgiving/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Busy ⏱ Girl's Guide to Being Thankful on Thanksgiving 🦃 ...
+# Busy Girl's Guide to Being Thankful on Thanksgiving ...
 
 Let’s be honest, the holidays can be a time of stress and pressure. Are you in charge of hosting Thanksgiving this year? Do you have to spend time with people in your family that aren’t your favorites? Whatever it is, staying thankful can get you through the holiday with the right spirit. After all, it’s a time to be grateful for everything you have so don’t let all that other stuff get in the way. Here’s how.
 

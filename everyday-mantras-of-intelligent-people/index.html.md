@@ -1,12 +1,12 @@
 ---
-title: "Everyday Mantras of Intelligent 🤓 People ..."
+title: "Everyday Mantras of Intelligent People ..."
 description: "If No One Wants to do It, then I Will; That Wasn’t so Bad; I Can’t do It All Today, but I Will Make a Start; Fewer Words, More Action!"
 url: "https://inspiration.allwomenstalk.com/everyday-mantras-of-intelligent-people/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Everyday Mantras of Intelligent 🤓 People ...
+# Everyday Mantras of Intelligent People ...
 
 The words you say to yourself every day are your motivation to drive forward, to reach your goals and to live your best life. Being intelligent in your choice of mantra can make the difference in how much you achieve on a daily basis. Your thoughts drive your actions and your actions create your success. These are the intelligent phrases from which to pick your daily mantra (use them all on a rotational basis).
 

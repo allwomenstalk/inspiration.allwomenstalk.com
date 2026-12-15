@@ -1,12 +1,12 @@
 ---
-title: "Who Are 🤔 the Barbie Sheroes ?"
+title: "Who Are the Barbie Sheroes ?"
 description: "Frida Kahlo; Katherine Johnson; Chloe Kim"
 url: "https://inspiration.allwomenstalk.com/who-are-the-barbie-sheroes/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Who Are 🤔 the Barbie Sheroes ?
+# Who Are the Barbie Sheroes ?
 
 **Who are the Barbie Sheroes?** In the last several years, Mattel has started creating Barbies with more diverse skin tones and body shapes, along with a wider range of occupations. The updates to the classic brand are part of their business turnaround strategy since the toy maker's revenue fell 11 percent last year. High achieving and historic women have been made into Barbie dolls. And in March 2018, Mattel introduced a batch of new dolls based on real-life and inspiring figures from the past and present. These new additions are part of their “Sheroes” line. Read details about **who are the Barbie Sheroes** below.
 

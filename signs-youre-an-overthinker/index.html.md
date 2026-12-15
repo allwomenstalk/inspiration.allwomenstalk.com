@@ -1,12 +1,12 @@
 ---
-title: "Signs You're an Overthinker 🤔 for Girls Who Feel It May Be Unhealthy ..."
+title: "Signs You're an Overthinker for Girls Who Feel It May Be Unhealthy ..."
 description: "Second Guessing; Over Analysing; Catastrophise; Insomnia; Avoid Decision Making"
 url: "https://inspiration.allwomenstalk.com/signs-youre-an-overthinker/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Signs You're an Overthinker 🤔 for Girls Who Feel It May Be Unhealthy ...
+# Signs You're an Overthinker for Girls Who Feel It May Be Unhealthy ...
 
 Are you looking for **signs you're an overthinker**? With more social media platforms and 24/7 news surrounding us than ever before, combined with added stress from both your personal and professional life, it is incredibly easy to see how some people can turn in to overthinkers. While it is good to be someone who carefully considers situations and their potential outcomes, it can sometimes be a little unhealthy if you find that you are spending too much time thinking and not enough time actually doing. Here are some of the classic **signs you're an overthinker**.
 

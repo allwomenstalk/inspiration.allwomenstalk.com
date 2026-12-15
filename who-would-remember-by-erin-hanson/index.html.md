@@ -1,12 +1,12 @@
 ---
-title: "Who 🤔 Would Remember by Erin Hanson ..."
+title: "Who Would Remember by Erin Hanson ..."
 description: "Who Would Remember by Erin Hanson Perhaps we're not afraid of death But of our name plucked from the air, of the silence that surrounds a thing That's just no…"
 url: "https://inspiration.allwomenstalk.com/who-would-remember-by-erin-hanson/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Who 🤔 Would Remember by Erin Hanson ...
+# Who Would Remember by Erin Hanson ...
 
 **Who Would Remember by Erin Hanson**
 

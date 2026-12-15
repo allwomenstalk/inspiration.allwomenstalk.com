@@ -1,5 +1,5 @@
 ---
-title: "Are You 🤔 Self-sabotaging Your Goals 🥇?"
+title: "Are You Self-sabotaging Your Goals?"
 description: "Consider Your Goals; Develop Your Motivation; Plan Your Steps"
 url: "https://inspiration.allwomenstalk.com/are-you-self-sabotaging-your-goals/"
 category: "inspiration"

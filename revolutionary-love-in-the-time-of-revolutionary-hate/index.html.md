@@ -1,12 +1,12 @@
 ---
-title: "Revolutionary Love in the Time ⏳ of Revolutionary Hate ..."
+title: "Revolutionary Love in the Time of Revolutionary Hate ..."
 description: "“Love is more than a rush of feeling that happens to us if we are lucky. Love is sweet labor. Fierce. Bloody. Imperfect. A choice we make over and over…"
 url: "https://inspiration.allwomenstalk.com/revolutionary-love-in-the-time-of-revolutionary-hate/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Revolutionary Love in the Time ⏳ of Revolutionary Hate ...
+# Revolutionary Love in the Time of Revolutionary Hate ...
 
 “Love is more than a rush of feeling that happens to us if we are lucky. Love is sweet labor. Fierce. Bloody. Imperfect. A choice we make over and over again.” -Valarie Kaur
 

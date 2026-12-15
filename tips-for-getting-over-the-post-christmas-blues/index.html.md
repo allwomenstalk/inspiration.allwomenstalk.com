@@ -1,5 +1,5 @@
 ---
-title: "3 Perfect Tips to Get over ⭐️ Post-Christmas Blues ..."
+title: "3 Perfect Tips to Get over Post-Christmas Blues ..."
 description: "Back-up Decorations; Still Keep in Touch with Loved Ones; Plan Some Events"
 url: "https://inspiration.allwomenstalk.com/tips-for-getting-over-the-post-christmas-blues/"
 category: "inspiration"

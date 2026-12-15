@@ -1,12 +1,12 @@
 ---
-title: "Here's the Secret 🤐 to Taming Your Inner Mean Girl ..."
+title: "Here's the Secret to Taming Your Inner Mean Girl ..."
 description: "So, You're Gonna Need a Journal; Remind Yourself to Love, Not to Push Fear; Express Gratitude Every Single Day; Express Love Wherever You Can"
 url: "https://inspiration.allwomenstalk.com/heres-the-secret-to-taming-your-inner-mean-girl/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Here's the Secret 🤐 to Taming Your Inner Mean Girl ...
+# Here's the Secret to Taming Your Inner Mean Girl ...
 
 Every woman has an inner mean girl, I think. Granted, some of us are better at controlling her than others, but I truly believe that there's a mean girl hiding inside all of us. I have one. I call her Bitch Puddin' and 90 percent of the time, she has control of my personality. My friends like her more than me. Bitch Puddin' tries not to be cruel, however, because I have tamed her over the years. I haven't eliminated her because I kind of really like her, but she's definitely not as vile as she used to be. If you want to get a handle on your inner mean girl, here's the secret.
 

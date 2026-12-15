@@ -1,12 +1,12 @@
 ---
-title: "11 Weird Signs That Show You're Smart 🤓 ..."
+title: "11 Weird Signs That Show You're Smart ..."
 description: "You Took Music Lessons; You Are Thin; You Own a Cat; You Learn from Mistakes; You Argue Intelligently"
 url: "https://inspiration.allwomenstalk.com/weird-signs-that-show-youre-smart/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# 11 Weird Signs That Show You're Smart 🤓 ...
+# 11 Weird Signs That Show You're Smart ...
 
 Spotting intelligent people is not as easy as it looks. Studies have shown there some traits that are linked to very high intelligence. Some might just take you by surprise.
 

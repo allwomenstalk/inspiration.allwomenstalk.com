@@ -1,12 +1,12 @@
 ---
-title: "Have You 🤔 Outgrown Your Friends ?"
+title: "Have You Outgrown Your Friends ?"
 description: "When kids are like four and five years old, they will play with just about anyone. When they turn 13 or so, they break up into mean cliques. By high school…"
 url: "https://inspiration.allwomenstalk.com/have-you-outgrown-your-friends/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Have You 🤔 Outgrown Your Friends ?
+# Have You Outgrown Your Friends ?
 
 When kids are like four and five years old, they will play with just about anyone. When they turn 13 or so, they break up into mean cliques. By high school, most people end up with two or three super close friends. It’s like your high school “immediate family” so to speak.
 

@@ -1,12 +1,12 @@
 ---
-title: "Things You're Doing to Undermine ⏬ Your Self Worth ..."
+title: "Things You're Doing to Undermine Your Self Worth ..."
 description: "You Tell White Lies; You Withhold Your Opinion to Avoid Confrontation; You Rarely Use the Word No when You Really Want to"
 url: "https://inspiration.allwomenstalk.com/did-you-realize-you-are-undermining-your-self-worth-when-you-do-these-things/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Things You're Doing to Undermine ⏬ Your Self Worth ...
+# Things You're Doing to Undermine Your Self Worth ...
 
 Many women share a common fault – low self-worth. It’s the feeling you’re not good enough to get a good job, to attract a decent, loving man, to keep a home and family together … the feeling that someone can always do it better than you. This is such BS really. You are unique and amazing and you should measure your self-worth by your standards – not your friends’, not your parents’, nor colleagues’ and certainly not society’s. Here are the most common ways women undermine their self-worth.
 

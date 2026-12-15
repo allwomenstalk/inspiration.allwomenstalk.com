@@ -1,12 +1,12 @@
 ---
-title: "How to Embrace 🤗 and Love Your Inner Weirdo ..."
+title: "How to Embrace and Love Your Inner Weirdo ..."
 description: "No Such Thing as Normal; Think of It as Your Super Power; It Makes You Memorable; Don’t Be Afraid to Be You; Hiding Yourself Causes Sadness"
 url: "https://inspiration.allwomenstalk.com/how-to-embrace-and-love-your-inner-weirdo/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# How to Embrace 🤗 and Love Your Inner Weirdo ...
+# How to Embrace and Love Your Inner Weirdo ...
 
 How would my friends and family describe me? I like to think “fabulous and slightly weird *_* And I have no problem with that. I embraced my inner weirdo many years ago and it’s never caused me any issue or held me back from being who I want to be and who I am. We all have our quirks and idiosyncrasies but many suppress them for reasons of insecurity, being judged or just being scared of being thought odd. I say give your dorkiness wings and let it fly.
 

@@ -1,12 +1,12 @@
 ---
-title: "My Favorite 🤗 Sweater by Erin Hanson ..."
+title: "My Favorite Sweater by Erin Hanson ..."
 description: "My Favorite Sweater by Erin Hanson You're like my favorite sweater, That smells of places it has been, With my tears caught in its fabric, And my life sewn at…"
 url: "https://inspiration.allwomenstalk.com/my-favorite-sweater-by-erin-hanson/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# My Favorite 🤗 Sweater by Erin Hanson ...
+# My Favorite Sweater by Erin Hanson ...
 
 **My Favorite Sweater by Erin Hanson**
 

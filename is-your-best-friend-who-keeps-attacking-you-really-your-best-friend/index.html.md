@@ -1,12 +1,12 @@
 ---
-title: "Is Your Best Friend Who Keeps Attacking You, Really Your Best Friend 🤔?"
+title: "Is Your Best Friend Who Keeps Attacking You, Really Your Best Friend?"
 description: "Is your best friend who keeps attacking you, really your best friend? By now you have probably seen the so-called red table interview between Jada…"
 url: "https://inspiration.allwomenstalk.com/is-your-best-friend-who-keeps-attacking-you-really-your-best-friend/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Is Your Best Friend Who Keeps Attacking You, Really Your Best Friend 🤔?
+# Is Your Best Friend Who Keeps Attacking You, Really Your Best Friend?
 
 **Is your best friend who keeps attacking you, really your best friend?**
 

@@ -1,12 +1,12 @@
 ---
-title: "11 Things Your Photographer Wishes You Knew 🤔 ..."
+title: "11 Things Your Photographer Wishes You Knew ..."
 description: "You Are Not \"too Fat\" to Be Photographed; I Heart Photoshop; October is Hell; Word of Mouth is Everything; Trust Me: You Want the Golden Hour"
 url: "https://inspiration.allwomenstalk.com/things-your-photographer-wishes-you-knew/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# 11 Things Your Photographer Wishes You Knew 🤔 ...
+# 11 Things Your Photographer Wishes You Knew ...
 
 After nearly ten years as a photographer, there are so, so many things I wish I could tell my clients, first among them, of course, that I'm grateful for a decade of capturing their images! But there are other things I wish they knew that are a little harder to say...
 

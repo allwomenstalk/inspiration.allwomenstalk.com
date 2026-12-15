@@ -1,12 +1,12 @@
 ---
-title: "7 Questions to Answer 🤓 for Girls Who Are Feeling Lost in Life 🤔 ..."
+title: "7 Questions to Answer for Girls Who Are Feeling Lost in Life ..."
 description: "Are You Accomplishing Anything?; Are You Having Fun?; Do You Feel?; Are You Appreciative of What You Have?; Do You Have Any Long-term Goals?"
 url: "https://inspiration.allwomenstalk.com/are-you-alive-or-just-existing/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# 7 Questions to Answer 🤓 for Girls Who Are Feeling Lost in Life 🤔 ...
+# 7 Questions to Answer for Girls Who Are Feeling Lost in Life ...
 
 Oscar Wilde once said, "To live is the rarest thing in the world. Most people exist, that is all." However, you should be one of the rare ones who actually lives their life to the fullest. In order to do that, here are a few questions you should ask yourself to figure out if you're already living your life, or if you're simply existing:
 

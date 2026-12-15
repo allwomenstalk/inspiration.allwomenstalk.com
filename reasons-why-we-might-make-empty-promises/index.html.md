@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Why 🤔 People Tend to Make Empty Promises 🤞 ..."
+title: "7 Reasons Why People Tend to Make Empty Promises ..."
 description: "Fear of Disapproval; Need to Please; You Have a Problem Saying No; You Want to Be Seen as Trustworthy; Speaking without Evaluating"
 url: "https://inspiration.allwomenstalk.com/reasons-why-we-might-make-empty-promises/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# 7 Reasons Why 🤔 People Tend to Make Empty Promises 🤞 ...
+# 7 Reasons Why People Tend to Make Empty Promises ...
 
 Empty promises are just that-empty. They have no follow though and are essentially just meaningless words. We've all experienced them, either given them out or received them and hung on to the false hope of their fruition. The reasons behind empty promises are many, and some might even surprise you! Since we've all experienced them in some form, there's no reason to feel bad or guilty but rather be aware of why they happen in the first place!
 

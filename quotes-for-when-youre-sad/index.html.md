@@ -1,12 +1,12 @@
 ---
-title: "Inspiring Quotes to Boost You up ⬆ when You're Feeling Blue ..."
+title: "Inspiring Quotes to Boost You up when You're Feeling Blue ..."
 description: "Even the Strongest Have a Breaking Point; We've All Been There; Hang in There; That's Good Advice; Cry if You Need to"
 url: "https://inspiration.allwomenstalk.com/quotes-for-when-youre-sad/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Inspiring Quotes to Boost You up ⬆ when You're Feeling Blue ...
+# Inspiring Quotes to Boost You up when You're Feeling Blue ...
 
 In the words of R.E.M, everybody hurts sometimes. Maybe you're going through a breakup or a tough time financially, maybe your career doesn't seem to be heading anywhere or maybe you're just having a bad day. Just remember that this too shall pass. Here are some quotes and a virtual hug if you're sad right now.
 

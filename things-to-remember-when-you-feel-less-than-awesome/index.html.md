@@ -1,12 +1,12 @@
 ---
-title: "17 Things to Remember 🤔 when You Feel Less than Awesome ..."
+title: "17 Things to Remember when You Feel Less than Awesome ..."
 description: "It's Okay; You Don't Have to Be Perfect; Your Imperfections Are Perfect, Though; Your Smile Lights up the World; You Inspire Someone"
 url: "https://inspiration.allwomenstalk.com/things-to-remember-when-you-feel-less-than-awesome/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# 17 Things to Remember 🤔 when You Feel Less than Awesome ...
+# 17 Things to Remember when You Feel Less than Awesome ...
 
 Occasionally, we all feel less than awesome. You might feel less than awesome every day, or each day for a week, a month, or some other span of time. I'm here to help with that because, see, you are awesome, even when you don't feel it yourself. I think you're awesome, anyway. If you need a reminder that you're a queen, I've got several. No one should ever make you feel like you're anything less than stellar. No single thing should ever throw shade over your shine.
 

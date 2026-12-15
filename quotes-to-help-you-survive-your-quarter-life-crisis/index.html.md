@@ -1,12 +1,12 @@
 ---
-title: "7 Quotes to Help You Survive Your Quarter Life Crisis ⌛️ ..."
+title: "7 Quotes to Help You Survive Your Quarter Life Crisis ..."
 description: "Francis of Assisi; Christopher Columbus; Steve Jobs; Jim Rohn; Alice Walker"
 url: "https://inspiration.allwomenstalk.com/quotes-to-help-you-survive-your-quarter-life-crisis/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# 7 Quotes to Help You Survive Your Quarter Life Crisis ⌛️ ...
+# 7 Quotes to Help You Survive Your Quarter Life Crisis ...
 
 Forget midlife crises. Life is stressful for us young women, which is why we suffer from quarter life crises. Of course, you're capable of surviving them. Check out the quotes that _You Queen_ compiled to help you through your dark days:
 

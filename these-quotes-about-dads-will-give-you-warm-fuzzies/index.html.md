@@ -1,12 +1,12 @@
 ---
-title: "These Quotes about Dads ‍‍ Will Give You the Warm and Fuzzies 🤗 ..."
+title: "These Quotes about Dads Will Give You the Warm and Fuzzies ..."
 description: "Always Look up to Him; First Love; That's so True; He May Not Be Here but...; Dads Always Provide"
 url: "https://inspiration.allwomenstalk.com/these-quotes-about-dads-will-give-you-warm-fuzzies/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# These Quotes about Dads ‍‍ Will Give You the Warm and Fuzzies 🤗 ...
+# These Quotes about Dads Will Give You the Warm and Fuzzies ...
 
 Dads are our first heroes, the first men we'll ever love, and this Father's Day, why not share a few **quotes about dads** to make him smile, and possibly make him tear up a little bit? Here are a few of my favorite **quotes about dads**.
 

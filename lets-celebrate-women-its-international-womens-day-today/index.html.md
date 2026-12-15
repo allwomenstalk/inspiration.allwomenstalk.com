@@ -1,12 +1,12 @@
 ---
-title: "Let's Celebrate Women ! It's International Women's Day Today 🤰 ..."
+title: "Let's Celebrate Women ! It's International Women's Day Today ..."
 description: "2018 is Going to Be a Momentous Year for Women; Women Are Moving Ahead in Hollywood; Female Achievement; In the Public Eye; The Pioneers"
 url: "https://inspiration.allwomenstalk.com/lets-celebrate-women-its-international-womens-day-today/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Let's Celebrate Women ! It's International Women's Day Today 🤰 ...
+# Let's Celebrate Women ! It's International Women's Day Today ...
 
 in case you didn't know, today is **International Women's Day 2018**. Designated a celebration of everywhere on March 8th, it's a day we should revel in being a woman, be proud of being a woman and recognize every woman for her achievements, no matter how big or small.
 

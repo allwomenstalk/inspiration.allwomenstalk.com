@@ -1,12 +1,12 @@
 ---
-title: "Pain Doesn't Last Forever ⏳ ..."
+title: "Pain Doesn't Last Forever ..."
 description: "Pain doesn't last forever The thing about pain, Is it won't last forever, But with time it gets better, The thing about scars, Is they all start to fade…"
 url: "https://inspiration.allwomenstalk.com/pain-doesnt-last-forever/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# Pain Doesn't Last Forever ⏳ ...
+# Pain Doesn't Last Forever ...
 
 **Pain doesn't last forever**
 

@@ -1,12 +1,12 @@
 ---
-title: "What is 🤔 Beauty ?"
+title: "What is Beauty ?"
 description: "What is beauty? “Beauty lies in the eyes of the beholder,” is a familiar saying. This saying is very true as what one person thinks is beautiful may not be…"
 url: "https://inspiration.allwomenstalk.com/what-is-beauty/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# What is 🤔 Beauty ?
+# What is Beauty ?
 
 What is beauty?
 

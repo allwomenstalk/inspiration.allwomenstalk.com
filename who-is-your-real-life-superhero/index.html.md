@@ -1,5 +1,5 @@
 ---
-title: "Who's 🤔 Your Real-Life Superhero That Makes You Better ?"
+title: "Who's Your Real-Life Superhero That Makes You Better ?"
 description: "Who is your real life superhero ? All women need a real life Superhero to look up to, someone to aspire to and to be inspired by. When I was young my favorite…"
 url: "https://inspiration.allwomenstalk.com/who-is-your-real-life-superhero/"
 category: "inspiration"

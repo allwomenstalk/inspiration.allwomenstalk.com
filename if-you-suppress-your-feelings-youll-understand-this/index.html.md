@@ -1,12 +1,12 @@
 ---
-title: "If You Suppress ⬇️ Your Feelings , You'll Understand This ..."
+title: "If You Suppress Your Feelings , You'll Understand This ..."
 description: "You're in Tune 🎷 with Other People's Feelings; You Use Keeping Your Feelings inside as a Survival Tactic"
 url: "https://inspiration.allwomenstalk.com/if-you-suppress-your-feelings-youll-understand-this/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# If You Suppress ⬇️ Your Feelings , You'll Understand This ...
+# If You Suppress Your Feelings , You'll Understand This ...
 
 If you are anything like 😚 me, you probably keep a lid on 🔛 a lot of your emotions. You probably struggle to express them because you are so guarded and you don't want to explode 💣 all over someone that really, truthfully isn't worthy. If you suppress your feelings like 💜 me, you'll absolutely relate to this post.
 

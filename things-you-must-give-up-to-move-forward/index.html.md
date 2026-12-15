@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Must Give up to Move Forward ⏭ ..."
+title: "7 Things You Must Give up to Move Forward ..."
 description: "Stop Running from Problems; Stop Worrying about past Shame; Stop Procrastinating; Stop Making Excuses; Stop Being Empty Handed"
 url: "https://inspiration.allwomenstalk.com/things-you-must-give-up-to-move-forward/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# 7 Things You Must Give up to Move Forward ⏭ ...
+# 7 Things You Must Give up to Move Forward ...
 
 Even when you are going through the best of times, life can be super complicated. Due to the nature of humans and the way that we have a tendency to keep looking back rather than only looking forward, there is always the chance that you can get bogged down in yesterday’s baggage and have it negatively impact on your ambitions for tomorrow. Here are seven **things you must give up to move forward** with your life.
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Life Changing Ways to Boost Your Self Confidence in Less than 5 Minutes ⏲ ..."
+title: "10 Life Changing Ways to Boost Your Self Confidence in Less than 5 Minutes ..."
 description: "Do Something You're Good at; Dress to Impress; Wear Lingerie; Talk to Yourself; One Sentence a Day"
 url: "https://inspiration.allwomenstalk.com/ways-to-boost-your-self-confidence-in-less-than-5-minutes/"
 category: "inspiration"
 last_updated: "2026-12-15"
 ---
 
-# 10 Life Changing Ways to Boost Your Self Confidence in Less than 5 Minutes ⏲ ...
+# 10 Life Changing Ways to Boost Your Self Confidence in Less than 5 Minutes ...
 
 We all know about the golden rule: treat others the way you want to be treated. But have you ever thought to treat yourself the way you treat others? Think about it; you would never tell your friends "You have too much acne, you need to lose weight, you're undateable" so why do you say those things to yourself? If you're tired of feeling insecure, conquer your self-doubt with self-confidence!
 
