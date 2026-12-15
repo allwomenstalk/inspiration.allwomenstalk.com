@@ -3,7 +3,7 @@ title: "3 Simple Steps to Be Chill AF ..."
 description: "Slow Everything down; Five Minute Focus; Learn to Observe"
 url: "https://inspiration.allwomenstalk.com/simple-steps-to-be-chill-af/"
 category: "inspiration"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 3 Simple Steps to Be Chill AF ...
@@ -25,15 +25,15 @@ Sometimes we are so vexed and hurried that we forget to look up and observe what
 ## Related Posts
 
 - [stress reliever drawing](https://diy.allwomenstalk.com/ways-to-relieve-stress-through-drawing/)
+- [drained empath quotes](https://inspiration.allwomenstalk.com/an-empaths-guide-to-self-care/)
+- [busters stress](https://health.allwomenstalk.com/effective-stress-busters-everyone-should-know/)
+- [turn on study](https://fitness.allwomenstalk.com/how-to-squeeze-in-exercise-during-your-study-breaks-for-busy-students/)
 - [Melt the Day's Stress Away](https://allwomenstalk.com/melt-the-days-stress-away/)
-- [Try to Release Stress with Simple Methods](https://allwomenstalk.com/try-to-release-stress-with-simple-methods/)
+- [Take Time out for YOU ...](https://allwomenstalk.com/take-time-out-for-you/)
 - [flower mental health](https://gardening.allwomenstalk.com/flowers-that-can-improve-your-mental-health/)
 - [hidden reasons behind stress](https://health.allwomenstalk.com/hidden-sources-of-stress-in-your-life/)
+- [Try to Release Stress with Simple Methods](https://allwomenstalk.com/try-to-release-stress-with-simple-methods/)
 - [energy zapping](https://health.allwomenstalk.com/things-that-zap-your-energy-on-a-daily-basis/)
-- [turn on study](https://fitness.allwomenstalk.com/how-to-squeeze-in-exercise-during-your-study-breaks-for-busy-students/)
-- [busters stress](https://health.allwomenstalk.com/effective-stress-busters-everyone-should-know/)
-- [drained empath quotes](https://inspiration.allwomenstalk.com/an-empaths-guide-to-self-care/)
-- [Take Time out for YOU ...](https://allwomenstalk.com/take-time-out-for-you/)
 - [Easy Stress-Busting Tips to Set You Free ...](https://allwomenstalk.com/easy-stress-busting-tips-to-set-you-free/)
 - [5 Things for a Stress Free Life ...](https://allwomenstalk.com/the-top-5-things-for-a-stress-free-life/)
 

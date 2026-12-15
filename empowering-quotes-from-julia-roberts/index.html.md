@@ -3,7 +3,7 @@ title: "7 Empowering Quotes from Julia Roberts ..."
 description: "Steel Magnolias; Pretty Woman; Hook; My Best Friend's Wedding; Notting Hill"
 url: "https://inspiration.allwomenstalk.com/empowering-quotes-from-julia-roberts/"
 category: "inspiration"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Empowering Quotes from Julia Roberts ...
@@ -56,16 +56,16 @@ What's your favorite Julia Roberts' movie?
 
 ## Related Posts
 
+- [quotes to help with a breakup](https://love.allwomenstalk.com/pinterest-quotes-to-help-you-through-your-breakup/)
+- [tattoo keep going](https://beauty.allwomenstalk.com/these-motivational-tattoos-will-make-you-go-after-your-goals/)
+- [never hesitate quotes](https://inspiration.allwomenstalk.com/the-shortest-inspirational-quotes-youll-ever-hear/)
+- [confusion quotes](https://inspiration.allwomenstalk.com/quotes-to-calm-you-down-when-youre-feeling-confused/)
 - [writing in snow](https://inspiration.allwomenstalk.com/inspirational-messages-written-in-the-snow/)
 - [create the highest grandest vision possible](https://inspiration.allwomenstalk.com/empowering-quotes-from-oprah-herself/)
-- [stories about dreams](https://love.allwomenstalk.com/the-short-story-thatll-urge-you-to-follow-your-dreams/)
-- [being busy doesn't mean being productive quotes](https://inspiration.allwomenstalk.com/quotes-that-will-push-you-to-be-productive-today/)
-- [quotes to help with a breakup](https://love.allwomenstalk.com/pinterest-quotes-to-help-you-through-your-breakup/)
-- [never hesitate quotes](https://inspiration.allwomenstalk.com/the-shortest-inspirational-quotes-youll-ever-hear/)
-- [thankful thursday quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-thatll-help-you-stay-thankful/)
 - [harper lee quotes](https://celebs.allwomenstalk.com/inspirational-harper-lee-quotes-you-should-remember-her-by/)
-- [confusion quotes](https://inspiration.allwomenstalk.com/quotes-to-calm-you-down-when-youre-feeling-confused/)
-- [tattoo keep going](https://beauty.allwomenstalk.com/these-motivational-tattoos-will-make-you-go-after-your-goals/)
+- [being busy doesn't mean being productive quotes](https://inspiration.allwomenstalk.com/quotes-that-will-push-you-to-be-productive-today/)
+- [stories about dreams](https://love.allwomenstalk.com/the-short-story-thatll-urge-you-to-follow-your-dreams/)
+- [thankful thursday quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-thatll-help-you-stay-thankful/)
 - [7 Stargirl Quotes to Inspire You ...](https://allwomenstalk.com/7-stargirl-quotes-to-inspire-you/)
 - [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)
 

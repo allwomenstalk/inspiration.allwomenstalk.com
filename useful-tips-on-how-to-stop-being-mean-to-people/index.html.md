@@ -3,7 +3,7 @@ title: "7 Useful Tips on How to Stop Being Mean to People ..."
 description: "Find the Root of Your Anger; Pay Attention to Other People’s Feelings; Try Not to Judge Other People; Put Yourself in Other People’s Shoes"
 url: "https://inspiration.allwomenstalk.com/useful-tips-on-how-to-stop-being-mean-to-people/"
 category: "inspiration"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Useful Tips on How to Stop Being Mean to People ...
@@ -54,14 +54,14 @@ Sometimes you may not even realize you’ve become a mean person until you’ll 
 
 ## Related Posts
 
-- [how to handle relationship](https://love.allwomenstalk.com/tips-for-handling-a-difficult-relationship/)
 - [how to not get frustrated easily](https://lifestyle.allwomenstalk.com/ways-to-reduce-your-anger-and-avoid-snapping-at-others/)
-- [someone helping someone in need](https://lifestyle.allwomenstalk.com/ideas-for-helping-someone-in-need-that-you-know/)
-- [how to tell someone to mind their own business rud...](https://parenting.allwomenstalk.com/ways-to-handle-rude-comments-about-being-a-stay-at-home-mom/)
-- [how to work a room](https://lifestyle.allwomenstalk.com/simple-ways-to-work-the-room-if-youre-a-little-on-the-shy-side/)
 - [why do people talk alot](https://lifestyle.allwomenstalk.com/tips-for-how-to-deal-with-people-who-talk-about-you-behind-your-back/)
-- [sorry 100 times](https://lifestyle.allwomenstalk.com/ways-to-show-someone-youre-sorry-if-youve-really-messed-up/)
+- [someone helping someone in need](https://lifestyle.allwomenstalk.com/ideas-for-helping-someone-in-need-that-you-know/)
 - [friends who create drama](https://lifestyle.allwomenstalk.com/effective-tip-to-maintain-drama-free-friendships/)
+- [how to work a room](https://lifestyle.allwomenstalk.com/simple-ways-to-work-the-room-if-youre-a-little-on-the-shy-side/)
+- [sorry 100 times](https://lifestyle.allwomenstalk.com/ways-to-show-someone-youre-sorry-if-youve-really-messed-up/)
+- [how to handle relationship](https://love.allwomenstalk.com/tips-for-handling-a-difficult-relationship/)
+- [how to tell someone to mind their own business rud...](https://parenting.allwomenstalk.com/ways-to-handle-rude-comments-about-being-a-stay-at-home-mom/)
 - [i mean people](https://inspiration.allwomenstalk.com/very-helpful-tips-on-how-to-deal-with-mean-people/)
 - [how do you forgive someone who isn't sorry](https://inspiration.allwomenstalk.com/tips-to-forgive-someone-who-has-never-apologized/)
 - [7 Ways to Deal with Rude People at Work ...](https://allwomenstalk.com/7-ways-to-deal-with-rude-people-at-work/)

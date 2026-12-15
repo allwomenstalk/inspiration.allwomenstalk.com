@@ -3,7 +3,7 @@ title: "7 Absolutely Admirable Octogenarian Women ..."
 description: "Queen Elizabeth II; Barbara Walters; Joan Collins; Mildred Dresselhaus; Ginette Bedard"
 url: "https://inspiration.allwomenstalk.com/absolutely-admirable-octogenarian-women/"
 category: "inspiration"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Absolutely Admirable Octogenarian Women ...
@@ -56,16 +56,16 @@ So don't waste a moment fretting about getting older, when there are amazing wom
 
 ## Related Posts
 
-- [turban trend](https://fashion.allwomenstalk.com/women-rocking-the-turban-trend/)
-- [marigay mckee powers](https://fashion.allwomenstalk.com/women-bosses-in-the-fashion-world-to-inspire-you/)
-- [feminist zines](https://lifestyle.allwomenstalk.com/feminst-zines-you-need-to-check-out/)
-- [misconceptions about feminism](https://lifestyle.allwomenstalk.com/common-misconceptions-about-feminism/)
-- [funny female empowerment quotes](https://funny.allwomenstalk.com/funny-quotes-from-female-comedians-about-womanhood/)
-- [ashley buzzfeed](https://apps.allwomenstalk.com/funny-women-on-twitter-you-should-be-following/)
-- [who played the women’s parts in the theater?](https://movies.allwomenstalk.com/crossdressing-female-roles-played-by-male-actors/)
 - [female comedy youtubers](https://funny.allwomenstalk.com/funny-women-on-youtube-worth-subscribing-to/)
-- [loreal riche le stylo smoky endless pearl](https://music.allwomenstalk.com/bitch-in-business-all-about-that-bass-parody-is-all-about-girl-power/)
+- [turban trend](https://fashion.allwomenstalk.com/women-rocking-the-turban-trend/)
+- [who played the women’s parts in the theater?](https://movies.allwomenstalk.com/crossdressing-female-roles-played-by-male-actors/)
+- [feminist zines](https://lifestyle.allwomenstalk.com/feminst-zines-you-need-to-check-out/)
+- [ashley buzzfeed](https://apps.allwomenstalk.com/funny-women-on-twitter-you-should-be-following/)
+- [misconceptions about feminism](https://lifestyle.allwomenstalk.com/common-misconceptions-about-feminism/)
+- [marigay mckee powers](https://fashion.allwomenstalk.com/women-bosses-in-the-fashion-world-to-inspire-you/)
 - [inspirational fictional characters](https://inspiration.allwomenstalk.com/fictional-female-characters-to-gain-inspiration-from/)
+- [loreal riche le stylo smoky endless pearl](https://music.allwomenstalk.com/bitch-in-business-all-about-that-bass-parody-is-all-about-girl-power/)
+- [funny female empowerment quotes](https://funny.allwomenstalk.com/funny-quotes-from-female-comedians-about-womanhood/)
 - [5 Great Women to Admire...](https://allwomenstalk.com/5-great-women-to-admire/)
 - [8 Most Stylish Older Ladies ...](https://allwomenstalk.com/8-most-stylish-older-ladies/)
 
