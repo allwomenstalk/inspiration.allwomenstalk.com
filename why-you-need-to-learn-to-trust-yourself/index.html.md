@@ -39,14 +39,14 @@ I learned that practicing yoga and learning balance allows you to learn to trust
 ## Related Posts
 
 - [survive the holidays](https://lifestyle.allwomenstalk.com/ways-to-survive-the-holidays-when-youre-single/)
-- [lessons for girls](https://inspiration.allwomenstalk.com/important-life-lessons/)
-- [dating a strong independent woman](https://love.allwomenstalk.com/dating-tips-for-independent-women/)
 - [how to get emotional stability](https://inspiration.allwomenstalk.com/how-to-gain-emotional-stability/)
+- [lessons for girls](https://inspiration.allwomenstalk.com/important-life-lessons/)
 - [collage board big future](https://inspiration.allwomenstalk.com/steps-to-creating-a-vision-board/)
-- [add facebook events to google calendar](https://apps.allwomenstalk.com/how-to-sync-google-calendar-with-facebook/)
+- [dating a strong independent woman](https://love.allwomenstalk.com/dating-tips-for-independent-women/)
 - [inner wisdom meaning](https://inspiration.allwomenstalk.com/how-to-access-your-inner-wisdom/)
 - [benefits of seeing a psychologist](https://health.allwomenstalk.com/benefits-of-seeing-a-therapist/)
 - [reading hobby quotes](https://books.allwomenstalk.com/ways-to-read-more/)
+- [add facebook events to google calendar](https://apps.allwomenstalk.com/how-to-sync-google-calendar-with-facebook/)
 - [open2study free courses](https://money.allwomenstalk.com/free-online-courses/)
 - [Empowering Tips for Girls Who Feel Anxious All the...](https://health.allwomenstalk.com/heres-how-to-stop-anxiety-from-taking-over-your-life/)
 - [This is Why You Need to Avoid Naysayers for Girls ...](https://inspiration.allwomenstalk.com/reasons-you-shouldnt-listen-to-the-naysayers/)

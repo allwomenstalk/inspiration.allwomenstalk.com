@@ -42,16 +42,16 @@ No matter how perfect you think you are, there's always room to grow. Are you a 
 
 ## Related Posts
 
-- [short motivational mantras](https://inspiration.allwomenstalk.com/motivational-mantras-to-repeat-daily/)
-- [living in the slow lane](https://inspiration.allwomenstalk.com/ways-to-live-life-in-the-slow-lane/)
-- [can bring order](https://lifestyle.allwomenstalk.com/ways-a-planner-can-bring-order-to-your-life/)
-- [how to follow your dreams](https://inspiration.allwomenstalk.com/ways-to-follow-your-dreams-while-remaining-realistic/)
 - [things you have to wait for](https://inspiration.allwomenstalk.com/things-you-should-stop-waiting-for-and-just-do-already/)
 - [how to give back to your community](https://lifestyle.allwomenstalk.com/ways-to-give-back-to-your-community/)
-- [tips on how to succeed in life](https://inspiration.allwomenstalk.com/daily-tips-to-help-you-succeed-in-all-avenues-of-life/)
-- [how to respond positively](https://inspiration.allwomenstalk.com/positive-responses-that-will-turn-your-life-around/)
 - [7 Ways Not Giving a Damn Will Make You Happier ...](https://funny.allwomenstalk.com/ways-not-giving-a-damn-will-make-you-happier/)
 - [pride and prejudice 2005 drinking game](https://books.allwomenstalk.com/ways-to-live-like-a-jane-austen-character/)
+- [short motivational mantras](https://inspiration.allwomenstalk.com/motivational-mantras-to-repeat-daily/)
+- [how to follow your dreams](https://inspiration.allwomenstalk.com/ways-to-follow-your-dreams-while-remaining-realistic/)
+- [how to respond positively](https://inspiration.allwomenstalk.com/positive-responses-that-will-turn-your-life-around/)
+- [can bring order](https://lifestyle.allwomenstalk.com/ways-a-planner-can-bring-order-to-your-life/)
+- [tips on how to succeed in life](https://inspiration.allwomenstalk.com/daily-tips-to-help-you-succeed-in-all-avenues-of-life/)
+- [living in the slow lane](https://inspiration.allwomenstalk.com/ways-to-live-life-in-the-slow-lane/)
 - [7 Ways to Enjoy Life More ...](https://allwomenstalk.com/7-ways-to-enjoy-life-more/)
 - [7 Ways to Make New Friends as an Adult ...](https://lifestyle.allwomenstalk.com/ways-to-make-new-friends-as-an-adult/)
 

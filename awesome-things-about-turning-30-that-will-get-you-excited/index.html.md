@@ -42,16 +42,16 @@ If you’re also on the verge of celebrating this milestone birthday, which awes
 
 ## Related Posts
 
-- [theme costume party ideas](https://lifestyle.allwomenstalk.com/fun-theme-party-ideas-for-adults-that-everyone-will-love/)
-- [things to do before turning 21](https://lifestyle.allwomenstalk.com/things-to-do-before-you-turn-21/)
 - [healthy birthday ideas](https://lifestyle.allwomenstalk.com/healthy-yet-fun-ways-to-celebrate-your-birthday/)
-- [what to do when nothing to do](https://lifestyle.allwomenstalk.com/things-to-do-when-you-have-nothing-to-do/)
+- [kids free time](https://parenting.allwomenstalk.com/things-to-do-when-you-are-kid-free/)
+- [hobbies in free time](https://lifestyle.allwomenstalk.com/fun-and-inexpensive-hobbies-to-try-out-in-your-spare-time/)
+- [birthday 45](https://lifestyle.allwomenstalk.com/extremely-fun-ways-to-celebrate-your-next-birthday/)
+- [theme costume party ideas](https://lifestyle.allwomenstalk.com/fun-theme-party-ideas-for-adults-that-everyone-will-love/)
 - [aunt & nephew’s secret sleepover](https://lifestyle.allwomenstalk.com/incredible-ways-to-be-an-awesome-aunt/)
+- [things to do before turning 21](https://lifestyle.allwomenstalk.com/things-to-do-before-you-turn-21/)
 - [how to throw a successful party](https://lifestyle.allwomenstalk.com/ways-to-throw-a-party-that-no-one-will-forget/)
 - [how to be a good party guest](https://lifestyle.allwomenstalk.com/ways-to-be-the-perfect-party-guest/)
-- [hobbies in free time](https://lifestyle.allwomenstalk.com/fun-and-inexpensive-hobbies-to-try-out-in-your-spare-time/)
-- [kids free time](https://parenting.allwomenstalk.com/things-to-do-when-you-are-kid-free/)
-- [birthday 45](https://lifestyle.allwomenstalk.com/extremely-fun-ways-to-celebrate-your-next-birthday/)
+- [what to do when nothing to do](https://lifestyle.allwomenstalk.com/things-to-do-when-you-have-nothing-to-do/)
 - [8 Reasons Not to Fear Major Birthdays ...](https://lifestyle.allwomenstalk.com/reasons-not-to-fear-major-birthdays/)
 - [10 Great Points about Turning 40 ...](https://allwomenstalk.com/10-great-points-about-turning-40/)
 

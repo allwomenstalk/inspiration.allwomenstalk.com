@@ -42,16 +42,16 @@ These little gestures of kindness and thoughtfulness mean so much to others. Wha
 
 ## Related Posts
 
-- [respect peoples boundaries](https://lifestyle.allwomenstalk.com/helpful-tips-on-how-to-respect-boundaries/)
 - [dont expect too much from people](https://inspiration.allwomenstalk.com/tips-on-how-to-stop-expecting-too-much-from-people/)
-- [how to deal with plagiarism](https://lifestyle.allwomenstalk.com/civilized-and-responsible-ways-to-deal-with-plagiarism/)
-- [long lost friends](https://lifestyle.allwomenstalk.com/ways-to-connect-with-a-long-lost-friend/)
-- [inner introvert](https://lifestyle.allwomenstalk.com/tips-for-dealing-with-your-inner-introvert/)
-- [how to practice standing up for yourself](https://lifestyle.allwomenstalk.com/very-useful-tips-on-how-to-stand-up-for-yourself/)
-- [how to show a friend you care](https://inspiration.allwomenstalk.com/thoughtful-things-you-can-do-to-show-your-friends-you-care/)
-- [helping out the neighbour](https://lifestyle.allwomenstalk.com/ways-to-help-out-a-neighbor-who-is-lonely/)
-- [how to help someone in a codependent relationship](https://lifestyle.allwomenstalk.com/tips-on-how-to-deal-with-a-codependent-family-member/)
 - [how to deal with online bullies](https://lifestyle.allwomenstalk.com/extremely-efficient-ways-to-deal-with-online-bullies/)
+- [how to help someone in a codependent relationship](https://lifestyle.allwomenstalk.com/tips-on-how-to-deal-with-a-codependent-family-member/)
+- [how to show a friend you care](https://inspiration.allwomenstalk.com/thoughtful-things-you-can-do-to-show-your-friends-you-care/)
+- [how to deal with plagiarism](https://lifestyle.allwomenstalk.com/civilized-and-responsible-ways-to-deal-with-plagiarism/)
+- [inner introvert](https://lifestyle.allwomenstalk.com/tips-for-dealing-with-your-inner-introvert/)
+- [respect peoples boundaries](https://lifestyle.allwomenstalk.com/helpful-tips-on-how-to-respect-boundaries/)
+- [helping out the neighbour](https://lifestyle.allwomenstalk.com/ways-to-help-out-a-neighbor-who-is-lonely/)
+- [how to practice standing up for yourself](https://lifestyle.allwomenstalk.com/very-useful-tips-on-how-to-stand-up-for-yourself/)
+- [long lost friends](https://lifestyle.allwomenstalk.com/ways-to-connect-with-a-long-lost-friend/)
 - [7 Ways to Be a Great Friend ...](https://allwomenstalk.com/7-ways-to-be-a-great-friend/)
 - [7 Ways to Make a Difference in Someone's Life ...](https://allwomenstalk.com/7-ways-to-make-a-difference-in-someones-life/)
 

@@ -42,15 +42,15 @@ These are my important things to reflect upon the holiday season that I treasure
 
 ## Related Posts
 
-- [signs of a materialistic woman](https://money.allwomenstalk.com/costly-consequences-of-a-materialistic-mindset/)
 - [how to use enemies](https://inspiration.allwomenstalk.com/great-lessons-to-learn-from-your-enemies/)
-- [candid naturists](https://health.allwomenstalk.com/things-we-can-learn-from-naturists/)
-- [it won't matter](https://inspiration.allwomenstalk.com/things-stressing-you-out-now-that-wont-matter-a-year-from-now/)
+- [misconceptions of extroverts](https://inspiration.allwomenstalk.com/common-misconceptions-about-extroverts/)
 - [jamila lyiscott ted talk](https://teen.allwomenstalk.com/ted-talks-every-teen-should-watch/)
 - [you're not a bad person it's just a bad world](https://inspiration.allwomenstalk.com/bad-things-that-dont-make-you-a-bad-person/)
-- [misconceptions of extroverts](https://inspiration.allwomenstalk.com/common-misconceptions-about-extroverts/)
+- [signs of a materialistic woman](https://money.allwomenstalk.com/costly-consequences-of-a-materialistic-mindset/)
 - [just hanging out at home](https://lifestyle.allwomenstalk.com/ways-to-hang-out-by-yourself/)
 - [interesting theories](https://lifestyle.allwomenstalk.com/obscure-theories-that-will-change-your-vision-of-the-world/)
+- [it won't matter](https://inspiration.allwomenstalk.com/things-stressing-you-out-now-that-wont-matter-a-year-from-now/)
+- [candid naturists](https://health.allwomenstalk.com/things-we-can-learn-from-naturists/)
 - [best friend comparison](https://funny.allwomenstalk.com/differences-between-friends-and-bffs/)
 - [7 Ways to Survive the Holiday Stress as a Couple ....](https://love.allwomenstalk.com/ways-to-survive-the-holiday-stress-as-a-couple/)
 - [10 Simple Ideas for Stress Free Holidays ...](https://allwomenstalk.com/10-simple-ideas-for-stress-free-holidays/)

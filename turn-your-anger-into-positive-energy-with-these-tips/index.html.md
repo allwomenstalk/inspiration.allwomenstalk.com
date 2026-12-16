@@ -44,16 +44,16 @@ What makes you angry? Do you think you can find a way to make it work for you in
 
 ## Related Posts
 
-- [busy women](https://lifestyle.allwomenstalk.com/become-less-busy-with-these-simple-strategies/)
 - [depressed on holiday](https://inspiration.allwomenstalk.com/how-to-stop-being-so-depressed-around-the-holidays/)
-- [sea view dpz](https://lifestyle.allwomenstalk.com/stop-making-these-complaints-to-feel-happier/)
+- [find your sanctuary](https://lifestyle.allwomenstalk.com/places-to-get-sanctuary-from-your-stressful-life/)
 - [50 ways to reduce stress](https://health.allwomenstalk.com/ways-to-reduce-stress-and-relax/)
-- [i can t study](https://lifestyle.allwomenstalk.com/how-to-put-yourself-in-the-mood-to-study/)
-- [iceberg stress](https://health.allwomenstalk.com/how-to-stop-yourself-from-experiencing-iceberg-stress/)
 - [lifehackable](https://lifestyle.allwomenstalk.com/awesome-current-hacks-thatll-make-your-life-stress-free/)
 - [योग चार्ट](https://fitness.allwomenstalk.com/yoga-charts-to-help-you-find-inner-peace/)
-- [find your sanctuary](https://lifestyle.allwomenstalk.com/places-to-get-sanctuary-from-your-stressful-life/)
+- [i can t study](https://lifestyle.allwomenstalk.com/how-to-put-yourself-in-the-mood-to-study/)
 - [cure for homesickness](https://lifestyle.allwomenstalk.com/comforting-things-thatll-cure-your-homesickness/)
+- [sea view dpz](https://lifestyle.allwomenstalk.com/stop-making-these-complaints-to-feel-happier/)
+- [busy women](https://lifestyle.allwomenstalk.com/become-less-busy-with-these-simple-strategies/)
+- [iceberg stress](https://health.allwomenstalk.com/how-to-stop-yourself-from-experiencing-iceberg-stress/)
 - [8 Tips on Anger Management ...](https://allwomenstalk.com/tips-on-anger-management/)
 - [7 Effective Ways to Deal with Anger ...](https://health.allwomenstalk.com/effective-ways-to-deal-with-anger/)
 

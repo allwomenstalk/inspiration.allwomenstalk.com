@@ -42,15 +42,15 @@ I don't believe in being held back by thinking that it's too late. If I'd though
 
 ## Related Posts
 
-- [how does integrity help you in life](https://inspiration.allwomenstalk.com/reasons-why-integrity-is-important/)
-- [importance of local community](https://lifestyle.allwomenstalk.com/reasons-to-support-your-local-community/)
-- [why we watch](https://inspiration.allwomenstalk.com/reasons-why-you-should-spend-more-time-people-watching/)
-- [how do you put together a flute](https://music.allwomenstalk.com/pros-and-cons-of-playing-the-flute/)
 - [why you should visit the philippines](https://travel.allwomenstalk.com/reasons-why-you-should-visit-the-philippines-after-the-typhoon/)
+- [how does integrity help you in life](https://inspiration.allwomenstalk.com/reasons-why-integrity-is-important/)
+- [good grammar or proper grammar](https://lifestyle.allwomenstalk.com/important-reasons-why-good-grammar-matters/)
 - [vitamix quiz](https://food.allwomenstalk.com/reasons-to-own-a-vitamix-blender/)
 - [why is it so hard to stand up straight](https://health.allwomenstalk.com/reasons-to-stand-up-straight-always/)
-- [good grammar or proper grammar](https://lifestyle.allwomenstalk.com/important-reasons-why-good-grammar-matters/)
+- [how do you put together a flute](https://music.allwomenstalk.com/pros-and-cons-of-playing-the-flute/)
+- [why we watch](https://inspiration.allwomenstalk.com/reasons-why-you-should-spend-more-time-people-watching/)
 - [why is to kill a mockingbird important](https://books.allwomenstalk.com/reasons-why-you-should-read-to-kill-a-mockingbird/)
+- [importance of local community](https://lifestyle.allwomenstalk.com/reasons-to-support-your-local-community/)
 - [the most friendly person in my class paragraph](https://lifestyle.allwomenstalk.com/benefits-of-being-friendly-with-everyone-you-meet/)
 - [8 Reasons to Retire Early ...](https://allwomenstalk.com/8-reasons-to-retire-early/)
 - [20 Reasons to Live a Healthy Life ...](https://health.allwomenstalk.com/reasons-to-live-a-healthy-life/)

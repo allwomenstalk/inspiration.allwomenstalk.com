@@ -42,16 +42,16 @@ Stop tearing yourself down and start thinking of yourself as the gorgeous woman 
 
 ## Related Posts
 
-- [fulfilling commitments](https://inspiration.allwomenstalk.com/you-need-to-honor-these-commitments-to-yourself-for-a-more-fulfilling-life/)
-- [acts of self love](https://inspiration.allwomenstalk.com/daily-acts-of-self-love-that-will-make-your-week/)
-- [to be in touch with your emotions](https://inspiration.allwomenstalk.com/how-to-get-in-touch-with-your-emotions-and-live-a-happier-life/)
-- [a difference today](https://inspiration.allwomenstalk.com/what-you-can-do-today-thatll-make-a-difference-in-your-life-tomorrow/)
-- [resourceful people](https://inspiration.allwomenstalk.com/ways-to-to-be-more-resourceful-in-life/)
-- [free spirit lifestyle](https://inspiration.allwomenstalk.com/live-a-happier-life-with-these-tips-for-turning-into-a-free-spirit/)
-- [how to stay hopeful](https://inspiration.allwomenstalk.com/life-tip-heres-how-to-stay-hopeful-even-in-a-hopeless-situation/)
-- [you wont regret it](https://inspiration.allwomenstalk.com/how-to-live-a-life-you-wont-regret-when-youre-old-and-grey/)
 - [how to become more ambitious](https://inspiration.allwomenstalk.com/ways-to-be-more-ambitious-and-achieve-all-your-goals/)
 - [something you should be proud of](https://inspiration.allwomenstalk.com/be-proud-of-yourself-for-accomplishing-these-things-every-single-day/)
+- [resourceful people](https://inspiration.allwomenstalk.com/ways-to-to-be-more-resourceful-in-life/)
+- [acts of self love](https://inspiration.allwomenstalk.com/daily-acts-of-self-love-that-will-make-your-week/)
+- [fulfilling commitments](https://inspiration.allwomenstalk.com/you-need-to-honor-these-commitments-to-yourself-for-a-more-fulfilling-life/)
+- [to be in touch with your emotions](https://inspiration.allwomenstalk.com/how-to-get-in-touch-with-your-emotions-and-live-a-happier-life/)
+- [how to stay hopeful](https://inspiration.allwomenstalk.com/life-tip-heres-how-to-stay-hopeful-even-in-a-hopeless-situation/)
+- [a difference today](https://inspiration.allwomenstalk.com/what-you-can-do-today-thatll-make-a-difference-in-your-life-tomorrow/)
+- [you wont regret it](https://inspiration.allwomenstalk.com/how-to-live-a-life-you-wont-regret-when-youre-old-and-grey/)
+- [free spirit lifestyle](https://inspiration.allwomenstalk.com/live-a-happier-life-with-these-tips-for-turning-into-a-free-spirit/)
 - [7 Ways to Be More Confident ...](https://health.allwomenstalk.com/ways-to-be-more-confident/)
 - [12 Best Ways to Improve Your Self Confidence ...](https://allwomenstalk.com/12-best-ways-to-improve-your-self-confidence/)
 

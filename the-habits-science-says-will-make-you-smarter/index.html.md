@@ -48,16 +48,16 @@ Sources:
 
 ## Related Posts
 
-- [waste money gif](https://inspiration.allwomenstalk.com/life-choices-you-can-make-every-morning/)
-- [boring life](https://lifestyle.allwomenstalk.com/tips-to-stop-living-a-boring-life/)
-- [embracing my own self worth](https://inspiration.allwomenstalk.com/how-to-realize-and-embrace-your-self-worth/)
-- [how to change your lifestyle](https://inspiration.allwomenstalk.com/ways-you-can-change-your-life-in-a-week/)
-- [beginner chakra](https://health.allwomenstalk.com/the-beginners-guide-to-the-chakras/)
 - [yoga sangha](https://fitness.allwomenstalk.com/how-to-find-your-yoga-sangha/)
-- [how to live a happy life alone](https://inspiration.allwomenstalk.com/how-to-be-happy-being-alone/)
-- [inspire the uninspired](https://inspiration.allwomenstalk.com/feeling-uninspired-find-inspiration-in-these-things/)
+- [embracing my own self worth](https://inspiration.allwomenstalk.com/how-to-realize-and-embrace-your-self-worth/)
 - [riche le stylo eye primped and previous](https://lifestyle.allwomenstalk.com/do-these-things-tonight-for-a-better-tomorrow/)
+- [how to change your lifestyle](https://inspiration.allwomenstalk.com/ways-you-can-change-your-life-in-a-week/)
 - [moderate things](https://health.allwomenstalk.com/moderate-these-things-to-live-a-healthy-life/)
+- [boring life](https://lifestyle.allwomenstalk.com/tips-to-stop-living-a-boring-life/)
+- [how to live a happy life alone](https://inspiration.allwomenstalk.com/how-to-be-happy-being-alone/)
+- [waste money gif](https://inspiration.allwomenstalk.com/life-choices-you-can-make-every-morning/)
+- [beginner chakra](https://health.allwomenstalk.com/the-beginners-guide-to-the-chakras/)
+- [inspire the uninspired](https://inspiration.allwomenstalk.com/feeling-uninspired-find-inspiration-in-these-things/)
 - [7 Foods to Make You Smarter ...](https://allwomenstalk.com/7-foods-to-make-you-smarter/)
 - [9 Habits That Can Change Your Life ...](https://allwomenstalk.com/habits-that-can-change-your-life/)
 

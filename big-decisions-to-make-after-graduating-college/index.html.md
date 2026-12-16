@@ -42,16 +42,16 @@ Did you also experience the same life-changing decisions? How did you handle the
 
 ## Related Posts
 
-- [common problems in school](https://parenting.allwomenstalk.com/common-school-problems-that-you-can-immediately-address/)
-- [goals for after high school](https://teen.allwomenstalk.com/important-goals-for-your-senior-yea/)
 - [why is going to college so scary](https://teen.allwomenstalk.com/reasons-why-entering-college-is-scary/)
-- [how can i be more independent](https://teen.allwomenstalk.com/tips-for-becoming-a-more-independent-teenager/)
-- [on campus jobs examples](https://teen.allwomenstalk.com/best-on-campus-jobs-for-college-students/)
-- [how to find time to exercise](https://fitness.allwomenstalk.com/ways-to-find-time-to-exercise-when-you-are-a-busy-college-student/)
 - [cool high school](https://teen.allwomenstalk.com/reasons-why-you-should-be-yourself-at-school/)
 - [get a degree without going to university](https://money.allwomenstalk.com/ways-to-get-a-degree-without-going-broke/)
-- [essentials for high school](https://parenting.allwomenstalk.com/back-to-school-essentials-for-students-starting-junior-high/)
+- [goals for after high school](https://teen.allwomenstalk.com/important-goals-for-your-senior-yea/)
 - [first day of sophomore year](https://teen.allwomenstalk.com/ways-to-make-the-most-of-sophomore-year/)
+- [how can i be more independent](https://teen.allwomenstalk.com/tips-for-becoming-a-more-independent-teenager/)
+- [on campus jobs examples](https://teen.allwomenstalk.com/best-on-campus-jobs-for-college-students/)
+- [essentials for high school](https://parenting.allwomenstalk.com/back-to-school-essentials-for-students-starting-junior-high/)
+- [how to find time to exercise](https://fitness.allwomenstalk.com/ways-to-find-time-to-exercise-when-you-are-a-busy-college-student/)
+- [common problems in school](https://parenting.allwomenstalk.com/common-school-problems-that-you-can-immediately-address/)
 - [8 Reasons to Go to College ...](https://allwomenstalk.com/8-reasons-to-go-to-college/)
 - [9 Questions to Ask Yourself before Making a Major ...](https://inspiration.allwomenstalk.com/questions-to-ask-yourself-before-making-a-major-decision/)
 

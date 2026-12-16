@@ -46,16 +46,16 @@ Sources:
 
 ## Related Posts
 
-- [free thinker examples](https://inspiration.allwomenstalk.com/are-you-a-free-thinker/)
-- [THESE Are the Things Your 20-Something Self Wants ...](https://teen.allwomenstalk.com/this-is-what-your-year-old-self-wants-to-tell-your-teen-self/)
-- [37aa shoe size in us](https://inspiration.allwomenstalk.com/making-the-most-of-being-different/)
 - [why you should talk to strangers](https://lifestyle.allwomenstalk.com/heres-why-talking-to-strangers-can-actually-be-good-for-you/)
-- [types of vices and virtues](https://lifestyle.allwomenstalk.com/the-deadly-vices-and-how-to-overcome-them-with-7-virtues/)
+- [THESE Are the Things Your 20-Something Self Wants ...](https://teen.allwomenstalk.com/this-is-what-your-year-old-self-wants-to-tell-your-teen-self/)
 - [how to read people](https://lifestyle.allwomenstalk.com/how-to-read-people/)
-- [exercise habits](https://fitness.allwomenstalk.com/habits-of-highly-effective-exercisers/)
-- [khloe kardashian bigger the hoop](https://inspiration.allwomenstalk.com/afraid-of-missing-out-dont-be/)
-- [what is the colour of kindness](https://lifestyle.allwomenstalk.com/what-does-your-favorite-color-say-about-you/)
 - [does popularity matter](https://teen.allwomenstalk.com/things-to-remember-if-youre-not-a-popular-kid/)
+- [khloe kardashian bigger the hoop](https://inspiration.allwomenstalk.com/afraid-of-missing-out-dont-be/)
+- [exercise habits](https://fitness.allwomenstalk.com/habits-of-highly-effective-exercisers/)
+- [what is the colour of kindness](https://lifestyle.allwomenstalk.com/what-does-your-favorite-color-say-about-you/)
+- [37aa shoe size in us](https://inspiration.allwomenstalk.com/making-the-most-of-being-different/)
+- [free thinker examples](https://inspiration.allwomenstalk.com/are-you-a-free-thinker/)
+- [types of vices and virtues](https://lifestyle.allwomenstalk.com/the-deadly-vices-and-how-to-overcome-them-with-7-virtues/)
 - [7 Secret Body Languages ...](https://allwomenstalk.com/7-secret-body-languages/)
 - [7 Etiquette Rules I Wish People Would Follow ...](https://allwomenstalk.com/7-etiquette-rules-i-wish-people-would-follow/)
 

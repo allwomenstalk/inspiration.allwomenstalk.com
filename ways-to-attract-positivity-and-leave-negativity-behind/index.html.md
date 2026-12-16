@@ -50,16 +50,16 @@ Eradicating negativity and swimming in your positivity pool can seem like an end
 
 ## Related Posts
 
-- [how to write planner](https://lifestyle.allwomenstalk.com/things-to-write-in-your-planner-this-year/)
 - [how to get rid of old habits](https://inspiration.allwomenstalk.com/inspirational-tips-to-help-you-get-rid-of-old-habits-for-good/)
-- [things that would make life easier](https://inspiration.allwomenstalk.com/simple-things-we-can-do-to-make-life-easier-for-each-other/)
-- [small acts of courage](https://inspiration.allwomenstalk.com/little-acts-of-bravery-you-should-commit-each-day/)
 - [how to stick to commitments](https://inspiration.allwomenstalk.com/ways-to-stick-to-a-commitment-when-you-are-lacking-motivation/)
 - [morning notes](https://inspiration.allwomenstalk.com/things-to-write-down-every-morning-to-have-a-great-day/)
-- [how to seize the day](https://inspiration.allwomenstalk.com/ways-to-seize-the-day-and-make-the-most-of-it/)
+- [small acts of courage](https://inspiration.allwomenstalk.com/little-acts-of-bravery-you-should-commit-each-day/)
+- [attract success](https://inspiration.allwomenstalk.com/ways-to-attract-happiness-wealth-and-success/)
+- [how to write planner](https://lifestyle.allwomenstalk.com/things-to-write-in-your-planner-this-year/)
 - [pursue your passion quotes](https://inspiration.allwomenstalk.com/tips-on-how-to-find-and-pursue-your-passion/)
 - [how to form a good habit](https://inspiration.allwomenstalk.com/important-steps-to-form-a-good-habit/)
-- [attract success](https://inspiration.allwomenstalk.com/ways-to-attract-happiness-wealth-and-success/)
+- [things that would make life easier](https://inspiration.allwomenstalk.com/simple-things-we-can-do-to-make-life-easier-for-each-other/)
+- [how to seize the day](https://inspiration.allwomenstalk.com/ways-to-seize-the-day-and-make-the-most-of-it/)
 - [10 Ways to Keep a Positive Attitude ...](https://allwomenstalk.com/10-ways-to-keep-a-positive-attitude/)
 - [9 Simple Ways to Feel Good ...](https://allwomenstalk.com/9-simple-ways-to-feel-good/)
 

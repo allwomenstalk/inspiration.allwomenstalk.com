@@ -40,16 +40,16 @@ When it comes to valuing yourself, your heart is always more in line with the tr
 
 ## Related Posts
 
-- [how to pick yourself up when feeling low](https://inspiration.allwomenstalk.com/brilliant-ways-to-pick-yourself-up-when-youre-feeling-down/)
+- [brilliant ways](https://inspiration.allwomenstalk.com/brilliant-ways-to-be-happier/)
+- [prepared for everything](https://inspiration.allwomenstalk.com/how-to-be-prepared-for-anything-life-throws-at-you/)
+- [tips for better study habits](https://teen.allwomenstalk.com/genius-tips-on-how-to-create-good-study-habits/)
 - [tune into your intuition](https://inspiration.allwomenstalk.com/genius-ways-to-tune-into-your-intuition/)
+- [inspiring happiness](https://inspiration.allwomenstalk.com/inspiring-steps-to-happiness/)
 - [live luxuriously](https://lifestyle.allwomenstalk.com/how-to-live-a-luxurious-life-every-day/)
 - [sunday habits](https://lifestyle.allwomenstalk.com/sunday-habits-to-prepare-for-the-week-ahead/)
-- [tips for better study habits](https://teen.allwomenstalk.com/genius-tips-on-how-to-create-good-study-habits/)
-- [prepared for everything](https://inspiration.allwomenstalk.com/how-to-be-prepared-for-anything-life-throws-at-you/)
-- [brilliant ways](https://inspiration.allwomenstalk.com/brilliant-ways-to-be-happier/)
-- [small things that can make a big difference](https://inspiration.allwomenstalk.com/little-things-that-can-make-a-big-difference-in-your-life/)
-- [inspiring happiness](https://inspiration.allwomenstalk.com/inspiring-steps-to-happiness/)
 - [tiger's den meaning](https://inspiration.allwomenstalk.com/chinese-proverbs-that-will-help-you-live-a-better-life/)
+- [how to pick yourself up when feeling low](https://inspiration.allwomenstalk.com/brilliant-ways-to-pick-yourself-up-when-youre-feeling-down/)
+- [small things that can make a big difference](https://inspiration.allwomenstalk.com/little-things-that-can-make-a-big-difference-in-your-life/)
 - [7 Ways to Be More Confident ...](https://health.allwomenstalk.com/ways-to-be-more-confident/)
 - [7 Ways to Improve Your Confidence ...](https://allwomenstalk.com/7-ways-to-improve-your-confidence/)
 

@@ -116,16 +116,16 @@ If you haven't looked over these charts yet, it's time to do so! It's crazy how 
 
 ## Related Posts
 
-- [scorpio funny gif](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-scorpio/)
 - [bad luck leo gif](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-leo/)
 - [sagittarius a gif](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-sagittarius/)
+- [gifs that describe me](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-capricorn/)
 - [frizzy hair gif](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-libra/)
 - [virgo pick up lines](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-virgo/)
 - [steep hill gif](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-gemini/)
+- [aqua scream gif](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-an-aquarius/)
+- [scorpio funny gif](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-scorpio/)
 - [pisces photoshoot ideas](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-pisces/)
 - [pay-attention to me gif](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-aries/)
-- [aqua scream gif](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-an-aquarius/)
-- [gifs that describe me](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-capricorn/)
 - [15 Interesting Psychological Facts about Yourself ...](https://inspiration.allwomenstalk.com/psychological-facts-about-yourself/)
 - [8 Beautiful Aspects about You That Make You Unique...](https://inspiration.allwomenstalk.com/beautiful-aspects-about-you-that-make-you-unique/)
 

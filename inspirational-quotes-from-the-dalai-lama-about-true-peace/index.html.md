@@ -56,16 +56,16 @@ The Dalai Lama is one of the most inspirational people out there, which is why y
 
 ## Related Posts
 
-- [never mess with a tough girl](https://funny.allwomenstalk.com/quotes-that-prove-you-should-never-mess-with-a-woman/)
-- [jennifer lawrence quotes](https://celebs.allwomenstalk.com/inspirational-quotes-about-body-image-from-your-favorite-celebrities/)
-- [stop body shaming quotes](https://inspiration.allwomenstalk.com/stop-body-shaming-quotes-about-loving-your-size/)
-- [the little prince rose quote](https://books.allwomenstalk.com/quotes-from-the-little-prince-that-will-inspire-you/)
-- [little but fierce tattoo](https://beauty.allwomenstalk.com/tattoo-quotes-from-classic-literature-for-your-first-tattoo/)
 - [things are getting worse please send chocolate](https://funny.allwomenstalk.com/the-truth-is-out-quotes-about-chocolate-we-can-all-relate-to/)
-- [i love shopping images](https://funny.allwomenstalk.com/love-shopping-these-funny-shopping-quotes-are-perfect-for-you/)
-- [quotes on miracles](https://inspiration.allwomenstalk.com/comforting-quotes-about-miracles-to-help-you-become-a-more-positive-person/)
-- [positive dont worry quotes](https://inspiration.allwomenstalk.com/dont-worry-be-happy-best-quotes-in-the-world-thatll-help-you-stop-worrying/)
 - [dressing room quotes](https://inspiration.allwomenstalk.com/motivational-words-you-need-on-your-dressing-room-mirror/)
+- [positive dont worry quotes](https://inspiration.allwomenstalk.com/dont-worry-be-happy-best-quotes-in-the-world-thatll-help-you-stop-worrying/)
+- [never mess with a tough girl](https://funny.allwomenstalk.com/quotes-that-prove-you-should-never-mess-with-a-woman/)
+- [the little prince rose quote](https://books.allwomenstalk.com/quotes-from-the-little-prince-that-will-inspire-you/)
+- [i love shopping images](https://funny.allwomenstalk.com/love-shopping-these-funny-shopping-quotes-are-perfect-for-you/)
+- [little but fierce tattoo](https://beauty.allwomenstalk.com/tattoo-quotes-from-classic-literature-for-your-first-tattoo/)
+- [stop body shaming quotes](https://inspiration.allwomenstalk.com/stop-body-shaming-quotes-about-loving-your-size/)
+- [quotes on miracles](https://inspiration.allwomenstalk.com/comforting-quotes-about-miracles-to-help-you-become-a-more-positive-person/)
+- [jennifer lawrence quotes](https://celebs.allwomenstalk.com/inspirational-quotes-about-body-image-from-your-favorite-celebrities/)
 - [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)
 - [7 Insipiring Quotes from Dr. Seuss to Live by ...](https://inspiration.allwomenstalk.com/insipiring-quotes-from-dr-seuss-to-live-by/)
 

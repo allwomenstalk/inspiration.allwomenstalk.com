@@ -56,16 +56,16 @@ Who’d have thought that a rotund little bear with a love for hunny could be so
 
 ## Related Posts
 
-- [body image quotes from celebrities](https://inspiration.allwomenstalk.com/quotes-about-body-confidence-from-your-favorite-celebrities/)
 - [book motivational quotes](https://books.allwomenstalk.com/motivational-quotes-from-books-that-celebrate-being-happy/)
-- [inspirational bad day quotes](https://inspiration.allwomenstalk.com/inspiring-quotes-to-read-after-youve-had-a-bad-day/)
-- [best mottos to live by](https://inspiration.allwomenstalk.com/inspiring-life-mottos-to-live-by/)
 - [jiminy cricket citation](https://funny.allwomenstalk.com/silly-quotes-from-disney-films-that-give-good-life-advice/)
+- [body image quotes from celebrities](https://inspiration.allwomenstalk.com/quotes-about-body-confidence-from-your-favorite-celebrities/)
 - [love quotes for long distance lovers](https://love.allwomenstalk.com/inspirational-long-distance-relationship-quotes-to-live-by/)
+- [best mottos to live by](https://inspiration.allwomenstalk.com/inspiring-life-mottos-to-live-by/)
+- [inspirational bad day quotes](https://inspiration.allwomenstalk.com/inspiring-quotes-to-read-after-youve-had-a-bad-day/)
+- [disney kindness quotes](https://inspiration.allwomenstalk.com/quotes-from-walt-disney-to-inspire-and-motivate-you/)
+- [quotes about comedians](https://funny.allwomenstalk.com/funny-love-quotes-from-comedians-that-will-cheer-you-up/)
 - [mysterious girl caption](https://inspiration.allwomenstalk.com/amazing-quotes-from-emma-watson-every-girl-needs-to-read/)
 - [my first crush quotes](https://love.allwomenstalk.com/beautiful-first-love-quotes-that-will-make-you-feel-warm-inside/)
-- [quotes about comedians](https://funny.allwomenstalk.com/funny-love-quotes-from-comedians-that-will-cheer-you-up/)
-- [disney kindness quotes](https://inspiration.allwomenstalk.com/quotes-from-walt-disney-to-inspire-and-motivate-you/)
 - [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)
 - [11 Quotes to Live by ...](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
 

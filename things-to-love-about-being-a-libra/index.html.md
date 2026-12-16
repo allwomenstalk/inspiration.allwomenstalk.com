@@ -42,14 +42,14 @@ These are 7 great traits about being a Libra. What trait do you love most about 
 
 ## Related Posts
 
-- [what do scorpios like to do for fun](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-scorpio/)
-- [virgo moody](https://inspiration.allwomenstalk.com/challenging-virgo-traits-and-how-to-overcome-them/)
-- [are leos faithful in relationships](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-leo/)
-- [are aquarius indecisive](https://inspiration.allwomenstalk.com/challenging-libra-traits-and-how-to-overcome-them/)
-- [what do capricorns like to do for fun](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-capricorn/)
-- [the best horoscope site](https://lifestyle.allwomenstalk.com/best-websites-for-checking-your-horoscope/)
-- [things pisces like](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-pisces/)
 - [scorpio woman jealous of friends](https://inspiration.allwomenstalk.com/challenging-scorpio-traits-and-how-to-overcome-them/)
+- [virgo moody](https://inspiration.allwomenstalk.com/challenging-virgo-traits-and-how-to-overcome-them/)
+- [are aquarius indecisive](https://inspiration.allwomenstalk.com/challenging-libra-traits-and-how-to-overcome-them/)
+- [what do scorpios like to do for fun](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-scorpio/)
+- [the best horoscope site](https://lifestyle.allwomenstalk.com/best-websites-for-checking-your-horoscope/)
+- [are leos faithful in relationships](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-leo/)
+- [things pisces like](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-pisces/)
+- [what do capricorns like to do for fun](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-capricorn/)
 - [questions to ask a gemini](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-gemini/)
 - [aquarius pick up lines](https://inspiration.allwomenstalk.com/things-to-love-about-being-an-aquarius/)
 - [7 Things to Love about Being Married ...](https://allwomenstalk.com/7-things-to-love-about-being-married/)

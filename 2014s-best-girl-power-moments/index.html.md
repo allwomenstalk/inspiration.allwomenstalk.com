@@ -104,16 +104,16 @@ So there you are - 14 of the most marvelous moments for women and girls in 2014,
 
 ## Related Posts
 
-- [7 Ways to Support Women around the World ...](https://inspiration.allwomenstalk.com/ways-to-support-women-around-the-world/)
-- [Talk about Girl Power! 8 Amazing Things Invented b...](https://lifestyle.allwomenstalk.com/talk-about-girl-power-amazing-things-invented-by-women/)
 - [Crucial Women's Rights We Need to Fight for ...](https://inspiration.allwomenstalk.com/womens-rights-we-need-to-fight-for/)
+- [Fascinating and Adventurous Women Travelers ...](https://travel.allwomenstalk.com/fascinating-and-adventurous-women-travelers/)
 - [10 Women from History Who Would Have Been Amazing ...](https://lifestyle.allwomenstalk.com/women-from-history-who-would-have-been-amazing-presidents/)
-- [She Traveled the World to Prove ALL Women Are Beau...](https://beauty.allwomenstalk.com/she-traveled-the-world-to-prove-all-women-are-beautiful/)
 - [loreal color riche blinged](https://inspiration.allwomenstalk.com/too-young-to-vote-what-woman-under-can-do-to-change-the-world/)
+- [7 TV Shows with Powerful Female Leads You're Sure ...](https://movies.allwomenstalk.com/tv-shows-with-powerful-female-leads-youre-sure-to-love/)
+- [7 Ways to Support Women around the World ...](https://inspiration.allwomenstalk.com/ways-to-support-women-around-the-world/)
+- [She Traveled the World to Prove ALL Women Are Beau...](https://beauty.allwomenstalk.com/she-traveled-the-world-to-prove-all-women-are-beautiful/)
 - [artsy girls](https://love.allwomenstalk.com/advantages-artistic-women-have-in-the-dating-world/)
 - [lizzy californication](https://fashion.allwomenstalk.com/ooh-la-la-check-out-these-women-in-marsala/)
-- [7 TV Shows with Powerful Female Leads You're Sure ...](https://movies.allwomenstalk.com/tv-shows-with-powerful-female-leads-youre-sure-to-love/)
-- [Fascinating and Adventurous Women Travelers ...](https://travel.allwomenstalk.com/fascinating-and-adventurous-women-travelers/)
+- [Talk about Girl Power! 8 Amazing Things Invented b...](https://lifestyle.allwomenstalk.com/talk-about-girl-power-amazing-things-invented-by-women/)
 - [The Best Dressed Women of 2010 ...](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
 - [10 Great Women (and Outfits!) at the Glamour Women...](https://allwomenstalk.com/10-great-women-and-outfits-at-the-glamour-women-awards/)
 

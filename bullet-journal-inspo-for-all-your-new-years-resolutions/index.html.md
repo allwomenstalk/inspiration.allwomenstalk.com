@@ -136,16 +136,16 @@ Which style is your favorite? What will be in your bullet journal this year?
 
 ## Related Posts
 
-- [start a clean slate](https://apps.allwomenstalk.com/ways-to-get-a-clean-digital-slate/)
-- [usclouding](https://inspiration.allwomenstalk.com/why-you-should-make-every-step-count/)
-- [how to get perspective](https://inspiration.allwomenstalk.com/ways-to-gain-more-perspective-in-your-life/)
 - [bullet journal ideas netflix](https://books.allwomenstalk.com/bullet-journal-spreads-to-inspire-your-own-journal/)
-- [guerlain daisy red](https://inspiration.allwomenstalk.com/empowering-yojijukugo-to-start-your-day/)
 - [over-scheduling](https://inspiration.allwomenstalk.com/how-to-stop-overscheduling-your-life/)
-- [how to be better in 2023](https://inspiration.allwomenstalk.com/ways-to-make-better-than/)
-- [loreal paris riche le stylo eye avant azure](https://inspiration.allwomenstalk.com/finding-where-my-passion-lies/)
-- [hygge practices](https://lifestyle.allwomenstalk.com/how-to-practice-hygge/)
+- [how to get perspective](https://inspiration.allwomenstalk.com/ways-to-gain-more-perspective-in-your-life/)
+- [usclouding](https://inspiration.allwomenstalk.com/why-you-should-make-every-step-count/)
 - [starting the year strong](https://inspiration.allwomenstalk.com/how-to-start-the-year-off-strong/)
+- [guerlain daisy red](https://inspiration.allwomenstalk.com/empowering-yojijukugo-to-start-your-day/)
+- [hygge practices](https://lifestyle.allwomenstalk.com/how-to-practice-hygge/)
+- [start a clean slate](https://apps.allwomenstalk.com/ways-to-get-a-clean-digital-slate/)
+- [loreal paris riche le stylo eye avant azure](https://inspiration.allwomenstalk.com/finding-where-my-passion-lies/)
+- [how to be better in 2023](https://inspiration.allwomenstalk.com/ways-to-make-better-than/)
 - [7 Cheery Quotes to Live by for the New Year ...](https://inspiration.allwomenstalk.com/cheery-quotes-to-live-by-for-the-new-year/)
 - [11 Literary Quotes to Inspire Your New Year ...](https://inspiration.allwomenstalk.com/literary-quotes-to-inspire-your-new-year/)
 

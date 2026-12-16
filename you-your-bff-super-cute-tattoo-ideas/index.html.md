@@ -48,14 +48,14 @@ You and your bestie go together like... like... peanut butter and jelly!
 
 ## Related Posts
 
-- [meaningful mandala tattoo](https://lifestyle.allwomenstalk.com/awesome-mandala-tattoo-placements-you-should-consider/)
 - [golden hair band](https://hair.allwomenstalk.com/dazzling-pieces-of-hair-jewelry-to-jazz-up-your-do/)
+- [jewelry for book lovers](https://books.allwomenstalk.com/book-themed-accessories/)
+- [best indie jewelry brands](https://jewelry.allwomenstalk.com/amazing-indie-jewelry-designers-to-check-out-now/)
+- [meaningful mandala tattoo](https://lifestyle.allwomenstalk.com/awesome-mandala-tattoo-placements-you-should-consider/)
+- [cuff bracelet meaning](https://jewelry.allwomenstalk.com/alex-and-ani-bangle-bracelets-and-their-meanings/)
+- [pawn stars](https://jewelry.allwomenstalk.com/stunningly-beautiful-imperial-faberge-eggs/)
 - [types of art glass](https://lifestyle.allwomenstalk.com/gorgeous-pieces-of-art-glass-to-lust-after/)
 - [masks with long noses](https://fashion.allwomenstalk.com/different-types-of-venetian-masks-that-are-fabulous-and-impressive/)
-- [cuff bracelet meaning](https://jewelry.allwomenstalk.com/alex-and-ani-bangle-bracelets-and-their-meanings/)
-- [best indie jewelry brands](https://jewelry.allwomenstalk.com/amazing-indie-jewelry-designers-to-check-out-now/)
-- [pawn stars](https://jewelry.allwomenstalk.com/stunningly-beautiful-imperial-faberge-eggs/)
-- [jewelry for book lovers](https://books.allwomenstalk.com/book-themed-accessories/)
 - [stained glass windows images](https://lifestyle.allwomenstalk.com/examples-of-gorgeous-stained-glass/)
 - [lochers paris](https://fashion.allwomenstalk.com/lochers-proves-your-sense-of-humor-is-the-most-stylish-accessory/)
 - [Tattoo You ...](https://allwomenstalk.com/tattoo-you/)

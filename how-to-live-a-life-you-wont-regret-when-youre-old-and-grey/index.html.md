@@ -42,16 +42,16 @@ You deserve to live a life that you're proud of! What's something that you want 
 
 ## Related Posts
 
-- [don't be a quitter](https://inspiration.allwomenstalk.com/dont-be-a-quitter-tips-to-persevere-through-anything-you-do/)
-- [collector lifestyle](https://lifestyle.allwomenstalk.com/indulge-your-passion-how-to-become-a-collector/)
-- [feeling like you have no purpose](https://inspiration.allwomenstalk.com/ways-to-start-feeling-like-your-life-has-a-purpose/)
-- [lifestyle hack](https://lifestyle.allwomenstalk.com/lifestyle-hacks-that-will-totally-save-your-life/)
-- [free spirit lifestyle](https://inspiration.allwomenstalk.com/live-a-happier-life-with-these-tips-for-turning-into-a-free-spirit/)
-- [to be in touch with your emotions](https://inspiration.allwomenstalk.com/how-to-get-in-touch-with-your-emotions-and-live-a-happier-life/)
-- [ive lost control of my life](https://inspiration.allwomenstalk.com/what-you-can-do-to-take-control-of-your-life/)
+- [dreamlife risen coffee](https://inspiration.allwomenstalk.com/stepping-stones-to-living-your-dream-life/)
 - [something you should be proud of](https://inspiration.allwomenstalk.com/be-proud-of-yourself-for-accomplishing-these-things-every-single-day/)
 - [inspirational articles for college magazine](https://books.allwomenstalk.com/motivational-magazines-thatll-make-you-feel-good/)
-- [dreamlife risen coffee](https://inspiration.allwomenstalk.com/stepping-stones-to-living-your-dream-life/)
+- [lifestyle hack](https://lifestyle.allwomenstalk.com/lifestyle-hacks-that-will-totally-save-your-life/)
+- [feeling like you have no purpose](https://inspiration.allwomenstalk.com/ways-to-start-feeling-like-your-life-has-a-purpose/)
+- [don't be a quitter](https://inspiration.allwomenstalk.com/dont-be-a-quitter-tips-to-persevere-through-anything-you-do/)
+- [to be in touch with your emotions](https://inspiration.allwomenstalk.com/how-to-get-in-touch-with-your-emotions-and-live-a-happier-life/)
+- [ive lost control of my life](https://inspiration.allwomenstalk.com/what-you-can-do-to-take-control-of-your-life/)
+- [free spirit lifestyle](https://inspiration.allwomenstalk.com/live-a-happier-life-with-these-tips-for-turning-into-a-free-spirit/)
+- [collector lifestyle](https://lifestyle.allwomenstalk.com/indulge-your-passion-how-to-become-a-collector/)
 - [About Life ...](https://allwomenstalk.com/about-life/)
 - [30 Ways to Live Life without Regrets ...](https://lifestyle.allwomenstalk.com/ways-to-live-life-without-regrets/)
 

@@ -42,16 +42,16 @@ We all get negative thoughts from time to time, but from my personal experience 
 
 ## Related Posts
 
-- [physical activities that reduce stress](https://fitness.allwomenstalk.com/activities-that-reduce-stress-and-give-you-exercise/)
+- [how to have a relaxing bath](https://beauty.allwomenstalk.com/ways-to-have-a-relaxing-bath/)
+- [meditation podcast for beginners](https://lifestyle.allwomenstalk.com/meditation-podcasts-to-help-you-ease-into-practicing-meditation/)
+- [rough day bad day quotes](https://inspiration.allwomenstalk.com/reassuring-things-to-tell-yourself-on-a-bad-day/)
 - [not feeling yourself](https://inspiration.allwomenstalk.com/ways-to-feel-like-yourself-again/)
+- [stop insulting me](https://inspiration.allwomenstalk.com/ways-to-stop-insulting-yourself-when-youre-upset/)
+- [physical activities that reduce stress](https://fitness.allwomenstalk.com/activities-that-reduce-stress-and-give-you-exercise/)
+- [how do i free my mind](https://inspiration.allwomenstalk.com/ways-to-free-your-mind-immediately-that-really-do-work/)
+- [letting your guard down in a relationship](https://love.allwomenstalk.com/ways-to-let-your-guard-down-while-avoiding-getting-hurt/)
 - [how to keep busy yourself](https://lifestyle.allwomenstalk.com/ways-to-keep-yourself-busy-and-productive/)
 - [smallstuffgirl](https://health.allwomenstalk.com/tips-on-how-to-stress-less/)
-- [meditation podcast for beginners](https://lifestyle.allwomenstalk.com/meditation-podcasts-to-help-you-ease-into-practicing-meditation/)
-- [letting your guard down in a relationship](https://love.allwomenstalk.com/ways-to-let-your-guard-down-while-avoiding-getting-hurt/)
-- [how to have a relaxing bath](https://beauty.allwomenstalk.com/ways-to-have-a-relaxing-bath/)
-- [rough day bad day quotes](https://inspiration.allwomenstalk.com/reassuring-things-to-tell-yourself-on-a-bad-day/)
-- [how do i free my mind](https://inspiration.allwomenstalk.com/ways-to-free-your-mind-immediately-that-really-do-work/)
-- [stop insulting me](https://inspiration.allwomenstalk.com/ways-to-stop-insulting-yourself-when-youre-upset/)
 - [7 Ways to Stop Overthinking Everything ...](https://allwomenstalk.com/ways-to-stop-overthinking-everything/)
 - [9 Ways to Be More Positive ...](https://allwomenstalk.com/ways-to-be-more-positive/)
 

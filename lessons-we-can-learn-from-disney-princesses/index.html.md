@@ -90,16 +90,16 @@ Don’t rush in to love, and always, ALWAYS get advice and feedback from friends
 
 ## Related Posts
 
-- [what to do on christmas by yourself](https://inspiration.allwomenstalk.com/things-to-tell-yourself-if-you-are-spending-christmas-alone/)
-- [things that move forward](https://inspiration.allwomenstalk.com/things-you-must-give-up-to-move-forward/)
-- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/the-psychology-behind-gossip/)
-- [sad depressing memes](https://funny.allwomenstalk.com/depression-memes/)
-- [learning to not give a f book](https://inspiration.allwomenstalk.com/lessons-to-learn-from-the-subtle-art-of-not-giving-a-fck/)
-- [kisses aren't contracts](https://inspiration.allwomenstalk.com/after-a-while-youd-learn/)
-- [habit breaker bracelet](https://inspiration.allwomenstalk.com/habits-to-learn-from-self-made-people/)
-- [wemmmmm](https://inspiration.allwomenstalk.com/hacks-for-making-difficult-decisions/)
-- [hugging etiquette](https://lifestyle.allwomenstalk.com/important-things-to-know-about-hugging-etiquette-in-the-metoo-era/)
 - [top ten stressful life events](https://lifestyle.allwomenstalk.com/the-most-stressful-events-youll-face-in-life/)
+- [hugging etiquette](https://lifestyle.allwomenstalk.com/important-things-to-know-about-hugging-etiquette-in-the-metoo-era/)
+- [what to do on christmas by yourself](https://inspiration.allwomenstalk.com/things-to-tell-yourself-if-you-are-spending-christmas-alone/)
+- [wemmmmm](https://inspiration.allwomenstalk.com/hacks-for-making-difficult-decisions/)
+- [learning to not give a f book](https://inspiration.allwomenstalk.com/lessons-to-learn-from-the-subtle-art-of-not-giving-a-fck/)
+- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/the-psychology-behind-gossip/)
+- [habit breaker bracelet](https://inspiration.allwomenstalk.com/habits-to-learn-from-self-made-people/)
+- [sad depressing memes](https://funny.allwomenstalk.com/depression-memes/)
+- [things that move forward](https://inspiration.allwomenstalk.com/things-you-must-give-up-to-move-forward/)
+- [kisses aren't contracts](https://inspiration.allwomenstalk.com/after-a-while-youd-learn/)
 - [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
 - [7 Movies That Teach Us about Love ...](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
 

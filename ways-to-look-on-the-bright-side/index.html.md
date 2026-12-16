@@ -42,16 +42,16 @@ So, now, when you hear someone say – oh well, look on the bright side, you won
 
 ## Related Posts
 
+- [loreal le stylo smoky azure](https://beauty.allwomenstalk.com/youthful-attributes/)
+- [life plateau](https://inspiration.allwomenstalk.com/ways-to-move-past-plateaus-in-your-life/)
 - [how to motivate your friends](https://inspiration.allwomenstalk.com/ways-to-motivate-people/)
+- [things you want in life](https://inspiration.allwomenstalk.com/sure-ways-to-get-what-you-want-in-life/)
+- [shake up my life](https://inspiration.allwomenstalk.com/exciting-ways-to-shake-up-your-life/)
 - [how to communicate with new friends](https://lifestyle.allwomenstalk.com/unfailing-ways-to-make-new-friends-wherever-you-go/)
 - [when everything feels hopeless](https://lifestyle.allwomenstalk.com/positive-things-to-tell-yourself-when-life-feels-hopeless/)
-- [kimberly fuhrman](https://health.allwomenstalk.com/health-gurus-to-listen-to-if-you-want-a-healthy-life/)
-- [life plateau](https://inspiration.allwomenstalk.com/ways-to-move-past-plateaus-in-your-life/)
-- [loreal le stylo smoky azure](https://beauty.allwomenstalk.com/youthful-attributes/)
-- [things you want in life](https://inspiration.allwomenstalk.com/sure-ways-to-get-what-you-want-in-life/)
 - [what is encouraged](https://inspiration.allwomenstalk.com/ways-to-encourage-yourself/)
 - [appreciating what you have](https://lifestyle.allwomenstalk.com/ways-to-appreciate-what-you-have/)
-- [shake up my life](https://inspiration.allwomenstalk.com/exciting-ways-to-shake-up-your-life/)
+- [kimberly fuhrman](https://health.allwomenstalk.com/health-gurus-to-listen-to-if-you-want-a-healthy-life/)
 - [7 Ways to Enjoy Life More ...](https://allwomenstalk.com/7-ways-to-enjoy-life-more/)
 - [7 Ways to Deal with a Bad Day ...](https://allwomenstalk.com/7-ways-to-deal-with-a-bad-day/)
 

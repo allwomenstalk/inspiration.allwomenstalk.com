@@ -14,16 +14,16 @@ Life, much like an awful walk under the most horrendous conditions, has a way of
 
 ## Related Posts
 
+- [what is a life affirming strategy](https://inspiration.allwomenstalk.com/life-affirming-rituals-to-adopt/)
+- [how to become the life of the party](https://inspiration.allwomenstalk.com/how-to-be-the-life-of-your-own-party/)
+- [hygge practices](https://lifestyle.allwomenstalk.com/how-to-practice-hygge/)
+- [over-scheduling](https://inspiration.allwomenstalk.com/how-to-stop-overscheduling-your-life/)
 - [setback and relax](https://inspiration.allwomenstalk.com/ways-to-turn-a-setback-into-success/)
 - [how to practice self love every day](https://inspiration.allwomenstalk.com/ways-to-practice-self-love-2/)
 - [how to get perspective](https://inspiration.allwomenstalk.com/ways-to-gain-more-perspective-in-your-life/)
-- [how to become the life of the party](https://inspiration.allwomenstalk.com/how-to-be-the-life-of-your-own-party/)
-- [what is a life affirming strategy](https://inspiration.allwomenstalk.com/life-affirming-rituals-to-adopt/)
-- [habits to be more productive](https://lifestyle.allwomenstalk.com/healthy-habits-to-be-more-productive/)
 - [starting the year strong](https://inspiration.allwomenstalk.com/how-to-start-the-year-off-strong/)
-- [hygge practices](https://lifestyle.allwomenstalk.com/how-to-practice-hygge/)
+- [habits to be more productive](https://lifestyle.allwomenstalk.com/healthy-habits-to-be-more-productive/)
 - [look for beauty](https://inspiration.allwomenstalk.com/ways-to-see-the-beauty-in-every-day/)
-- [over-scheduling](https://inspiration.allwomenstalk.com/how-to-stop-overscheduling-your-life/)
 - [7 Motivational Quotes for Runners ...](https://allwomenstalk.com/7-motivational-quotes-for-runners/)
 - [7 Inspirational Fitness Quotes ...](https://weightloss.allwomenstalk.com/inspirational-fitness-quotes/)
 

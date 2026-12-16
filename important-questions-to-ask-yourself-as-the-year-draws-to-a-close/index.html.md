@@ -42,16 +42,16 @@ These are just a few questions you may want to ask yourself as the year draws to
 
 ## Related Posts
 
+- [learn from defeat](https://inspiration.allwomenstalk.com/lessons-we-learn-about-ourselves-in-defeat/)
 - [why not everyone can be successful](https://lifestyle.allwomenstalk.com/interesting-reasons-why-some-people-will-never-succeed/)
+- [assume meaning](https://inspiration.allwomenstalk.com/reasons-to-assume-the-best-of-others/)
+- [taylor swift philosophy in life](https://inspiration.allwomenstalk.com/inspirational-things-taylor-swift-has-taught-us/)
+- [the struggles of a younger top](https://funny.allwomenstalk.com/very-real-struggles-of-being-short/)
+- [irritating facebook posts](https://funny.allwomenstalk.com/annoying-facebook-habits-we-all-have/)
 - [is family more important than work](https://lifestyle.allwomenstalk.com/things-that-are-more-important-than-work/)
+- [technophobes](https://funny.allwomenstalk.com/problems-faced-by-technophobes/)
 - [what is your favourite memory from your childhood ...](https://lifestyle.allwomenstalk.com/childhood-memories-you-never-forget/)
 - [the funny one in the group](https://inspiration.allwomenstalk.com/awesome-things-about-being-the-funny-one/)
-- [technophobes](https://funny.allwomenstalk.com/problems-faced-by-technophobes/)
-- [irritating facebook posts](https://funny.allwomenstalk.com/annoying-facebook-habits-we-all-have/)
-- [assume meaning](https://inspiration.allwomenstalk.com/reasons-to-assume-the-best-of-others/)
-- [the struggles of a younger top](https://funny.allwomenstalk.com/very-real-struggles-of-being-short/)
-- [learn from defeat](https://inspiration.allwomenstalk.com/lessons-we-learn-about-ourselves-in-defeat/)
-- [taylor swift philosophy in life](https://inspiration.allwomenstalk.com/inspirational-things-taylor-swift-has-taught-us/)
 - [5 Important Life Lessons to Think about...](https://allwomenstalk.com/5-important-life-lessons-to-think-about/)
 - [5 Questions to Ponder...](https://allwomenstalk.com/5-questions-to-ponder/)
 

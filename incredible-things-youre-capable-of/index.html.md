@@ -42,16 +42,16 @@ Don't assume that you have no skills or purpose, because you're capable of all o
 
 ## Related Posts
 
-- [why you should talk to strangers](https://lifestyle.allwomenstalk.com/heres-why-talking-to-strangers-can-actually-be-good-for-you/)
-- [you can't blame anyone but yourself](https://inspiration.allwomenstalk.com/things-you-cant-blame-yourself-for/)
 - [a hopeless romantic all my life](https://love.allwomenstalk.com/what-realists-can-learn-from-hopeless-romantics/)
-- [7 signs you're charming](https://inspiration.allwomenstalk.com/habits-of-genuinely-charming-people/)
+- [why you should talk to strangers](https://lifestyle.allwomenstalk.com/heres-why-talking-to-strangers-can-actually-be-good-for-you/)
 - [anagepis meaning](https://lifestyle.allwomenstalk.com/emotions-we-feel-but-cant-explain/)
-- [free thinker examples](https://inspiration.allwomenstalk.com/are-you-a-free-thinker/)
-- [don't be ashamed of your scars](https://beauty.allwomenstalk.com/why-you-should-not-be-ashamed-of-your-scars/)
-- [put up a front for others](https://inspiration.allwomenstalk.com/masks-you-should-stop-putting-on-in-front-of-others/)
 - [mary lou coffee flavors](https://lifestyle.allwomenstalk.com/what-your-coffee-says-about-you/)
 - [never make a decision when you are angry](https://lifestyle.allwomenstalk.com/never-make-these-decisions-when-youre-angry/)
+- [you can't blame anyone but yourself](https://inspiration.allwomenstalk.com/things-you-cant-blame-yourself-for/)
+- [don't be ashamed of your scars](https://beauty.allwomenstalk.com/why-you-should-not-be-ashamed-of-your-scars/)
+- [free thinker examples](https://inspiration.allwomenstalk.com/are-you-a-free-thinker/)
+- [put up a front for others](https://inspiration.allwomenstalk.com/masks-you-should-stop-putting-on-in-front-of-others/)
+- [7 signs you're charming](https://inspiration.allwomenstalk.com/habits-of-genuinely-charming-people/)
 - [7 Ways You Can Motivate Yourself ...](https://allwomenstalk.com/7-ways-you-can-motivate-yourself/)
 - [7 Ways to Achieve the Impossible ...](https://allwomenstalk.com/ways-to-achieve-the-impossible/)
 

@@ -49,16 +49,16 @@ Ladies, I urge you to take a time out today to just think about hat it means to 
 
 ## Related Posts
 
-- [Strong Women Have Always Been a Vital Component of...](https://bilbr.com/strong-women-have-always-been-a-vital-component-of-film-and-theyre-not-going-anywhere/)
 - [5 Women That Totally Changed Medicine ...](https://inspiration.allwomenstalk.com/women-that-changed-medicine/)
-- [3 Excellent Reasons to Invest in Female Startups](https://allwomenstalk.com/reasons-to-invest-in-female-startups/)
-- [Commitments to Make on International Women's Day 2...](https://inspiration.allwomenstalk.com/commitments-to-make-on-international-womens-day/)
 - [High Paying Occupations for Women ...](https://money.allwomenstalk.com/high-paying-occupations-for-women/)
-- [5 Top Female Leadership Strategies That Triumph at...](https://allwomenstalk.com/women-career-success-strategies/)
-- [the future of wealth is female](https://allwomenstalk.com/the-future-of-finance-is-female/)
-- [Women Doing What They Gotta do ...](https://parenting.allwomenstalk.com/women-doing-what-they-gotta-do/)
 - [Increase of Mental Health and Addiction in Women S...](https://allwomenstalk.com/increase-of-mental-health-and-addiction-in-women-since-covid/)
 - [Why More Women Are Getting into Real Estate Invest...](https://allwomenstalk.com/more-women-are-getting-into-real-estate-investment/)
+- [Women Doing What They Gotta do ...](https://parenting.allwomenstalk.com/women-doing-what-they-gotta-do/)
+- [the future of wealth is female](https://allwomenstalk.com/the-future-of-finance-is-female/)
+- [Strong Women Have Always Been a Vital Component of...](https://bilbr.com/strong-women-have-always-been-a-vital-component-of-film-and-theyre-not-going-anywhere/)
+- [3 Excellent Reasons to Invest in Female Startups](https://allwomenstalk.com/reasons-to-invest-in-female-startups/)
+- [Commitments to Make on International Women's Day 2...](https://inspiration.allwomenstalk.com/commitments-to-make-on-international-womens-day/)
+- [5 Top Female Leadership Strategies That Triumph at...](https://allwomenstalk.com/women-career-success-strategies/)
 - [Women Who Inspire ...](https://allwomenstalk.com/women-who-inspire/)
 - [Happy International Women's Day!](https://allwomenstalk.com/happy-international-womens-day/)
 

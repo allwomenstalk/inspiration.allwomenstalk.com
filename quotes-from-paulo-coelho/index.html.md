@@ -82,15 +82,15 @@ A Brazilian writer, he is best known for his novel, "The Alchemist", as well as 
 
 ## Related Posts
 
+- [tell it like it is quotes](https://love.allwomenstalk.com/quotes-about-love-that-tell-it-how-it-is/)
+- [audrey hepburn i believe in being strong](https://celebs.allwomenstalk.com/audrey-hepburn-quote/)
+- [soisbelle candles](https://inspiration.allwomenstalk.com/beautiful-french-phrases-to-inspire-you/)
 - [boost up your day](https://inspiration.allwomenstalk.com/quotes-for-when-you-need-a-boost/)
+- [don t worry about things you can t control quotes](https://inspiration.allwomenstalk.com/quotes-about-worrying/)
 - [quotes about everything being ok](https://inspiration.allwomenstalk.com/quotes-to-remind-you-that-everything-will-be-ok/)
-- [you beautiful tropical fish](https://inspiration.allwomenstalk.com/quotes-from-leslie-knope/)
 - [the two most important days in your life are the d...](https://inspiration.allwomenstalk.com/love-is-louder-quotes-for-when-youre-at-your-lowest/)
 - [dont quit poem meaning](https://books.allwomenstalk.com/dont-quit-a-poem-by-anonymous/)
-- [audrey hepburn i believe in being strong](https://celebs.allwomenstalk.com/audrey-hepburn-quote/)
-- [don t worry about things you can t control quotes](https://inspiration.allwomenstalk.com/quotes-about-worrying/)
-- [tell it like it is quotes](https://love.allwomenstalk.com/quotes-about-love-that-tell-it-how-it-is/)
-- [soisbelle candles](https://inspiration.allwomenstalk.com/beautiful-french-phrases-to-inspire-you/)
+- [you beautiful tropical fish](https://inspiration.allwomenstalk.com/quotes-from-leslie-knope/)
 - [nur die harten kommen in den garten herkunft](https://inspiration.allwomenstalk.com/best-inspirational-quotes-of-all-time/)
 - [10 Favorite Quotes ...](https://allwomenstalk.com/10-favorite-quotes/)
 - [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)

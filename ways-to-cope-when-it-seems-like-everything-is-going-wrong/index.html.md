@@ -42,15 +42,15 @@ At some point or another, everyone has to deal with multiple problems happening 
 
 ## Related Posts
 
-- [stress management infographics](https://health.allwomenstalk.com/best-infographics-to-help-you-reduce-your-stress-levels/)
 - [how to cope with christmas alone](https://health.allwomenstalk.com/ways-to-cope-with-being-alone-at-christmas/)
-- [don't make me angry quote](https://inspiration.allwomenstalk.com/quotes-to-help-you-deal-with-your-anger-in-a-healthier-way/)
-- [cat relaxing gif](https://health.allwomenstalk.com/feeling-stressed-these-relaxing-gifs-will-calm-you-down/)
 - [writer's block exercises](https://lifestyle.allwomenstalk.com/effective-exercises-to-overcome-writers-block/)
+- [don't make me angry quote](https://inspiration.allwomenstalk.com/quotes-to-help-you-deal-with-your-anger-in-a-healthier-way/)
 - [Here Are the 7 Best Ways to Give Your Brain a Work...](https://health.allwomenstalk.com/here-are-the-best-ways-to-give-your-brain-a-workout/)
-- [sad websites](https://health.allwomenstalk.com/websites-to-visit-if-youre-suffering-from-depression/)
-- [websites like lumosity](https://lifestyle.allwomenstalk.com/websites-that-will-stimulate-your-brain/)
+- [stress management infographics](https://health.allwomenstalk.com/best-infographics-to-help-you-reduce-your-stress-levels/)
 - [how to be more relaxed and laid back](https://lifestyle.allwomenstalk.com/tips-to-become-a-more-laid-back-person/)
+- [cat relaxing gif](https://health.allwomenstalk.com/feeling-stressed-these-relaxing-gifs-will-calm-you-down/)
+- [websites like lumosity](https://lifestyle.allwomenstalk.com/websites-that-will-stimulate-your-brain/)
+- [sad websites](https://health.allwomenstalk.com/websites-to-visit-if-youre-suffering-from-depression/)
 - [things to do at night instead of watching tv](https://lifestyle.allwomenstalk.com/ways-to-relax-at-night-besides-watching-tv/)
 - [7 Ways to Get out of a Funk ...](https://allwomenstalk.com/7-ways-to-get-out-of-a-funk/)
 - [7 Ways to Deal with a Bad Day ...](https://allwomenstalk.com/7-ways-to-deal-with-a-bad-day/)

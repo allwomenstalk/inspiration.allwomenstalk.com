@@ -42,16 +42,16 @@ These are 7 things to love about being a Virgo. Which do you love about yourself
 
 ## Related Posts
 
-- [are aquarius indecisive](https://inspiration.allwomenstalk.com/challenging-libra-traits-and-how-to-overcome-them/)
-- [are libras introverts or extroverts](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-libra/)
-- [what do scorpios like to do for fun](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-scorpio/)
-- [sagittarius woman traits and characteristics](https://inspiration.allwomenstalk.com/best-traits-of-a-sagittarius-woman/)
-- [questions to ask a gemini](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-gemini/)
-- [are leos faithful in relationships](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-leo/)
-- [the best horoscope site](https://lifestyle.allwomenstalk.com/best-websites-for-checking-your-horoscope/)
-- [traits of cancerian man](https://love.allwomenstalk.com/best-things-about-dating-a-cancerian-man/)
 - [aquarius pick up lines](https://inspiration.allwomenstalk.com/things-to-love-about-being-an-aquarius/)
+- [are aquarius indecisive](https://inspiration.allwomenstalk.com/challenging-libra-traits-and-how-to-overcome-them/)
 - [things pisces like](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-pisces/)
+- [are leos faithful in relationships](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-leo/)
+- [traits of cancerian man](https://love.allwomenstalk.com/best-things-about-dating-a-cancerian-man/)
+- [sagittarius woman traits and characteristics](https://inspiration.allwomenstalk.com/best-traits-of-a-sagittarius-woman/)
+- [what do scorpios like to do for fun](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-scorpio/)
+- [are libras introverts or extroverts](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-libra/)
+- [questions to ask a gemini](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-gemini/)
+- [the best horoscope site](https://lifestyle.allwomenstalk.com/best-websites-for-checking-your-horoscope/)
 - [5 Things I Admire about a Vampire ...](https://twilight.allwomenstalk.com/5-things-i-admire-about-a-vampire/)
 - [5 Things to Make You Smile ...](https://allwomenstalk.com/5-things-to-make-you-smile/)
 

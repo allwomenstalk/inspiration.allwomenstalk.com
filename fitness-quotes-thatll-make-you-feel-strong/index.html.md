@@ -68,16 +68,16 @@ What other quotes make you feel like a strong woman?
 
 ## Related Posts
 
-- [exercises to make neck thinner](https://fitness.allwomenstalk.com/workouts-to-slim-your-neck/)
 - [calories burned sitting on exercise ball](https://fitness.allwomenstalk.com/how-to-burn-calories-while-doing-business/)
+- [exercises to make neck thinner](https://fitness.allwomenstalk.com/workouts-to-slim-your-neck/)
 - [how to break a sweat](https://fitness.allwomenstalk.com/why-you-shouldnt-be-afraid-to-break-a-sweat/)
 - [leggings that tone your legs](https://fitness.allwomenstalk.com/workouts-thatll-make-you-look-amazing-in-leggings/)
-- [crossfit gif funny](https://funny.allwomenstalk.com/crossfit-fails-to-never-repeat/)
-- [train insane undo](https://fitness.allwomenstalk.com/ways-to-train-insane-or-remain-the-same/)
-- [polish women body type](https://fitness.allwomenstalk.com/how-lazy-ladies-can-get-the-perfect-body/)
-- [yoga stunts for 2](https://fitness.allwomenstalk.com/yoga-poses-for-active-women-who-lift-weights/)
-- [jennifer aniston diet and exercise](https://fitness.allwomenstalk.com/dont-sweat-it-make-it-easier-to-go-to-the-gym/)
 - [what to do before starting workout](https://fitness.allwomenstalk.com/things-to-do-before-you-start-working-out/)
+- [train insane undo](https://fitness.allwomenstalk.com/ways-to-train-insane-or-remain-the-same/)
+- [jennifer aniston diet and exercise](https://fitness.allwomenstalk.com/dont-sweat-it-make-it-easier-to-go-to-the-gym/)
+- [yoga stunts for 2](https://fitness.allwomenstalk.com/yoga-poses-for-active-women-who-lift-weights/)
+- [crossfit gif funny](https://funny.allwomenstalk.com/crossfit-fails-to-never-repeat/)
+- [polish women body type](https://fitness.allwomenstalk.com/how-lazy-ladies-can-get-the-perfect-body/)
 - [8 Amazingly Effective Tricks to Motivate Yourself ...](https://weightloss.allwomenstalk.com/amazingly-effective-tricks-to-motivate-yourself-to-work-out/)
 - [30 Motivational Health and Exercise Quotes ...](https://health.allwomenstalk.com/motivational-health-and-exercise-quotes/)
 

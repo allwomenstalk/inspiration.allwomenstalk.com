@@ -68,16 +68,16 @@ I truly hope you are inspired by these quotes enough that you feel you can share
 
 ## Related Posts
 
-- [blake lively quotes](https://celebs.allwomenstalk.com/awesome-quotes-from-blake-lively-you-need-to-read/)
-- [memes about college](https://funny.allwomenstalk.com/funny-quotes-for-high-school-and-college-kids/)
 - [i am not single quotes](https://love.allwomenstalk.com/quotes-for-singles-when-you-need-faith-that-love-will-still-come/)
-- [you will inspire some and annoy others](https://funny.allwomenstalk.com/silly-words-of-wisdom-that-will-inspire-you-to-succeed/)
-- [anti bullying quotes short](https://inspiration.allwomenstalk.com/inspiring-quotes-to-help-you-deal-with-bullying/)
-- [never forget your past](https://inspiration.allwomenstalk.com/inspirational-quotes-about-letting-go-of-the-past/)
 - [gone girl ebook](https://books.allwomenstalk.com/thought-provoking-quotes-from-gone-girl-about-life/)
-- [sayings autumn](https://inspiration.allwomenstalk.com/lovely-quotes-about-autumn/)
-- [be different quotes](https://inspiration.allwomenstalk.com/fantastic-quotes-that-celebrate-being-unique/)
+- [blake lively quotes](https://celebs.allwomenstalk.com/awesome-quotes-from-blake-lively-you-need-to-read/)
+- [anti bullying quotes short](https://inspiration.allwomenstalk.com/inspiring-quotes-to-help-you-deal-with-bullying/)
 - [quotes about not forgiving someone](https://inspiration.allwomenstalk.com/quotes-about-forgiveness-when-its-not-easy-to-find/)
+- [never forget your past](https://inspiration.allwomenstalk.com/inspirational-quotes-about-letting-go-of-the-past/)
+- [you will inspire some and annoy others](https://funny.allwomenstalk.com/silly-words-of-wisdom-that-will-inspire-you-to-succeed/)
+- [sayings autumn](https://inspiration.allwomenstalk.com/lovely-quotes-about-autumn/)
+- [memes about college](https://funny.allwomenstalk.com/funny-quotes-for-high-school-and-college-kids/)
+- [be different quotes](https://inspiration.allwomenstalk.com/fantastic-quotes-that-celebrate-being-unique/)
 - [9 Friendship Quotes ...](https://lifestyle.allwomenstalk.com/friendship-quotes/)
 - [8 Inspirational Sayings ...](https://allwomenstalk.com/8-inspirational-sayings/)
 

@@ -42,16 +42,16 @@ How did you handle spending time alone? Or are you afraid to take this step?
 
 ## Related Posts
 
-- [do guys prefer makeup or no makeup](https://love.allwomenstalk.com/reasons-not-to-worry-about-your-partner-seeing-you-without-makeup/)
+- [indian single girl near me](https://love.allwomenstalk.com/perfect-responses-for-indian-girls-to-why-are-you-still-single/)
+- [funny excuses for not going to work](https://funny.allwomenstalk.com/of-the-lamest-excuses-for-not-doing-something/)
+- [i don't want to get married but my partner does](https://love.allwomenstalk.com/reasons-you-shouldnt-push-your-partner-to-get-married/)
+- [it's ok not to be perfect](https://inspiration.allwomenstalk.com/reasons-you-dont-need-to-be-perfect/)
+- [the risk of love](https://love.allwomenstalk.com/reasons-relationships-are-worth-the-risk-of-getting-hurt/)
+- [why you shouldn't compare yourself to others](https://inspiration.allwomenstalk.com/important-reasons-not-to-compare-yourself-with-others/)
 - [be considerate quotes](https://inspiration.allwomenstalk.com/reasons-you-should-be-more-considerate-of-others/)
 - [when he doesn't call you back](https://love.allwomenstalk.com/reasons-men-dont-call-women-back/)
 - [money talk.com](https://money.allwomenstalk.com/common-reasons-why-couples-avoid-the-money-talk/)
-- [the risk of love](https://love.allwomenstalk.com/reasons-relationships-are-worth-the-risk-of-getting-hurt/)
-- [indian single girl near me](https://love.allwomenstalk.com/perfect-responses-for-indian-girls-to-why-are-you-still-single/)
-- [it's ok not to be perfect](https://inspiration.allwomenstalk.com/reasons-you-dont-need-to-be-perfect/)
-- [why you shouldn't compare yourself to others](https://inspiration.allwomenstalk.com/important-reasons-not-to-compare-yourself-with-others/)
-- [funny excuses for not going to work](https://funny.allwomenstalk.com/of-the-lamest-excuses-for-not-doing-something/)
-- [i don't want to get married but my partner does](https://love.allwomenstalk.com/reasons-you-shouldnt-push-your-partner-to-get-married/)
+- [do guys prefer makeup or no makeup](https://love.allwomenstalk.com/reasons-not-to-worry-about-your-partner-seeing-you-without-makeup/)
 - [7 Reasons to Love Single Life ...](https://lifestyle.allwomenstalk.com/reasons-to-love-single-life/)
 - [7 Reasons to Not Be Married ...](https://allwomenstalk.com/7-reasons-to-not-be-married/)
 

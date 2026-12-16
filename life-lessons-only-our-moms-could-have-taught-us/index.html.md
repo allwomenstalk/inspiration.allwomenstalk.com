@@ -134,16 +134,16 @@ Below are fantastic pieces of advice on life, style and career, as told by Britc
 
 ## Related Posts
 
-- [is it ok to make mistakes in life](https://inspiration.allwomenstalk.com/mistakes-its-okay-to-make-in-life/)
-- [focus on the end goal](https://inspiration.allwomenstalk.com/why-you-should-focus-on-the-end-goal/)
-- [paris stylo smoky shadow amour](https://inspiration.allwomenstalk.com/lessons-of-the-moon/)
-- [Absurd Myths Standing in the Way of Your Happiness...](https://inspiration.allwomenstalk.com/myths-that-stand-in-the-way-of-your-happiness/)
-- [suffering from low self esteem](https://inspiration.allwomenstalk.com/important-things-to-remember-when-youre-suffering-from-low-self-esteem/)
 - [signs you're making the wrong decision](https://lifestyle.allwomenstalk.com/how-to-realize-youre-making-the-wrong-decisions/)
+- [Things You're Doing That Are Making You Miserable ...](https://inspiration.allwomenstalk.com/things-you-are-doing-that-make-you-miserable/)
+- [what heartbreak teaches you](https://love.allwomenstalk.com/lessons-heartbreak-teaches-us/)
 - [things that represent adulthood](https://inspiration.allwomenstalk.com/the-impact-of-being-emotionally-abused-as-a-child/)
 - [10 Clichs about Love We like to Think Are True ...](https://love.allwomenstalk.com/cliches-about-love/)
-- [what heartbreak teaches you](https://love.allwomenstalk.com/lessons-heartbreak-teaches-us/)
-- [Things You're Doing That Are Making You Miserable ...](https://inspiration.allwomenstalk.com/things-you-are-doing-that-make-you-miserable/)
+- [focus on the end goal](https://inspiration.allwomenstalk.com/why-you-should-focus-on-the-end-goal/)
+- [suffering from low self esteem](https://inspiration.allwomenstalk.com/important-things-to-remember-when-youre-suffering-from-low-self-esteem/)
+- [paris stylo smoky shadow amour](https://inspiration.allwomenstalk.com/lessons-of-the-moon/)
+- [Absurd Myths Standing in the Way of Your Happiness...](https://inspiration.allwomenstalk.com/myths-that-stand-in-the-way-of-your-happiness/)
+- [is it ok to make mistakes in life](https://inspiration.allwomenstalk.com/mistakes-its-okay-to-make-in-life/)
 - [7 Secrets of Motherhood ...](https://parenting.allwomenstalk.com/7-secrets-of-motherhood/)
 - [10 Parenting Tips Every Parent Should Know ...](https://allwomenstalk.com/10-parenting-tips-every-parent-should-know/)
 

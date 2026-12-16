@@ -42,16 +42,16 @@ So, go ahead and look at those magazine spreads and admire that woman with the s
 
 ## Related Posts
 
-- [how to overlook things](https://love.allwomenstalk.com/reasons-you-should-overlook-faults-in-your-partner/)
 - [7 Reasons to Bite Your Tongue and Avoid Bashing Yo...](https://love.allwomenstalk.com/reasons-to-bite-your-tongue-and-avoid-bashing-your-ex/)
 - [why are you jealous](https://inspiration.allwomenstalk.com/life-changing-reasons-why-you-shouldnt-be-jealous-and-comparative/)
-- [shiwees](https://lifestyle.allwomenstalk.com/reasons-why-tattoos-shouldnt-be-taboo/)
-- [how to make someone a family member on facebook](https://lifestyle.allwomenstalk.com/reasons-why-you-shouldnt-add-close-family-members-on-facebook/)
-- [does being nice make you weak](https://inspiration.allwomenstalk.com/wonderful-reasons-why-being-nice-is-not-a-weakness/)
-- [i put up walls to protect myself](https://inspiration.allwomenstalk.com/reasons-you-might-have-a-wall-around-your-heart/)
-- [womens another chance](https://love.allwomenstalk.com/reasons-why-you-should-give-him-another-chance/)
 - [reasons why people cheat](https://love.allwomenstalk.com/reasons-why-people-cheat-on-their-partners-even-when-everything-seems-perfect/)
+- [womens another chance](https://love.allwomenstalk.com/reasons-why-you-should-give-him-another-chance/)
 - [is it ok not to want a baby](https://parenting.allwomenstalk.com/reasons-why-its-okay-to-not-have-children/)
+- [how to overlook things](https://love.allwomenstalk.com/reasons-you-should-overlook-faults-in-your-partner/)
+- [how to make someone a family member on facebook](https://lifestyle.allwomenstalk.com/reasons-why-you-shouldnt-add-close-family-members-on-facebook/)
+- [i put up walls to protect myself](https://inspiration.allwomenstalk.com/reasons-you-might-have-a-wall-around-your-heart/)
+- [does being nice make you weak](https://inspiration.allwomenstalk.com/wonderful-reasons-why-being-nice-is-not-a-weakness/)
+- [shiwees](https://lifestyle.allwomenstalk.com/reasons-why-tattoos-shouldnt-be-taboo/)
 - [8 Reasons Not to Focus on Imperfections ...](https://allwomenstalk.com/8-reasons-not-to-focus-on-imperfections/)
 - [8 Excellent Reasons Not to Judge People ...](https://lifestyle.allwomenstalk.com/excellent-reasons-not-to-judge-people/)
 

@@ -44,16 +44,16 @@ To be fair, phones come in handy for several obvious reasons. With the developme
 
 ## Related Posts
 
-- [26 and still single](https://love.allwomenstalk.com/reasons-why-you-are-still-single/)
-- [what to do when your man is giving you attitude](https://love.allwomenstalk.com/reasons-why-your-boyfriend-is-being-mean/)
 - [a good friend should be honest](https://inspiration.allwomenstalk.com/reasons-to-be-an-honest-friend/)
-- [what is not airbrushing](https://beauty.allwomenstalk.com/reasons-not-to-be-influenced-by-airbrushed-images/)
-- [why does body want to bring the phone home](https://lifestyle.allwomenstalk.com/reasons-to-leave-your-phone-at-home/)
-- [ditch the gym](https://fitness.allwomenstalk.com/reasons-to-ditch-the-gym/)
-- [to keep up with the joneses](https://inspiration.allwomenstalk.com/reasons-to-stop-keeping-up-with-the-joneses/)
-- [why is he rude to me for no reason](https://teen.allwomenstalk.com/reasons-why-a-girl-is-mean-to-you/)
-- [benefits of being single funny](https://funny.allwomenstalk.com/funny-but-true-reasons-being-single-is-great/)
 - [never start smoking](https://health.allwomenstalk.com/reasons-why-you-should-never-start-smoking/)
+- [26 and still single](https://love.allwomenstalk.com/reasons-why-you-are-still-single/)
+- [ditch the gym](https://fitness.allwomenstalk.com/reasons-to-ditch-the-gym/)
+- [what is not airbrushing](https://beauty.allwomenstalk.com/reasons-not-to-be-influenced-by-airbrushed-images/)
+- [why is he rude to me for no reason](https://teen.allwomenstalk.com/reasons-why-a-girl-is-mean-to-you/)
+- [what to do when your man is giving you attitude](https://love.allwomenstalk.com/reasons-why-your-boyfriend-is-being-mean/)
+- [to keep up with the joneses](https://inspiration.allwomenstalk.com/reasons-to-stop-keeping-up-with-the-joneses/)
+- [benefits of being single funny](https://funny.allwomenstalk.com/funny-but-true-reasons-being-single-is-great/)
+- [why does body want to bring the phone home](https://lifestyle.allwomenstalk.com/reasons-to-leave-your-phone-at-home/)
 - [8 Reasons to Quit Your Job ...](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
 - [8 Compelling Reasons to Switch off Your Phone ...](https://allwomenstalk.com/8-compelling-reasons-to-switch-off-your-phone/)
 

@@ -68,16 +68,16 @@ Sometimes when you are in a relationship, you get swept up in that person and th
 
 ## Related Posts
 
-- [why looks shouldn't matter in a relationship](https://love.allwomenstalk.com/why-sexual-history-shouldnt-matter-in-a-new-relationship/)
-- [wedding proposal gone wrong](https://wedding.allwomenstalk.com/reasons-public-proposals-are-a-bad-idea/)
-- [how to ask a guy why he stopped texting](https://love.allwomenstalk.com/top-reasons-why-he-stopped-texting-you/)
-- [leggings thigh gap](https://fitness.allwomenstalk.com/why-you-shouldnt-worry-about-not-having-a-thigh-gap/)
 - [you can't say](https://inspiration.allwomenstalk.com/why-you-shouldnt-say-cant/)
-- [benefits of getting married in your 30s](https://wedding.allwomenstalk.com/reasons-to-wait-until-your-30s-to-get-married/)
-- [why a girl should not make the first move](https://love.allwomenstalk.com/reasons-women-shouldnt-be-afraid-to-make-the-first-move/)
-- [reasons not to adopt](https://parenting.allwomenstalk.com/wrong-reasons-to-consider-adopting-a-child/)
-- [what is a passenger princess](https://parenting.allwomenstalk.com/reasons-why-princess-syndrome-is-unhealthy/)
+- [leggings thigh gap](https://fitness.allwomenstalk.com/why-you-shouldnt-worry-about-not-having-a-thigh-gap/)
+- [how to ask a guy why he stopped texting](https://love.allwomenstalk.com/top-reasons-why-he-stopped-texting-you/)
+- [why looks shouldn't matter in a relationship](https://love.allwomenstalk.com/why-sexual-history-shouldnt-matter-in-a-new-relationship/)
 - [warning signs of a mama's boy](https://love.allwomenstalk.com/reasons-never-to-date-a-mommas-boy/)
+- [why a girl should not make the first move](https://love.allwomenstalk.com/reasons-women-shouldnt-be-afraid-to-make-the-first-move/)
+- [benefits of getting married in your 30s](https://wedding.allwomenstalk.com/reasons-to-wait-until-your-30s-to-get-married/)
+- [what is a passenger princess](https://parenting.allwomenstalk.com/reasons-why-princess-syndrome-is-unhealthy/)
+- [reasons not to adopt](https://parenting.allwomenstalk.com/wrong-reasons-to-consider-adopting-a-child/)
+- [wedding proposal gone wrong](https://wedding.allwomenstalk.com/reasons-public-proposals-are-a-bad-idea/)
 - [7 Reasons to Love Single Life ...](https://lifestyle.allwomenstalk.com/reasons-to-love-single-life/)
 - [7 Ace Reasons to Be Glad You're Single on Valentin...](https://love.allwomenstalk.com/ace-reasons-to-be-glad-youre-single-on-valentines-day/)
 

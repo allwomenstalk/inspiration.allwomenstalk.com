@@ -18,16 +18,16 @@ My favorite quote from Maya Angelou says "People will not remember you based on 
 
 ## Related Posts
 
-- [lester burnham quotes](https://inspiration.allwomenstalk.com/badass-quotes/)
-- [Inspirational Quotes on Being Yourself ...](https://inspiration.allwomenstalk.com/inspirational-quotes-on-being-yourself/)
 - [Inspiring Words on What We Can Learn 🤓 about Life...](https://inspiration.allwomenstalk.com/what-the-rose-teaches-us-about-life/)
-- [A Poem by Hayley Turner ...](https://inspiration.allwomenstalk.com/a-poem-by-hayley-turner/)
-- [Enlightening Inspiration to Take a Risk in Life .....](https://inspiration.allwomenstalk.com/reasons-to-take-a-risk/)
 - [Invictus by William Ernest Henley is How We All Sh...](https://books.allwomenstalk.com/invictus-by-william-ernest-henley/)
 - [A Poem about Life ...](https://inspiration.allwomenstalk.com/a-poem-about-life/)
-- [Inspirational Sayings to Buck You up when You're i...](https://inspiration.allwomenstalk.com/inspirational-sayings-to-buck-you-up/)
 - [Always Have a Dream by Bari Du Bois ...](https://inspiration.allwomenstalk.com/always-have-a-dream-by-bari-du-bois/)
 - [Exceptional Inspiration to Show Being Complacent W...](https://inspiration.allwomenstalk.com/why-being-complacent-will-not-move-you-forward/)
+- [A Poem by Hayley Turner ...](https://inspiration.allwomenstalk.com/a-poem-by-hayley-turner/)
+- [Inspirational Sayings to Buck You up when You're i...](https://inspiration.allwomenstalk.com/inspirational-sayings-to-buck-you-up/)
+- [Enlightening Inspiration to Take a Risk in Life .....](https://inspiration.allwomenstalk.com/reasons-to-take-a-risk/)
+- [lester burnham quotes](https://inspiration.allwomenstalk.com/badass-quotes/)
+- [Inspirational Quotes on Being Yourself ...](https://inspiration.allwomenstalk.com/inspirational-quotes-on-being-yourself/)
 - [5 Ways to Be the Best Version of Yourself ...](https://allwomenstalk.com/ways-to-be-the-best-version-of-yourself/)
 - [7 Reasons to Be the Best You Can Be ...](https://inspiration.allwomenstalk.com/reasons-to-be-the-best-you-can-be/)
 

@@ -42,16 +42,16 @@ What do you think? Do you have any of these signs you’ll be best friends forev
 
 ## Related Posts
 
-- [dating someone with no goals](https://love.allwomenstalk.com/signs-youre-dating-an-immature-guy/)
-- [is he thinking about marriage](https://love.allwomenstalk.com/telling-signs-hes-got-marriage-on-his-mind/)
-- [signs of jealousy on facebook](https://lifestyle.allwomenstalk.com/signs-your-friend-is-jealous-of-you/)
-- [why am i wasting my time on him](https://love.allwomenstalk.com/signs-youre-wasting-your-time-on-him/)
-- [how to know he's the one to marry](https://love.allwomenstalk.com/signs-hes-the-one-youre-meant-to-marry/)
-- [cuando tu esposo te culpa de todo](https://love.allwomenstalk.com/signs-your-boyfriend-is-eventually-going-to-hurt-you/)
-- [too dependent](https://love.allwomenstalk.com/hints-you-might-be-too-dependent-on-your-partner/)
-- [how to tell when a man likes you](https://love.allwomenstalk.com/signs-he-likes-you-for-more-than-your-body/)
-- [dapper meaning](https://love.allwomenstalk.com/obvious-signs-a-guy-is-flirting-with-you/)
 - [will i ever find someone better than my ex](https://love.allwomenstalk.com/signs-you-deserve-someone-better-than-your-ex/)
+- [signs of jealousy on facebook](https://lifestyle.allwomenstalk.com/signs-your-friend-is-jealous-of-you/)
+- [too dependent](https://love.allwomenstalk.com/hints-you-might-be-too-dependent-on-your-partner/)
+- [cuando tu esposo te culpa de todo](https://love.allwomenstalk.com/signs-your-boyfriend-is-eventually-going-to-hurt-you/)
+- [is he thinking about marriage](https://love.allwomenstalk.com/telling-signs-hes-got-marriage-on-his-mind/)
+- [how to tell when a man likes you](https://love.allwomenstalk.com/signs-he-likes-you-for-more-than-your-body/)
+- [dating someone with no goals](https://love.allwomenstalk.com/signs-youre-dating-an-immature-guy/)
+- [how to know he's the one to marry](https://love.allwomenstalk.com/signs-hes-the-one-youre-meant-to-marry/)
+- [why am i wasting my time on him](https://love.allwomenstalk.com/signs-youre-wasting-your-time-on-him/)
+- [dapper meaning](https://love.allwomenstalk.com/obvious-signs-a-guy-is-flirting-with-you/)
 - [25 Signs You Are Losing Your Best Friend ...](https://allwomenstalk.com/10-signs-you-are-losing-your-best-friend/)
 - [10 Signs That Your Friend Really is Your Best Frie...](https://allwomenstalk.com/10-signs-that-your-friend-really-is-your-best-friend/)
 

@@ -81,15 +81,15 @@ The finish line isn't nearly as hard to reach as it may seem sometimes. Instead 
 ## Related Posts
 
 - [stephen king qoutes](https://movies.allwomenstalk.com/inspirational-quotes-from-stephen-king/)
-- [fashion best quotes](https://fashion.allwomenstalk.com/fashion-quotes-to-inspire-your-personal-style/)
-- [don't get angry on me quotes](https://funny.allwomenstalk.com/quotes-about-anger-that-will-calm-you-down-with-laughter/)
 - [words to describe a confident person](https://inspiration.allwomenstalk.com/powerful-words-that-confident-people-always-use/)
 - [book quotes about new year](https://inspiration.allwomenstalk.com/literary-quotes-to-inspire-your-new-year/)
-- [value life quotes](https://inspiration.allwomenstalk.com/quotes-to-convince-you-your-life-is-valuable/)
-- [warren buffett famous quotes](https://inspiration.allwomenstalk.com/quotes-from-warren-buffett-that-will-teach-you-how-to-be-successful/)
-- [classy or trashy](https://inspiration.allwomenstalk.com/quotes-to-keep-you-classy-sassy-but-never-trashy/)
+- [don't get angry on me quotes](https://funny.allwomenstalk.com/quotes-about-anger-that-will-calm-you-down-with-laughter/)
+- [fashion best quotes](https://fashion.allwomenstalk.com/fashion-quotes-to-inspire-your-personal-style/)
 - [you look good even on your worst days](https://beauty.allwomenstalk.com/ways-to-feel-beautiful-even-on-your-worst-day/)
+- [warren buffett famous quotes](https://inspiration.allwomenstalk.com/quotes-from-warren-buffett-that-will-teach-you-how-to-be-successful/)
+- [value life quotes](https://inspiration.allwomenstalk.com/quotes-to-convince-you-your-life-is-valuable/)
 - [life lessons speech](https://inspiration.allwomenstalk.com/great-speeches-that-will-teach-you-valuable-life-lessons/)
+- [classy or trashy](https://inspiration.allwomenstalk.com/quotes-to-keep-you-classy-sassy-but-never-trashy/)
 - [7 Motivational Quotes for Runners ...](https://allwomenstalk.com/7-motivational-quotes-for-runners/)
 - [10 Motivational Phrases That Actually Work ...](https://lifestyle.allwomenstalk.com/motivational-phrases-that-actually-work/)
 

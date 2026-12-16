@@ -52,16 +52,16 @@ So, here's some real life advice on **what women say about living a balanced lif
 
 ## Related Posts
 
-- [being a classy woman](https://inspiration.allwomenstalk.com/qualities-of-a-classy-lady/)
-- [energy vampires quotes](https://inspiration.allwomenstalk.com/ways-to-get-rid-of-energy-vampires-from-your-life/)
-- [how to feel less lonely when single](https://inspiration.allwomenstalk.com/ways-to-feel-less-lonely/)
+- [coping skills for girls](https://health.allwomenstalk.com/coping-skills-for-anxiety/)
+- [best podcasts for self development](https://inspiration.allwomenstalk.com/best-self-improvement-podcasts-for-women/)
 - [how to stop comparing yourself to other women](https://inspiration.allwomenstalk.com/how-to-stop-comparing-yourself-to-other-women-2/)
 - [cleopatra seductress](https://love.allwomenstalk.com/how-to-seduce-like-cleopatra/)
 - [gif smiling girl](https://inspiration.allwomenstalk.com/secrets-of-girls-who-have-it-all-together/)
-- [best podcasts for self development](https://inspiration.allwomenstalk.com/best-self-improvement-podcasts-for-women/)
-- [ways to find your passion](https://inspiration.allwomenstalk.com/ways-to-find-your-passion/)
+- [how to feel less lonely when single](https://inspiration.allwomenstalk.com/ways-to-feel-less-lonely/)
+- [energy vampires quotes](https://inspiration.allwomenstalk.com/ways-to-get-rid-of-energy-vampires-from-your-life/)
+- [being a classy woman](https://inspiration.allwomenstalk.com/qualities-of-a-classy-lady/)
 - [creativegirls](https://lifestyle.allwomenstalk.com/courses-for-creative-girls-to-take/)
-- [coping skills for girls](https://health.allwomenstalk.com/coping-skills-for-anxiety/)
+- [ways to find your passion](https://inspiration.allwomenstalk.com/ways-to-find-your-passion/)
 - [Health Kick Ideas for the Modern Woman ...](https://allwomenstalk.com/health-kick-ideas-for-the-modern-woman/)
 - [30 Diet Tips for Women You Should Know ...](https://vityle.com/diet-tips-for-women-you-should-know/)
 

@@ -44,15 +44,15 @@ More than anything, a naturally alluring person has the effortless ability to ma
 
 ## Related Posts
 
-- [signs he's not boyfriend material](https://love.allwomenstalk.com/signs-he-is-not-boyfriend-material/)
 - [bad habits of man](https://love.allwomenstalk.com/female-bad-habits-men-can-t-stand/)
-- [things women say](https://love.allwomenstalk.com/things-that-women-say-and-do-that-men-hate/)
-- [how to understand man](https://love.allwomenstalk.com/knowing-this-will-help-you-understand-your-man-better/)
-- [what attracts men](https://love.allwomenstalk.com/what-attracts-men-the-most/)
-- [what does next weekend mean](https://love.allwomenstalk.com/what-men-say-and-what-they-really-mean/)
-- [what do guys hate](https://love.allwomenstalk.com/things-men-hate-hearing-from-women/)
-- [what guys find attractive](https://love.allwomenstalk.com/unexpected-things-we-find-attractive-about-men/)
 - [long-term girlfriend](https://love.allwomenstalk.com/personality-traits-men-want-in-a-long-term-girlfriend/)
+- [signs he's not boyfriend material](https://love.allwomenstalk.com/signs-he-is-not-boyfriend-material/)
+- [things women say](https://love.allwomenstalk.com/things-that-women-say-and-do-that-men-hate/)
+- [what attracts men](https://love.allwomenstalk.com/what-attracts-men-the-most/)
+- [how to understand man](https://love.allwomenstalk.com/knowing-this-will-help-you-understand-your-man-better/)
+- [what does next weekend mean](https://love.allwomenstalk.com/what-men-say-and-what-they-really-mean/)
+- [what guys find attractive](https://love.allwomenstalk.com/unexpected-things-we-find-attractive-about-men/)
+- [what do guys hate](https://love.allwomenstalk.com/things-men-hate-hearing-from-women/)
 - [things girls do that turn guys on](https://love.allwomenstalk.com/things-women-do-that-turn-men-on/)
 - [What Women Love about Men ...](https://allwomenstalk.com/what-women-love-about-men/)
 - [8 Characteristics of a Good Man ...](https://love.allwomenstalk.com/characteristics-of-a-good-man/)

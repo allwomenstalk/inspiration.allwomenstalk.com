@@ -105,14 +105,14 @@ To see more of Aniko's work, visit [mandarin-duck.com](http://www.mandarin-duck.
 ## Related Posts
 
 - [kate mara white dress](https://celebs.allwomenstalk.com/youve-got-to-swipe-a-few-of-kate-maras-looks-this-summer/)
+- [taylor swift long hair with bangs](https://hair.allwomenstalk.com/lets-take-a-moment-to-admire-taylor-swifts-hair-shall-we/)
 - [kim k highlights](https://celebs.allwomenstalk.com/kim-k-is-pregnant-again-how-about-some-highlights-from-her-first-time-around/)
-- [maxim taylor swift](https://celebs.allwomenstalk.com/this-is-why-taylor-swift-topped-maxims-hot/)
-- [lea seydoux christian louboutin](https://movies.allwomenstalk.com/meet-lea-seydoux-the-new-bond-girl/)
-- [priceless stone](https://jewelry.allwomenstalk.com/priceless-stones-even-jennifer-aniston-would-be-jealous-of/)
-- [cara delevingne victoria's secret](https://celebs.allwomenstalk.com/here-are-multiple-talents-of-cara-delevingne/)
 - [celebsfor](https://hair.allwomenstalk.com/check-out-these-gorgeous-celebs-with-killer-side-parts/)
 - [deepika padukone fashion style](https://fashion.allwomenstalk.com/fabulous-looks-from-deepika-padukone/)
-- [taylor swift long hair with bangs](https://hair.allwomenstalk.com/lets-take-a-moment-to-admire-taylor-swifts-hair-shall-we/)
+- [lea seydoux christian louboutin](https://movies.allwomenstalk.com/meet-lea-seydoux-the-new-bond-girl/)
+- [maxim taylor swift](https://celebs.allwomenstalk.com/this-is-why-taylor-swift-topped-maxims-hot/)
+- [cara delevingne victoria's secret](https://celebs.allwomenstalk.com/here-are-multiple-talents-of-cara-delevingne/)
+- [priceless stone](https://jewelry.allwomenstalk.com/priceless-stones-even-jennifer-aniston-would-be-jealous-of/)
 - [kyle jenner weight](https://celebs.allwomenstalk.com/times-kylie-jenner-proved-that-some-weight-gain-is-hot/)
 - [The Weekend Read
 

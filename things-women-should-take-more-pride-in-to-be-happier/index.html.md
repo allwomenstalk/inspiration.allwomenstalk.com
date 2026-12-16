@@ -54,16 +54,16 @@ Taking pride in yourself isn't about being arrogant; it's about acknowledging yo
 
 ## Related Posts
 
+- [independant girls](https://inspiration.allwomenstalk.com/forget-relationship-goals-here-are-some-independent-girl-goals/)
+- [things to say to your sister](https://inspiration.allwomenstalk.com/things-you-can-always-count-on-your-sister-for/)
+- [jessica alba tactics](https://inspiration.allwomenstalk.com/wait-til-you-try-these-life-tips-from-jessica-alba/)
 - [what should every girl have in her room](https://lifestyle.allwomenstalk.com/little-things-every-woman-needs-in-her-apartment/)
 - [Girl Time: Here's What You Can do Together to Get ...](https://inspiration.allwomenstalk.com/girl-time-heres-what-you-can-do-together-to-get-your-mind-off-boys/)
-- [how to spread positivity](https://inspiration.allwomenstalk.com/simple-ways-to-spread-positivity-everywhere-you-go/)
-- [deruking classy lady](https://lifestyle.allwomenstalk.com/heres-how-a-true-lady-can-remain-classy-while-drunk/)
-- [things to say to your sister](https://inspiration.allwomenstalk.com/things-you-can-always-count-on-your-sister-for/)
-- [lip kiss black and white](https://love.allwomenstalk.com/lessons-in-kissing-ways-to-lock-lips-like-a-pro-with-kisses-every-girl-should-know/)
-- [jessica alba tactics](https://inspiration.allwomenstalk.com/wait-til-you-try-these-life-tips-from-jessica-alba/)
-- [independant girls](https://inspiration.allwomenstalk.com/forget-relationship-goals-here-are-some-independent-girl-goals/)
-- [being a strong independent woman](https://inspiration.allwomenstalk.com/ways-to-be-a-strong-independent-woman/)
 - [things every woman should own](https://inspiration.allwomenstalk.com/things-every-girl-should-do-at-least-once-in-her-life/)
+- [deruking classy lady](https://lifestyle.allwomenstalk.com/heres-how-a-true-lady-can-remain-classy-while-drunk/)
+- [how to spread positivity](https://inspiration.allwomenstalk.com/simple-ways-to-spread-positivity-everywhere-you-go/)
+- [lip kiss black and white](https://love.allwomenstalk.com/lessons-in-kissing-ways-to-lock-lips-like-a-pro-with-kisses-every-girl-should-know/)
+- [being a strong independent woman](https://inspiration.allwomenstalk.com/ways-to-be-a-strong-independent-woman/)
 - [10 Ways to Make Yourself Feel Happier Every Day .....](https://allwomenstalk.com/10-ways-to-make-yourself-feel-happier-every-day/)
 - [10 Things That Will Make You Happy ...](https://allwomenstalk.com/10-things-that-will-make-you-happy/)
 

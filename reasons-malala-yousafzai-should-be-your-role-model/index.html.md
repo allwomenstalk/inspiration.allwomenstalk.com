@@ -42,16 +42,16 @@ Overall, Malala is a great human being, destined for amazing things. She deserve
 
 ## Related Posts
 
-- [do i have a brother](https://lifestyle.allwomenstalk.com/best-things-about-having-a-brother/)
-- [lauren conrad weight and height](https://celebs.allwomenstalk.com/inspiring-reasons-to-look-up-to-lauren-conrad/)
-- [taylor swift mae whitman](https://celebs.allwomenstalk.com/reasons-to-love-mae-whitman/)
 - [what is cosplay](https://lifestyle.allwomenstalk.com/fun-reasons-to-cosplay/)
+- [lauren conrad weight and height](https://celebs.allwomenstalk.com/inspiring-reasons-to-look-up-to-lauren-conrad/)
+- [minions parachute](https://movies.allwomenstalk.com/reasons-why-the-minions-are-better-than-the-penguins/)
+- [ryot wilson](https://celebs.allwomenstalk.com/awesome-reasons-to-love-rebel-wilson/)
+- [taylor swift mae whitman](https://celebs.allwomenstalk.com/reasons-to-love-mae-whitman/)
+- [why do people hate miley cyrus](https://celebs.allwomenstalk.com/reasons-to-love-miley-cyrus/)
 - [sisters are the best](https://inspiration.allwomenstalk.com/reasons-sisters-are-the-best/)
 - [maze runner type movies](https://movies.allwomenstalk.com/things-to-love-about-the-movie-the-maze-runner/)
 - [leighton meester songs](https://music.allwomenstalk.com/reasons-to-get-excited-about-leighton-meesters-musical-comeback/)
-- [minions parachute](https://movies.allwomenstalk.com/reasons-why-the-minions-are-better-than-the-penguins/)
-- [ryot wilson](https://celebs.allwomenstalk.com/awesome-reasons-to-love-rebel-wilson/)
-- [why do people hate miley cyrus](https://celebs.allwomenstalk.com/reasons-to-love-miley-cyrus/)
+- [do i have a brother](https://lifestyle.allwomenstalk.com/best-things-about-having-a-brother/)
 - [7 Reasons to Respect Your Parents ...](https://allwomenstalk.com/7-reasons-to-respect-your-parents/)
 - [9 Reasons Every Girl Should Read ...](https://allwomenstalk.com/9-reasons-every-girl-should-read/)
 

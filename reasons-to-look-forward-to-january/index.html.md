@@ -42,15 +42,15 @@ So, if you're feeling a little blue about the thought of January, these are just
 
 ## Related Posts
 
-- [are online relationships as valuable as in-person ...](https://love.allwomenstalk.com/benefits-of-internet-relationships/)
-- [should i have a personal website](https://apps.allwomenstalk.com/reasons-to-have-a-personal-website/)
 - [new new haircut](https://hair.allwomenstalk.com/reasons-to-get-a-great-new-haircut/)
-- [house party new years](https://lifestyle.allwomenstalk.com/reasons-to-have-a-house-party-on-new-years-eve/)
-- [why visit luxembourg](https://travel.allwomenstalk.com/reasons-to-visit-luxembourg/)
-- [guest experience lead](https://money.allwomenstalk.com/reasons-to-take-a-lower-paying-job/)
 - [writing thank you cards](https://lifestyle.allwomenstalk.com/wonderful-benefits-of-writing-thank-you-notes/)
 - [is solo travel fun](https://travel.allwomenstalk.com/reasons-why-solo-travel-is-fun/)
 - [why 2015 was the best year](https://inspiration.allwomenstalk.com/reasons-why-will-be-a-great-year/)
+- [are online relationships as valuable as in-person ...](https://love.allwomenstalk.com/benefits-of-internet-relationships/)
+- [guest experience lead](https://money.allwomenstalk.com/reasons-to-take-a-lower-paying-job/)
+- [house party new years](https://lifestyle.allwomenstalk.com/reasons-to-have-a-house-party-on-new-years-eve/)
+- [should i have a personal website](https://apps.allwomenstalk.com/reasons-to-have-a-personal-website/)
+- [why visit luxembourg](https://travel.allwomenstalk.com/reasons-to-visit-luxembourg/)
 - [get excited and make things](https://lifestyle.allwomenstalk.com/reasons-to-get-excited-for-february/)
 - [9 Reasons to Go Camping ...](https://allwomenstalk.com/9-reasons-to-go-camping/)
 - [10 Predictions for 2011 ...](https://allwomenstalk.com/predictions-for/)

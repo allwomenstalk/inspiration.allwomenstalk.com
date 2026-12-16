@@ -42,16 +42,16 @@ Finding your passion in life is so fulfilling and makes you a happier person. So
 
 ## Related Posts
 
-- [This Week's Challenge - a Short Post on Self-Love!](https://inspiration.allwomenstalk.com/this-weeks-challenge-a-short-post-on-self-love/)
-- [How to Be Your Unique Self No Matter What the Worl...](https://inspiration.allwomenstalk.com/doing-you-and-staying-true-in-a-world-of-expectations/)
-- [Instant Confidence Boosters to Help You Believe in...](https://inspiration.allwomenstalk.com/how-to-instantly-boost-your-confidence-and-believe-in-yourself/)
-- [Mind-Bending Tips to Boost Your Motivation Instant...](https://inspiration.allwomenstalk.com/ways-to-engage-your-mind-to-boost-motivation/)
-- [All the Best Reasons to Stop Being Scared and Star...](https://inspiration.allwomenstalk.com/stop-being-scared-and-live-your-dreams/)
-- [Procrastinator's Guide to Unlocking the Secret of ...](https://inspiration.allwomenstalk.com/the-procrastinators-guide-to-being-productive/)
-- [7 Life-changing Confidence Boosters for People Who...](https://inspiration.allwomenstalk.com/confidence-boosters-that-can-change-your-life/)
-- [Exercises and Activities to Rev up Your Self Estee...](https://inspiration.allwomenstalk.com/self-esteem-boosting-exercises-and-activities/)
-- [How Can Social Media Improve Your Life?](https://apps.allwomenstalk.com/how-can-social-media-improve-your-life/)
 - [Negative Behaviors to Change if You Want to Be Hap...](https://lifestyle.allwomenstalk.com/youll-be-happier-if-you-give-up-these-things/)
+- [Mind-Bending Tips to Boost Your Motivation Instant...](https://inspiration.allwomenstalk.com/ways-to-engage-your-mind-to-boost-motivation/)
+- [How to Be Your Unique Self No Matter What the Worl...](https://inspiration.allwomenstalk.com/doing-you-and-staying-true-in-a-world-of-expectations/)
+- [7 Life-changing Confidence Boosters for People Who...](https://inspiration.allwomenstalk.com/confidence-boosters-that-can-change-your-life/)
+- [How Can Social Media Improve Your Life?](https://apps.allwomenstalk.com/how-can-social-media-improve-your-life/)
+- [Procrastinator's Guide to Unlocking the Secret of ...](https://inspiration.allwomenstalk.com/the-procrastinators-guide-to-being-productive/)
+- [Exercises and Activities to Rev up Your Self Estee...](https://inspiration.allwomenstalk.com/self-esteem-boosting-exercises-and-activities/)
+- [This Week's Challenge - a Short Post on Self-Love!](https://inspiration.allwomenstalk.com/this-weeks-challenge-a-short-post-on-self-love/)
+- [Instant Confidence Boosters to Help You Believe in...](https://inspiration.allwomenstalk.com/how-to-instantly-boost-your-confidence-and-believe-in-yourself/)
+- [All the Best Reasons to Stop Being Scared and Star...](https://inspiration.allwomenstalk.com/stop-being-scared-and-live-your-dreams/)
 - [Roadmap to Your Fabulous Life ...](https://allwomenstalk.com/roadmap-to-your-fabulous-life/)
 - [10 Ways to Help You Decide What You Want to do wit...](https://inspiration.allwomenstalk.com/ways-to-help-you-decide-what-you-want-to-do-with-your-life/)
 

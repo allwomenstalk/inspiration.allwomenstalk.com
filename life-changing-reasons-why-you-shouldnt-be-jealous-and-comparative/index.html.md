@@ -42,15 +42,15 @@ Every person has jealous feelings and comparative thoughts! But have you ever ra
 
 ## Related Posts
 
-- [not taking compliments well](https://lifestyle.allwomenstalk.com/pretty-stupid-reasons-why-some-people-hate-receiving-compliments/)
-- [how to overlook things](https://love.allwomenstalk.com/reasons-you-should-overlook-faults-in-your-partner/)
-- [he's scared to commit](https://love.allwomenstalk.com/possible-reasons-why-hes-scared-of-commitment/)
 - [married in 40s](https://love.allwomenstalk.com/reasons-why-its-okay-to-get-married-after-40/)
-- [someone who is desperate for love](https://love.allwomenstalk.com/reasons-why-being-desperate-to-find-love-wont-work/)
-- [7 Reasons to Bite Your Tongue and Avoid Bashing Yo...](https://love.allwomenstalk.com/reasons-to-bite-your-tongue-and-avoid-bashing-your-ex/)
 - [how to make someone a family member on facebook](https://lifestyle.allwomenstalk.com/reasons-why-you-shouldnt-add-close-family-members-on-facebook/)
+- [someone who is desperate for love](https://love.allwomenstalk.com/reasons-why-being-desperate-to-find-love-wont-work/)
+- [he's scared to commit](https://love.allwomenstalk.com/possible-reasons-why-hes-scared-of-commitment/)
 - [does being nice make you weak](https://inspiration.allwomenstalk.com/wonderful-reasons-why-being-nice-is-not-a-weakness/)
 - [shiwees](https://lifestyle.allwomenstalk.com/reasons-why-tattoos-shouldnt-be-taboo/)
+- [7 Reasons to Bite Your Tongue and Avoid Bashing Yo...](https://love.allwomenstalk.com/reasons-to-bite-your-tongue-and-avoid-bashing-your-ex/)
+- [not taking compliments well](https://lifestyle.allwomenstalk.com/pretty-stupid-reasons-why-some-people-hate-receiving-compliments/)
+- [how to overlook things](https://love.allwomenstalk.com/reasons-you-should-overlook-faults-in-your-partner/)
 - [is it ok not to want a baby](https://parenting.allwomenstalk.com/reasons-why-its-okay-to-not-have-children/)
 - [8 Solid Reasons Not to Feel Guilty ...](https://lifestyle.allwomenstalk.com/solid-reasons-not-to-feel-guilty/)
 - [7 Important Reasons to Stop Comparing Yourself to ...](https://inspiration.allwomenstalk.com/important-reasons-to-stop-comparing-yourself-to-others/)

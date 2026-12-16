@@ -42,16 +42,16 @@ For those of you ladies who have had a college experience, what was one thing yo
 
 ## Related Posts
 
-- [what are you looking forward for this school year](https://parenting.allwomenstalk.com/reasons-to-look-forward-to-the-kids-going-back-to-school/)
-- [drama clubs](https://lifestyle.allwomenstalk.com/amazing-benefits-of-joining-a-drama-class/)
-- [staycation とは](https://travel.allwomenstalk.com/reasons-why-staycations-rock-and-why-you-should-try-it/)
-- [knight high school](https://lifestyle.allwomenstalk.com/reasons-why-senior-year-is-the-most-exciting-year-of-high-school/)
-- [second marriage](https://love.allwomenstalk.com/undeniable-advantages-of-a-second-marriage/)
-- [reason for travelling abroad](https://travel.allwomenstalk.com/reasons-to-travel-abroad-and-experience-different-cultures/)
-- [can't dance coffee](https://lifestyle.allwomenstalk.com/great-reasons-why-you-should-dance-even-if-you-cant/)
-- [reason for going abroad for employment](https://travel.allwomenstalk.com/wonderful-reasons-to-work-abroad-and-get-out-of-your-comfort-zone/)
 - [what are some of the advantages of living in a cit...](https://lifestyle.allwomenstalk.com/amazing-advantages-of-city-living/)
+- [what are you looking forward for this school year](https://parenting.allwomenstalk.com/reasons-to-look-forward-to-the-kids-going-back-to-school/)
+- [can't dance coffee](https://lifestyle.allwomenstalk.com/great-reasons-why-you-should-dance-even-if-you-cant/)
 - [reading is wonderful](https://books.allwomenstalk.com/wonderful-reasons-why-reading-is-so-important-to-your-development/)
+- [reason for travelling abroad](https://travel.allwomenstalk.com/reasons-to-travel-abroad-and-experience-different-cultures/)
+- [knight high school](https://lifestyle.allwomenstalk.com/reasons-why-senior-year-is-the-most-exciting-year-of-high-school/)
+- [reason for going abroad for employment](https://travel.allwomenstalk.com/wonderful-reasons-to-work-abroad-and-get-out-of-your-comfort-zone/)
+- [second marriage](https://love.allwomenstalk.com/undeniable-advantages-of-a-second-marriage/)
+- [staycation とは](https://travel.allwomenstalk.com/reasons-why-staycations-rock-and-why-you-should-try-it/)
+- [drama clubs](https://lifestyle.allwomenstalk.com/amazing-benefits-of-joining-a-drama-class/)
 - [7 Good Reasons to Change Careers ...](https://money.allwomenstalk.com/good-reasons-to-change-careers/)
 - [7 Reasons Not to Drop out of School ...](https://allwomenstalk.com/7-reasons-not-to-drop-out-of-school/)
 

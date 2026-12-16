@@ -42,15 +42,15 @@ So…what will 2015 really be like? What do you think?
 
 ## Related Posts
 
-- [are online relationships as valuable as in-person ...](https://love.allwomenstalk.com/benefits-of-internet-relationships/)
-- [why visit luxembourg](https://travel.allwomenstalk.com/reasons-to-visit-luxembourg/)
-- [serving the people](https://money.allwomenstalk.com/reasons-to-be-nice-to-people-serving-you/)
-- [ballerina tumblr](https://fitness.allwomenstalk.com/reasons-youre-never-too-old-for-ballet/)
-- [is solo travel fun](https://travel.allwomenstalk.com/reasons-why-solo-travel-is-fun/)
 - [benefits of living in the south](https://lifestyle.allwomenstalk.com/advantages-of-living-in-the-south-v-life-in-the-north/)
+- [why visit luxembourg](https://travel.allwomenstalk.com/reasons-to-visit-luxembourg/)
+- [are online relationships as valuable as in-person ...](https://love.allwomenstalk.com/benefits-of-internet-relationships/)
+- [new new haircut](https://hair.allwomenstalk.com/reasons-to-get-a-great-new-haircut/)
 - [go out on your own](https://inspiration.allwomenstalk.com/advantages-of-going-out-by-yourself/)
 - [get excited and make things](https://lifestyle.allwomenstalk.com/reasons-to-get-excited-for-february/)
-- [new new haircut](https://hair.allwomenstalk.com/reasons-to-get-a-great-new-haircut/)
+- [ballerina tumblr](https://fitness.allwomenstalk.com/reasons-youre-never-too-old-for-ballet/)
+- [is solo travel fun](https://travel.allwomenstalk.com/reasons-why-solo-travel-is-fun/)
+- [serving the people](https://money.allwomenstalk.com/reasons-to-be-nice-to-people-serving-you/)
 - [writing thank you cards](https://lifestyle.allwomenstalk.com/wonderful-benefits-of-writing-thank-you-notes/)
 - [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
 - [10 Reasons to Visit Australia ...](https://travel.allwomenstalk.com/reasons-to-visit-australia/)

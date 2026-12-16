@@ -62,16 +62,16 @@ Your voice may not yet be as loud and booming as some of the adult voices out th
 
 ## Related Posts
 
-- [you won't regret it no no](https://inspiration.allwomenstalk.com/choices-to-make-in-life-that-you-wont-regret-10-years-from-now/)
-- [20 things](https://inspiration.allwomenstalk.com/totally-important-things-for-20-somethings-to-remember-when-life-hits-hard/)
-- [growing up in a small town](https://lifestyle.allwomenstalk.com/things-you-learn-growing-up-in-a-small-town/)
-- [being only child](https://lifestyle.allwomenstalk.com/things-you-can-relate-to-if-youre-an-only-child/)
-- [grandparents treating grandchildren differently qu...](https://parenting.allwomenstalk.com/ways-our-grandparents-are-making-our-lives-better/)
 - [lessons learned from harry potter](https://movies.allwomenstalk.com/life-lessons-learned-from-harry-potter/)
-- [relationship detachment](https://inspiration.allwomenstalk.com/the-relationship-between-detachment-and-success/)
-- [never regret falling in love quotes](https://inspiration.allwomenstalk.com/things-you-should-never-regret-in-life/)
+- [growing up in a small town](https://lifestyle.allwomenstalk.com/things-you-learn-growing-up-in-a-small-town/)
 - [roles in friendships](https://lifestyle.allwomenstalk.com/types-of-friends-and-their-characteristics/)
+- [being only child](https://lifestyle.allwomenstalk.com/things-you-can-relate-to-if-youre-an-only-child/)
+- [relationship detachment](https://inspiration.allwomenstalk.com/the-relationship-between-detachment-and-success/)
+- [grandparents treating grandchildren differently qu...](https://parenting.allwomenstalk.com/ways-our-grandparents-are-making-our-lives-better/)
+- [20 things](https://inspiration.allwomenstalk.com/totally-important-things-for-20-somethings-to-remember-when-life-hits-hard/)
+- [you won't regret it no no](https://inspiration.allwomenstalk.com/choices-to-make-in-life-that-you-wont-regret-10-years-from-now/)
 - [teens psychology](https://teen.allwomenstalk.com/teen-psychology/)
+- [never regret falling in love quotes](https://inspiration.allwomenstalk.com/things-you-should-never-regret-in-life/)
 - [10 Things to Try before You're 40 ...](https://lifestyle.allwomenstalk.com/things-to-try-before-youre-40/)
 - [7 Things You'll Appreciate as You Start Nearing 30...](https://inspiration.allwomenstalk.com/things-youll-appreciate-as-you-start-nearing-30/)
 

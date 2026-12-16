@@ -42,16 +42,16 @@ I'm not normally one for sugary sweet posts, but I'm sick of barging past each o
 
 ## Related Posts
 
-- [when he doesn't call you back](https://love.allwomenstalk.com/reasons-men-dont-call-women-back/)
-- [it's ok not to be perfect](https://inspiration.allwomenstalk.com/reasons-you-dont-need-to-be-perfect/)
-- [the risk of love](https://love.allwomenstalk.com/reasons-relationships-are-worth-the-risk-of-getting-hurt/)
 - [indian single girl near me](https://love.allwomenstalk.com/perfect-responses-for-indian-girls-to-why-are-you-still-single/)
-- [i lied about my age by 5 years](https://lifestyle.allwomenstalk.com/why-do-people-lie-about-their-age-here-are-reasons/)
-- [why you shouldn't compare yourself to others](https://inspiration.allwomenstalk.com/important-reasons-not-to-compare-yourself-with-others/)
-- [will i ever find my soulmate](https://love.allwomenstalk.com/reasons-its-smart-not-to-hold-out-for-a-soulmate/)
-- [i don't want to get married but my partner does](https://love.allwomenstalk.com/reasons-you-shouldnt-push-your-partner-to-get-married/)
-- [money talk.com](https://money.allwomenstalk.com/common-reasons-why-couples-avoid-the-money-talk/)
 - [funny excuses for not going to work](https://funny.allwomenstalk.com/of-the-lamest-excuses-for-not-doing-something/)
+- [it's ok not to be perfect](https://inspiration.allwomenstalk.com/reasons-you-dont-need-to-be-perfect/)
+- [money talk.com](https://money.allwomenstalk.com/common-reasons-why-couples-avoid-the-money-talk/)
+- [when he doesn't call you back](https://love.allwomenstalk.com/reasons-men-dont-call-women-back/)
+- [why you shouldn't compare yourself to others](https://inspiration.allwomenstalk.com/important-reasons-not-to-compare-yourself-with-others/)
+- [the risk of love](https://love.allwomenstalk.com/reasons-relationships-are-worth-the-risk-of-getting-hurt/)
+- [will i ever find my soulmate](https://love.allwomenstalk.com/reasons-its-smart-not-to-hold-out-for-a-soulmate/)
+- [i lied about my age by 5 years](https://lifestyle.allwomenstalk.com/why-do-people-lie-about-their-age-here-are-reasons/)
+- [i don't want to get married but my partner does](https://love.allwomenstalk.com/reasons-you-shouldnt-push-your-partner-to-get-married/)
 - [7 Ways to Be a Great Friend ...](https://allwomenstalk.com/7-ways-to-be-a-great-friend/)
 - [7 Ways to Make a Difference in Someone's Life ...](https://allwomenstalk.com/7-ways-to-make-a-difference-in-someones-life/)
 
