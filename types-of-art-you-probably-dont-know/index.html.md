@@ -3,7 +3,7 @@ title: "7 Types of Art You Probably Don't Know ..."
 description: "Matchstick Art; Tin Foil Art; Scratchboard Art; Sticky Note Art; Miniature Pencil Art"
 url: "https://inspiration.allwomenstalk.com/types-of-art-you-probably-dont-know/"
 category: "inspiration"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Types of Art You Probably Don't Know ...
@@ -56,16 +56,16 @@ I’m sure that by now you really want to go out and try some of these interesti
 
 ## Related Posts
 
-- [interesting facts about washington](https://travel.allwomenstalk.com/fun-facts-about-washington-d-c/)
-- [disney prince and princess](https://movies.allwomenstalk.com/interesting-facts-about-disney-princes/)
-- [mulan real story ending](https://movies.allwomenstalk.com/fun-facts-about-mulan-that-i-find-interesting/)
+- [true but unbelievable facts](https://lifestyle.allwomenstalk.com/crazy-facts-you-wont-believe-are-true/)
 - [types of creation myth](https://books.allwomenstalk.com/creation-myths-from-around-the-world/)
 - [where did the princess and the frog take place](https://movies.allwomenstalk.com/fun-facts-about-disneys-the-princess-and-the-frog/)
-- [7 amazing facts about your eyes](https://health.allwomenstalk.com/amazing-facts-about-your-eyes-you-didnt-know-about/)
-- [fun facts about women's suffrage](https://lifestyle.allwomenstalk.com/interesting-facts-about-womens-suffrage-in-the-us/)
-- [true but unbelievable facts](https://lifestyle.allwomenstalk.com/crazy-facts-you-wont-believe-are-true/)
 - [do it on a dime](https://beauty.allwomenstalk.com/interesting-characteristics-of-a-dime/)
+- [interesting facts about washington](https://travel.allwomenstalk.com/fun-facts-about-washington-d-c/)
+- [fun facts about women's suffrage](https://lifestyle.allwomenstalk.com/interesting-facts-about-womens-suffrage-in-the-us/)
 - [sloth cool facts](https://lifestyle.allwomenstalk.com/informative-and-entertaining-fun-facts-about-sloths/)
+- [mulan real story ending](https://movies.allwomenstalk.com/fun-facts-about-mulan-that-i-find-interesting/)
+- [disney prince and princess](https://movies.allwomenstalk.com/interesting-facts-about-disney-princes/)
+- [7 amazing facts about your eyes](https://health.allwomenstalk.com/amazing-facts-about-your-eyes-you-didnt-know-about/)
 - [7 Foods That You Didn't Realize Go Together ...](https://cooking.allwomenstalk.com/7-foods-that-you-didnt-realize-go-together/)
 - [7 Magazine Articles You Have to Read ...](https://allwomenstalk.com/7-magazine-articles-you-have-to-read/)
 

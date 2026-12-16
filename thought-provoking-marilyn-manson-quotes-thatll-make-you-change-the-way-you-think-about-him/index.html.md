@@ -3,7 +3,7 @@ title: "13 Thought Provoking Marilyn Manson Quotes That'll Make You Change the W
 description: "On the Columbine High School Shooting…; On Standing up for Yourself…; On Wishing…; On Love…; On Life…"
 url: "https://inspiration.allwomenstalk.com/thought-provoking-marilyn-manson-quotes-thatll-make-you-change-the-way-you-think-about-him/"
 category: "inspiration"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 13 Thought Provoking Marilyn Manson Quotes That'll Make You Change the Way You Think about Him ...
@@ -72,14 +72,14 @@ This article written in collaboration with editor, Eliza Martinez
 
 - [quotes himym](https://inspiration.allwomenstalk.com/inspirational-quotes-from-how-i-met-your-mother/)
 - [mosby ted](https://inspiration.allwomenstalk.com/amazing-pieces-of-advice-from-ted-mosby/)
-- [fabulous phrases](https://inspiration.allwomenstalk.com/inspiring-quotes-from-the-famous-and-fabulous/)
-- [sayings related to education](https://inspiration.allwomenstalk.com/inspiring-quotes-that-explain-the-importance-of-education/)
-- [ellen degeneres quotes be kind to one another](https://inspiration.allwomenstalk.com/of-the-best-ellen-degeneres-quotes-that-are-totally-inspirational/)
-- [inspirational quotes for a tough day](https://inspiration.allwomenstalk.com/inspirational-quotes-to-get-you-through-a-tough-day/)
-- [proverbs of life](https://inspiration.allwomenstalk.com/meaningful-and-beautiful-proverbs-to-live-by/)
 - [and in that moment we were infinite](https://books.allwomenstalk.com/meaningful-quotes-from-perks-of-being-a-wallflower/)
-- [friends tv show quotes short](https://movies.allwomenstalk.com/funny-and-unique-quotes-from-friends-to-remember/)
+- [fabulous phrases](https://inspiration.allwomenstalk.com/inspiring-quotes-from-the-famous-and-fabulous/)
+- [ellen degeneres quotes be kind to one another](https://inspiration.allwomenstalk.com/of-the-best-ellen-degeneres-quotes-that-are-totally-inspirational/)
 - [quote about mermaids](https://inspiration.allwomenstalk.com/intense-and-beautiful-quotes-inspired-by-mermaids/)
+- [friends tv show quotes short](https://movies.allwomenstalk.com/funny-and-unique-quotes-from-friends-to-remember/)
+- [inspirational quotes for a tough day](https://inspiration.allwomenstalk.com/inspirational-quotes-to-get-you-through-a-tough-day/)
+- [sayings related to education](https://inspiration.allwomenstalk.com/inspiring-quotes-that-explain-the-importance-of-education/)
+- [proverbs of life](https://inspiration.allwomenstalk.com/meaningful-and-beautiful-proverbs-to-live-by/)
 - [7 Facts on Marilyn Manson ...](https://allwomenstalk.com/7-facts-on-marilyn-manson/)
 - [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)
 

@@ -3,7 +3,7 @@ title: "7 Deepak Chopra Quotes to Make You Feel More Centered ..."
 description: "Be Happy; Let Go; The Power of Solitude; Love Yourself; Down with the Negative"
 url: "https://inspiration.allwomenstalk.com/deepak-chopra-quotes-to-make-you-feel-more-centered/"
 category: "inspiration"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Deepak Chopra Quotes to Make You Feel More Centered ...
@@ -56,16 +56,16 @@ These are some of my favorite Deepak Chopra quotes and there are no many more. W
 
 ## Related Posts
 
-- [lifehack quotes](https://celebs.allwomenstalk.com/fabulous-quotes-from-lauren-bacall/)
-- [quotes about family and death](https://inspiration.allwomenstalk.com/calming-quotes-to-help-you-deal-with-the-death-of-a-loved-one/)
-- [celebrity quotes short](https://beauty.allwomenstalk.com/inspiring-celebrity-quotes-about-beauty/)
 - [a little help goes a long way](https://books.allwomenstalk.com/magnificent-quotes-from-charles-dickens/)
+- [quotes about family and death](https://inspiration.allwomenstalk.com/calming-quotes-to-help-you-deal-with-the-death-of-a-loved-one/)
 - [change is for the better quotes](https://inspiration.allwomenstalk.com/best-quotes-about-change/)
-- [quotes of khalil gibran](https://inspiration.allwomenstalk.com/poetic-khalil-gibran-quotes-about-life/)
-- [stand firm quotes](https://inspiration.allwomenstalk.com/leadership-quotes-from-abraham-lincoln/)
-- [robin williams.quotes](https://inspiration.allwomenstalk.com/epic-robin-williams-quotes-to-remember-him-by/)
+- [celebrity quotes short](https://beauty.allwomenstalk.com/inspiring-celebrity-quotes-about-beauty/)
+- [lifehack quotes](https://celebs.allwomenstalk.com/fabulous-quotes-from-lauren-bacall/)
 - [maya angelou women quote](https://inspiration.allwomenstalk.com/uplifting-quotes-by-maya-angelou-for-women/)
 - [complacent relationship quotes](https://inspiration.allwomenstalk.com/best-quotes-to-help-you-cope-with-rejection/)
+- [robin williams.quotes](https://inspiration.allwomenstalk.com/epic-robin-williams-quotes-to-remember-him-by/)
+- [stand firm quotes](https://inspiration.allwomenstalk.com/leadership-quotes-from-abraham-lincoln/)
+- [quotes of khalil gibran](https://inspiration.allwomenstalk.com/poetic-khalil-gibran-quotes-about-life/)
 - [8 Benefits of Meditation ...](https://allwomenstalk.com/8-benefits-of-meditation/)
 - [8 Ideas to Help You Meditate ...](https://health.allwomenstalk.com/ideas-to-help-you-meditate/)
 
