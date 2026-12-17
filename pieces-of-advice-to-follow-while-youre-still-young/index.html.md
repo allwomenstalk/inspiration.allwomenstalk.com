@@ -3,7 +3,7 @@ title: "18 Pieces of Advice All Young People Should Follow ..."
 description: "Invest in Quality Clothing; Fall in Love at Least Once; Know That Nobody else Controls You; If You Feel Hatred, Keep It to Yourself"
 url: "https://inspiration.allwomenstalk.com/pieces-of-advice-to-follow-while-youre-still-young/"
 category: "inspiration"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 18 Pieces of Advice All Young People Should Follow ...
@@ -120,15 +120,15 @@ We spend so much time trying to stay young. Keep in mind, age is not a disease.
 
 ## Related Posts
 
+- [did my face say that out loud](https://lifestyle.allwomenstalk.com/speak-up-feelings-you-should-always-say-out-loud/)
 - [what are the keys to happiness](https://inspiration.allwomenstalk.com/this-is-what-science-says-are-the-keys-to-happiness/)
-- [you usually undermine your own personal needs in f...](https://inspiration.allwomenstalk.com/did-you-realize-you-are-undermining-your-self-worth-when-you-do-these-things/)
 - [fear of being abandoned phobia name](https://lifestyle.allwomenstalk.com/how-many-of-these-totally-real-phobias-do-you-have/)
-- [happiness is cartoons](https://lifestyle.allwomenstalk.com/happiness-is/)
+- [be better than the gap gif](https://fitness.allwomenstalk.com/things-that-are-better-than-having-a-thigh-gap/)
 - [why millennials are scared of talking on the phone](https://lifestyle.allwomenstalk.com/even-fearless-millennials-secretly-fear-these-things/)
 - [truth friends](https://lifestyle.allwomenstalk.com/the-tragic-truth-about-every-friend-group/)
-- [be better than the gap gif](https://fitness.allwomenstalk.com/things-that-are-better-than-having-a-thigh-gap/)
 - [23 year ild](https://lifestyle.allwomenstalk.com/things-you-learn-when-hanging-out-with-a-23-year-old/)
-- [did my face say that out loud](https://lifestyle.allwomenstalk.com/speak-up-feelings-you-should-always-say-out-loud/)
+- [happiness is cartoons](https://lifestyle.allwomenstalk.com/happiness-is/)
+- [you usually undermine your own personal needs in f...](https://inspiration.allwomenstalk.com/did-you-realize-you-are-undermining-your-self-worth-when-you-do-these-things/)
 - [high maintenance woman vs low maintenance](https://lifestyle.allwomenstalk.com/reasons-why-its-a-good-thing-to-be-a-high-maintenance-woman/)
 - [8 Vital Things Every Teenager Needs to Know ...](https://parenting.allwomenstalk.com/8-vital-things-every-teenager-needs-to-know/)
 - [8 Tips on Succeeding in This World ...](https://allwomenstalk.com/8-tips-on-succeeding-in-this-world/)

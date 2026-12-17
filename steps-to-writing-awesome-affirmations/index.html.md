@@ -3,7 +3,7 @@ title: "7 Steps to Writing Awesome Affirmations ..."
 description: "Make Them Positive; Make Them Concise; Make It Include You; Make It Specific; Imagine It's Happening"
 url: "https://inspiration.allwomenstalk.com/steps-to-writing-awesome-affirmations/"
 category: "inspiration"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Steps to Writing Awesome Affirmations ...
@@ -44,11 +44,11 @@ These are some of the steps to writing awesome affirmations which will help you 
 
 ## Related Posts
 
+- [7 Ways to Change Your Luck and Start Living a Happ...](https://inspiration.allwomenstalk.com/ways-to-change-your-luck-and-start-living-a-happier-life/)
 - [Centenarians Share Secrets for a Longer, Fuller Li...](https://lifestyle.allwomenstalk.com/life-secrets-of-centenarians/)
 - [7 Motivators to Start Loving Your Life Again ...](https://inspiration.allwomenstalk.com/motivators-to-start-loving-your-life-again/)
-- [7 Ways to Be Nice to Yourself and Feel More Valuab...](https://inspiration.allwomenstalk.com/ways-to-be-nice-to-yourself-and-feel-more-valuable/)
 - [Pick a Random Act of Kindness to Perform Today ...](https://lifestyle.allwomenstalk.com/random-acts-of-kindness-to-perform-today/)
-- [7 Ways to Change Your Luck and Start Living a Happ...](https://inspiration.allwomenstalk.com/ways-to-change-your-luck-and-start-living-a-happier-life/)
+- [7 Ways to Be Nice to Yourself and Feel More Valuab...](https://inspiration.allwomenstalk.com/ways-to-be-nice-to-yourself-and-feel-more-valuable/)
 - [7 Tips on Living a Simple Life ...](https://lifestyle.allwomenstalk.com/tips-on-living-a-simple-life/)
 - [le stylo spark](https://inspiration.allwomenstalk.com/creative-ways-to-spark-new-ideas/)
 - [7 Ways to Make Your Life a Little Better ...](https://inspiration.allwomenstalk.com/ways-to-make-your-life-a-little-better/)
