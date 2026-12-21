@@ -1,65 +1,172 @@
 ---
-title: "Let's Celebrate Women ! It's International Women's Day Today ..."
-description: "2018 is Going to Be a Momentous Year for Women; Women Are Moving Ahead in Hollywood; Female Achievement; In the Public Eye; The Pioneers"
+title: "International Women's Day 2027: History, Meaning and 20 Ways to Celebrate"
+description: "International Women's Day falls on Monday, March 8, 2027. It is a worldwide occasion to recognize women's achievements and work toward equality. A."
 url: "https://inspiration.allwomenstalk.com/lets-celebrate-women-its-international-womens-day-today/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# Let's Celebrate Women ! It's International Women's Day Today ...
+# International Women's Day 2027: History, Meaning and 20 Ways to Celebrate
 
-in case you didn't know, today is **International Women's Day 2018**. Designated a celebration of everywhere on March 8th, it's a day we should revel in being a woman, be proud of being a woman and recognize every woman for her achievements, no matter how big or small.
+International Women's Day falls on Monday, March 8, 2027. It is a worldwide occasion to recognize women's achievements and work toward equality. A meaningful celebration can be as small as giving a colleague public credit, or as ambitious as organizing a mentoring program that continues throughout the year.
 
-We are amazing. We are mothers, sisters, daughters, aunties, nieces, and cousins. We are friends and confidantes.
+My favorite way to mark it is to choose one enjoyable activity and one lasting commitment. A brunch or a book club creates space for connection. A decision to share opportunities, support a woman-owned business or advocate for fair treatment makes the occasion matter beyond the date.
 
-We work as high powered executives, stay at home to raise families or keep the world turning in an under-appreciated customer service job.
+If you're organizing for a team, jump to the [workplace ideas](#at-work). If you're spending the day with friends, the [five ideas for getting together](#with-friends) are easy to adapt. Understanding the history gives all of them a little more meaning.
 
-Whatever your age, race, shape, job, or sexual-orientation, please take a little time out today to celebrate being a woman and be as one with the global sisterhood.
+## Why March 8 matters
 
-Here's are some things for you to read if you need to be inspired to celebrate **International Women's Day 2018**.
+The [International Women's Day community website](https://www.internationalwomensday.com/When-is-IWD) confirms the March 8 date. Its roots, however, go back to movements for workers' rights and voting rights. According to the [United Nations history](https://www.un.org/womenwatch/feature/iwd/history.html), the international observance developed through demonstrations and organizing on both sides of the Atlantic.
 
-## 1. 2018 is Going to Be a Momentous Year for Women
+Year
+Milestone
 
-It may only be March but 2018 is already shaping up as a year when we can expect to see massive drives in inclusion and diversity. Movements like #metoo and #timesup may have been borne out of negativity and abuse, but they are spearheading a real drive for change. It never hurts to have Hollywood involved in anything because the media coverage is massive and that's only a good thing for these major issues we have been campaigning to raise the profile of since the suffragettes.
-There are some incredibly uplifting stories in this BBC news report [bbc.co.uk](https://www.bbc.co.uk/news/world-43286485)
+1909
+A national day for women was observed in the United States, in the aftermath of a New York garment workers' strike.
 
-## 2. Women Are Moving Ahead in Hollywood
+1910
+A proposal at a Copenhagen conference called for an international observance.
 
-I just mentioned the power of Hollywood, so let's just add some fuel to that fire. Did you know that [movies with a female lead](https://www.marketwatch.com/story/female-led-movies-will-be-huge-at-the-box-office-in-2018-2018-01-02) are currently more likely to do better at the box office than those with male leads?
+1911
+Demonstrations took place on March 19 across several European countries.
 
-Did you know also, that the [top 3 box office movies of 2017](https://parade.com/634265/samuelmurrian/women-ruled-the-2017-box-office-top-3-films-had-female-leads-for-the-first-time-since-1958/) had female leads?
+1913–14
+Women organized for peace around the time of World War I.
 
-Let's remind ourselves of some of the [best movies with female leads](https://www.filmaffinity.com/en/listtopmovies.php?list_id=527)
+1917
+Russian women went on strike, demanding bread and peace.
 
-## 3. Female Achievement
+1975
+The United Nations began observing March 8.
 
-Many women move and shake the world but their achievements aren't always known or visible. One major public recognition however, is the Nobel prize. Please take a few minutes to honor _female Nobel Laureates_ through the years
+1977
+The UN General Assembly adopted a resolution recognizing an observance for women's rights and international peace.
 
-## 4. In the Public Eye
+The history makes a powerful case for bringing the day into everyday life. Access to education, opportunity and a meaningful voice in decisions were part of the original struggles. These priorities still make a valuable framework for planning an event.
 
-Female celebrities are role models for all of us and who we idolize at a young age can have great influence on our informative years and the women we grow up to be. This year, Barbie has celebrated iconic, inspirational women by extending their range of ["Shero" dolls](https://www.cosmopolitan.com/lifestyle/a19153959/barbie-inspiring-women-international-womens-day/)
+## Is International Women's Day a holiday?
 
-We should also acknowledge celebrities who have also made powerful statements (alongside those who have gone public under #metoo). [bbc.co.uk](https://www.bbc.co.uk/programmes/articles/m0p6fVTZBHy1knc4K0RQNt/8-stars-who-have-made-powerful-statements-for-women)
+March 8 is an international observance. It is absent from the [U.S. Office of Personnel Management’s 2027 federal holiday schedule](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/). Check your school's or employer's schedule and any local customs if you are organizing an event. Because March 8 is a Monday in 2027, many groups may find it easier to hold a weekend activity or schedule something during the working day.
 
-## 5. The Pioneers
+## 20 ways to celebrate International Women's Day
 
-Every time there is a male first, there is a female first. Incredible, passionate, strong, tenacious women have struggled, strove, and fought against adversity, prejudice and every imaginable barrier to be the first. These are some [pioneering women](https://www.stylist.co.uk/people/inspirational-female-pioneers/12690) we should all know about.
+### At work
 
-Ladies, I urge you to take a time out today to just think about hat it means to you to be a woman. Bask in your gloriousness, uniqueness, and beauty. Happy **International Women's Day 2018**.
+- **Organize a lunch-and-learn.** Invite a woman whose work your colleagues would benefit from understanding. Offer payment when bringing in an outside speaker. Agree on an accessible time and ask about her preferred discussion format.
+
+- **Give someone specific public credit.** Point out the contribution a colleague made to a successful project. Explain her role clearly so that colleagues understand the expertise behind the work.
+
+- **Start a mentoring partnership.** Set up a monthly conversation with a colleague who has requested a mentor, and make the commitment easy to keep. If you're seeking guidance yourself, name the particular area where you want to grow.
+
+- **Review who gets the microphone.** Look at who presents ideas, represents the organization and leads meetings. Open an upcoming opportunity to a person who has been overlooked.
+
+- **Organize a team donation.** Ask your coworkers to suggest relevant nonprofit organizations and let each person participate voluntarily. If the company offers donation matching, explain how it works.
+
+A team event works best when the employees it aims to celebrate have a say in the planning. Give people room to participate during paid work time. Include colleagues who work remotely and those whose schedules make an evening event difficult.
+
+### With friends
+
+- **Host a brunch honoring personal influences.** Invite each guest to share a story about someone who changed her life. The stories can be affectionate, funny or very ordinary.
+
+- **Read a book by a woman author.** Pick one everyone can reasonably finish, or start with a short essay. Share the library link before the meeting.
+
+- **Visit a woman-owned restaurant.** Choose one you've been meaning to try and leave a thoughtful review if you enjoy the experience.
+
+- **Take a walk or try a class together.** A walk costs very little and allows conversation to happen naturally. Choose a route that works for everyone's mobility and pace.
+
+- **Send a note to a mentor.** Tell her exactly what she taught you and how that knowledge has helped. An ordinary postcard may be a lovely surprise years after the original conversation.
+
+### Online
+
+- **Share a woman's creative work.** Credit the maker and link directly to the original piece so she benefits when people discover it.
+
+- **Join the day's conversation.** The IWD site lists #IWD2027 and #ProgressParity. Share a practical commitment or a specific piece of work worth recognizing.
+
+- **Amplify a small business.** Ask a woman entrepreneur what kind of support would help most. Recommending her business to someone actively looking for her services can be especially valuable.
+
+- **Refresh your reading or listening list.** Find new voices in a field that already interests you, whether that is science, fashion, politics or music.
+
+- **Start a thread about women who taught you something.** Invite others to add examples, and ask permission before sharing personal stories that involve someone else.
+
+### On your own
+
+- **Learn one piece of women's history.** Find a historical figure from your region or profession whose achievements deserve more attention.
+
+- **Ask for an opportunity.** Request a conversation about a new project, training, pay or career progression. Prepare evidence of your work and a specific request.
+
+- **Make time for your health.** Schedule a checkup you've been meaning to arrange, or write down questions for an existing appointment.
+
+- **Give to a cause you care about.** Consider services in your community, including education, employment or support for women experiencing hardship.
+
+- **Make one commitment for the month.** Our [Women's History Month guide](https://inspiration.allwomenstalk.com/womens-history-month/) offers opportunities for learning beyond March 8. Choose a change you can track at the end of the month.
+
+## Meaningful gifts under $25
+
+A gift is optional. If you do want to give one, a handwritten card may be the most personal choice. Write what the recipient has accomplished and what you admire about the way she does her work.
+
+A book by a woman author, a modest bouquet or a small candle from an independent woman-owned shop can be thoughtful alternatives. Our [budget-friendly gift ideas](https://lifestyle.allwomenstalk.com/budget-friendly-gifts-for-international-womens-day/) are another place to find inspiration.
+
+At work, choose treats or gestures that respect different diets, schedules and circumstances. If you are a manager, practical support such as access to development opportunities can be more valuable than a gift.
+
+## How to get involved in the official campaign
+
+The IWD website maintains resources for organizers, including an [events directory](https://www.internationalwomensday.com/When-is-IWD), speaker information and ways to support charitable efforts. Consult it before printing event materials or choosing a campaign theme, since groups may announce specific plans as the date approaches.
+
+The UN also observes International Women's Day. Its activities have their own history and focus. When discussing the annual campaign, credit the organization whose campaign you are using.
+
+Above all, make a plan that feels relevant to the women in your life. Our guide to [supporting other women](https://inspiration.allwomenstalk.com/ways-that-supporting-other-women-will-make-you-happier-with-yourself/) is a useful starting point for carrying that intention into the year.
+
+## Frequently asked questions
+
+### When is International Women's Day 2027?
+
+Monday, March 8, 2027.
+
+### Why March 8?
+
+European and Russian women's movements helped establish the date, which the UN adopted for its annual observance in 1975.
+
+### When did International Women's Day start?
+
+The first coordinated international observance took place in 1911, following the 1910 Copenhagen initiative.
+
+### Is it a holiday in the United States?
+
+It is not a U.S. federal holiday. Schedules depend on the institution and employer.
+
+### How can we celebrate at work?
+
+Hold a discussion, credit colleagues' achievements, support mentoring or take a concrete step to improve access to professional opportunities.
+
+### What is a good gift?
+
+A personal note, a book or flowers can all be thoughtful choices.
+
+### What is the hashtag for 2027?
+
+The IWD community website lists #IWD2027 and #ProgressParity.
+
+## References
+
+- [When is International Women's Day?](https://www.internationalwomensday.com/When-is-IWD), International Women's Day community website. Date, campaign information and resources.
+
+- [History of International Women's Day](https://www.un.org/womenwatch/feature/iwd/history.html), United Nations WomenWatch. Historical timeline.
+
+- [Federal holidays, 2027](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/), U.S. Office of Personnel Management.
 
 ## Related Posts
 
-- [5 Women That Totally Changed Medicine ...](https://inspiration.allwomenstalk.com/women-that-changed-medicine/)
-- [Women Doing What They Gotta do ...](https://parenting.allwomenstalk.com/women-doing-what-they-gotta-do/)
-- [Why More Women Are Getting into Real Estate Invest...](https://allwomenstalk.com/more-women-are-getting-into-real-estate-investment/)
-- [Commitments to Make on International Women's Day 2...](https://inspiration.allwomenstalk.com/commitments-to-make-on-international-womens-day/)
+- [5 Women That Totally Changed Medicine](https://inspiration.allwomenstalk.com/women-that-changed-medicine/)
+- [High Paying Occupations for Women](https://money.allwomenstalk.com/high-paying-occupations-for-women/)
+- [Women Doing What They Gotta do](https://parenting.allwomenstalk.com/women-doing-what-they-gotta-do/)
+- [Strong Women Have Always Been a Vital Component of Film – and They're Not Going Anywhere](https://bilbr.com/strong-women-have-always-been-a-vital-component-of-film-and-theyre-not-going-anywhere/)
+- [Commitments to Make on International Women's Day 2019](https://inspiration.allwomenstalk.com/commitments-to-make-on-international-womens-day/)
+- [Why More Women Are Getting into Real Estate Investment](https://allwomenstalk.com/more-women-are-getting-into-real-estate-investment/)
 - [the future of wealth is female](https://allwomenstalk.com/the-future-of-finance-is-female/)
-- [Increase of Mental Health and Addiction in Women S...](https://allwomenstalk.com/increase-of-mental-health-and-addiction-in-women-since-covid/)
-- [High Paying Occupations for Women ...](https://money.allwomenstalk.com/high-paying-occupations-for-women/)
 - [3 Excellent Reasons to Invest in Female Startups](https://allwomenstalk.com/reasons-to-invest-in-female-startups/)
-- [Strong Women Have Always Been a Vital Component of...](https://bilbr.com/strong-women-have-always-been-a-vital-component-of-film-and-theyre-not-going-anywhere/)
-- [5 Top Female Leadership Strategies That Triumph at...](https://allwomenstalk.com/women-career-success-strategies/)
-- [Women Who Inspire ...](https://allwomenstalk.com/women-who-inspire/)
+- [Increase of Mental Health and Addiction in Women Since Covid-19](https://allwomenstalk.com/increase-of-mental-health-and-addiction-in-women-since-covid/)
+- [5 Top Female Leadership Strategies That Triumph at Work](https://allwomenstalk.com/women-career-success-strategies/)
+- [Women Who Inspire](https://allwomenstalk.com/women-who-inspire/)
 - [Happy International Women's Day!](https://allwomenstalk.com/happy-international-womens-day/)
 
 ## Site Information
