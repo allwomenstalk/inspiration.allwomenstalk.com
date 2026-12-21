@@ -3,7 +3,7 @@ title: "7 Tips on How to Deal with a Bratty Friend ..."
 description: "Determine the Severity; Can You Live with It?; Confront Them; Set an Example; Talk to Them"
 url: "https://inspiration.allwomenstalk.com/tips-on-how-to-deal-with-a-bratty-friend/"
 category: "inspiration"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Tips on How to Deal with a Bratty Friend ...
@@ -47,16 +47,16 @@ Dealing with a bratty friend is not that easy, but if you have patience and if y
 
 ## Related Posts
 
-- [receive a compliment](https://inspiration.allwomenstalk.com/dos-and-donts-to-remember-when-you-receive-a-compliment/)
 - [jocelyn peck](https://lifestyle.allwomenstalk.com/tips-for-when-people-make-fun-of-you-for-not-partying/)
-- [why do my parents love my sister more](https://parenting.allwomenstalk.com/ways-to-cope-when-your-parents-prefer-your-sibling/)
-- [how can you tell your boyfriend is cheating on you](https://love.allwomenstalk.com/gentle-ways-to-tell-your-friend-her-boyfriend-is-cheating/)
-- [quotes memory friendship](https://lifestyle.allwomenstalk.com/critical-things-to-remember-when-you-end-a-friendship/)
 - [being judged by family](https://lifestyle.allwomenstalk.com/ways-to-cope-with-critical-family-members/)
-- [office rivalry](https://money.allwomenstalk.com/tips-on-how-to-deal-with-office-rivalry/)
 - [nurturing friendship](https://inspiration.allwomenstalk.com/ways-to-nurture-friendships-that-you-should-consider/)
-- [when family turns against you](https://teen.allwomenstalk.com/ways-to-cope-if-your-friend-turns-against-you/)
 - [stop depending on others](https://inspiration.allwomenstalk.com/ways-to-stop-being-dependent-on-others/)
+- [receive a compliment](https://inspiration.allwomenstalk.com/dos-and-donts-to-remember-when-you-receive-a-compliment/)
+- [quotes memory friendship](https://lifestyle.allwomenstalk.com/critical-things-to-remember-when-you-end-a-friendship/)
+- [how can you tell your boyfriend is cheating on you](https://love.allwomenstalk.com/gentle-ways-to-tell-your-friend-her-boyfriend-is-cheating/)
+- [office rivalry](https://money.allwomenstalk.com/tips-on-how-to-deal-with-office-rivalry/)
+- [why do my parents love my sister more](https://parenting.allwomenstalk.com/ways-to-cope-when-your-parents-prefer-your-sibling/)
+- [when family turns against you](https://teen.allwomenstalk.com/ways-to-cope-if-your-friend-turns-against-you/)
 - [7 Tips on Dealing with Controlling Parents ...](https://allwomenstalk.com/7-tips-on-dealing-with-controlling-parents/)
 - [7 Ways to Cope when You Can't Get along with Someo...](https://allwomenstalk.com/7-ways-to-cope-when-you-cant-get-along-with-someone/)
 

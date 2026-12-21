@@ -3,7 +3,7 @@ title: "How to Make a Vision Board and Pick a Word of the Year"
 description: "Make a paper or digital vision board with practical if-then plans, then choose a word of the year from 48 ideas you can put to use."
 url: "https://inspiration.allwomenstalk.com/steps-to-creating-a-vision-board/"
 category: "inspiration"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # How to Make a Vision Board and Pick a Word of the Year
@@ -128,16 +128,16 @@ Put it near the behavior it supports. If the plan happens once a week, seeing th
 
 ## Related Posts
 
-- [dating a strong independent woman](https://love.allwomenstalk.com/dating-tips-for-independent-women/)
-- [riche le smoky blinged and brilliant](https://beauty.allwomenstalk.com/ways-to-look-more-awake/)
-- [lovesick how to get over it](https://love.allwomenstalk.com/how-to-stop-feeling-lovesick/)
+- [paid girl online](https://love.allwomenstalk.com/get-paid-to-flirt/)
 - [productive vs busy](https://inspiration.allwomenstalk.com/the-difference-between-being-busy-and-being-productive/)
-- [penpalworld](https://lifestyle.allwomenstalk.com/best-penpal-websites/)
-- [take control beauty](https://inspiration.allwomenstalk.com/ways-to-take-control-of-your-happiness/)
+- [lovesick how to get over it](https://love.allwomenstalk.com/how-to-stop-feeling-lovesick/)
 - [identify the place shown in the picture.photograph...](https://inspiration.allwomenstalk.com/promises-every-woman-should-make-to-herself/)
 - [world's thinnest women](https://inspiration.allwomenstalk.com/habits-of-thin-women/)
+- [riche le smoky blinged and brilliant](https://beauty.allwomenstalk.com/ways-to-look-more-awake/)
 - [dr kassabian plastic surgeon](https://beauty.allwomenstalk.com/top-reasons-women-in-their-20s-get-plastic-surgery/)
-- [paid girl online](https://love.allwomenstalk.com/get-paid-to-flirt/)
+- [dating a strong independent woman](https://love.allwomenstalk.com/dating-tips-for-independent-women/)
+- [penpalworld](https://lifestyle.allwomenstalk.com/best-penpal-websites/)
+- [take control beauty](https://inspiration.allwomenstalk.com/ways-to-take-control-of-your-happiness/)
 - [9 Quotes for Teens with Big Dreams ...](https://teen.allwomenstalk.com/quotes-for-teens-with-big-dreams/)
 - [8 Epic Goals Every Brilliant Woman Should Set for ...](https://inspiration.allwomenstalk.com/goals-every-woman-should-set-for-herself/)
 

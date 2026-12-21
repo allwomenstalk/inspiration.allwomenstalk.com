@@ -3,7 +3,7 @@ title: "Who Are the Barbie Sheroes ?"
 description: "Frida Kahlo; Katherine Johnson; Chloe Kim"
 url: "https://inspiration.allwomenstalk.com/who-are-the-barbie-sheroes/"
 category: "inspiration"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Who Are the Barbie Sheroes ?
@@ -42,14 +42,14 @@ Here is the full list of Barbie Sheroes for 2018:
 
 - [genius women](https://inspiration.allwomenstalk.com/genius-women-everyone-should-know-about/)
 - [female immigrants](https://inspiration.allwomenstalk.com/female-immigrants-making-america-great/)
-- [joram friedman](https://books.allwomenstalk.com/foundational-female-writers-every-woman-should-know/)
-- [game of throne heroine](https://movies.allwomenstalk.com/kick-ass-got-heroines/)
-- [bridget jones quotes](https://funny.allwomenstalk.com/why-every-woman-really-is-bridget-jones/)
-- [brielle name](https://parenting.allwomenstalk.com/unique-and-meaningful-baby-girl-names/)
-- [support other women](https://inspiration.allwomenstalk.com/ways-to-support-other-women/)
+- [2 types of women](https://lifestyle.allwomenstalk.com/types-of-women-according-to-psychology/)
 - [business boss woman](https://money.allwomenstalk.com/inspirational-lady-bosses/)
 - [mia name meaning](https://lifestyle.allwomenstalk.com/african-girl-names/)
-- [2 types of women](https://lifestyle.allwomenstalk.com/types-of-women-according-to-psychology/)
+- [joram friedman](https://books.allwomenstalk.com/foundational-female-writers-every-woman-should-know/)
+- [game of throne heroine](https://movies.allwomenstalk.com/kick-ass-got-heroines/)
+- [support other women](https://inspiration.allwomenstalk.com/ways-to-support-other-women/)
+- [bridget jones quotes](https://funny.allwomenstalk.com/why-every-woman-really-is-bridget-jones/)
+- [brielle name](https://parenting.allwomenstalk.com/unique-and-meaningful-baby-girl-names/)
 - [Breasts… What Are They, and Who do They Belong to,...](https://allwomenstalk.com/breasts-what-are-they-and-who-do-they-belong-to-anyway/)
 - [Barbie Beauty ...](https://allwomenstalk.com/barbie-beauty/)
 

@@ -3,7 +3,7 @@ title: "7 Reasons to Stop Keeping up with the Joneses ..."
 description: "It Isn’t Possible; It Robs You of Joy; It’s Exhausting; It Isn’t Important; It Leaves You Unsatisfied"
 url: "https://inspiration.allwomenstalk.com/reasons-to-stop-keeping-up-with-the-joneses/"
 category: "inspiration"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Reasons to Stop Keeping up with the Joneses ...
@@ -44,14 +44,14 @@ Have you ever felt tempted to try to keep up with the Joneses? How did you deal 
 
 - [what is not airbrushing](https://beauty.allwomenstalk.com/reasons-not-to-be-influenced-by-airbrushed-images/)
 - [why does body want to bring the phone home](https://lifestyle.allwomenstalk.com/reasons-to-leave-your-phone-at-home/)
-- [ditch the gym](https://fitness.allwomenstalk.com/reasons-to-ditch-the-gym/)
-- [signs a friend is pushing you away](https://love.allwomenstalk.com/reasons-to-quit-pushing-your-single-friends-to-date/)
-- [why is he rude to me for no reason](https://teen.allwomenstalk.com/reasons-why-a-girl-is-mean-to-you/)
-- [a good friend should be honest](https://inspiration.allwomenstalk.com/reasons-to-be-an-honest-friend/)
-- [redhead hair scrunchies](https://hair.allwomenstalk.com/reasons-to-ignore-teasing-about-being-a-redhead/)
 - [26 and still single](https://love.allwomenstalk.com/reasons-why-you-are-still-single/)
-- [benefits of being single funny](https://funny.allwomenstalk.com/funny-but-true-reasons-being-single-is-great/)
+- [why is he rude to me for no reason](https://teen.allwomenstalk.com/reasons-why-a-girl-is-mean-to-you/)
+- [signs a friend is pushing you away](https://love.allwomenstalk.com/reasons-to-quit-pushing-your-single-friends-to-date/)
 - [what to do when your man is giving you attitude](https://love.allwomenstalk.com/reasons-why-your-boyfriend-is-being-mean/)
+- [ditch the gym](https://fitness.allwomenstalk.com/reasons-to-ditch-the-gym/)
+- [redhead hair scrunchies](https://hair.allwomenstalk.com/reasons-to-ignore-teasing-about-being-a-redhead/)
+- [benefits of being single funny](https://funny.allwomenstalk.com/funny-but-true-reasons-being-single-is-great/)
+- [a good friend should be honest](https://inspiration.allwomenstalk.com/reasons-to-be-an-honest-friend/)
 - [10 Reasons to Move and Start over ...](https://lifestyle.allwomenstalk.com/reasons-to-move-and-start-over/)
 - [8 Reasons to Quit Your Job ...](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
 
