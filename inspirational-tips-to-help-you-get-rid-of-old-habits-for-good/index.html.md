@@ -1,12 +1,12 @@
 ---
-title: "7 Inspirational Tips to Help You Get Rid of Old Habits for Good ..."
-description: "Challenge = Change; Actions Become Habits; Focus on the Prize; Write down the Negatives; Write It down and Tear It up"
+title: "7 Inspirational Tips to Help You Get Rid of Old Habits for Good"
+description: "Whatever your nasty vices are, we’ve all got them, so check out some of my favorite tips to get rid of old habits for good."
 url: "https://inspiration.allwomenstalk.com/inspirational-tips-to-help-you-get-rid-of-old-habits-for-good/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Inspirational Tips to Help You Get Rid of Old Habits for Good ...
+# 7 Inspirational Tips to Help You Get Rid of Old Habits for Good
 
 Whatever your nasty vices are, we’ve all got them, so check out some of my favorite tips to get rid of old habits for good. Smoking, overeating, obsessing over calories, poorly managing your finances, being moody towards others, being late, or even just being untidy are all common habits among people today. If you have a bad habit, it’s not impossible to break yourself from that habit at all. In fact, it takes just 21 days to break any bad habit according to research, which seems to be the perfect amount of time to start new ones. Think about some of my favorite inspirational tips to get rid of old habits, and you’ll be happier and stronger for it!
 
@@ -42,18 +42,18 @@ I know these things aren’t a quick fix for getting rid of an old habit, but I�
 
 ## Related Posts
 
-- [morning notes](https://inspiration.allwomenstalk.com/things-to-write-down-every-morning-to-have-a-great-day/)
-- [how to seize the day](https://inspiration.allwomenstalk.com/ways-to-seize-the-day-and-make-the-most-of-it/)
-- [small acts of courage](https://inspiration.allwomenstalk.com/little-acts-of-bravery-you-should-commit-each-day/)
-- [how to form a good habit](https://inspiration.allwomenstalk.com/important-steps-to-form-a-good-habit/)
-- [how to stick to commitments](https://inspiration.allwomenstalk.com/ways-to-stick-to-a-commitment-when-you-are-lacking-motivation/)
 - [how to write planner](https://lifestyle.allwomenstalk.com/things-to-write-in-your-planner-this-year/)
+- [how to stick to commitments](https://inspiration.allwomenstalk.com/ways-to-stick-to-a-commitment-when-you-are-lacking-motivation/)
+- [small acts of courage](https://inspiration.allwomenstalk.com/little-acts-of-bravery-you-should-commit-each-day/)
+- [morning notes](https://inspiration.allwomenstalk.com/things-to-write-down-every-morning-to-have-a-great-day/)
+- [how to form a good habit](https://inspiration.allwomenstalk.com/important-steps-to-form-a-good-habit/)
+- [how to seize the day](https://inspiration.allwomenstalk.com/ways-to-seize-the-day-and-make-the-most-of-it/)
+- [pursue your passion quotes](https://inspiration.allwomenstalk.com/tips-on-how-to-find-and-pursue-your-passion/)
+- [things that would make life easier](https://inspiration.allwomenstalk.com/simple-things-we-can-do-to-make-life-easier-for-each-other/)
 - [attract success](https://inspiration.allwomenstalk.com/ways-to-attract-happiness-wealth-and-success/)
 - [hobbies to make you happy](https://diy.allwomenstalk.com/hobbies-that-can-make-you-happier/)
-- [things that would make life easier](https://inspiration.allwomenstalk.com/simple-things-we-can-do-to-make-life-easier-for-each-other/)
-- [pursue your passion quotes](https://inspiration.allwomenstalk.com/tips-on-how-to-find-and-pursue-your-passion/)
-- [7 Awesome Practical Tips for Everyday Life ...](https://lifestyle.allwomenstalk.com/awesome-practical-tips-for-everyday-life/)
-- [7 Good Habits to Form Now ...](https://allwomenstalk.com/7-good-habits-to-form-now/)
+- [7 Awesome Practical Tips for Everyday Life](https://lifestyle.allwomenstalk.com/awesome-practical-tips-for-everyday-life/)
+- [7 Good Habits to Form Now](https://allwomenstalk.com/7-good-habits-to-form-now/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "21 Quotes from Roald Dahl to Inspire You Today ..."
-description: "On Magic; On Self Esteem and Confidence; On TV; On Life; On the Power of One"
+title: "21 Quotes from Roald Dahl to Inspire You Today"
+description: "Roald Dahl is one of the greatest writers of children's stories ever - but his books are beloved by adults too."
 url: "https://inspiration.allwomenstalk.com/quotes-from-roald-dahl-to-inspire-you-today/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 21 Quotes from Roald Dahl to Inspire You Today ...
+# 21 Quotes from Roald Dahl to Inspire You Today
 
 Roald Dahl is one of the greatest writers of children's stories ever - but his books are beloved by adults too. We read the books and saw the movies as kids but we carry their memories into adulthood. Here are some Roald Dahl quotes that will remind you of the halcyon days of childhood and inspire the days of adulthood.
 
@@ -136,18 +136,18 @@ Quite simply ...
 
 ## Related Posts
 
-- [quotes to help with a breakup](https://love.allwomenstalk.com/pinterest-quotes-to-help-you-through-your-breakup/)
-- [being busy doesn't mean being productive quotes](https://inspiration.allwomenstalk.com/quotes-that-will-push-you-to-be-productive-today/)
 - [quarter life crisis instagram captions](https://inspiration.allwomenstalk.com/quotes-to-help-you-survive-your-quarter-life-crisis/)
-- [tattoo keep going](https://beauty.allwomenstalk.com/these-motivational-tattoos-will-make-you-go-after-your-goals/)
-- [thankful thursday quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-thatll-help-you-stay-thankful/)
-- [create the highest grandest vision possible](https://inspiration.allwomenstalk.com/empowering-quotes-from-oprah-herself/)
 - [quotes about overwork](https://parenting.allwomenstalk.com/encouraging-quotes-for-overworked-parents/)
-- [confusion quotes](https://inspiration.allwomenstalk.com/quotes-to-calm-you-down-when-youre-feeling-confused/)
-- [never hesitate quotes](https://inspiration.allwomenstalk.com/the-shortest-inspirational-quotes-youll-ever-hear/)
 - [julia roberts personality type](https://inspiration.allwomenstalk.com/empowering-quotes-from-julia-roberts/)
-- [9 Inspiring Quotes to Lift Your Spirits ...](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
-- [9 Inspiring Quotes That Will Help You Get through ...](https://inspiration.allwomenstalk.com/inspiring-quotes-that-will-help-you-get-through-tough-times/)
+- [create the highest grandest vision possible](https://inspiration.allwomenstalk.com/empowering-quotes-from-oprah-herself/)
+- [being busy doesn't mean being productive quotes](https://inspiration.allwomenstalk.com/quotes-that-will-push-you-to-be-productive-today/)
+- [thankful thursday quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-thatll-help-you-stay-thankful/)
+- [never hesitate quotes](https://inspiration.allwomenstalk.com/the-shortest-inspirational-quotes-youll-ever-hear/)
+- [quotes to help with a breakup](https://love.allwomenstalk.com/pinterest-quotes-to-help-you-through-your-breakup/)
+- [confusion quotes](https://inspiration.allwomenstalk.com/quotes-to-calm-you-down-when-youre-feeling-confused/)
+- [tattoo keep going](https://beauty.allwomenstalk.com/these-motivational-tattoos-will-make-you-go-after-your-goals/)
+- [9 Inspiring Quotes to Lift Your Spirits](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
+- [9 Inspiring Quotes That Will Help You Get through Tough Times](https://inspiration.allwomenstalk.com/inspiring-quotes-that-will-help-you-get-through-tough-times/)
 
 ## Site Information
 

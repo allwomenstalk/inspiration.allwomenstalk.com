@@ -1,12 +1,12 @@
 ---
-title: "25 Words of Wonder to Ponder ..."
-description: "Stop Worrying, if It's Supposed to Happen It Will; Allow Yourself to Be a Beginner; Don't Let Your Happiness Depend on Anything outside Yourself"
+title: "25 Words of Wonder to Ponder"
+description: "When you are a type of person who always wants high expectations within yourself, and in many times you actually fail, it will crush you in many ways no…"
 url: "https://inspiration.allwomenstalk.com/words-of-wonder-to-ponder/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 25 Words of Wonder to Ponder ...
+# 25 Words of Wonder to Ponder
 
 When you are a type of person who always wants high expectations within yourself, and in many times you actually fail, it will crush you in many ways no that no words can even describe how you feel, at times it will lead to emotional distress, psychological and mental exhaustion.
 
@@ -70,18 +70,18 @@ I found these very interesting and realistic lines that hit me in many ways. I l
 
 ## Related Posts
 
-- [5 Gray to Lift up Your Day...](https://allwomenstalk.com/5-gray-to-lift-up-your-day/)
-- [8 Inspirational Sayings ...](https://allwomenstalk.com/8-inspirational-sayings/)
-- [erykah badu cakes](https://allwomenstalk.com/in-the-wise-words-of-erykah-badu-what-a-day-what-a-day/)
-- [7 Places to Find Writing Inspiration ...](https://allwomenstalk.com/7-places-to-find-writing-inspiration/)
-- [8 Things That Inspire Me to Write ...](https://allwomenstalk.com/8-things-that-inspire-me-to-write/)
+- [Unleash Your Inner Warrior: Inspiring Nordic Tattoo Ideas](https://bodyart.allwomenstalk.com/nordic-tattoo-ideas/)
 - [kaiser quotes](https://allwomenstalk.com/the-kaiser-of-quotable-quotes/)
-- [Unleash Your Inner Warrior: Inspiring Nordic Tatto...](https://bodyart.allwomenstalk.com/nordic-tattoo-ideas/)
-- [8 Poems I Love ...](https://allwomenstalk.com/8-poems-i-love/)
-- [8 of My Favorite Quotes ...](https://allwomenstalk.com/8-of-my-favorite-quotes/)
+- [erykah badu cakes](https://allwomenstalk.com/in-the-wise-words-of-erykah-badu-what-a-day-what-a-day/)
+- [8 Inspirational Sayings](https://allwomenstalk.com/8-inspirational-sayings/)
+- [5 Gray to Lift up Your Day](https://allwomenstalk.com/5-gray-to-lift-up-your-day/)
+- [8 of My Favorite Quotes](https://allwomenstalk.com/8-of-my-favorite-quotes/)
 - [things that are inspiring](https://allwomenstalk.com/8-things-that-really-inspire-me/)
-- [5 Ghostly Facts ...](https://twilight.allwomenstalk.com/5-ghostly-facts/)
-- [25 Funny Exam Answers ...](https://lifestyle.allwomenstalk.com/funny-exam-answers/)
+- [7 Places to Find Writing Inspiration](https://allwomenstalk.com/7-places-to-find-writing-inspiration/)
+- [8 Poems I Love](https://allwomenstalk.com/8-poems-i-love/)
+- [8 Things That Inspire Me to Write](https://allwomenstalk.com/8-things-that-inspire-me-to-write/)
+- [5 Ghostly Facts](https://twilight.allwomenstalk.com/5-ghostly-facts/)
+- [25 Funny Exam Answers](https://lifestyle.allwomenstalk.com/funny-exam-answers/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Supercharge Your Life in 2019 ..."
-description: "Make Goals; Eat Well; Laugh More; Get Your Finances in Order; Spend More Time with Loved Ones"
+title: "7 Ways to Supercharge Your Life in 2019"
+description: "I’ve decided to really make 2019 a great year, and if you’re looking for ways to supercharge your life this year, let me help you out!"
 url: "https://inspiration.allwomenstalk.com/ways-to-supercharge-your-life-in/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2019-01-27"
 ---
 
-# 7 Ways to Supercharge Your Life in 2019 ...
+# 7 Ways to Supercharge Your Life in 2019
 
 I’ve decided to really make 2019 a great year, and if you’re looking for ways to supercharge your life this year, let me help you out! You don’t have to make a list of lengthy resolutions to do this. All you need to know are some simple, yet effective ways to supercharge your life. On a day to day basis, these will help give you the life you want, help you stay motivated, and help you see change. Invest in yourself and the year with these simple tips!
 
@@ -44,16 +44,16 @@ I’d love to hear about what you’re all doing this year to supercharge your o
 
 - [what a great year](https://inspiration.allwomenstalk.com/ways-to-have-a-great-year/)
 - [how to be more put together](https://lifestyle.allwomenstalk.com/quick-tips-for-being-more-put-together-on-a-daily-basis/)
-- [how to write planner](https://lifestyle.allwomenstalk.com/things-to-write-in-your-planner-this-year/)
 - [quotes about leaving negativity behind](https://inspiration.allwomenstalk.com/ways-to-attract-positivity-and-leave-negativity-behind/)
-- [how to seize the day](https://inspiration.allwomenstalk.com/ways-to-seize-the-day-and-make-the-most-of-it/)
-- [how to stick to commitments](https://inspiration.allwomenstalk.com/ways-to-stick-to-a-commitment-when-you-are-lacking-motivation/)
-- [how to form a good habit](https://inspiration.allwomenstalk.com/important-steps-to-form-a-good-habit/)
 - [how to get rid of old habits](https://inspiration.allwomenstalk.com/inspirational-tips-to-help-you-get-rid-of-old-habits-for-good/)
-- [morning notes](https://inspiration.allwomenstalk.com/things-to-write-down-every-morning-to-have-a-great-day/)
+- [how to write planner](https://lifestyle.allwomenstalk.com/things-to-write-in-your-planner-this-year/)
+- [how to stick to commitments](https://inspiration.allwomenstalk.com/ways-to-stick-to-a-commitment-when-you-are-lacking-motivation/)
 - [small acts of courage](https://inspiration.allwomenstalk.com/little-acts-of-bravery-you-should-commit-each-day/)
-- [7 Ways to Enjoy Life More ...](https://allwomenstalk.com/7-ways-to-enjoy-life-more/)
-- [7 Challenges to Spice up Your Life ...](https://allwomenstalk.com/7-challenges-to-spice-up-your-life/)
+- [morning notes](https://inspiration.allwomenstalk.com/things-to-write-down-every-morning-to-have-a-great-day/)
+- [how to form a good habit](https://inspiration.allwomenstalk.com/important-steps-to-form-a-good-habit/)
+- [how to seize the day](https://inspiration.allwomenstalk.com/ways-to-seize-the-day-and-make-the-most-of-it/)
+- [7 Ways to Enjoy Life More](https://allwomenstalk.com/7-ways-to-enjoy-life-more/)
+- [7 Challenges to Spice up Your Life](https://allwomenstalk.com/7-challenges-to-spice-up-your-life/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Get Ahead by Doing Less ..."
-description: "Do Less, then Obsess; Work Fewer Hours; Find Passion and Purpose; Practice and Review; Be Emotional"
+title: "Get Ahead by Doing Less"
+description: "According to Berkeley University California professor Morten T. Hansen, you can get ahead by doing less."
 url: "https://inspiration.allwomenstalk.com/7-steps-to-working-smarter/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Get Ahead by Doing Less ...
+# Get Ahead by Doing Less
 
 What girl doesn't need **7 steps to working smarter**?According to Berkeley University California professor Morten T. Hansen, you can get ahead by doing less. Based on a huge research project he started in 2011, he contends there are some key steps to working smarter and you can apply them in any position, across any industry. Read more below about the **7 steps to working smarter**.
 
@@ -40,18 +40,18 @@ Connect with people in other groups. Disciplined collaboration allows you to ass
 
 ## Related Posts
 
+- [4 Awesome Strategies for Getting Anything You Want](https://inspiration.allwomenstalk.com/strategies-for-getting-anything-you-want/)
 - [change it](https://inspiration.allwomenstalk.com/how-to-change-your-life-15-minutes-at-a-time/)
+- [50 Inspirational Ways to Be Rich and Happy](https://inspiration.allwomenstalk.com/ways-to-be-rich-and-happy-2/)
 - [secret life hacks](https://inspiration.allwomenstalk.com/secret-life-hacks/)
-- [Inspirational Ways on How Positive Thinking 🤔 Kee...](https://inspiration.allwomenstalk.com/how-positive-thinking-keeps-you-healthy/)
-- [5 Genius Ways to Boost Your Confidence ...](https://inspiration.allwomenstalk.com/ways-to-give-your-self-confidence-a-boost/)
+- [5 Positive Self-Affirmations Start Your Day on a High Note](https://inspiration.allwomenstalk.com/self-affirmations-to-start-your-day-positively/)
 - [how to stop worrying about the future](https://inspiration.allwomenstalk.com/how-to-stop-worrying-about-the-future/)
-- [5 Steps to Being Fearless ...](https://inspiration.allwomenstalk.com/steps-for-overcoming-fear/)
-- [5 Positive Self-Affirmations Start Your Day on a H...](https://inspiration.allwomenstalk.com/self-affirmations-to-start-your-day-positively/)
-- [Simple Things to do on Sunday for a Better Week Ah...](https://lifestyle.allwomenstalk.com/great-tools-to-organize-your-home-2/)
-- [4 Awesome Strategies for Getting Anything You Want...](https://inspiration.allwomenstalk.com/strategies-for-getting-anything-you-want/)
-- [50 Inspirational Ways to Be Rich and Happy ...](https://inspiration.allwomenstalk.com/ways-to-be-rich-and-happy-2/)
-- [7 Ways to Be More Productive at Work ...](https://money.allwomenstalk.com/ways-to-be-more-productive-at-work/)
-- [10 Great Ways to Avoid Procrastination ...](https://lifestyle.allwomenstalk.com/great-ways-to-avoid-procrastination/)
+- [5 Genius Ways to Boost Your Confidence](https://inspiration.allwomenstalk.com/ways-to-give-your-self-confidence-a-boost/)
+- [Inspirational Ways on How Positive Thinking 🤔 Keeps You Healthy](https://inspiration.allwomenstalk.com/how-positive-thinking-keeps-you-healthy/)
+- [Simple Things to do on Sunday for a Better Week Ahead](https://lifestyle.allwomenstalk.com/great-tools-to-organize-your-home-2/)
+- [5 Steps to Being Fearless](https://inspiration.allwomenstalk.com/steps-for-overcoming-fear/)
+- [7 Ways to Be More Productive at Work](https://money.allwomenstalk.com/ways-to-be-more-productive-at-work/)
+- [10 Great Ways to Avoid Procrastination](https://lifestyle.allwomenstalk.com/great-ways-to-avoid-procrastination/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Tips on How to Be Awesome ..."
-description: "Be Yourself; Be Kind; Current Events; Be Seen; Dress the Part"
+title: "10 Tips on How to Be Awesome"
+description: "”? Being ‘awesome’ is a quality in a person that instantly draws others to them: they tend to be fun, charismatic, and just great to spend time with."
 url: "https://inspiration.allwomenstalk.com/tips-on-how-to-be-awesome/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 10 Tips on How to Be Awesome ...
+# 10 Tips on How to Be Awesome
 
 Have you ever spent time with someone great and come away just thinking “wow, they are awesome!”? Being ‘awesome’ is a quality in a person that instantly draws others to them: they tend to be fun, charismatic, and just great to spend time with. If you want to have that same effect on people, then there are definitely some things that you can do. Awesomeness can be something that people are born with, but more importantly it can also be learned! Here are ten top **tips on how to be awesome**!
 
@@ -72,18 +72,18 @@ Live by the age-old advice of treating people in exactly the same way that you w
 
 ## Related Posts
 
-- [safety tips for dating online](https://allwomenstalk.com/safety-tips-for-meeting-someone-online/)
-- [chailee son height](https://diy.allwomenstalk.com/how-to-become-a-photographer/)
 - [how to improve fiction writing skills](https://books.allwomenstalk.com/essential-tips-to-improve-your-fiction-writing/)
-- [how do you find lost relatives](https://lifestyle.allwomenstalk.com/a-practical-guide-to-finding-lost-relatives/)
-- [diary correct spelling](https://lifestyle.allwomenstalk.com/tips-for-keeping-a-meaningful-diary/)
+- [chailee son height](https://diy.allwomenstalk.com/how-to-become-a-photographer/)
 - [being deceived by someone you love](https://lifestyle.allwomenstalk.com/protect-yourself-how-to-not-be-deceived/)
+- [improve writing skills essay](https://lifestyle.allwomenstalk.com/easy-ways-to-improve-your-essay-writing-skills/)
+- [diary correct spelling](https://lifestyle.allwomenstalk.com/tips-for-keeping-a-meaningful-diary/)
+- [how do you find lost relatives](https://lifestyle.allwomenstalk.com/a-practical-guide-to-finding-lost-relatives/)
 - [acing tests](https://lifestyle.allwomenstalk.com/tips-and-techniques-for-acing-exams/)
+- [safety tips for dating online](https://allwomenstalk.com/safety-tips-for-meeting-someone-online/)
 - [mac productivity tips](https://lifestyle.allwomenstalk.com/tips-and-tricks-for-using-mac-to-double-your-work-productivity/)
 - [all about photography for beginners](https://allwomenstalk.com/portrait-photography-tips-for-beginners/)
-- [improve writing skills essay](https://lifestyle.allwomenstalk.com/easy-ways-to-improve-your-essay-writing-skills/)
-- [10 Study Tips ...](https://allwomenstalk.com/10-study-tips/)
-- [10 Tips to Help You Be a Great Hostess ...](https://allwomenstalk.com/10-tips-to-help-you-be-a-great-hostess/)
+- [10 Study Tips](https://allwomenstalk.com/10-study-tips/)
+- [10 Tips to Help You Be a Great Hostess](https://allwomenstalk.com/10-tips-to-help-you-be-a-great-hostess/)
 
 ## Site Information
 

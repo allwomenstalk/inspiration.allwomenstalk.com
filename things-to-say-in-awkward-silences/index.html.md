@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Say in Awkward Silences ..."
-description: "Ask Questions; Listen Intently to What They Have to Say; Don't Try and Outdo Their Stories; Quickly Change the Subject before It's Uncomfortable"
+title: "7 Things to Say in Awkward Silences"
+description: "Don't we all fear those moments of anxiety of not knowing the things to say in awkward silences?"
 url: "https://inspiration.allwomenstalk.com/things-to-say-in-awkward-silences/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Say in Awkward Silences ...
+# 7 Things to Say in Awkward Silences
 
 Don't we all fear those moments of anxiety of not knowing the things to say in awkward silences? It's literally the most uncomfortable interpersonal social setting I can imagine, especially when it's with someone you don't know very well! Some people are just gifted in being able to engage others so well that's there's almost zero chance of awkwardness and I envy them! Luckily there are some tools you can keep up your sleeve when you're stuck on what things to say in awkward silences and ways to avoid them altogether. Let's hope those situations are few and far between!
 
@@ -42,18 +42,18 @@ Hopefully these tips on what to say during an awkward silence (as well as how to
 
 ## Related Posts
 
-- [7 Things Vegetarians Hear All the Time ...](https://funny.allwomenstalk.com/things-vegetarians-hear-all-the-time/)
-- [7 of the Funniest and Strangest Things Teachers Ar...](https://funny.allwomenstalk.com/of-the-funniest-and-strangest-things-teachers-are-asked-by-highschool-kids/)
-- [7 Ridiculous Words Added to the 2014 Webster's Dic...](https://funny.allwomenstalk.com/ridiculous-words-added-to-the-websters-dictionary/)
-- [People Who Lack Confidence Use These Words - do Yo...](https://lifestyle.allwomenstalk.com/words-people-who-are-not-confident-always-use/)
+- [9 Funny Chat up Lines for Women](https://love.allwomenstalk.com/funny-chat-up-lines-for-women/)
+- [7 Things Vegetarians Hear All the Time](https://funny.allwomenstalk.com/things-vegetarians-hear-all-the-time/)
+- [9 Hilarious Memes Taking over the 'Net](https://7fun.net/hilarious-memes-taking-over-the-net/)
+- [7 of the Funniest and Strangest Things Teachers Are Asked by High School Kids](https://funny.allwomenstalk.com/of-the-funniest-and-strangest-things-teachers-are-asked-by-highschool-kids/)
 - [haert tattoo](https://bodyart.allwomenstalk.com/frustrating-comments-people-with-tattoos-have-heard-at-some-point/)
+- [7 Ridiculous Words Added to the 2014 Webster's Dictionary](https://funny.allwomenstalk.com/ridiculous-words-added-to-the-websters-dictionary/)
+- [9 Funny One-liners to Make You Laugh](https://funny.allwomenstalk.com/funny-one-liners-to-make-you-laugh/)
+- [People Who Lack Confidence Use These Words - do You?](https://lifestyle.allwomenstalk.com/words-people-who-are-not-confident-always-use/)
+- [13 Silly Pieces of Useless Trivia That You Can Brag about Knowing](https://funny.allwomenstalk.com/silly-pieces-of-useless-trivia-that-you-can-brag-about-knowing/)
 - [paris le shadow primped previous](https://funny.allwomenstalk.com/whats-the-worst-thing-youve-heard-mommy-say/)
-- [9 Funny Chat up Lines for Women ...](https://love.allwomenstalk.com/funny-chat-up-lines-for-women/)
-- [13 Silly Pieces of Useless Trivia That You Can Bra...](https://funny.allwomenstalk.com/silly-pieces-of-useless-trivia-that-you-can-brag-about-knowing/)
-- [9 Hilarious Memes Taking over the 'Net ...](https://7fun.net/hilarious-memes-taking-over-the-net/)
-- [9 Funny One-liners to Make You Laugh ...](https://funny.allwomenstalk.com/funny-one-liners-to-make-you-laugh/)
-- [7 Things Not to Say to Strangers ...](https://allwomenstalk.com/7-things-not-to-say-to-strangers/)
-- [7 Ways to Deal with an Awkward First Date ...](https://allwomenstalk.com/7-ways-to-deal-with-an-awkward-first-date/)
+- [7 Things Not to Say to Strangers](https://allwomenstalk.com/7-things-not-to-say-to-strangers/)
+- [7 Ways to Deal with an Awkward First Date](https://allwomenstalk.com/7-ways-to-deal-with-an-awkward-first-date/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Reasons to Keep on Living ..."
-description: "Great Food; The Rhythm of the Rain; Time Enough at Last; This is for the Birds; Speaking of Cats"
+title: "9 Reasons to Keep on Living"
+description: "There are plenty of serious articles about reasons to keep on living. This isn’t one of them."
 url: "https://inspiration.allwomenstalk.com/reasons-to-keep-on-living/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Reasons to Keep on Living ...
+# 9 Reasons to Keep on Living
 
 There are plenty of serious articles about reasons to keep on living. This isn’t one of them. That’s not to say this is totally frivolous with no redeeming value. Instead, this is just a collection of moments and events that keep ME sane and imbued with life. Maybe some of these points will resonate with you and suggest reasons to keep on living.
 
@@ -50,18 +50,18 @@ What is your depression buster? What’s your favorite time of day? Do you ever 
 
 ## Related Posts
 
-- [loreal paris color riche le stylo blue spark](https://inspiration.allwomenstalk.com/reasons-to-why-you-should-become-a-mentor/)
-- [19 Reasons Forests Are Important to the Planet ...](https://lifestyle.allwomenstalk.com/reasons-forests-are-important-to-the-planet/)
-- [7 Important Reasons Why You Need Iron ...](https://health.allwomenstalk.com/important-reasons-why-you-need-iron/)
-- [7 Reasons to Get Involved in High School ...](https://teen.allwomenstalk.com/reasons-to-get-involved-in-high-school/)
-- [7 Very Good Reasons Not to Fear Aging ...](https://inspiration.allwomenstalk.com/very-good-reasons-not-to-fear-aging/)
-- [8 Reasons to Go for Your MBA ...](https://money.allwomenstalk.com/reasons-to-go-for-your-mba/)
+- [7 Very Good Reasons Not to Fear Aging](https://inspiration.allwomenstalk.com/very-good-reasons-not-to-fear-aging/)
+- [8 Reasons to Go for Your MBA](https://money.allwomenstalk.com/reasons-to-go-for-your-mba/)
 - [i will focus on what makes me happy](https://inspiration.allwomenstalk.com/reasons-you-should-focus-on-making-yourself-happy/)
-- [7 Reasons to Be Optimistic about Life ...](https://inspiration.allwomenstalk.com/reasons-to-be-optimistic-about-life/)
-- [7 Reasons to Vacation in the US ...](https://travel.allwomenstalk.com/reasons-to-vacation-in-the-us/)
-- [7 Reasons Why Libraries Are Important ...](https://lifestyle.allwomenstalk.com/reasons-why-libraries-are-important/)
-- [10 Reasons to Move and Start over ...](https://lifestyle.allwomenstalk.com/reasons-to-move-and-start-over/)
-- [10 Reasons to Smile in Life ...](https://allwomenstalk.com/10-reasons-to-smile-in-life/)
+- [7 Reasons Why Libraries Are Important](https://lifestyle.allwomenstalk.com/reasons-why-libraries-are-important/)
+- [19 Reasons Forests Are Important to the Planet](https://lifestyle.allwomenstalk.com/reasons-forests-are-important-to-the-planet/)
+- [7 Reasons to Vacation in the US](https://travel.allwomenstalk.com/reasons-to-vacation-in-the-us/)
+- [7 Reasons to Get Involved in High School](https://teen.allwomenstalk.com/reasons-to-get-involved-in-high-school/)
+- [loreal paris color riche le stylo blue spark](https://inspiration.allwomenstalk.com/reasons-to-why-you-should-become-a-mentor/)
+- [7 Important Reasons Why You Need Iron](https://health.allwomenstalk.com/important-reasons-why-you-need-iron/)
+- [7 Reasons to Be Optimistic about Life](https://inspiration.allwomenstalk.com/reasons-to-be-optimistic-about-life/)
+- [10 Reasons to Move and Start over](https://lifestyle.allwomenstalk.com/reasons-to-move-and-start-over/)
+- [10 Reasons to Smile in Life](https://allwomenstalk.com/10-reasons-to-smile-in-life/)
 
 ## Site Information
 

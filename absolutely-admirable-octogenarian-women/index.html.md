@@ -1,12 +1,12 @@
 ---
-title: "7 Absolutely Admirable Octogenarian Women ..."
-description: "Queen Elizabeth II; Barbara Walters; Joan Collins; Mildred Dresselhaus; Ginette Bedard"
+title: "7 Absolutely Admirable Octogenarian Women"
+description: "Have you noticed how many admirable octogenarian women there are?"
 url: "https://inspiration.allwomenstalk.com/absolutely-admirable-octogenarian-women/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Absolutely Admirable Octogenarian Women ...
+# 7 Absolutely Admirable Octogenarian Women
 
 Have you noticed how many admirable octogenarian women there are? If you think that turning 80 means descending into a decline, think again - there are plenty of women refusing to give way to stereotypes of age. Many are still very much active in their field. Learn about these admirable octogenarian women and gain some inspiration for the future …
 
@@ -56,18 +56,18 @@ So don't waste a moment fretting about getting older, when there are amazing wom
 
 ## Related Posts
 
-- [inspirational fictional characters](https://inspiration.allwomenstalk.com/fictional-female-characters-to-gain-inspiration-from/)
 - [female comedy youtubers](https://funny.allwomenstalk.com/funny-women-on-youtube-worth-subscribing-to/)
-- [ashley buzzfeed](https://apps.allwomenstalk.com/funny-women-on-twitter-you-should-be-following/)
-- [funny female empowerment quotes](https://funny.allwomenstalk.com/funny-quotes-from-female-comedians-about-womanhood/)
 - [loreal riche le stylo smoky endless pearl](https://music.allwomenstalk.com/bitch-in-business-all-about-that-bass-parody-is-all-about-girl-power/)
-- [marigay mckee powers](https://fashion.allwomenstalk.com/women-bosses-in-the-fashion-world-to-inspire-you/)
-- [who played the women’s parts in the theater?](https://movies.allwomenstalk.com/crossdressing-female-roles-played-by-male-actors/)
 - [misconceptions about feminism](https://lifestyle.allwomenstalk.com/common-misconceptions-about-feminism/)
-- [feminist zines](https://lifestyle.allwomenstalk.com/feminst-zines-you-need-to-check-out/)
+- [marigay mckee powers](https://fashion.allwomenstalk.com/women-bosses-in-the-fashion-world-to-inspire-you/)
 - [turban trend](https://fashion.allwomenstalk.com/women-rocking-the-turban-trend/)
-- [5 Great Women to Admire...](https://allwomenstalk.com/5-great-women-to-admire/)
-- [8 Most Stylish Older Ladies ...](https://allwomenstalk.com/8-most-stylish-older-ladies/)
+- [funny female empowerment quotes](https://funny.allwomenstalk.com/funny-quotes-from-female-comedians-about-womanhood/)
+- [who played the women’s parts in the theater?](https://movies.allwomenstalk.com/crossdressing-female-roles-played-by-male-actors/)
+- [ashley buzzfeed](https://apps.allwomenstalk.com/funny-women-on-twitter-you-should-be-following/)
+- [feminist zines](https://lifestyle.allwomenstalk.com/feminst-zines-you-need-to-check-out/)
+- [inspirational fictional characters](https://inspiration.allwomenstalk.com/fictional-female-characters-to-gain-inspiration-from/)
+- [5 Great Women to Admire](https://allwomenstalk.com/5-great-women-to-admire/)
+- [8 Most Stylish Older Ladies](https://allwomenstalk.com/8-most-stylish-older-ladies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Her Books and Stories by Erin Hanson ..."
-description: "Her Books and Stories by Erin Hanson She smelled of books and stories, Of all the worlds she'd lived within, As though the ink had left the pages, To find a…"
+title: "Her Books and Stories by Erin Hanson"
+description: "Her Books and Stories by Erin Hanson She smelled of books and stories, Of all the worlds she'd lived within, As though the ink had left the pages, To…"
 url: "https://inspiration.allwomenstalk.com/her-books-and-stories-by-erin-hanson/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
-# Her Books and Stories by Erin Hanson ...
+# Her Books and Stories by Erin Hanson
 
 **Her Books and Stories by Erin Hanson**
 
@@ -45,17 +45,17 @@ The most brilliant mind cannot be understood by mediocre ones, they always quest
 ## Related Posts
 
 - [book reading hacks](https://books.allwomenstalk.com/reading-hacks-all-bookworms-should-know/)
-- [best libraries in world](https://books.allwomenstalk.com/best-libraries-in-the-world/)
-- [womens wellness books](https://books.allwomenstalk.com/wellness-books-every-woman-should-read/)
-- [best health books](https://books.allwomenstalk.com/best-health-and-wellness-books/)
-- [the best place to read](https://books.allwomenstalk.com/the-best-places-to-read/)
-- [popular romance novel authors](https://books.allwomenstalk.com/romance-authors-you-should-read/)
-- [instagram book club](https://books.allwomenstalk.com/find-your-next-read-from-suggestions-in-these-instagram-book-clubs/)
-- [immersion manga](https://books.allwomenstalk.com/manga-titles-for-a-beginners-immersion-into-the-genre/)
 - [donna tarte](https://books.allwomenstalk.com/must-read-books-in/)
 - [books hard to put down](https://books.allwomenstalk.com/books-youll-find-hard-to-put-down/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [10 Holiday Must Reads ...](https://allwomenstalk.com/10-holiday-must-reads/)
+- [popular romance novel authors](https://books.allwomenstalk.com/romance-authors-you-should-read/)
+- [the best place to read](https://books.allwomenstalk.com/the-best-places-to-read/)
+- [best libraries in world](https://books.allwomenstalk.com/best-libraries-in-the-world/)
+- [instagram book club](https://books.allwomenstalk.com/find-your-next-read-from-suggestions-in-these-instagram-book-clubs/)
+- [womens wellness books](https://books.allwomenstalk.com/wellness-books-every-woman-should-read/)
+- [best health books](https://books.allwomenstalk.com/best-health-and-wellness-books/)
+- [immersion manga](https://books.allwomenstalk.com/manga-titles-for-a-beginners-immersion-into-the-genre/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [10 Holiday Must Reads](https://allwomenstalk.com/10-holiday-must-reads/)
 
 ## Site Information
 

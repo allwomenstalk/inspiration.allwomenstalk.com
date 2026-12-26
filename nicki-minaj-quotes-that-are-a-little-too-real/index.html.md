@@ -1,12 +1,12 @@
 ---
-title: "17 Nicki Minaj Quotes That Are a Little Too Real ..."
-description: "You Shouldn't Be Pressured to Be Skinny; Just Refuse!; Hard Work Does Pay off; A Little Marilyn Inspiration; I'm Just a Human"
+title: "17 Nicki Minaj Quotes That Are a Little Too Real"
+description: "Sometimes, you just need to read a list of quotes that will kick your ass in gear, inspire you and make you feel good."
 url: "https://inspiration.allwomenstalk.com/nicki-minaj-quotes-that-are-a-little-too-real/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 17 Nicki Minaj Quotes That Are a Little Too Real ...
+# 17 Nicki Minaj Quotes That Are a Little Too Real
 
 Sometimes, you just need to read a list of quotes that will kick your ass in gear, inspire you and make you feel good. Nicki is that for me and she speaks nothing but the truth! You ready to cry, kick ass and be a queen? Read below!
 
@@ -116,18 +116,18 @@ These quotes are so true! Which one was your fave?
 
 ## Related Posts
 
-- [harry potter quote love](https://inspiration.allwomenstalk.com/snape-quotes-thatll-make-you-love-him/)
-- [meaningful mottos](https://inspiration.allwomenstalk.com/ways-to-live-your-life-for-girls-who-love-inspiration/)
-- [pessimistic quotes](https://lifestyle.allwomenstalk.com/quotes-to-help-pessimistic-women-become-more-optimistic/)
-- [quotes from pixar](https://movies.allwomenstalk.com/the-most-inspirational-and-life-affirming-quotes-from-pixar-movies/)
-- [feels like a weight has been lifted quotes](https://fitness.allwomenstalk.com/quotes-for-all-the-weight-lifting-lovers-out-there/)
-- [girl move on quotes](https://inspiration.allwomenstalk.com/motivational-life-changing-quotes-for-girls-who-are-stuck-in-a-rut-but-want-to-change/)
 - [to thy own self be true tattoo](https://lifestyle.allwomenstalk.com/quote-tattoos-that-will-change-your-life/)
+- [meaningful mottos](https://inspiration.allwomenstalk.com/ways-to-live-your-life-for-girls-who-love-inspiration/)
 - [giving up something you love](https://inspiration.allwomenstalk.com/ariana-grande-quotes-for-women-who-need-a-confidence-boost/)
+- [pessimistic quotes](https://lifestyle.allwomenstalk.com/quotes-to-help-pessimistic-women-become-more-optimistic/)
+- [harry potter quote love](https://inspiration.allwomenstalk.com/snape-quotes-thatll-make-you-love-him/)
+- [feels like a weight has been lifted quotes](https://fitness.allwomenstalk.com/quotes-for-all-the-weight-lifting-lovers-out-there/)
 - [most awe inspiring quotes](https://lifestyle.allwomenstalk.com/awe-inspiring-quotes-from-the-dnc-rnc-conventions-that-every-woman-can-relate-to/)
 - [i don't love anymore quotes](https://love.allwomenstalk.com/i-dont-love-him-anymore-quotes-to-help-you-let-go-and-move-on/)
-- [5 Cool Quotes from Twilight ...](https://twilight.allwomenstalk.com/5-cool-quotes-from-twilight/)
-- [9 Interesting Quotes from Celebrities Who Support ...](https://celebs.allwomenstalk.com/quotes-from-celebrities-who-support-feminism/)
+- [quotes from pixar](https://movies.allwomenstalk.com/the-most-inspirational-and-life-affirming-quotes-from-pixar-movies/)
+- [girl move on quotes](https://inspiration.allwomenstalk.com/motivational-life-changing-quotes-for-girls-who-are-stuck-in-a-rut-but-want-to-change/)
+- [5 Cool Quotes from Twilight](https://twilight.allwomenstalk.com/5-cool-quotes-from-twilight/)
+- [9 Interesting Quotes from Celebrities Who Support Feminism](https://celebs.allwomenstalk.com/quotes-from-celebrities-who-support-feminism/)
 
 ## Site Information
 

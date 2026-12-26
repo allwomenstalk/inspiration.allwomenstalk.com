@@ -1,9 +1,9 @@
 ---
 title: "Inspiration to Make 2019 the Year of Overcoming!"
-description: "Life can really get you down sometimes. Someone is always getting on your nerves, you got man problems, cable news is giving you an upset stomach. Your job…"
+description: "Life can really get you down sometimes. Someone is always getting on your nerves, you got man problems, cable news is giving you an upset stomach."
 url: "https://inspiration.allwomenstalk.com/inspiration-to-make-the-year-of-overcoming/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2019-02-02"
 ---
 
 # Inspiration to Make 2019 the Year of Overcoming!
@@ -30,18 +30,18 @@ So yeah, ready set 2019… the year of overcoming!
 
 ## Related Posts
 
-- [Step out of Your Comfort Zone One Foot at a Time ....](https://inspiration.allwomenstalk.com/step-out-of-your-comfort-zone-one-foot-at-a-time/)
-- [How to Boost Your Financial Well Being in 2023 ...](https://money.allwomenstalk.com/how-to-boost-your-financial-well-being-in/)
-- [7 Ways to Be Happier in 2019 than You Were in 2018...](https://inspiration.allwomenstalk.com/ways-to-be-happier-in-than-you-were-in/)
-- [6 Things to Consider when Making New Year's Resolu...](https://inspiration.allwomenstalk.com/things-to-consider-when-making-new-years-resolutions/)
-- [How to Have a Positive Perspective on Death ...](https://inspiration.allwomenstalk.com/how-to-have-a-positive-perspective-on-death/)
+- [How to Have a Positive Perspective on Death](https://inspiration.allwomenstalk.com/how-to-have-a-positive-perspective-on-death/)
+- [6 Things to Consider when Making New Year's Resolutions](https://inspiration.allwomenstalk.com/things-to-consider-when-making-new-years-resolutions/)
+- [7 Ways to Be Happier in 2019 than You Were in 2018](https://inspiration.allwomenstalk.com/ways-to-be-happier-in-than-you-were-in/)
+- [How to Boost Your Financial Well Being in 2023](https://money.allwomenstalk.com/how-to-boost-your-financial-well-being-in/)
 - [life changing resolutions](https://inspiration.allwomenstalk.com/life-changing-resolutions-you-will-want-to-keep/)
-- [How to Apply Feng Shui for a Peaceful and Prospero...](https://lifestyle.allwomenstalk.com/how-to-apply-feng-shui-for-a-peaceful-and-prosperous-life/)
-- [The Health Resolutions You Should Be Making in 201...](https://health.allwomenstalk.com/the-health-resolutions-you-should-be-making-in/)
+- [How to Apply Feng Shui for a Peaceful and Prosperous Life](https://lifestyle.allwomenstalk.com/how-to-apply-feng-shui-for-a-peaceful-and-prosperous-life/)
+- [The Health Resolutions You Should Be Making in 2019](https://health.allwomenstalk.com/the-health-resolutions-you-should-be-making-in/)
 - [habits to start in your 20s](https://inspiration.allwomenstalk.com/habits-you-need-to-master-in-your-20s-for-an-awesome-future/)
-- [How to Conquer the Challenges of Life like a Super...](https://inspiration.allwomenstalk.com/how-to-conquer-the-challenges-of-life-like-a-superstar/)
-- [13 of the Most Inspiring Quotes for Overcoming a L...](https://inspiration.allwomenstalk.com/of-the-most-inspiring-quotes-for-overcoming-a-life-crisis/)
-- [7 Cheery Quotes to Live by for the New Year ...](https://inspiration.allwomenstalk.com/cheery-quotes-to-live-by-for-the-new-year/)
+- [How to Conquer the Challenges of Life like a Superstar](https://inspiration.allwomenstalk.com/how-to-conquer-the-challenges-of-life-like-a-superstar/)
+- [Step out of Your Comfort Zone One Foot at a Time](https://inspiration.allwomenstalk.com/step-out-of-your-comfort-zone-one-foot-at-a-time/)
+- [13 of the Most Inspiring Quotes for Overcoming a Life Crisis](https://inspiration.allwomenstalk.com/of-the-most-inspiring-quotes-for-overcoming-a-life-crisis/)
+- [7 Cheery Quotes to Live by for the New Year](https://inspiration.allwomenstalk.com/cheery-quotes-to-live-by-for-the-new-year/)
 
 ## Site Information
 

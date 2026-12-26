@@ -1,12 +1,12 @@
 ---
-title: "7 Powerful Toni Morrison Quotes to Push You through Life ..."
-description: "Love; Passion and Skill; Falling in Love; Freedom; Stories"
+title: "7 Powerful Toni Morrison Quotes to Push You through Life"
+description: "Toni Morrison is a famous novelist, editor, and professor. She's an incredibly intelligent woman who has plenty of things to say."
 url: "https://inspiration.allwomenstalk.com/powerful-toni-morrison-quotes-to-push-you-through-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-01-03"
 ---
 
-# 7 Powerful Toni Morrison Quotes to Push You through Life ...
+# 7 Powerful Toni Morrison Quotes to Push You through Life
 
 Toni Morrison is a famous novelist, editor, and professor. She's an incredibly intelligent woman who has plenty of things to say. According to [Essence,](https://goo.gl/06KZKw) here are a few of her most powerful quotes:
 
@@ -56,18 +56,18 @@ What's your favorite Toni Morrison novel?
 
 ## Related Posts
 
-- [quotes about self appreciation](https://beauty.allwomenstalk.com/badass-quotes-thatll-give-your-self-esteem-a-boost/)
-- [friendship is certainly the finest balm](https://inspiration.allwomenstalk.com/jane-austen-quotes-thatll-give-you-life-changing-advice/)
-- [jim carrey speeches](https://inspiration.allwomenstalk.com/the-most-inspirational-college-commencement-speeches/)
-- [john green wuotes](https://love.allwomenstalk.com/sweet-john-green-quotes-about-love/)
-- [broad city quote](https://funny.allwomenstalk.com/broad-city-quotes-about-life-we-can-totally-relate-to/)
 - [quotes about chasing people](https://celebs.allwomenstalk.com/adele-quotes-thatll-skyrocket-your-confidence/)
+- [friendship is certainly the finest balm](https://inspiration.allwomenstalk.com/jane-austen-quotes-thatll-give-you-life-changing-advice/)
+- [quotes about self appreciation](https://beauty.allwomenstalk.com/badass-quotes-thatll-give-your-self-esteem-a-boost/)
+- [john green wuotes](https://love.allwomenstalk.com/sweet-john-green-quotes-about-love/)
 - [collateral damage quotes](https://celebs.allwomenstalk.com/these-ricky-gervais-quotes-prove-hes-the-greatest/)
 - [a quote from lupita nyong'o](https://celebs.allwomenstalk.com/inspirational-quotes-from-the-lovely-lupita-nyongo/)
+- [jim carrey speeches](https://inspiration.allwomenstalk.com/the-most-inspirational-college-commencement-speeches/)
 - [deep sad poems](https://inspiration.allwomenstalk.com/poems-thatll-express-the-feelings-youve-struggled-to-deal-with/)
+- [broad city quote](https://funny.allwomenstalk.com/broad-city-quotes-about-life-we-can-totally-relate-to/)
 - [all we have is who we are meaning](https://inspiration.allwomenstalk.com/quotes-to-inspire-you-right-now/)
-- [9 Inspiring Quotes to Lift Your Spirits ...](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
-- [12 Inspirational Life Quotes to Get You through An...](https://lifestyle.allwomenstalk.com/inspirational-life-quotes/)
+- [9 Inspiring Quotes to Lift Your Spirits](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
+- [12 Inspirational Life Quotes to Get You through Anything](https://lifestyle.allwomenstalk.com/inspirational-life-quotes/)
 
 ## Site Information
 

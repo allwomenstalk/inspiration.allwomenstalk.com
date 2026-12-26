@@ -1,12 +1,12 @@
 ---
-title: "9 Things That Will Restore Your Faith in Humanity ..."
-description: "People Helped…; The Good Outnumber the Bad…; People Are Selfless…; People save Sheep…; People Help Each Other Succeed…"
+title: "9 Things That Will Restore Your Faith in Humanity"
+description: "Do you ever have those days when you just need something to restore your faith in humanity?"
 url: "https://inspiration.allwomenstalk.com/things-that-will-restore-your-faith-in-humanity/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Things That Will Restore Your Faith in Humanity ...
+# 9 Things That Will Restore Your Faith in Humanity
 
 Do you ever have those days when you just need something to restore your faith in humanity? Sometimes it can feel like the world is a scary place, and looking at the international news can leave you feeling depressed and sad. But despite all the bad things, Earth is a pretty amazing place, and the human race is an incredible thing. Here’s a few things that’ll restore your faith in humanity and make you feel better about the world.
 
@@ -69,17 +69,17 @@ Of course, these images are only a small selection of the amazing things that pe
 ## Related Posts
 
 - [movies like clueless](https://movies.allwomenstalk.com/lessons-clueless-taught-me/)
-- [truths for kids](https://parenting.allwomenstalk.com/adult-truths-that-kids-never-believe/)
-- [should i speak up or let it go](https://inspiration.allwomenstalk.com/times-you-should-speak-up/)
-- [what are the main causes of prejudice](https://inspiration.allwomenstalk.com/important-causes-of-prejudice-you-should-know-about/)
-- [advantages and disadvantages of being kind](https://inspiration.allwomenstalk.com/advantages-of-being-nice-to-other-people-that-you-must-always-consider/)
-- [don't judge a book by its cover movie cast](https://lifestyle.allwomenstalk.com/disney-life-lessons-we-should-all-learn/)
-- [lessons](https://movies.allwomenstalk.com/lessons-i-learned-from-buffy-the-vampire-slayer/)
-- [about your favorite teacher](https://parenting.allwomenstalk.com/characteristics-of-an-amazing-teacher/)
 - [creative talents decoupage paper](https://diy.allwomenstalk.com/things-i-learned-from-pinterest/)
+- [should i speak up or let it go](https://inspiration.allwomenstalk.com/times-you-should-speak-up/)
+- [truths for kids](https://parenting.allwomenstalk.com/adult-truths-that-kids-never-believe/)
+- [lessons](https://movies.allwomenstalk.com/lessons-i-learned-from-buffy-the-vampire-slayer/)
+- [don't judge a book by its cover movie cast](https://lifestyle.allwomenstalk.com/disney-life-lessons-we-should-all-learn/)
+- [advantages and disadvantages of being kind](https://inspiration.allwomenstalk.com/advantages-of-being-nice-to-other-people-that-you-must-always-consider/)
 - [what was the moral of the great gatsby](https://lifestyle.allwomenstalk.com/life-lessons-you-can-learn-from-the-great-gatsby/)
-- [10 Ways to Keep a Positive Attitude ...](https://allwomenstalk.com/10-ways-to-keep-a-positive-attitude/)
-- [10 Ways to Cheer Yourself up ...](https://allwomenstalk.com/10-ways-to-cheer-yourself-up/)
+- [what are the main causes of prejudice](https://inspiration.allwomenstalk.com/important-causes-of-prejudice-you-should-know-about/)
+- [about your favorite teacher](https://parenting.allwomenstalk.com/characteristics-of-an-amazing-teacher/)
+- [10 Ways to Keep a Positive Attitude](https://allwomenstalk.com/10-ways-to-keep-a-positive-attitude/)
+- [10 Ways to Cheer Yourself up](https://allwomenstalk.com/10-ways-to-cheer-yourself-up/)
 
 ## Site Information
 

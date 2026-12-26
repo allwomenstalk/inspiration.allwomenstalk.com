@@ -1,12 +1,12 @@
 ---
-title: "7 of My Hopes for Our Future World ..."
-description: "That People Will Pull the Good from Religion Instead of Abusing Its Power; That We Figure out a Way to Stop Global Warming before It is Too Late"
+title: "7 of My Hopes for Our Future World"
+description: "I’d like to share with you some of my hopes for our future world. These are my personal dreams."
 url: "https://inspiration.allwomenstalk.com/of-my-hopes-for-our-future-world/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-10-02"
 ---
 
-# 7 of My Hopes for Our Future World ...
+# 7 of My Hopes for Our Future World
 
 I’d like to share with you some of my hopes for our future world. These are my personal dreams. You won’t find any Miss America stock responses to the question “what do you wish for” such as world peace, but you will find tangible things I truly believe that would change the world and our lives and future for the better. I’ve seen a lot of changes in my lifetime (I’m 50 now) – some truly incredible, some devastating – and this has generated my hopes for our future world.
 
@@ -43,17 +43,17 @@ I’m under no illusions that my hopes for our future will manifest themselves i
 ## Related Posts
 
 - [hachiko death scene](https://movies.allwomenstalk.com/heartbreaking-fictional-deaths-i-will-never-get-over/)
-- [tv shows science](https://movies.allwomenstalk.com/mind-boggling-science-fiction-tv-shows-youll-definitely-enjoy/)
-- [minions cartoon characters](https://movies.allwomenstalk.com/cutest-cartoon-characters-we-all-tend-to-like/)
-- [doctors serial](https://health.allwomenstalk.com/seemingly-normal-doctors-who-were-serial-killers/)
 - [period piece actors](https://movies.allwomenstalk.com/absolutely-swoon-worthy-period-drama-men-and-the-actors-that-brought-them-to-life/)
-- [once upon a time medusa](https://movies.allwomenstalk.com/awesome-disney-characters-who-should-appear-on-once-upon-a-time/)
-- [how to find college parties](https://lifestyle.allwomenstalk.com/of-the-craziest-college-parties-around-the-country/)
-- [characters named sue](https://books.allwomenstalk.com/literary-characters-we-all-would-die-to-meet-in-real-life/)
 - [things children are afraid of](https://lifestyle.allwomenstalk.com/things-that-scared-us-all-as-kids/)
 - [guilty pleasure netflix](https://movies.allwomenstalk.com/guilty-pleasure-reality-shows-we-cant-resist/)
-- [7 Cameras to Love ...](https://lifestyle.allwomenstalk.com/cameras-to-love/)
-- [7 Awesome Facts ...](https://allwomenstalk.com/7-awesome-facts/)
+- [once upon a time medusa](https://movies.allwomenstalk.com/awesome-disney-characters-who-should-appear-on-once-upon-a-time/)
+- [how to find college parties](https://lifestyle.allwomenstalk.com/of-the-craziest-college-parties-around-the-country/)
+- [tv shows science](https://movies.allwomenstalk.com/mind-boggling-science-fiction-tv-shows-youll-definitely-enjoy/)
+- [minions cartoon characters](https://movies.allwomenstalk.com/cutest-cartoon-characters-we-all-tend-to-like/)
+- [characters named sue](https://books.allwomenstalk.com/literary-characters-we-all-would-die-to-meet-in-real-life/)
+- [doctors serial](https://health.allwomenstalk.com/seemingly-normal-doctors-who-were-serial-killers/)
+- [7 Cameras to Love](https://lifestyle.allwomenstalk.com/cameras-to-love/)
+- [7 Awesome Facts](https://allwomenstalk.com/7-awesome-facts/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "11 Inspiring Quotes about Loving Yourself ..."
-description: "Unknown; Steve Furtick; Louise L. Hay; Dr Seuss; Sonya Friedman"
+title: "11 Inspiring Quotes about Loving Yourself"
+description: "It's time you learn to love yourself and quotes about loving yourself might be just what you need to get you started."
 url: "https://inspiration.allwomenstalk.com/inspiring-quotes-about-loving-yourself/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 11 Inspiring Quotes about Loving Yourself ...
+# 11 Inspiring Quotes about Loving Yourself
 
 It's time you learn to love yourself and quotes about loving yourself might be just what you need to get you started. Learning to love yourself is difficult, it seems nearly impossible when you're constantly bombarded with advertisements that tell you what you should look like or when people make you feel that your grades and how fast you succeed determine your worth. You're told to be different but not too different. You're told a lot of things of what you should be like and what you should not be like. So, which of these do you listen to, which of these do you follow? Follow the ones that teach you to love yourself just as you are, and if there are no good ones that you can follow, become your own role-model. Hopefully these quotes about loving yourself will leave you feeling inspired ...
 
@@ -81,17 +81,17 @@ If you can love someone who is imperfect, if you can love someone despite their 
 ## Related Posts
 
 - [quotes close friends](https://inspiration.allwomenstalk.com/quotes-about-friendship/)
-- [a little help goes a long way](https://books.allwomenstalk.com/magnificent-quotes-from-charles-dickens/)
-- [robin williams.quotes](https://inspiration.allwomenstalk.com/epic-robin-williams-quotes-to-remember-him-by/)
 - [fear of amp](https://inspiration.allwomenstalk.com/quotes-about-courage-that-will-amp-up-your-fearlessness/)
-- [battling with depression quotes](https://teen.allwomenstalk.com/quotes-for-teens-battling-depression/)
-- [alice sayings](https://inspiration.allwomenstalk.com/inspirational-alice-in-wonderland-quotes-thatll-make-you-think/)
 - [quotes tattoo about life](https://inspiration.allwomenstalk.com/inspiring-quote-tattoos-that-will-make-you-want-to-get-inked/)
 - [aladdin best quotes](https://funny.allwomenstalk.com/silly-but-inspirational-robin-williams-genie-quotes-from-aladdin/)
+- [alice sayings](https://inspiration.allwomenstalk.com/inspirational-alice-in-wonderland-quotes-thatll-make-you-think/)
+- [battling with depression quotes](https://teen.allwomenstalk.com/quotes-for-teens-battling-depression/)
 - [deepak chopra quotes on self love](https://inspiration.allwomenstalk.com/deepak-chopra-quotes-to-make-you-feel-more-centered/)
+- [a little help goes a long way](https://books.allwomenstalk.com/magnificent-quotes-from-charles-dickens/)
 - [stand firm quotes](https://inspiration.allwomenstalk.com/leadership-quotes-from-abraham-lincoln/)
-- [10 Favorite Quotes ...](https://allwomenstalk.com/10-favorite-quotes/)
-- [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)
+- [robin williams.quotes](https://inspiration.allwomenstalk.com/epic-robin-williams-quotes-to-remember-him-by/)
+- [10 Favorite Quotes](https://allwomenstalk.com/10-favorite-quotes/)
+- [7 Interesting Quotes](https://allwomenstalk.com/interesting-quotes/)
 
 ## Site Information
 

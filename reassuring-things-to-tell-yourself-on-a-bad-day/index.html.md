@@ -1,12 +1,12 @@
 ---
-title: "11 Reassuring Things to Tell Yourself on a Bad Day ..."
-description: "It’ll End; Not Doomed to Repeat; Don’t Blame the Innocent; You’ve Done It before; Help is Nearby"
+title: "11 Reassuring Things to Tell Yourself on a Bad Day"
+description: "We’ve all had rough moments, but there are things to tell yourself on a bad day that will help you make it through. It’s all about your attitude."
 url: "https://inspiration.allwomenstalk.com/reassuring-things-to-tell-yourself-on-a-bad-day/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-01-10"
 ---
 
-# 11 Reassuring Things to Tell Yourself on a Bad Day ...
+# 11 Reassuring Things to Tell Yourself on a Bad Day
 
 We’ve all had rough moments, but there are things to tell yourself on a bad day that will help you make it through. It’s all about your attitude. If you think positively, your luck will start to change. The next time you’re overly stressed, repeat these things to tell yourself on a bad day.
 
@@ -60,18 +60,18 @@ This post was written in collaboration with editor Heather Jensen.
 
 ## Related Posts
 
-- [how to keep busy yourself](https://lifestyle.allwomenstalk.com/ways-to-keep-yourself-busy-and-productive/)
 - [letting your guard down in a relationship](https://love.allwomenstalk.com/ways-to-let-your-guard-down-while-avoiding-getting-hurt/)
-- [how to have a relaxing bath](https://beauty.allwomenstalk.com/ways-to-have-a-relaxing-bath/)
-- [nice things to do for someone having a bad day](https://lifestyle.allwomenstalk.com/things-to-do-when-youre-having-a-bad-day/)
-- [physical activities that reduce stress](https://fitness.allwomenstalk.com/activities-that-reduce-stress-and-give-you-exercise/)
-- [how do i free my mind](https://inspiration.allwomenstalk.com/ways-to-free-your-mind-immediately-that-really-do-work/)
 - [not feeling yourself](https://inspiration.allwomenstalk.com/ways-to-feel-like-yourself-again/)
-- [stop insulting me](https://inspiration.allwomenstalk.com/ways-to-stop-insulting-yourself-when-youre-upset/)
-- [smallstuffgirl](https://health.allwomenstalk.com/tips-on-how-to-stress-less/)
+- [physical activities that reduce stress](https://fitness.allwomenstalk.com/activities-that-reduce-stress-and-give-you-exercise/)
+- [how to keep busy yourself](https://lifestyle.allwomenstalk.com/ways-to-keep-yourself-busy-and-productive/)
+- [how do i free my mind](https://inspiration.allwomenstalk.com/ways-to-free-your-mind-immediately-that-really-do-work/)
 - [meditation podcast for beginners](https://lifestyle.allwomenstalk.com/meditation-podcasts-to-help-you-ease-into-practicing-meditation/)
-- [7 Techniques to Help You Get through a Difficult D...](https://lifestyle.allwomenstalk.com/techniques-to-help-you-get-through-a-difficult-day/)
-- [9 Quotes to Help You Get through the Day ...](https://inspiration.allwomenstalk.com/quotes-to-help-you-get-through-the-day/)
+- [smallstuffgirl](https://health.allwomenstalk.com/tips-on-how-to-stress-less/)
+- [how to have a relaxing bath](https://beauty.allwomenstalk.com/ways-to-have-a-relaxing-bath/)
+- [stop insulting me](https://inspiration.allwomenstalk.com/ways-to-stop-insulting-yourself-when-youre-upset/)
+- [nice things to do for someone having a bad day](https://lifestyle.allwomenstalk.com/things-to-do-when-youre-having-a-bad-day/)
+- [7 Techniques to Help You Get through a Difficult Day](https://lifestyle.allwomenstalk.com/techniques-to-help-you-get-through-a-difficult-day/)
+- [9 Quotes to Help You Get through the Day](https://inspiration.allwomenstalk.com/quotes-to-help-you-get-through-the-day/)
 
 ## Site Information
 

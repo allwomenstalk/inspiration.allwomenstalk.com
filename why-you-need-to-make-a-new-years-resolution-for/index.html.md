@@ -1,12 +1,12 @@
 ---
-title: "Why You Need to Make a New Year's Resolution for 2018 ..."
-description: "Make a Fresh Start; Shake It up; It’s a Challenge; It Will Make You Stronger; Success Feels Good"
+title: "Why You Need to Make a New Year's Resolution for 2018"
+description: "Hands up if you say any or all of these: “I don’t make resolutions because I never keep them.” “I like to set goals all the time, not just at New Year’s.”"
 url: "https://inspiration.allwomenstalk.com/why-you-need-to-make-a-new-years-resolution-for/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-12-22"
 ---
 
-# Why You Need to Make a New Year's Resolution for 2018 ...
+# Why You Need to Make a New Year's Resolution for 2018
 
 Hands up if you say any or all of these: “I don’t make resolutions because I never keep them.” “I like to set goals all the time, not just at New Year’s.” “I don’t believe in making resolutions.” “I think New Year’s resolutions are stupid.” “Oh, I haven’t thought about it yet.” If your hand is up, please put it down because I would like to change your mind. I think there are some very **good reasons to make New Year’s resolutions**.
 
@@ -64,18 +64,18 @@ Resolutions take a lot of effort, grace, soul-searching and motivation to achiev
 
 ## Related Posts
 
-- [Completely Convincing Reasons to Buy Yourself a Bo...](https://health.allwomenstalk.com/reasons-to-buy-a-body-pillow/)
-- [The Best Reasons to Treat Yourself to a Massage .....](https://health.allwomenstalk.com/the-best-reasons-to-treat-yourself-to-a-massage/)
-- [Defining Reasons to Live a Healthy Lifestyle ...](https://health.allwomenstalk.com/reasons-to-live-a-healthy-lifestyle/)
-- [7 Reasons 2019 is the Year to Learn to Love Your B...](https://beauty.allwomenstalk.com/reasons-is-the-year-to-learn-to-love-your-body/)
-- [Why Running a Race is 100 Percent Worth It ...](https://running.allwomenstalk.com/why-running-a-race-is-percent-worth-it/)
-- [Perfect Reasons to Take up Horse Riding ...](https://lifestyle.allwomenstalk.com/reasons-to-take-up-horse-riding/)
-- [10 Great Reasons to Start Your Own Blog for People...](https://lifestyle.allwomenstalk.com/great-reasons-to-start-your-own-blog-for-people-who-love-to-write/)
-- [8 Reasons to Get Inspired to Travel for Those Who ...](https://travel.allwomenstalk.com/reasons-to-get-inspired-to-travel-for-those-who-have-not-been-anywhere-yet/)
-- [Why Your Website Should Include Videos ...](https://money.allwomenstalk.com/why-your-website-should-include-videos/)
+- [7 Reasons 2019 is the Year to Learn to Love Your Body](https://beauty.allwomenstalk.com/reasons-is-the-year-to-learn-to-love-your-body/)
+- [Why Running a Race is 100 Percent Worth It](https://running.allwomenstalk.com/why-running-a-race-is-percent-worth-it/)
+- [8 Reasons to Get Inspired to Travel for Those Who Have Not Been Anywhere Yet](https://travel.allwomenstalk.com/reasons-to-get-inspired-to-travel-for-those-who-have-not-been-anywhere-yet/)
 - [early riser companion](https://lifestyle.allwomenstalk.com/important-reasons-why-you-should-get-up-every-morning-before-7am/)
-- [10 New Year's Diet Resolutions That'll Get You the...](https://diet.allwomenstalk.com/new-years-diet-resolutions-thatll-get-you-the-body-youve-always-wanted/)
-- [Weight Loss: a New Year Resolution ...](https://allwomenstalk.com/weight-loss-a-new-year-resolution/)
+- [10 Great Reasons to Start Your Own Blog for People Who Love to Write](https://lifestyle.allwomenstalk.com/great-reasons-to-start-your-own-blog-for-people-who-love-to-write/)
+- [The Best Reasons to Treat Yourself to a Massage](https://health.allwomenstalk.com/the-best-reasons-to-treat-yourself-to-a-massage/)
+- [Completely Convincing Reasons to Buy Yourself a Body Pillow](https://health.allwomenstalk.com/reasons-to-buy-a-body-pillow/)
+- [Perfect Reasons to Take up Horse Riding](https://lifestyle.allwomenstalk.com/reasons-to-take-up-horse-riding/)
+- [Why Your Website Should Include Videos](https://money.allwomenstalk.com/why-your-website-should-include-videos/)
+- [Defining Reasons to Live a Healthy Lifestyle](https://health.allwomenstalk.com/reasons-to-live-a-healthy-lifestyle/)
+- [10 New Year's Diet Resolutions That'll Get You the Body You've Always Wanted](https://diet.allwomenstalk.com/new-years-diet-resolutions-thatll-get-you-the-body-youve-always-wanted/)
+- [Weight Loss: a New Year Resolution](https://allwomenstalk.com/weight-loss-a-new-year-resolution/)
 
 ## Site Information
 

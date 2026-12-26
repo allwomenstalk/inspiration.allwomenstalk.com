@@ -1,12 +1,12 @@
 ---
-title: "7 Inspiring Quotes about the Universe ..."
-description: "A Purpose for All People; Cater to Your Corner; It's on Your Side; Can't Control It All; Always Giving Gifts"
+title: "7 Inspiring Quotes about the Universe"
+description: "The universe is a massive place, but that doesn't make our life on this planet it any less impressive."
 url: "https://inspiration.allwomenstalk.com/inspiring-quotes-about-the-universe/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# 7 Inspiring Quotes about the Universe ...
+# 7 Inspiring Quotes about the Universe
 
 The universe is a massive place, but that doesn't make our life on this planet it any less impressive. It's amazing that we're lucky enough to walk, breathe, and just survive here. You should appreciate every second of your time spent on this planet, because life is truly a gift. Here are some of the most inspirational quotes about the universe to get you thinking:
 
@@ -56,18 +56,18 @@ The universe isn't something that we usually talk about or even think about, but
 
 ## Related Posts
 
-- [the little prince rose quote](https://books.allwomenstalk.com/quotes-from-the-little-prince-that-will-inspire-you/)
-- [if you can't help someone don't hurt them](https://inspiration.allwomenstalk.com/inspirational-quotes-from-the-dalai-lama-about-true-peace/)
-- [never mess with a tough girl](https://funny.allwomenstalk.com/quotes-that-prove-you-should-never-mess-with-a-woman/)
-- [things are getting worse please send chocolate](https://funny.allwomenstalk.com/the-truth-is-out-quotes-about-chocolate-we-can-all-relate-to/)
-- [little but fierce tattoo](https://beauty.allwomenstalk.com/tattoo-quotes-from-classic-literature-for-your-first-tattoo/)
+- [dream goals in life quotes](https://funny.allwomenstalk.com/silly-but-still-motivational-quotes-about-following-your-dreams/)
+- [reciprocated love](https://love.allwomenstalk.com/beautiful-quotes-to-help-you-deal-with-unrequited-love/)
 - [quote life is an adventure](https://inspiration.allwomenstalk.com/quotes-about-adventure-thatll-make-you-want-to-experience-more-in-life/)
+- [if you can't help someone don't hurt them](https://inspiration.allwomenstalk.com/inspirational-quotes-from-the-dalai-lama-about-true-peace/)
+- [the little prince rose quote](https://books.allwomenstalk.com/quotes-from-the-little-prince-that-will-inspire-you/)
+- [never mess with a tough girl](https://funny.allwomenstalk.com/quotes-that-prove-you-should-never-mess-with-a-woman/)
+- [little but fierce tattoo](https://beauty.allwomenstalk.com/tattoo-quotes-from-classic-literature-for-your-first-tattoo/)
+- [things are getting worse please send chocolate](https://funny.allwomenstalk.com/the-truth-is-out-quotes-about-chocolate-we-can-all-relate-to/)
 - [i love shopping images](https://funny.allwomenstalk.com/love-shopping-these-funny-shopping-quotes-are-perfect-for-you/)
 - [dressing room quotes](https://inspiration.allwomenstalk.com/motivational-words-you-need-on-your-dressing-room-mirror/)
-- [reciprocated love](https://love.allwomenstalk.com/beautiful-quotes-to-help-you-deal-with-unrequited-love/)
-- [dream goals in life quotes](https://funny.allwomenstalk.com/silly-but-still-motivational-quotes-about-following-your-dreams/)
-- [10 Favorite Quotes ...](https://allwomenstalk.com/10-favorite-quotes/)
-- [8 Inspirational Sayings ...](https://allwomenstalk.com/8-inspirational-sayings/)
+- [10 Favorite Quotes](https://allwomenstalk.com/10-favorite-quotes/)
+- [8 Inspirational Sayings](https://allwomenstalk.com/8-inspirational-sayings/)
 
 ## Site Information
 

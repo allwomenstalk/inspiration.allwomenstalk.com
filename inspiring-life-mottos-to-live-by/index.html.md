@@ -1,12 +1,12 @@
 ---
-title: "7 Inspiring Life Mottoes to Live by ..."
-description: "“when There’s a Will, There is a Way.”; “You Are Confined Only by the Walls You Build Yourself.”"
+title: "7 Inspiring Life Mottoes to Live by"
+description: "Once in a while you stumble upon a line in a book or a saying that resonates with you and it becomes one of your life mottoes to live by."
 url: "https://inspiration.allwomenstalk.com/inspiring-life-mottos-to-live-by/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-07-11"
 ---
 
-# 7 Inspiring Life Mottoes to Live by ...
+# 7 Inspiring Life Mottoes to Live by
 
 Once in a while you stumble upon a line in a book or a saying that resonates with you and it becomes one of your life mottoes to live by. I think subconsciously all of us have a concept of a certain attitude we want to have towards life, and mottoes just help us stick with them. They guide us in the direction we want to go in and serve as reminders that we often need. Plus we all need inspiration from life mottoes from time to time.
 
@@ -42,18 +42,18 @@ We all choose to live our lives differently. We face the world with different at
 
 ## Related Posts
 
-- [when you have exhausted all possibilities](https://inspiration.allwomenstalk.com/quotes-from-thomas-edison-for-when-you-need-encouragement/)
-- [kubler ross quotes](https://inspiration.allwomenstalk.com/best-quotes-from-elizabeth-kubler-ross/)
-- [think deeply quotes](https://inspiration.allwomenstalk.com/thought-provoking-quotes-about-life-to-ponder/)
-- [quotes about comedians](https://funny.allwomenstalk.com/funny-love-quotes-from-comedians-that-will-cheer-you-up/)
-- [book motivational quotes](https://books.allwomenstalk.com/motivational-quotes-from-books-that-celebrate-being-happy/)
 - [mysterious girl caption](https://inspiration.allwomenstalk.com/amazing-quotes-from-emma-watson-every-girl-needs-to-read/)
-- [love quotes for long distance lovers](https://love.allwomenstalk.com/inspirational-long-distance-relationship-quotes-to-live-by/)
 - [inspirational bad day quotes](https://inspiration.allwomenstalk.com/inspiring-quotes-to-read-after-youve-had-a-bad-day/)
-- [disney kindness quotes](https://inspiration.allwomenstalk.com/quotes-from-walt-disney-to-inspire-and-motivate-you/)
 - [my first crush quotes](https://love.allwomenstalk.com/beautiful-first-love-quotes-that-will-make-you-feel-warm-inside/)
-- [9 Principles to Live by for a Better Life ...](https://allwomenstalk.com/9-principles-to-live-by-for-a-better-life/)
-- [7 Things to Ponder about Life ...](https://allwomenstalk.com/things-to-ponder-about-life/)
+- [quotes about comedians](https://funny.allwomenstalk.com/funny-love-quotes-from-comedians-that-will-cheer-you-up/)
+- [love quotes for long distance lovers](https://love.allwomenstalk.com/inspirational-long-distance-relationship-quotes-to-live-by/)
+- [disney kindness quotes](https://inspiration.allwomenstalk.com/quotes-from-walt-disney-to-inspire-and-motivate-you/)
+- [book motivational quotes](https://books.allwomenstalk.com/motivational-quotes-from-books-that-celebrate-being-happy/)
+- [kubler ross quotes](https://inspiration.allwomenstalk.com/best-quotes-from-elizabeth-kubler-ross/)
+- [when you have exhausted all possibilities](https://inspiration.allwomenstalk.com/quotes-from-thomas-edison-for-when-you-need-encouragement/)
+- [think deeply quotes](https://inspiration.allwomenstalk.com/thought-provoking-quotes-about-life-to-ponder/)
+- [9 Principles to Live by for a Better Life](https://allwomenstalk.com/9-principles-to-live-by-for-a-better-life/)
+- [7 Things to Ponder about Life](https://allwomenstalk.com/things-to-ponder-about-life/)
 
 ## Site Information
 

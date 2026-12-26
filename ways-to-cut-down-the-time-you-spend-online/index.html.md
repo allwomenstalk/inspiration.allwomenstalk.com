@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Cut down the Time You Spend Online ..."
-description: "Don't Just Browse for Browsing's Sake; Don't Feel Bad about Not Reading All Your Emails; Learn to Set Time Limits"
+title: "7 Ways to Cut down the Time You Spend Online"
+description: "Let’s just cut to the chase. Many of us will admit we spend far too much time online."
 url: "https://inspiration.allwomenstalk.com/ways-to-cut-down-the-time-you-spend-online/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-03-01"
 ---
 
-# 7 Ways to Cut down the Time You Spend Online ...
+# 7 Ways to Cut down the Time You Spend Online
 
 Let’s just cut to the chase. Many of us will admit we spend far too much time online. It’s a rare person these days who exists without technology. And we know how easier it has made, well, just about everything. But it is also addictive. It has made some of us into social lepers, being unable to communicate in words of more than one syllable, not being able to make a decision without asking an app for advice first. Ok – so that’s the extreme but if you’re conscious of spending too much time online and you want to cut down – without the need to just shut it all off – here are some ways.
 
@@ -44,16 +44,16 @@ No one is saying you HAVE to cut down time you spend online but it is something 
 
 - [shop your own wardrobe](https://fashion.allwomenstalk.com/ways-to-shop-your-own-closet-and-save-money/)
 - [should i buy myself something expensive](https://money.allwomenstalk.com/ways-to-talk-yourself-out-of-buying-something-you-do-not-even-need-or-like/)
-- [alternative airports to boston](https://travel.allwomenstalk.com/alternate-airports-that-can-save-you-buckets-of-bucks/)
-- [you have been saving your allowance](https://teen.allwomenstalk.com/tips-for-saving-spending-your-allowance/)
 - [are fresh or frozen vegetables cheaper](https://food.allwomenstalk.com/save-money-on-groceries-by-buying-these-vegetables-frozen-rather-than-fresh/)
-- [make an extra 100 a week](https://money.allwomenstalk.com/awesome-ways-to-earn-an-extra-100-this-weekend/)
 - [the cure wallet](https://money.allwomenstalk.com/how-to-cure-your-shopping-addiction-and-keep-your-wallet-thick/)
-- [making frugal fun](https://money.allwomenstalk.com/need-to-save-money-learn-some-fun-frugal-skills/)
-- [money stashes](https://money.allwomenstalk.com/clever-and-crafty-tips-for-stashing-your-cash-at-home/)
 - [cheapest clubbing holidays](https://travel.allwomenstalk.com/how-to-party-hard-on-holiday-without-spending-a-ton-of-cash/)
-- [7 Tips for Better Multitasking ...](https://lifestyle.allwomenstalk.com/tips-for-better-multitasking/)
-- [7 Best Internet Time-Wasters ...](https://allwomenstalk.com/7-best-internet-time-wasters/)
+- [make an extra 100 a week](https://money.allwomenstalk.com/awesome-ways-to-earn-an-extra-100-this-weekend/)
+- [money stashes](https://money.allwomenstalk.com/clever-and-crafty-tips-for-stashing-your-cash-at-home/)
+- [you have been saving your allowance](https://teen.allwomenstalk.com/tips-for-saving-spending-your-allowance/)
+- [alternative airports to boston](https://travel.allwomenstalk.com/alternate-airports-that-can-save-you-buckets-of-bucks/)
+- [making frugal fun](https://money.allwomenstalk.com/need-to-save-money-learn-some-fun-frugal-skills/)
+- [7 Tips for Better Multitasking](https://lifestyle.allwomenstalk.com/tips-for-better-multitasking/)
+- [7 Best Internet Time-Wasters](https://allwomenstalk.com/7-best-internet-time-wasters/)
 
 ## Site Information
 

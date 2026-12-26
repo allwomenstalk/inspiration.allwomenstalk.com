@@ -1,12 +1,12 @@
 ---
-title: "7 Timeless Lessons about Life That Knitting Taught Me ..."
-description: "Mistakes; Starting from Scratch; Making Something; Yarn; Small Things"
+title: "7 Timeless Lessons about Life That Knitting Taught Me"
+description: "Knitting has taught me lessons about life that I never thought it would."
 url: "https://inspiration.allwomenstalk.com/timeless-lessons-about-life-that-knitting-taught-me/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Timeless Lessons about Life That Knitting Taught Me ...
+# 7 Timeless Lessons about Life That Knitting Taught Me
 
 Knitting has taught me lessons about life that I never thought it would. I recently read “Polishing The Mirror,” a memoir by yogi Ram Dass in which he talks about his experience with mind-altering drugs and how they taught him life lessons. At one point, he talks about this old woman in one of his lectures who simply nodded her head while he talked about his experiences. After he finished speaking, he asked her how she could relate and she simply replied, “I crochet.” I think it’s important to realize that lessons about life can stem from anything, including knitting.
 
@@ -43,17 +43,17 @@ Knitting teaches you timeless lessons about life that are important to pay atten
 ## Related Posts
 
 - [people in your life](https://inspiration.allwomenstalk.com/types-of-people-you-need-in-your-life-to-make-you-happy/)
-- [body language mistakes](https://lifestyle.allwomenstalk.com/body-language-mistakes-you-may-be-making/)
-- [teenage worries](https://teen.allwomenstalk.com/top-things-teens-worry-about/)
 - [don't let what you're good at define who you are](https://inspiration.allwomenstalk.com/tips-on-how-to-deal-with-emotional-baggage-so-it-doesnt-define-you/)
-- [misconceptions of happiness](https://inspiration.allwomenstalk.com/happiness-myths-that-could-be-holding-you-back/)
 - [misconceptions about me](https://teen.allwomenstalk.com/common-misconceptions-about-teenagers-today/)
+- [body language mistakes](https://lifestyle.allwomenstalk.com/body-language-mistakes-you-may-be-making/)
 - [mom was right](https://parenting.allwomenstalk.com/times-your-mother-was-right/)
-- [misconceptions of introverts](https://lifestyle.allwomenstalk.com/very-popular-myths-about-introverts-that-arent-true/)
+- [teenage worries](https://teen.allwomenstalk.com/top-things-teens-worry-about/)
 - [shadow questions to ask yourself](https://inspiration.allwomenstalk.com/profound-questions-to-ask-yourself-in-life/)
+- [misconceptions of introverts](https://lifestyle.allwomenstalk.com/very-popular-myths-about-introverts-that-arent-true/)
 - [gift for forgiveness](https://inspiration.allwomenstalk.com/wonderful-gifts-of-forgiveness-that-you-should-always-remember/)
-- [7 Accessories I Could Never Give up ...](https://fashion.allwomenstalk.com/7-accessories-i-could-never-give-up/)
-- [7 Fuzzy Winter Knits ...](https://fashion.allwomenstalk.com/fuzzy-winter-knits/)
+- [misconceptions of happiness](https://inspiration.allwomenstalk.com/happiness-myths-that-could-be-holding-you-back/)
+- [7 Accessories I Could Never Give up](https://fashion.allwomenstalk.com/7-accessories-i-could-never-give-up/)
+- [7 Fuzzy Winter Knits](https://fashion.allwomenstalk.com/fuzzy-winter-knits/)
 
 ## Site Information
 

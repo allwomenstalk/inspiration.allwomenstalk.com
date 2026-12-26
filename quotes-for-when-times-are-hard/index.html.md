@@ -1,12 +1,12 @@
 ---
-title: "7 Quotes for when Times Are Hard ..."
-description: "Accept Your Struggles; Forget the past; Keep Moving Forward; Never Stand in Your Own Way; Believe That Everything Happens for a Reason"
+title: "7 Quotes for when Times Are Hard"
+description: "I am guilty of seeking out inspirational quotes for when times are hard. They offer a little “pick-me-up” when it seems like everything is going wrong."
 url: "https://inspiration.allwomenstalk.com/quotes-for-when-times-are-hard/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-11-11"
 ---
 
-# 7 Quotes for when Times Are Hard ...
+# 7 Quotes for when Times Are Hard
 
 I am guilty of seeking out inspirational quotes for when times are hard. They offer a little “pick-me-up” when it seems like everything is going wrong. I know I am not the only one who appreciates a couple of words of encouragement or wisdom for the not-so-fun times in life. So here are seven quotes for when times are hard that I hope will help ease the struggles you might be facing.
 
@@ -56,18 +56,18 @@ I hope these quotes will come to mind when times seem a little tough. What are s
 
 ## Related Posts
 
-- [quotes on alaska](https://books.allwomenstalk.com/brilliant-quotes-from-looking-for-alaska/)
 - [love quotes from classic literature](https://books.allwomenstalk.com/incredible-quotes-from-classic-novels/)
-- [who is dodinsky](https://teen.allwomenstalk.com/inspiring-quotes-for-high-school-seniors/)
-- [7 heaven theme song](https://movies.allwomenstalk.com/awesome-life-quotes-from-7th-heaven/)
-- [quotes about pen and paper](https://inspiration.allwomenstalk.com/best-quotes-about-writing-to-help-you-put-pen-to-paper/)
 - [it's our choices harry potter quotes](https://books.allwomenstalk.com/uplifting-quotes-from-the-harry-potter-series/)
-- [inspirational quotes star wars](https://inspiration.allwomenstalk.com/incredibly-amazing-quotes-from-star-wars-that-are-humbling/)
 - [grey's anatomy motivational quotes](https://inspiration.allwomenstalk.com/profoundly-relatable-and-inspiring-quotes-from-greys-anatomy/)
+- [quotes on alaska](https://books.allwomenstalk.com/brilliant-quotes-from-looking-for-alaska/)
+- [inspirational quotes star wars](https://inspiration.allwomenstalk.com/incredibly-amazing-quotes-from-star-wars-that-are-humbling/)
 - [best of tom haverford](https://funny.allwomenstalk.com/hilarious-tom-haverford-quotes-thatll-keep-you-laughing/)
+- [who is dodinsky](https://teen.allwomenstalk.com/inspiring-quotes-for-high-school-seniors/)
+- [quotes about pen and paper](https://inspiration.allwomenstalk.com/best-quotes-about-writing-to-help-you-put-pen-to-paper/)
 - [quotes about life for teens](https://teen.allwomenstalk.com/quotes-for-teens-with-big-dreams/)
-- [30 Motivational Quotes for when You're Feeling dow...](https://health.allwomenstalk.com/motivational-quotes-for-when-youre-feeling-down/)
-- [10 Quotes to Help Heal a Broken Heart ...](https://love.allwomenstalk.com/quotes-to-help-heal-a-broken-heart/)
+- [7 heaven theme song](https://movies.allwomenstalk.com/awesome-life-quotes-from-7th-heaven/)
+- [30 Motivational Quotes for when You're Feeling down](https://health.allwomenstalk.com/motivational-quotes-for-when-youre-feeling-down/)
+- [10 Quotes to Help Heal a Broken Heart](https://love.allwomenstalk.com/quotes-to-help-heal-a-broken-heart/)
 
 ## Site Information
 

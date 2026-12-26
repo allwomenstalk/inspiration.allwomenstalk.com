@@ -1,12 +1,12 @@
 ---
-title: "Talented Artist Uses Disney Princesses to Promote Breast Cancer Awareness ..."
-description: "Jasmine; Ariel; Tiana; Snow White; Cinderella"
+title: "Talented Artist Uses Disney Princesses to Promote Breast Cancer Awareness"
+description: "AleXsandro Palombo is an artist that's known for \"blending reality, dreams and magic.\""
 url: "https://inspiration.allwomenstalk.com/talented-artist-uses-disney-princesses-to-promote-breast-cancer-awareness/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# Talented Artist Uses Disney Princesses to Promote Breast Cancer Awareness ...
+# Talented Artist Uses Disney Princesses to Promote Breast Cancer Awareness
 
 AleXsandro Palombo is an artist that's known for "blending reality, dreams and magic." He's always pushing the limits and giving people more of what they want, which is ultimately, more of his work. One of his latest projects uses some of Disney's beloved princesses to encourage women to embrace their bodies after mastectomies. His message is one of "hope and courage" and a reminder to women that they are beautiful no matter what. Love your bodies and everything that makes you unique! This collection is awesome:
 
@@ -50,18 +50,18 @@ What did you think about AleXsandro's collection? You can check out more of his 
 
 ## Related Posts
 
-- [shake it and it will be better](https://music.allwomenstalk.com/11-year-old-dance-star-proves-she-can-shake-it-off-way-better-than-i-ever-could/)
-- [pretty girls 11 year olds](https://beauty.allwomenstalk.com/this-9-year-old-model-is-being-called-the-most-beautiful-girl-in-the-world/)
-- [amy jo johnson body](https://celebs.allwomenstalk.com/original-pink-power-ranger-amy-jo-johnson-suited-up-for-a-street-performance/)
-- [dior spokesmodel](https://celebs.allwomenstalk.com/jennifer-lawrence-stuns-in-new-dior-campaign/)
-- [rihanna personality type](https://celebs.allwomenstalk.com/rihanna-proves-shes-a-huge-scandal-fan-with-these-d-c-pics/)
-- [hey arnold characters in real life](https://movies.allwomenstalk.com/hey-arnold-characters-all-grown-up-who-had-the-biggest-transformation/)
-- [dominique battiste](https://music.allwomenstalk.com/dance-class-does-a-better-anaconda-dance-than-nicki-minaj-herself-video/)
 - [liam hemsworth stuff](https://celebs.allwomenstalk.com/lol-watch-the-hunger-games-liam-hemsworth-strut-his-stuff-in-high-heels/)
-- [jennifer lawrence house](https://lifestyle.allwomenstalk.com/home-tour-inside-jennifer-lawrences-7-mil-beverly-hills-home/)
+- [rihanna personality type](https://celebs.allwomenstalk.com/rihanna-proves-shes-a-huge-scandal-fan-with-these-d-c-pics/)
+- [amy jo johnson body](https://celebs.allwomenstalk.com/original-pink-power-ranger-amy-jo-johnson-suited-up-for-a-street-performance/)
+- [dominique battiste](https://music.allwomenstalk.com/dance-class-does-a-better-anaconda-dance-than-nicki-minaj-herself-video/)
+- [dior spokesmodel](https://celebs.allwomenstalk.com/jennifer-lawrence-stuns-in-new-dior-campaign/)
 - [pitch perfect 2 trailer](https://movies.allwomenstalk.com/the-barden-bellas-return-in-new-aca-amazing-pitch-perfect-trailer/)
+- [jennifer lawrence house](https://lifestyle.allwomenstalk.com/home-tour-inside-jennifer-lawrences-7-mil-beverly-hills-home/)
+- [pretty girls 11 year olds](https://beauty.allwomenstalk.com/this-9-year-old-model-is-being-called-the-most-beautiful-girl-in-the-world/)
+- [hey arnold characters in real life](https://movies.allwomenstalk.com/hey-arnold-characters-all-grown-up-who-had-the-biggest-transformation/)
+- [shake it and it will be better](https://music.allwomenstalk.com/11-year-old-dance-star-proves-she-can-shake-it-off-way-better-than-i-ever-could/)
 - [Girl Project by Creative Imaginations](https://allwomenstalk.com/girl-project-by-creative-imaginations/)
-- [Miley Cyrus Celebrates 16th Birthday at Disney's ....](https://allwomenstalk.com/miley-cyrus-celebrates-16th-birthday-at-disneys/)
+- [Miley Cyrus Celebrates 16th Birthday at Disney's](https://allwomenstalk.com/miley-cyrus-celebrates-16th-birthday-at-disneys/)
 
 ## Site Information
 

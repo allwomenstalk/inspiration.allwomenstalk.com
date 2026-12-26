@@ -1,12 +1,12 @@
 ---
-title: "7 Things That Are Not Worth Getting Upset about ..."
-description: "Losing at Video Games; When Someone Doesn’t Call You Back after a Date; When Someone Shows up to a Party Wearing the Same Thing as You"
+title: "7 Things That Are Not Worth Getting Upset about"
+description: "There are a lot of things that are not worth getting upset about."
 url: "https://inspiration.allwomenstalk.com/things-that-are-not-worth-getting-upset-about/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Things That Are Not Worth Getting Upset about ...
+# 7 Things That Are Not Worth Getting Upset about
 
 There are a lot of things that are not worth getting upset about. Don’t let unnecessary things bother you since you should spend your time feeling grateful for the wonderful things you have. That’s why it’s best to expend your energy trying to reach your goals and to fulfill all your dreams and not on things that are not even worth a minute of your attention. Here are seven things that are not worth getting upset about:
 
@@ -48,15 +48,15 @@ You shouldn’t let all sorts of insignificant things get in the way of your hap
 - [is being vulnerable a good thing](https://inspiration.allwomenstalk.com/surprising-benefits-of-being-vulnerable/)
 - [garfield sarcastic quotes](https://funny.allwomenstalk.com/garfield-inspired-quotes-for-when-youre-feeling-lazy/)
 - [glisters](https://lifestyle.allwomenstalk.com/things-that-prove-all-that-glisters-is-gold/)
-- [assume meaning](https://inspiration.allwomenstalk.com/reasons-to-assume-the-best-of-others/)
-- [why not everyone can be successful](https://lifestyle.allwomenstalk.com/interesting-reasons-why-some-people-will-never-succeed/)
 - [reassuring yourself](https://inspiration.allwomenstalk.com/reassuring-things-to-tell-yourself-when-youre-worried-about-your-future/)
-- [technophobes](https://funny.allwomenstalk.com/problems-faced-by-technophobes/)
-- [what is your favourite memory from your childhood ...](https://lifestyle.allwomenstalk.com/childhood-memories-you-never-forget/)
 - ["as the year draws to a close"](https://inspiration.allwomenstalk.com/important-questions-to-ask-yourself-as-the-year-draws-to-a-close/)
 - [learn from defeat](https://inspiration.allwomenstalk.com/lessons-we-learn-about-ourselves-in-defeat/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
-- [5 Things to Be Happy about ...](https://allwomenstalk.com/5-things-to-be-happy-about/)
+- [assume meaning](https://inspiration.allwomenstalk.com/reasons-to-assume-the-best-of-others/)
+- [technophobes](https://funny.allwomenstalk.com/problems-faced-by-technophobes/)
+- [what is your favourite memory from your childhood answer in 9 words](https://lifestyle.allwomenstalk.com/childhood-memories-you-never-forget/)
+- [why not everyone can be successful](https://lifestyle.allwomenstalk.com/interesting-reasons-why-some-people-will-never-succeed/)
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [5 Things to Be Happy about](https://allwomenstalk.com/5-things-to-be-happy-about/)
 
 ## Site Information
 

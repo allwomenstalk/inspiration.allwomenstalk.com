@@ -1,12 +1,12 @@
 ---
-title: "7 Queen Quotes from Elizabeth Herself That Will Inspire You to Be HBIC like Her ..."
-description: "Innocence and Fear; Trust and Secrets; Holier than Thou; Don’t Cast Stones; Talking is Not Action"
+title: "7 Queen Quotes from Elizabeth Herself That Will Inspire You to Be HBIC like Her"
+description: "Queen Elizabeth I reigned during the sixteenth century, and even though that was more than 400 years ago, many of the quotes from Queen Elizabeth are…"
 url: "https://inspiration.allwomenstalk.com/quotes-from-queen-elizabeth-that-will-make-you-think/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-10-10"
 ---
 
-# 7 Queen Quotes from Elizabeth Herself That Will Inspire You to Be HBIC like Her ...
+# 7 Queen Quotes from Elizabeth Herself That Will Inspire You to Be HBIC like Her
 
 Queen Elizabeth I reigned during the sixteenth century, and even though that was more than 400 years ago, many of the quotes from Queen Elizabeth are still thought provoking. Queen Elizabeth I ruled during the Age of Exploration, and her time on the throne is often referred to as England’s Golden Age. She is probably best known as the Virgin Queen since she never married; however, Queen Elizabeth I was a shrewd ruler. It was during her reign that Church of England was reestablished and the Spanish Armada was defeated. Clearly, she was an accomplished ruler, which makes the quotes from Queen Elizabeth worth noting.
 
@@ -58,18 +58,18 @@ Queen Elizabeth I was a formidable queen and a strong ruler. There is a lot that
 
 ## Related Posts
 
-- [when you find someone as weird as you quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-that-help-you-admire-your-quirks/)
 - [love quotes with fire](https://love.allwomenstalk.com/inspiring-quotes-about-relationships-to-spark-the-fire/)
-- [simple quotes to live by](https://inspiration.allwomenstalk.com/simple-quotes-to-live-by/)
-- [elizabeth taylor famous quotes](https://inspiration.allwomenstalk.com/compelling-quotes-by-elizabeth-taylor/)
-- [fire in belly quotes](https://inspiration.allwomenstalk.com/quotes-about-power-to-put-some-fire-in-your-belly/)
 - [first you get the sugar quote](https://health.allwomenstalk.com/helpful-quotes-to-help-you-get-over-sugar-addiction/)
 - [regret nothing in french](https://inspiration.allwomenstalk.com/cheery-quotes-to-live-by-for-the-new-year/)
 - [audrey hepburn kindness quotes](https://inspiration.allwomenstalk.com/classic-audrey-hepburn-quotes-that-will-motivate-you/)
 - [glamour quotes](https://beauty.allwomenstalk.com/quotes-about-glamour-to-help-you-channel-your-inner-glamour-puss/)
+- [when you find someone as weird as you quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-that-help-you-admire-your-quirks/)
+- [simple quotes to live by](https://inspiration.allwomenstalk.com/simple-quotes-to-live-by/)
+- [fire in belly quotes](https://inspiration.allwomenstalk.com/quotes-about-power-to-put-some-fire-in-your-belly/)
+- [elizabeth taylor famous quotes](https://inspiration.allwomenstalk.com/compelling-quotes-by-elizabeth-taylor/)
 - [einstein quotes about change](https://inspiration.allwomenstalk.com/most-inspiring-quotes-from-albert-einstein-to-help-you-get-back-on-your-feet/)
-- [9 Inspirational Quotes to Help Build Your Self-Est...](https://inspiration.allwomenstalk.com/inspirational-quotes-to-help-build-your-self-esteem/)
-- [21 Inspirational Celebrity Quotes That Will Change...](https://inspiration.allwomenstalk.com/inspirational-celebrity-quotes/)
+- [9 Inspirational Quotes to Help Build Your Self-Esteem](https://inspiration.allwomenstalk.com/inspirational-quotes-to-help-build-your-self-esteem/)
+- [21 Inspirational Celebrity Quotes That Will Change Your Life](https://inspiration.allwomenstalk.com/inspirational-celebrity-quotes/)
 
 ## Site Information
 

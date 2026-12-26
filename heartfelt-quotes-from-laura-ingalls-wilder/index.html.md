@@ -1,12 +1,12 @@
 ---
-title: "7 Heartfelt Quotes from Laura Ingalls Wilder ..."
-description: "Work; Organization; Laughter; Progression; Playing the Game"
+title: "7 Heartfelt Quotes from Laura Ingalls Wilder"
+description: "I thought I’d remind myself and share with you some quotes from Laura Ingalls Wilder."
 url: "https://inspiration.allwomenstalk.com/heartfelt-quotes-from-laura-ingalls-wilder/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Heartfelt Quotes from Laura Ingalls Wilder ...
+# 7 Heartfelt Quotes from Laura Ingalls Wilder
 
 I thought I’d remind myself and share with you some quotes from Laura Ingalls Wilder. I may be British but one of the first books that had a profound effect on me as a child was Little House in the Big Woods. I felt the first stirrings of wanderlust as I lay on my bed in a little town in Middle England and dreamed of adventures in woods bigger than I could ever imagine. And then of course, I vicariously migrated to the prairies as the Ingalls family moved from Wisconsin to Kansas. I devoured the stories of adventure and status quo, of hardship and success, of love and loss and of family life. The quotes from Laura Ingalls Wilder serve to remind us of all those experiences and emotions of our own lives.
 
@@ -56,18 +56,18 @@ These quotes from Laura Ingalls Wilder have inspired me to search out her books 
 
 ## Related Posts
 
-- [romantic passionate quotes](https://love.allwomenstalk.com/passionate-quotes-about-love/)
-- [quotes on clever person](https://inspiration.allwomenstalk.com/sayings-about-intelligence-that-will-make-you-feel-better/)
-- [quote on fall season](https://inspiration.allwomenstalk.com/beautiful-quotes-about-the-fall-season/)
-- [keira knightley quotes](https://celebs.allwomenstalk.com/celebrity-quotes-on-feminism-you-need-to-read/)
-- [working hard for something quotes](https://inspiration.allwomenstalk.com/motivational-quotes-about-hard-work/)
-- [quotes about broken relationship](https://love.allwomenstalk.com/quotes-you-can-relate-to-if-youve-experienced-a-broken-heart/)
-- [budding picasso meaning](https://inspiration.allwomenstalk.com/inspirational-quotes-for-budding-artists/)
-- [amy poehler legs](https://inspiration.allwomenstalk.com/quotes-from-amy-poehler-to-inspire-you/)
-- [sad dr seuss quotes](https://love.allwomenstalk.com/beautiful-quotes-about-lost-love/)
 - [a poem to make someone feel better](https://inspiration.allwomenstalk.com/poems-to-make-you-feel-stronger/)
-- [7 Stargirl Quotes to Inspire You ...](https://allwomenstalk.com/7-stargirl-quotes-to-inspire-you/)
-- [7 of My Favorite Friendship Quotes ...](https://allwomenstalk.com/7-of-my-favorite-friendship-quotes/)
+- [quotes on clever person](https://inspiration.allwomenstalk.com/sayings-about-intelligence-that-will-make-you-feel-better/)
+- [sad dr seuss quotes](https://love.allwomenstalk.com/beautiful-quotes-about-lost-love/)
+- [quote on fall season](https://inspiration.allwomenstalk.com/beautiful-quotes-about-the-fall-season/)
+- [quotes about broken relationship](https://love.allwomenstalk.com/quotes-you-can-relate-to-if-youve-experienced-a-broken-heart/)
+- [romantic passionate quotes](https://love.allwomenstalk.com/passionate-quotes-about-love/)
+- [keira knightley quotes](https://celebs.allwomenstalk.com/celebrity-quotes-on-feminism-you-need-to-read/)
+- [amy poehler legs](https://inspiration.allwomenstalk.com/quotes-from-amy-poehler-to-inspire-you/)
+- [working hard for something quotes](https://inspiration.allwomenstalk.com/motivational-quotes-about-hard-work/)
+- [budding picasso meaning](https://inspiration.allwomenstalk.com/inspirational-quotes-for-budding-artists/)
+- [7 Stargirl Quotes to Inspire You](https://allwomenstalk.com/7-stargirl-quotes-to-inspire-you/)
+- [7 of My Favorite Friendship Quotes](https://allwomenstalk.com/7-of-my-favorite-friendship-quotes/)
 
 ## Site Information
 

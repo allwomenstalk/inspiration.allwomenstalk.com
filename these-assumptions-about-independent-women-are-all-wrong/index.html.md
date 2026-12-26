@@ -1,12 +1,12 @@
 ---
-title: "Terribly Wrong Assumptions People Make about Independent Women ..."
-description: "Independent Women Aren't Interested in Having a Relationship – Ever; But It's Also Impossible for You to Be Single and Happy – You're Totally Faking It"
+title: "Terribly Wrong Assumptions People Make about Independent Women"
+description: "Independent women have so many silly assumptions made about them. There are all these preconceived notions that are so wrong, they're laughable."
 url: "https://inspiration.allwomenstalk.com/these-assumptions-about-independent-women-are-all-wrong/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-04-14"
 ---
 
-# Terribly Wrong Assumptions People Make about Independent Women ...
+# Terribly Wrong Assumptions People Make about Independent Women
 
 Independent women have so many silly assumptions made about them. There are all these preconceived notions that are so wrong, they're laughable. I don't know if people are threatened by independent women, intimidated by them, or jealous of them. I don't know if they just don't like anything that challenges their opinions of what a woman should be or what, but if you're a woman and you can happily and successfully take care of yourself, people can get downright nasty. Even when they're not being mean, exactly, plenty of their assumptions are nasty, too. Here are some of the biggest misconceptions about independent women. See if any of them seem familiar to you, and be sure to chime in with your experiences, too!
 
@@ -116,18 +116,18 @@ Independent Stalkers, does anyone make any ridiculous assumptions about you? 'Fe
 
 ## Related Posts
 
-- [Lies 🤐 Men Tell on the Regular about Their Penis ...](https://love.allwomenstalk.com/lies-men-tell-on-the-regular-about-their-penis/)
-- [don t date single moms](https://love.allwomenstalk.com/revealing-reasons-men-love-to-date-single-moms/)
-- [fondle definition](https://love.allwomenstalk.com/this-is-what-his-hug-says-for-girls-who-are-majorly-confused/)
-- [bald man selfie](https://love.allwomenstalk.com/bald-men-are-sexier-and-more-masculine-scientific-study-finds/)
-- [i got played by a guy](https://love.allwomenstalk.com/the-dating-skills-you-need-to-have-to-avoid-being-played-by-men/)
-- [10 Types of F**kboys EVERY Girl Needs to Avoid ...](https://love.allwomenstalk.com/types-of-fkboys-every-girl-needs-to-avoid/)
 - [why am i not relationship material](https://love.allwomenstalk.com/how-do-guys-decide-if-youre-girlfriend-material/)
+- [just one of the guys quotes](https://inspiration.allwomenstalk.com/why-you-need-to-stop-pretending-to-be-just-one-of-the-guys/)
+- [don t date single moms](https://love.allwomenstalk.com/revealing-reasons-men-love-to-date-single-moms/)
 - [most important qualities in a husband](https://love.allwomenstalk.com/super-important-qualities-your-boyfriend-or-husband-must-have/)
 - [a perfect chubby](https://love.allwomenstalk.com/foolproof-flirting-tips-for-full-figured-women/)
-- [just one of the guys quotes](https://inspiration.allwomenstalk.com/why-you-need-to-stop-pretending-to-be-just-one-of-the-guys/)
-- [10 Things Men Won't Ever Understand about Women .....](https://allwomenstalk.com/10-things-men-wont-ever-understand-about-women/)
-- [8 Annoying Things Men Assume about Women ...](https://allwomenstalk.com/8-annoying-things-men-assume-about-women/)
+- [bald man selfie](https://love.allwomenstalk.com/bald-men-are-sexier-and-more-masculine-scientific-study-finds/)
+- [Lies 🤐 Men Tell on the Regular about Their Penis](https://love.allwomenstalk.com/lies-men-tell-on-the-regular-about-their-penis/)
+- [10 Types of F**kboys EVERY Girl Needs to Avoid](https://love.allwomenstalk.com/types-of-fkboys-every-girl-needs-to-avoid/)
+- [i got played by a guy](https://love.allwomenstalk.com/the-dating-skills-you-need-to-have-to-avoid-being-played-by-men/)
+- [fondle definition](https://love.allwomenstalk.com/this-is-what-his-hug-says-for-girls-who-are-majorly-confused/)
+- [10 Things Men Won't Ever Understand about Women](https://allwomenstalk.com/10-things-men-wont-ever-understand-about-women/)
+- [8 Annoying Things Men Assume about Women](https://allwomenstalk.com/8-annoying-things-men-assume-about-women/)
 
 ## Site Information
 

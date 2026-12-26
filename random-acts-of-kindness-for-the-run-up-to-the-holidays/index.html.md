@@ -1,12 +1,12 @@
 ---
-title: "Random Acts of Kindness for the Run up to the Holidays ..."
-description: "Leave a Holiday Greeting Card 🎇 for Your Mail Carrier 📧; The Next Time You're Grabbing Coffee ☕, Remember to Pay It Forward"
+title: "Random Acts of Kindness for the Run up to the Holidays"
+description: "One of my favorite things about the holiday 🎇 season is how much warmer, happier and more giving everyone can be."
 url: "https://inspiration.allwomenstalk.com/random-acts-of-kindness-for-the-run-up-to-the-holidays/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-10"
 ---
 
-# Random Acts of Kindness for the Run up to the Holidays ...
+# Random Acts of Kindness for the Run up to the Holidays
 
 One of my favorite things about the holiday 🎇 season is how much warmer, happier and more giving everyone can be. Now's the time ⏰ to focus on what really matters: Treating others with respect and kindness. One 1️⃣ of the ways we can do that is by expressing our gratitude not just to our family 👨‍👨‍👦‍👦 and friends but to total strangers too! An advent calendar 📆 is the perfect 👌 way to do this. The best part is that you can even continue checking ☑️ off this list well past New Year's. The truth is that we can all benefit from a little kindness 365 days a year.
 
@@ -112,18 +112,18 @@ Sometimes, a simple handshake or even just listening to them tell their story is
 
 ## Related Posts
 
+- [30 Thoughtful Gift Ideas to Buy Your Mom for Mother's Day](https://lifestyle.allwomenstalk.com/thoughtful-gift-ideas-to-buy-your-mom-for-mothers-day/)
 - [creatology santa mug](https://lifestyle.allwomenstalk.com/christmas-gifts-for-friends-under-20/)
-- [Fab Gift Ideas for the Mom ‍ Who's Not so Vanilla ...](https://lifestyle.allwomenstalk.com/fab-gift-ideas-for-the-mom-whos-not-so-vanilla/)
-- [6 Gift Ideas Perfect Enough for Any Occasion ...](https://lifestyle.allwomenstalk.com/gift-ideas-for-any-occasion/)
-- [The Best Gifts You Could Buy for the Grad in Your ...](https://teen.allwomenstalk.com/the-best-gifts-you-could-buy-for-the-grad-in-your-life/)
-- [25 Best Amazon Gifts for Father's Day ...](https://lifestyle.allwomenstalk.com/best-amazon-gifts-for-your-man-on-fathers-day/)
-- [The Absolute Best Gifts You'll Find for Mother's D...](https://lifestyle.allwomenstalk.com/the-absolute-best-gifts-youll-find-for-mothers-day/)
+- [7 Modern Gift Inspos to Take Mother's Day to Another Level](https://lifestyle.allwomenstalk.com/modern-gift-inspos-to-take-mothers-day-to-another-level/)
+- [The Best Gifts You Could Buy for the Grad in Your Life](https://teen.allwomenstalk.com/the-best-gifts-you-could-buy-for-the-grad-in-your-life/)
 - [edible gifts](https://lifestyle.allwomenstalk.com/edible-gifts/)
-- [7 Modern Gift Inspos to Take Mother's Day to Anoth...](https://lifestyle.allwomenstalk.com/modern-gift-inspos-to-take-mothers-day-to-another-level/)
-- [30 Thoughtful Gift Ideas to Buy Your Mom for Mothe...](https://lifestyle.allwomenstalk.com/thoughtful-gift-ideas-to-buy-your-mom-for-mothers-day/)
-- [36 Best Christmas Gifts for Fitness for Women ...](https://fitene.com/best-christmas-gifts-for-fitness-for-women/)
-- [10 Ways to save on Holiday Shopping ...](https://lifestyle.allwomenstalk.com/ways-to-save-on-holiday-shopping/)
-- [Holiday Scam-busters ...](https://allwomenstalk.com/holiday-scam-busters/)
+- [Fab Gift Ideas for the Mom ‍ Who's Not so Vanilla](https://lifestyle.allwomenstalk.com/fab-gift-ideas-for-the-mom-whos-not-so-vanilla/)
+- [36 Best Christmas Gifts for Fitness for Women](https://fitene.com/best-christmas-gifts-for-fitness-for-women/)
+- [The Absolute Best Gifts You'll Find for Mother's Day 2017](https://lifestyle.allwomenstalk.com/the-absolute-best-gifts-youll-find-for-mothers-day/)
+- [25 Best Amazon Gifts for Father's Day](https://lifestyle.allwomenstalk.com/best-amazon-gifts-for-your-man-on-fathers-day/)
+- [6 Gift Ideas Perfect Enough for Any Occasion](https://lifestyle.allwomenstalk.com/gift-ideas-for-any-occasion/)
+- [10 Ways to save on Holiday Shopping](https://lifestyle.allwomenstalk.com/ways-to-save-on-holiday-shopping/)
+- [Holiday Scam-busters](https://allwomenstalk.com/holiday-scam-busters/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Memorable Ways to Honor a Deceased Parent during the Holidays ..."
-description: "Make a Memory Wreath; Bake a Cake; Light a Candle; Make a Tribute; Sing a Song"
+title: "9 Memorable Ways to Honor a Deceased Parent during the Holidays"
+description: "Three years ago my dad passed away, about 7 months before Christmas, and that was the first Christmas I ever really had to consider ways to honor a…"
 url: "https://inspiration.allwomenstalk.com/memorable-ways-to-honor-a-deceased-parent-during-the-holidays/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-01-05"
 ---
 
-# 9 Memorable Ways to Honor a Deceased Parent during the Holidays ...
+# 9 Memorable Ways to Honor a Deceased Parent during the Holidays
 
 Three years ago my dad passed away, about 7 months before Christmas, and that was the first Christmas I ever really had to consider ways to honor a deceased parent during the holidays, one of the hardest times to do so. Luckily, I was able to remember my Dad’s childlike love for Christmas, just like my very own love for the special holiday. I remember how he loved Christmas music, and lights, plus all the fond memories I held of him were always in the forefront of my mind. If you’ve lost a loved one near the holidays, or just anytime at all and you’re struggling to deal with ways to honor a deceased parent, try some of my tips from experience. It certainly doesn’t take away their loss, but it does help at least honor them in a positive way, despite the hardship and sadness you might face.
 
@@ -50,18 +50,18 @@ If you’ve ever lost a parent, you know how hard it can be this time of year. I
 
 ## Related Posts
 
-- [do you bring a gift to a bachelorette party](https://wedding.allwomenstalk.com/cute-gifts-for-a-bachelorette-party/)
-- [coolest baby shower gifts](https://parenting.allwomenstalk.com/unique-baby-shower-gift-ideas-you-can-give/)
-- [awful gifts](https://lifestyle.allwomenstalk.com/of-the-worst-gifts-to-give-your-friends/)
-- [valentine's day gift ideas for daughter](https://parenting.allwomenstalk.com/valentines-day-gifts-perfect-for-single-moms/)
-- [gifts for high school graduate](https://parenting.allwomenstalk.com/great-high-school-graduate-gifts/)
-- [personalized birthday gift for best friend](https://lifestyle.allwomenstalk.com/personalized-birthday-presents-for-your-best-friend/)
-- [stocking gifts for teenage girls](https://parenting.allwomenstalk.com/unique-stocking-stuffer-ideas-for-teenage-girls/)
-- [cute cards to make for your boyfriend](https://funny.allwomenstalk.com/funny-cards-to-buy-for-a-loved-one/)
-- [weird christmas traditions](https://lifestyle.allwomenstalk.com/unusual-christmas-traditions-that-you-may-not-have-heard-of/)
 - [christmas traditions to start with baby](https://lifestyle.allwomenstalk.com/absolutely-unique-christmas-traditions-to-start-with-your-family/)
-- [9 Essential Ways to Be a Good Parent ...](https://parenting.allwomenstalk.com/essential-ways-to-be-a-good-parent/)
-- [7 Tips on Coping with a Loved Ones Death ...](https://allwomenstalk.com/7-tips-on-coping-with-a-loved-ones-death/)
+- [weird christmas traditions](https://lifestyle.allwomenstalk.com/unusual-christmas-traditions-that-you-may-not-have-heard-of/)
+- [stocking gifts for teenage girls](https://parenting.allwomenstalk.com/unique-stocking-stuffer-ideas-for-teenage-girls/)
+- [personalized birthday gift for best friend](https://lifestyle.allwomenstalk.com/personalized-birthday-presents-for-your-best-friend/)
+- [valentine's day gift ideas for daughter](https://parenting.allwomenstalk.com/valentines-day-gifts-perfect-for-single-moms/)
+- [do you bring a gift to a bachelorette party](https://wedding.allwomenstalk.com/cute-gifts-for-a-bachelorette-party/)
+- [cute cards to make for your boyfriend](https://funny.allwomenstalk.com/funny-cards-to-buy-for-a-loved-one/)
+- [coolest baby shower gifts](https://parenting.allwomenstalk.com/unique-baby-shower-gift-ideas-you-can-give/)
+- [gifts for high school graduate](https://parenting.allwomenstalk.com/great-high-school-graduate-gifts/)
+- [awful gifts](https://lifestyle.allwomenstalk.com/of-the-worst-gifts-to-give-your-friends/)
+- [9 Essential Ways to Be a Good Parent](https://parenting.allwomenstalk.com/essential-ways-to-be-a-good-parent/)
+- [7 Tips on Coping with a Loved Ones Death](https://allwomenstalk.com/7-tips-on-coping-with-a-loved-ones-death/)
 
 ## Site Information
 

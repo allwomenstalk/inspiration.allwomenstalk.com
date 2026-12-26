@@ -1,12 +1,12 @@
 ---
-title: "Girls Need to Stop Saying and Doing These Things to Each Other ..."
-description: "Shame Her; Insult Her on Social Media; Give Her Fake Compliments; Make Fights with Her Public; Fight over a Man with Her"
+title: "Girls Need to Stop Saying and Doing These Things to Each Other"
+description: "Us girls are supposed to stick together, which is why there are things no girl should say or do to another one."
 url: "https://inspiration.allwomenstalk.com/things-no-girl-should-say-or-do-to-another/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-11-25"
 ---
 
-# Girls Need to Stop Saying and Doing These Things to Each Other ...
+# Girls Need to Stop Saying and Doing These Things to Each Other
 
 Us girls are supposed to stick together, which is why there are things no girl should say or do to another one. Women are seen as catty creatures, because sometimes it's hard for them to get along. However, we should try our hardest to make each other happy instead of tearing each other down. Here are a few of the most important things no girl should say or do to another one:
 
@@ -42,18 +42,18 @@ Women have to stick together instead of competing with each other. It'll make yo
 
 ## Related Posts
 
-- [7 Things No Woman Should Be Shamed for ...](https://inspiration.allwomenstalk.com/things-no-woman-should-be-shamed-for/)
+- [These Great Gifs Perfectly Describe How Periods Feel](https://funny.allwomenstalk.com/gifs-that-perfectly-describe-how-periods-feel/)
+- [7 Things Every Girl Should Check before She Leaves the House](https://funny.allwomenstalk.com/things-every-girl-should-check-before-she-leaves-the-house/)
+- [Sly Tricks for Keeping Your Period a Secret](https://health.allwomenstalk.com/ways-to-keep-your-period-a-secret/)
+- [Single Ladies, Rejoice! Here's How to Make 2015 Our Year!](https://love.allwomenstalk.com/single-ladies-rejoice-heres-how-to-make-our-year/)
+- [7 Things No Woman Should Be Shamed for](https://inspiration.allwomenstalk.com/things-no-woman-should-be-shamed-for/)
 - [ten commandments ups lady](https://inspiration.allwomenstalk.com/commandments-for-being-a-fabulous-female/)
-- [These Great Gifs Perfectly Describe How Periods Fe...](https://funny.allwomenstalk.com/gifs-that-perfectly-describe-how-periods-feel/)
-- [Poor Service? Get Complaining Girl - Here's How! ....](https://money.allwomenstalk.com/tips-for-complaining-about-poor-service/)
-- [7 Ways to Feel like an Empowered Woman ...](https://inspiration.allwomenstalk.com/ways-to-feel-like-an-empowered-woman/)
-- [Single Ladies, Rejoice! Here's How to Make 2015 Ou...](https://love.allwomenstalk.com/single-ladies-rejoice-heres-how-to-make-our-year/)
-- [7 Ways for Women to Protect Themselves against Dan...](https://health.allwomenstalk.com/ways-for-women-to-protect-themselves-against-danger/)
-- [Sly Tricks for Keeping Your Period a Secret ...](https://health.allwomenstalk.com/ways-to-keep-your-period-a-secret/)
-- [7 "Psychotic" Things Women do That Are Actually He...](https://lifestyle.allwomenstalk.com/psychotic-things-women-do-that-are-actually-healthy/)
-- [7 Things Every Girl Should Check before She Leaves...](https://funny.allwomenstalk.com/things-every-girl-should-check-before-she-leaves-the-house/)
-- [8 Things to Avoid Saying during Sex ...](https://allwomenstalk.com/8-things-to-avoid-saying-during-sex/)
-- [9 Important Things Every Woman Should Stop Doing ....](https://inspiration.allwomenstalk.com/important-things-every-woman-should-stop-doing/)
+- [7 Ways for Women to Protect Themselves against Danger](https://health.allwomenstalk.com/ways-for-women-to-protect-themselves-against-danger/)
+- [7 "Psychotic" Things Women do That Are Actually Healthy](https://lifestyle.allwomenstalk.com/psychotic-things-women-do-that-are-actually-healthy/)
+- [7 Ways to Feel like an Empowered Woman](https://inspiration.allwomenstalk.com/ways-to-feel-like-an-empowered-woman/)
+- [Poor Service? Get Complaining Girl - Here's How!](https://money.allwomenstalk.com/tips-for-complaining-about-poor-service/)
+- [8 Things to Avoid Saying during Sex](https://allwomenstalk.com/8-things-to-avoid-saying-during-sex/)
+- [9 Important Things Every Woman Should Stop Doing](https://inspiration.allwomenstalk.com/important-things-every-woman-should-stop-doing/)
 
 ## Site Information
 

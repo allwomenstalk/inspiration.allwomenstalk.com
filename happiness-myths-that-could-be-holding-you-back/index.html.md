@@ -1,12 +1,12 @@
 ---
-title: "9 Happiness Myths That Could Be Holding You Back ..."
-description: "Money Makes Everything Better; Never Compromise; Don't Be Too Happy; It's All in Your Head; Happiness Isn't for Everyone"
+title: "9 Happiness Myths That Could Be Holding You Back"
+description: "Holding on to certain happiness myths could actually be what makes you unhappy."
 url: "https://inspiration.allwomenstalk.com/happiness-myths-that-could-be-holding-you-back/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Happiness Myths That Could Be Holding You Back ...
+# 9 Happiness Myths That Could Be Holding You Back
 
 Holding on to certain happiness myths could actually be what makes you unhappy. I've heard most of these myths before from well meaning individuals, but couldn't figure out how they would make me happy. Some people try desperately to cling to these happiness myths. Turns out, they're just holding themselves back from the joy of being genuinely happy.
 
@@ -50,18 +50,18 @@ I honestly believe we all have the right to be happy. If you currently base your
 
 ## Related Posts
 
-- [the wealthy barber review](https://money.allwomenstalk.com/lessons-to-memorize-from-the-wealthy-barber-returns/)
 - [the telltale signs of a highly sensitive person](https://lifestyle.allwomenstalk.com/things-highly-sensitive-people-do-differently/)
 - [what's your favourite](https://food.allwomenstalk.com/things-your-cup-of-tea-might-say-about-your-personality/)
 - [though provoking questions](https://inspiration.allwomenstalk.com/thought-provoking-questions-to-ask-yourself-about-your-personality/)
-- [things i need to let go of](https://inspiration.allwomenstalk.com/useless-things-you-need-to-let-go-of-in-your-life-if-you-want-to-be-happy/)
-- [totally for teens](https://teen.allwomenstalk.com/things-teens-should-never-be-ashamed-of/)
 - [describe hermione](https://books.allwomenstalk.com/of-hermione-grangers-traits-that-you-should-steal/)
 - [how to ignore negative criticism](https://inspiration.allwomenstalk.com/reasons-to-ignore-peoples-negative-criticism/)
-- [how to think effectively](https://inspiration.allwomenstalk.com/surprising-things-you-never-knew-on-how-to-think-effectively/)
 - [head tilt body language](https://lifestyle.allwomenstalk.com/messages-people-receive-from-your-body-language/)
-- [7 Spiritual Tenets of Happiness ...](https://allwomenstalk.com/7-spiritual-tenets-of-happiness/)
-- [10 Reasons Why Your Life is Not What You Want It t...](https://health.allwomenstalk.com/reasons-why-your-life-is-not-what-you-want-it-to-be/)
+- [things i need to let go of](https://inspiration.allwomenstalk.com/useless-things-you-need-to-let-go-of-in-your-life-if-you-want-to-be-happy/)
+- [totally for teens](https://teen.allwomenstalk.com/things-teens-should-never-be-ashamed-of/)
+- [how to think effectively](https://inspiration.allwomenstalk.com/surprising-things-you-never-knew-on-how-to-think-effectively/)
+- [the wealthy barber review](https://money.allwomenstalk.com/lessons-to-memorize-from-the-wealthy-barber-returns/)
+- [7 Spiritual Tenets of Happiness](https://allwomenstalk.com/7-spiritual-tenets-of-happiness/)
+- [10 Reasons Why Your Life is Not What You Want It to Be](https://health.allwomenstalk.com/reasons-why-your-life-is-not-what-you-want-it-to-be/)
 
 ## Site Information
 

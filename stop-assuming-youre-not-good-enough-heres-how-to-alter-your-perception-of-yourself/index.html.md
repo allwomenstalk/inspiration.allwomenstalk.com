@@ -1,12 +1,12 @@
 ---
-title: "Here's How to Alter Your Perception of Yourself ..."
-description: "Stop Trying to Be Perfect; Focus on What You're Doing Right; Get Opinions from Those You Trust; Stop Comparing Yourself to Others"
+title: "Here's How to Alter Your Perception of Yourself"
+description: "Sometimes, we can be hard on ourselves. We might set goals for ourselves, and then become disappointed when we don't achieve these."
 url: "https://inspiration.allwomenstalk.com/stop-assuming-youre-not-good-enough-heres-how-to-alter-your-perception-of-yourself/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Here's How to Alter Your Perception of Yourself ...
+# Here's How to Alter Your Perception of Yourself
 
 Sometimes, we can be hard on ourselves. We might set goals for ourselves, and then become disappointed when we don't achieve these. However, things don't always go according to plan, and if you're always telling yourself you can't do something, this can become a self-fulfilling prophecy.
 
@@ -44,18 +44,18 @@ Believe it or not, but you have the power to alter your perception of yourself. 
 
 ## Related Posts
 
-- [Stress Less to Improve Your Looks ...](https://beauty.allwomenstalk.com/stress-less-to-improve-your-looks/)
-- [Ways You're Body-shaming Yourself without Even Rea...](https://inspiration.allwomenstalk.com/ways-youre-body-shaming-yourself-without-even-realizing-it/)
-- [How to Feel Fabulous without Making Any Physical C...](https://inspiration.allwomenstalk.com/how-to-feel-fabulous-without-making-any-physical-changes/)
-- [Frightening Fashion Mistakes That Make You Look He...](https://fashion.allwomenstalk.com/these-fashion-faux-pas-add-pounds/)
-- [If You Want to Nail the Classic Look, This is What...](https://fashion.allwomenstalk.com/if-you-want-to-nail-the-classic-look-this-is-what-you-should-see/)
-- [9 Really Simple Tips for Looking Thinner ...](https://fashion.allwomenstalk.com/really-simple-tips-for-looking-thinner/)
-- [Follow These Inspirational Tips to Find Acceptance...](https://inspiration.allwomenstalk.com/follow-these-inspirational-tips-to-find-acceptance-with-your-figure/)
-- [7 Ways to Make Yourself Feel Beautiful Today ...](https://beauty.allwomenstalk.com/ways-to-make-yourself-feel-beautiful-today/)
-- [Here's the Safe Way to Get a Beautiful Bikini Body...](https://diet.allwomenstalk.com/heres-the-safe-way-to-get-a-beautiful-bikini-body/)
-- [Say Cheese! Here's How to Look Better in Photos .....](https://inspiration.allwomenstalk.com/say-cheese-heres-how-to-look-better-in-photos/)
-- [5 Ways to Be the Best Version of Yourself ...](https://allwomenstalk.com/ways-to-be-the-best-version-of-yourself/)
-- [9 Wonderfully Effective Ways to Boost Your Self-Es...](https://lifestyle.allwomenstalk.com/wonderfully-effective-ways-to-boost-your-self-esteem/)
+- [Follow These Inspirational Tips to Find Acceptance with Your Figure](https://inspiration.allwomenstalk.com/follow-these-inspirational-tips-to-find-acceptance-with-your-figure/)
+- [Ways You're Body-shaming Yourself without Even Realizing It](https://inspiration.allwomenstalk.com/ways-youre-body-shaming-yourself-without-even-realizing-it/)
+- [If You Want to Nail the Classic Look, This is What You Should See](https://fashion.allwomenstalk.com/if-you-want-to-nail-the-classic-look-this-is-what-you-should-see/)
+- [9 Really Simple Tips for Looking Thinner](https://fashion.allwomenstalk.com/really-simple-tips-for-looking-thinner/)
+- [Stress Less to Improve Your Looks](https://beauty.allwomenstalk.com/stress-less-to-improve-your-looks/)
+- [Say Cheese! Here's How to Look Better in Photos](https://inspiration.allwomenstalk.com/say-cheese-heres-how-to-look-better-in-photos/)
+- [Here's the Safe Way to Get a Beautiful Bikini Body](https://diet.allwomenstalk.com/heres-the-safe-way-to-get-a-beautiful-bikini-body/)
+- [How to Feel Fabulous without Making Any Physical Changes](https://inspiration.allwomenstalk.com/how-to-feel-fabulous-without-making-any-physical-changes/)
+- [7 Ways to Make Yourself Feel Beautiful Today](https://beauty.allwomenstalk.com/ways-to-make-yourself-feel-beautiful-today/)
+- [Frightening Fashion Mistakes That Make You Look Heavier](https://fashion.allwomenstalk.com/these-fashion-faux-pas-add-pounds/)
+- [5 Ways to Be the Best Version of Yourself](https://allwomenstalk.com/ways-to-be-the-best-version-of-yourself/)
+- [9 Wonderfully Effective Ways to Boost Your Self-Esteem](https://lifestyle.allwomenstalk.com/wonderfully-effective-ways-to-boost-your-self-esteem/)
 
 ## Site Information
 

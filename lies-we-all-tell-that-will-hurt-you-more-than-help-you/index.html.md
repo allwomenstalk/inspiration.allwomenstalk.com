@@ -1,12 +1,12 @@
 ---
-title: "7 Lies We All Tell That Will Hurt You More than Help You ..."
-description: "I'm Fine; The Printer Wouldn't Print; I'll do It Tomorrow; I'm Sorry; I'm Busy"
+title: "7 Lies We All Tell That Will Hurt You More than Help You"
+description: "Even though fibbing is seen as a bad thing, a lot of people think that little white lies are perfectly fine."
 url: "https://inspiration.allwomenstalk.com/lies-we-all-tell-that-will-hurt-you-more-than-help-you/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Lies We All Tell That Will Hurt You More than Help You ...
+# 7 Lies We All Tell That Will Hurt You More than Help You
 
 Even though fibbing is seen as a bad thing, a lot of people think that little white lies are perfectly fine. However, those lies can be just as dangerous as the huge, elaborate ones. Even though they're meant to make your life easier, sometimes they can make it way worse. Here are some of the most common lies that will hurt you more than help you:
 
@@ -42,18 +42,18 @@ Once you stop telling these fibs, you'll feel a lot better about yourself. Are y
 
 ## Related Posts
 
-- [7 Things No One Should Overlook when Becoming Succ...](https://lifestyle.allwomenstalk.com/things-no-one-should-overlook-when-becoming-successful/)
+- [7 Surprising Benefits of Kindness](https://inspiration.allwomenstalk.com/surprising-benefits-of-kindness/)
+- [7 Facts about Life You Need to Accept to Find True Happiness](https://inspiration.allwomenstalk.com/facts-about-life-you-need-to-accept-to-find-true-happiness/)
+- [9 Surprising Causes of Depression That Could Affect Anyone](https://health.allwomenstalk.com/surprising-causes-of-depression-that-could-affect-anyone/)
+- [How to Make Childhood Last Forever: Pleasures We Should Never Grow out of](https://inspiration.allwomenstalk.com/how-to-make-childhood-last-forever-pleasures-we-should-never-grow-out-of/)
 - [loreal paris smoky primped previous](https://inspiration.allwomenstalk.com/stop-worrying-some-things-just-arent-worth-it/)
-- [Basic HTML Everyone Should Learn Right Away ...](https://lifestyle.allwomenstalk.com/basic-html-everyone-should-learn-right-away/)
-- [9 Surprising Causes of Depression That Could Affec...](https://health.allwomenstalk.com/surprising-causes-of-depression-that-could-affect-anyone/)
-- [Why You Need to Make a Will (Whatever Your Age) .....](https://money.allwomenstalk.com/why-you-need-to-make-a-will-whatever-your-age/)
-- [How to Make Childhood Last Forever: Pleasures We S...](https://inspiration.allwomenstalk.com/how-to-make-childhood-last-forever-pleasures-we-should-never-grow-out-of/)
-- [7 Facts about Life You Need to Accept to Find True...](https://inspiration.allwomenstalk.com/facts-about-life-you-need-to-accept-to-find-true-happiness/)
-- [What Everyone Should do before They Hit 20 ...](https://lifestyle.allwomenstalk.com/what-everyone-should-do-before-they-hit/)
-- [It's Not All Bad - What Being the Middle Child Say...](https://inspiration.allwomenstalk.com/its-not-all-bad-what-being-the-middle-child-says-about-you/)
-- [7 Surprising Benefits of Kindness ...](https://inspiration.allwomenstalk.com/surprising-benefits-of-kindness/)
-- [9 Lies People Tell and Why ...](https://allwomenstalk.com/9-lies-people-tell-and-why/)
-- [7 White Lies and Why People Use Them ...](https://allwomenstalk.com/7-white-lies-and-why-people-use-them/)
+- [It's Not All Bad - What Being the Middle Child Says about You](https://inspiration.allwomenstalk.com/its-not-all-bad-what-being-the-middle-child-says-about-you/)
+- [Basic HTML Everyone Should Learn Right Away](https://lifestyle.allwomenstalk.com/basic-html-everyone-should-learn-right-away/)
+- [7 Things No One Should Overlook when Becoming Successful](https://lifestyle.allwomenstalk.com/things-no-one-should-overlook-when-becoming-successful/)
+- [Why You Need to Make a Will (Whatever Your Age)](https://money.allwomenstalk.com/why-you-need-to-make-a-will-whatever-your-age/)
+- [What Everyone Should do before They Hit 20](https://lifestyle.allwomenstalk.com/what-everyone-should-do-before-they-hit/)
+- [9 Lies People Tell and Why](https://allwomenstalk.com/9-lies-people-tell-and-why/)
+- [7 White Lies and Why People Use Them](https://allwomenstalk.com/7-white-lies-and-why-people-use-them/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Simple Ways to STOP Social Media Comparisons before It Destroys Your Self Esteem ..."
-description: "Be Happy for Other People's Success 😊👍🏻; You Are Enough 💋🤗✌🏼️; Use Comparison as a Motivator 💪🏽💥; There's Always a Process ⚡️📝"
+title: "Simple Ways to STOP Social Media Comparisons before It Destroys Your Self Esteem"
+description: "I have a love/hate relationship with social media and I think most of us can agree!"
 url: "https://inspiration.allwomenstalk.com/simple-ways-to-stop-social-media-comparisons-before-it-destroys-your-self-esteem/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Simple Ways to STOP Social Media Comparisons before It Destroys Your Self Esteem ...
+# Simple Ways to STOP Social Media Comparisons before It Destroys Your Self Esteem
 
 I have a love/hate relationship with social media and I think most of us can agree! We love the relationships it maintains, how it builds personal brands by gaining exposure, and just how freaking inspirational it can be! On the "hate" side of things, it's so easy to compare your life with those you see in your feed. Instagram has painted this perfect picture of how life *should* look and just how beautiful it can be. Comparison usually leads to jealousy and really ugly emotions that aren't healthy. Generally speaking, changing your mindset is key to being happy and stopping compassion in its tracks! Keep reading for some practical ways to do just that!
 
@@ -42,18 +42,18 @@ When you begin to compare the negatives in your own life with the picture-perfec
 
 ## Related Posts
 
-- [The All-Inclusive Guide to Starting an Amazing Bul...](https://inspiration.allwomenstalk.com/the-all-inclusive-guide-to-starting-an-amazing-bullet-journal/)
-- [9 One-Minute or Less Ways to Turn Your Sh*tty Day ...](https://lifestyle.allwomenstalk.com/one-minute-or-less-ways-to-turn-your-shtty-day-around/)
+- [Tips to Help You Face Your Fears and Conquer Even Your Scariest Dreams](https://inspiration.allwomenstalk.com/tips-to-help-you-face-your-fears-and-conquer-even-your-scariest-dreams/)
 - [i'm not an afterthought quotes](https://inspiration.allwomenstalk.com/how-to-make-yourself-a-1-priority-not-an-afterthought/)
-- [7 Fab Tips to Help You Crush Your Next Goal ...](https://fitness.allwomenstalk.com/fab-tips-to-help-you-crush-your-next-goal/)
-- [How to Overcome the Fear of Not Being Good Enough ...](https://inspiration.allwomenstalk.com/how-to-overcome-the-fear-of-not-being-good-enough/)
-- [Tips to Help You Face Your Fears and Conquer Even ...](https://inspiration.allwomenstalk.com/tips-to-help-you-face-your-fears-and-conquer-even-your-scariest-dreams/)
-- [How to Rock the Hygge Lifestyle to Be Happier ...](https://lifestyle.allwomenstalk.com/the-amazing-scandinavian-trend-hygge-for-people-who-want-to-feel-happier/)
+- [9 One-Minute or Less Ways to Turn Your Sh*tty Day around](https://lifestyle.allwomenstalk.com/one-minute-or-less-ways-to-turn-your-shtty-day-around/)
+- [The All-Inclusive Guide to Starting an Amazing Bullet Journal](https://inspiration.allwomenstalk.com/the-all-inclusive-guide-to-starting-an-amazing-bullet-journal/)
+- [How to Rock the Hygge Lifestyle to Be Happier](https://lifestyle.allwomenstalk.com/the-amazing-scandinavian-trend-hygge-for-people-who-want-to-feel-happier/)
 - [loreal riche le stylo shadow garnet](https://inspiration.allwomenstalk.com/learning-your-inner-strength-when-you-just-cant-find-your-way/)
 - [30 days of confidence](https://inspiration.allwomenstalk.com/days-to-a-more-confident-you/)
-- [New Year's Resolutions to Achieve in a Week All Im...](https://inspiration.allwomenstalk.com/new-years-resolutions-to-achieve-in-a-week-all-impatient-people-will-love/)
-- [9 Wonderfully Effective Ways to Boost Your Self-Es...](https://lifestyle.allwomenstalk.com/wonderfully-effective-ways-to-boost-your-self-esteem/)
-- [9 Simple Steps to Boost Your Self-esteem You Can S...](https://lifestyle.allwomenstalk.com/simple-steps-to-boost-your-self-esteem-you-can-start-today/)
+- [New Year's Resolutions to Achieve in a Week All Impatient People Will Love](https://inspiration.allwomenstalk.com/new-years-resolutions-to-achieve-in-a-week-all-impatient-people-will-love/)
+- [How to Overcome the Fear of Not Being Good Enough](https://inspiration.allwomenstalk.com/how-to-overcome-the-fear-of-not-being-good-enough/)
+- [7 Fab Tips to Help You Crush Your Next Goal](https://fitness.allwomenstalk.com/fab-tips-to-help-you-crush-your-next-goal/)
+- [9 Wonderfully Effective Ways to Boost Your Self-Esteem](https://lifestyle.allwomenstalk.com/wonderfully-effective-ways-to-boost-your-self-esteem/)
+- [9 Simple Steps to Boost Your Self-esteem You Can Start Today](https://lifestyle.allwomenstalk.com/simple-steps-to-boost-your-self-esteem-you-can-start-today/)
 
 ## Site Information
 

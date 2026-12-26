@@ -1,12 +1,12 @@
 ---
-title: "Quotes You Need to Hear on a Day That is Shitty AF ..."
-description: "“Every Day May Not Be Good, but There is Something Good in Every Day”; “Don’t Let a Bad Day Let You Feel like You Have a Bad Life”; “Just Breathe”"
+title: "Quotes You Need to Hear on a Day That is Shitty AF"
+description: "Uplifting quotes for when you're having a bad day can be just what you need."
 url: "https://inspiration.allwomenstalk.com/read-these-quotes-after-a-really-rough-day/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-10-08"
 ---
 
-# Quotes You Need to Hear on a Day That is Shitty AF ...
+# Quotes You Need to Hear on a Day That is Shitty AF
 
 **Uplifting quotes for when you're having a bad day** can be just what you need. We all have a bad day from time to time and sometimes the best thing you can do is just go to bed. When that’s not possible, reading uplifting quotes can really help your frame of mind. If you regularly find yourself barely getting to the end of the day, make some time to talk to a professional – you may have depression or anxiety. If bad days are only occasional use these **uplifting quotes for when you're having a bad day** to perk you up.
 
@@ -58,16 +58,16 @@ Do any of these quotes make you feel better? Do you have any others to share?
 
 - [nail quotes sayings](https://travel.allwomenstalk.com/these-beachy-quotes-will-make-you-feel-like-youre-on-vacay-even-when-youre-not/)
 - [amy schumer quotes](https://funny.allwomenstalk.com/quotes-from-amy-schumer-that-will-make-you-think/)
-- [girl fashion quotes](https://funny.allwomenstalk.com/funny-fashion-quotes-every-woman-will-understand/)
-- [uplifting posters](https://inspiration.allwomenstalk.com/the-most-uplifting-quotes-from-motivational-posters/)
 - [inspirational calm quotes](https://inspiration.allwomenstalk.com/keep-calm-and-carry-on-with-these-quotes/)
-- [small steps in right direction](https://inspiration.allwomenstalk.com/quotes-about-small-steps-that-will-inspire-your-personal-journey/)
-- [a bad day doesn't mean a bad life](https://inspiration.allwomenstalk.com/quotes-for-when-youre-sad/)
-- [not feeling beautiful](https://beauty.allwomenstalk.com/this-short-story-will-make-you-feel-beautiful/)
 - [inspire never stop learning quotes](https://inspiration.allwomenstalk.com/stimulating-quotes-thatll-inspire-you-to-learn/)
+- [uplifting posters](https://inspiration.allwomenstalk.com/the-most-uplifting-quotes-from-motivational-posters/)
+- [a bad day doesn't mean a bad life](https://inspiration.allwomenstalk.com/quotes-for-when-youre-sad/)
 - [site:allwomenstalk.com](https://lifestyle.allwomenstalk.com/quotes-for-your-bff-and-you/)
-- [30 Motivational Quotes for when You're Feeling dow...](https://health.allwomenstalk.com/motivational-quotes-for-when-youre-feeling-down/)
-- [11 Uplifting Quotes to Make You Feel Better ...](https://inspiration.allwomenstalk.com/uplifting-quotes-to-make-you-feel-better/)
+- [girl fashion quotes](https://funny.allwomenstalk.com/funny-fashion-quotes-every-woman-will-understand/)
+- [small steps in right direction](https://inspiration.allwomenstalk.com/quotes-about-small-steps-that-will-inspire-your-personal-journey/)
+- [not feeling beautiful](https://beauty.allwomenstalk.com/this-short-story-will-make-you-feel-beautiful/)
+- [30 Motivational Quotes for when You're Feeling down](https://health.allwomenstalk.com/motivational-quotes-for-when-youre-feeling-down/)
+- [11 Uplifting Quotes to Make You Feel Better](https://inspiration.allwomenstalk.com/uplifting-quotes-to-make-you-feel-better/)
 
 ## Site Information
 

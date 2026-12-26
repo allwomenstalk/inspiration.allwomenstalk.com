@@ -1,12 +1,12 @@
 ---
-title: "How to Handle Confrontation without Crying ..."
-description: "Stick to the Topic at Hand; It's Usually Not Personal; Remember You Can Cry Later; Keep Good Posture; Rehearse What You're Going to Say"
+title: "How to Handle Confrontation without Crying"
+description: "You can't go through life without having confrontations. Sometimes, the drama will come to you."
 url: "https://inspiration.allwomenstalk.com/how-to-handle-confrontation-without-crying/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2015-07-09"
 ---
 
-# How to Handle Confrontation without Crying ...
+# How to Handle Confrontation without Crying
 
 You can't go through life without having confrontations. Sometimes, the drama will come to you. Other times, you'll be forced to initiate confrontation for the sake of your own health and happiness. Either way, it can be hard to argue with someone without crying, which is why you should follow these tips to keep your cool:
 
@@ -42,18 +42,18 @@ Unfortunately, confrontations are a part of life, which is why you should prepar
 
 ## Related Posts
 
-- [how to get over the awkward stage in a relationshi...](https://love.allwomenstalk.com/ways-to-avoid-the-awkward-tension-after-an-argument/)
-- [taking advantage meaning](https://love.allwomenstalk.com/what-should-you-do-if-your-partner-takes-advantage-of-you/)
-- [positive attribute](https://inspiration.allwomenstalk.com/how-to-turn-your-jealousy-into-a-positive-thing/)
-- [how do i toughen up](https://inspiration.allwomenstalk.com/too-sensitive-ways-to-toughen-up/)
-- [it's not you it's me truth](https://love.allwomenstalk.com/when-its-not-you-its-me-is-the-truth/)
-- [sometimes all you need are your friends](https://teen.allwomenstalk.com/how-do-you-handle-being-left-out-by-friends/)
-- [friend lie](https://lifestyle.allwomenstalk.com/how-to-deal-with-your-friend-lying-to-you/)
-- [people that annoy you](https://lifestyle.allwomenstalk.com/how-to-establish-social-boundaries-with-people-who-annoy-you/)
 - [love 911 drama queen](https://inspiration.allwomenstalk.com/ways-to-get-over-your-drama-queen-tendencies-for-good/)
+- [people that annoy you](https://lifestyle.allwomenstalk.com/how-to-establish-social-boundaries-with-people-who-annoy-you/)
+- [sometimes all you need are your friends](https://teen.allwomenstalk.com/how-do-you-handle-being-left-out-by-friends/)
+- [positive attribute](https://inspiration.allwomenstalk.com/how-to-turn-your-jealousy-into-a-positive-thing/)
+- [friend lie](https://lifestyle.allwomenstalk.com/how-to-deal-with-your-friend-lying-to-you/)
+- [it's not you it's me truth](https://love.allwomenstalk.com/when-its-not-you-its-me-is-the-truth/)
+- [taking advantage meaning](https://love.allwomenstalk.com/what-should-you-do-if-your-partner-takes-advantage-of-you/)
 - [how to stay away from drama](https://lifestyle.allwomenstalk.com/ways-to-avoid-drama-on-your-social-media-accounts/)
-- [You Can Handle It ...](https://allwomenstalk.com/you-can-handle-it/)
-- [7 Ways to Stop Insulting Yourself when You're Upse...](https://inspiration.allwomenstalk.com/ways-to-stop-insulting-yourself-when-youre-upset/)
+- [how to get over the awkward stage in a relationship](https://love.allwomenstalk.com/ways-to-avoid-the-awkward-tension-after-an-argument/)
+- [how do i toughen up](https://inspiration.allwomenstalk.com/too-sensitive-ways-to-toughen-up/)
+- [You Can Handle It](https://allwomenstalk.com/you-can-handle-it/)
+- [7 Ways to Stop Insulting Yourself when You're Upset](https://inspiration.allwomenstalk.com/ways-to-stop-insulting-yourself-when-youre-upset/)
 
 ## Site Information
 

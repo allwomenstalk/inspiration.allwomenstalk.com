@@ -1,12 +1,12 @@
 ---
-title: "How to Handle a Bad Conversationalist ..."
-description: "Ask Them the Basics; Bring up Current Events; Ask Them if They’ve Traveled; Ask Them about Their Favorite TV Show or Movie; Be Positive"
+title: "How to Handle a Bad Conversationalist"
+description: "Handling a bad conversationalist can catch you off guard."
 url: "https://inspiration.allwomenstalk.com/tips-for-handling-a-bad-conversationalist-2/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# How to Handle a Bad Conversationalist ...
+# How to Handle a Bad Conversationalist
 
 Handling a bad conversationalist can catch you off guard. Whether there are lulls in the conversation, the other person gives you one-worded answers, or she starts talking your ear off, keeping a conversation going can take some skill. So, touch up your lip-gloss and give ‘em a big smile, because I’m going to show you seven tips on how to keep that conversation going when handling a bad conversationalist.
 
@@ -42,18 +42,18 @@ While handling a bad conversationalist can be tricky, learning how to be a good 
 
 ## Related Posts
 
-- [7 Helpful Ways to Stop Caring about What Others Th...](https://inspiration.allwomenstalk.com/helpful-ways-to-stop-caring-about-what-others-think-of-you/)
-- [7 Useful Tips for Learning the Gentle Art of Sayin...](https://inspiration.allwomenstalk.com/useful-tips-for-learning-the-gentle-art-of-saying-no/)
-- [manage others](https://inspiration.allwomenstalk.com/ways-to-manage-others-and-get-the-very-best-from-them/)
-- [7 Helpful Ways to Cope with Bullying ...](https://teen.allwomenstalk.com/helpful-ways-to-cope-with-bullying/)
-- [11 Interesting Ways to Identify a Negative Friends...](https://inspiration.allwomenstalk.com/interesting-ways-to-identify-a-negative-friendship/)
-- [7 Steps to Identifying a Negative Person ...](https://inspiration.allwomenstalk.com/steps-to-identifying-a-negative-person/)
+- [7 Helpful Ways to Cope with Bullying](https://teen.allwomenstalk.com/helpful-ways-to-cope-with-bullying/)
+- [7 Useful Tips for Learning the Gentle Art of Saying No](https://inspiration.allwomenstalk.com/useful-tips-for-learning-the-gentle-art-of-saying-no/)
 - [little t road rage](https://travel.allwomenstalk.com/ways-to-control-your-road-rage/)
+- [11 US Organizations to Turn to if You're Suffering Domestic Violence](https://health.allwomenstalk.com/us-organizations-to-turn-to-if-youre-suffering-domestic-violence/)
+- [7 Steps to Identifying a Negative Person](https://inspiration.allwomenstalk.com/steps-to-identifying-a-negative-person/)
+- [11 Interesting Ways to Identify a Negative Friendship](https://inspiration.allwomenstalk.com/interesting-ways-to-identify-a-negative-friendship/)
 - [how to deal with narcissists](https://inspiration.allwomenstalk.com/ways-to-deal-with-narcissists-in-your-life/)
-- [11 US Organizations to Turn to if You're Suffering...](https://health.allwomenstalk.com/us-organizations-to-turn-to-if-youre-suffering-domestic-violence/)
-- [7 Ways to Get Your Voice Heard ...](https://inspiration.allwomenstalk.com/ways-to-get-your-voice-heard/)
-- [8 Ways to Cut Short a Bad Date ...](https://allwomenstalk.com/8-ways-to-cut-short-a-bad-date/)
-- [8 Tips on Dealing with Annoying People ...](https://allwomenstalk.com/8-tips-on-dealing-with-annoying-people/)
+- [7 Ways to Get Your Voice Heard](https://inspiration.allwomenstalk.com/ways-to-get-your-voice-heard/)
+- [manage others](https://inspiration.allwomenstalk.com/ways-to-manage-others-and-get-the-very-best-from-them/)
+- [7 Helpful Ways to Stop Caring about What Others Think of You](https://inspiration.allwomenstalk.com/helpful-ways-to-stop-caring-about-what-others-think-of-you/)
+- [8 Ways to Cut Short a Bad Date](https://allwomenstalk.com/8-ways-to-cut-short-a-bad-date/)
+- [8 Tips on Dealing with Annoying People](https://allwomenstalk.com/8-tips-on-dealing-with-annoying-people/)
 
 ## Site Information
 

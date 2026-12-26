@@ -1,12 +1,12 @@
 ---
-title: "21 Things All Ladies Deserve in Life ..."
-description: "Respect; Safety; Unconditional Love; Self-respect; A Positive Body Image"
+title: "21 Things All Ladies Deserve in Life"
+description: "Why do we talk ourselves out of something we ought to have, some measure of happiness and joy that we know, on some level, that we deserve?"
 url: "https://inspiration.allwomenstalk.com/ladies-you-deserve-these-things-in-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-04-02"
 ---
 
-# 21 Things All Ladies Deserve in Life ...
+# 21 Things All Ladies Deserve in Life
 
 Why do we talk ourselves out of something we ought to have, some measure of happiness and joy that we know, on some level, that we deserve? This madness stops now, okay? Let's all agree that there are certain things we all deserve in life, and vow not to ever settle for less.
 
@@ -141,15 +141,15 @@ If you're willing to give a second chance, you ought to also receive a second ch
 - [30 things to do before 30 woman](https://lifestyle.allwomenstalk.com/things-every-woman-must-do-in-her-20s/)
 - [universal crush boy](https://love.allwomenstalk.com/17-types-of-crushes-every-girl-has-had-at-least-once/)
 - [broken heart sad girl drinking alcohol](https://funny.allwomenstalk.com/bathroom-convos-that-every-drunk-girl-has-had/)
-- [is being bossy a bad thing](https://lifestyle.allwomenstalk.com/this-is-why-its-better-to-be-a-bossy-girl/)
-- [depressed makeup look](https://inspiration.allwomenstalk.com/tips-for-those-who-are-not-depressed-but-feel-kinda-lost-in-life/)
-- [keep radiating positivity](https://inspiration.allwomenstalk.com/ways-to-radiate-positivity-for-insecure-girls/)
 - [short girl problems meme](https://funny.allwomenstalk.com/short-girl-problems-that-need-to-be-solved/)
+- [keep radiating positivity](https://inspiration.allwomenstalk.com/ways-to-radiate-positivity-for-insecure-girls/)
 - [coffee board scholarship](https://teen.allwomenstalk.com/college-scholarships-that-are-a-godsend/)
-- [can tall girls be cute](https://lifestyle.allwomenstalk.com/the-best-things-about-being-a-tall-girl/)
 - [ways to pamper your wife](https://beauty.allwomenstalk.com/ways-to-pamper-yourself-for-women-who-never-have-time/)
-- [8 Things Women do Better than Men ...](https://allwomenstalk.com/8-things-women-do-better-than-men/)
-- [10 Simple Things Women Want ...](https://allwomenstalk.com/10-simple-things-women-want/)
+- [is being bossy a bad thing](https://lifestyle.allwomenstalk.com/this-is-why-its-better-to-be-a-bossy-girl/)
+- [can tall girls be cute](https://lifestyle.allwomenstalk.com/the-best-things-about-being-a-tall-girl/)
+- [depressed makeup look](https://inspiration.allwomenstalk.com/tips-for-those-who-are-not-depressed-but-feel-kinda-lost-in-life/)
+- [8 Things Women do Better than Men](https://allwomenstalk.com/8-things-women-do-better-than-men/)
+- [10 Simple Things Women Want](https://allwomenstalk.com/10-simple-things-women-want/)
 
 ## Site Information
 

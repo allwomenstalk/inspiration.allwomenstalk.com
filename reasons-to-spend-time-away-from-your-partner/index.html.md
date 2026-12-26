@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Spend Time Away from Your Partner ..."
-description: "Reset Yourself; Decide on Your Own; Shop for You and You Alone; Focus on Career; Spend Time with Family"
+title: "7 Reasons to Spend Time Away from Your Partner"
+description: "This post on reasons to spend time away from your partner is inspired by a 20-day trip to the Philippines without my husband."
 url: "https://inspiration.allwomenstalk.com/reasons-to-spend-time-away-from-your-partner/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons to Spend Time Away from Your Partner ...
+# 7 Reasons to Spend Time Away from Your Partner
 
 This post on reasons to spend time away from your partner is inspired by a 20-day trip to the Philippines without my husband. Like any couple, our marriage is not perfect and we encounter challenges along the way, but we always try to work things out and remember that our love will always be greater than any problem that comes our way. We do realize the importance of spending time alone so. I'm sharing here seven reasons to spend time away from your partner:
 
@@ -42,18 +42,18 @@ How did you handle spending time alone? Or are you afraid to take this step?
 
 ## Related Posts
 
-- [i don't want to get married but my partner does](https://love.allwomenstalk.com/reasons-you-shouldnt-push-your-partner-to-get-married/)
-- [it's ok not to be perfect](https://inspiration.allwomenstalk.com/reasons-you-dont-need-to-be-perfect/)
-- [why you shouldn't compare yourself to others](https://inspiration.allwomenstalk.com/important-reasons-not-to-compare-yourself-with-others/)
-- [when he doesn't call you back](https://love.allwomenstalk.com/reasons-men-dont-call-women-back/)
-- [the risk of love](https://love.allwomenstalk.com/reasons-relationships-are-worth-the-risk-of-getting-hurt/)
-- [money talk.com](https://money.allwomenstalk.com/common-reasons-why-couples-avoid-the-money-talk/)
-- [funny excuses for not going to work](https://funny.allwomenstalk.com/of-the-lamest-excuses-for-not-doing-something/)
-- [indian single girl near me](https://love.allwomenstalk.com/perfect-responses-for-indian-girls-to-why-are-you-still-single/)
-- [be considerate quotes](https://inspiration.allwomenstalk.com/reasons-you-should-be-more-considerate-of-others/)
 - [do guys prefer makeup or no makeup](https://love.allwomenstalk.com/reasons-not-to-worry-about-your-partner-seeing-you-without-makeup/)
-- [7 Reasons to Love Single Life ...](https://lifestyle.allwomenstalk.com/reasons-to-love-single-life/)
-- [7 Reasons to Not Be Married ...](https://allwomenstalk.com/7-reasons-to-not-be-married/)
+- [be considerate quotes](https://inspiration.allwomenstalk.com/reasons-you-should-be-more-considerate-of-others/)
+- [indian single girl near me](https://love.allwomenstalk.com/perfect-responses-for-indian-girls-to-why-are-you-still-single/)
+- [funny excuses for not going to work](https://funny.allwomenstalk.com/of-the-lamest-excuses-for-not-doing-something/)
+- [money talk.com](https://money.allwomenstalk.com/common-reasons-why-couples-avoid-the-money-talk/)
+- [the risk of love](https://love.allwomenstalk.com/reasons-relationships-are-worth-the-risk-of-getting-hurt/)
+- [why you shouldn't compare yourself to others](https://inspiration.allwomenstalk.com/important-reasons-not-to-compare-yourself-with-others/)
+- [it's ok not to be perfect](https://inspiration.allwomenstalk.com/reasons-you-dont-need-to-be-perfect/)
+- [i don't want to get married but my partner does](https://love.allwomenstalk.com/reasons-you-shouldnt-push-your-partner-to-get-married/)
+- [when he doesn't call you back](https://love.allwomenstalk.com/reasons-men-dont-call-women-back/)
+- [7 Reasons to Love Single Life](https://lifestyle.allwomenstalk.com/reasons-to-love-single-life/)
+- [7 Reasons to Not Be Married](https://allwomenstalk.com/7-reasons-to-not-be-married/)
 
 ## Site Information
 

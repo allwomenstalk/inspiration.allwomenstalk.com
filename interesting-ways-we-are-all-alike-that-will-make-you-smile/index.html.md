@@ -1,12 +1,12 @@
 ---
-title: "21 Interesting Ways We Are All Alike That Will Make You Smile ..."
-description: "Food; Family; Friends; Dreams; Love"
+title: "21 Interesting Ways We Are All Alike That Will Make You Smile"
+description: "I honestly believe there are more ways we are all alike than different."
 url: "https://inspiration.allwomenstalk.com/interesting-ways-we-are-all-alike-that-will-make-you-smile/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-08-15"
 ---
 
-# 21 Interesting Ways We Are All Alike That Will Make You Smile ...
+# 21 Interesting Ways We Are All Alike That Will Make You Smile
 
 I honestly believe there are more ways we are all alike than different. So I decided to write this post to inspire us ladies to unite and focus on what we have in common. It really breaks my heart when I see division among people because they focus on what is different. I hope that this list of ways we are all alike will inspire you to love humanity a little more than before.
 
@@ -98,18 +98,18 @@ See, we really do have a lot in common. I'm sure you can think of other ways we 
 
 ## Related Posts
 
+- [paris smoky timeless](https://inspiration.allwomenstalk.com/timeless-pieces-of-advice-that-anyone-can-use-no-matter-what-your-age/)
+- [what is the difference between introverts and extroverts](https://lifestyle.allwomenstalk.com/differences-between-introverts-and-extroverts-that-are-eyeopening/)
+- [animal shaped phone cases](https://lifestyle.allwomenstalk.com/things-your-cell-phone-case-says-about-you/)
+- [values and principles in life](https://inspiration.allwomenstalk.com/principles-that-you-should-live-by-and-always-uphold/)
+- [friendship traits](https://lifestyle.allwomenstalk.com/traits-that-will-help-you-make-and-keep-friends/)
+- [benefits of making mistakes](https://lifestyle.allwomenstalk.com/reasons-you-need-to-make-mistakes-regularly/)
 - [you can be proud of yourself](https://inspiration.allwomenstalk.com/wonderful-things-about-yourself-that-you-should-be-proud-of/)
-- [what is the difference between introverts and extr...](https://lifestyle.allwomenstalk.com/differences-between-introverts-and-extroverts-that-are-eyeopening/)
+- [popular experiments](https://lifestyle.allwomenstalk.com/famous-psychology-experiments-that-showed-us-so-much-about-society/)
 - [skills to learn before 20](https://inspiration.allwomenstalk.com/lifesaving-skills-to-learn-before-you-reach-20/)
 - [why am i scared of hard work](https://lifestyle.allwomenstalk.com/characteristics-of-successful-people/)
-- [animal shaped phone cases](https://lifestyle.allwomenstalk.com/things-your-cell-phone-case-says-about-you/)
-- [paris smoky timeless](https://inspiration.allwomenstalk.com/timeless-pieces-of-advice-that-anyone-can-use-no-matter-what-your-age/)
-- [values and principles in life](https://inspiration.allwomenstalk.com/principles-that-you-should-live-by-and-always-uphold/)
-- [popular experiments](https://lifestyle.allwomenstalk.com/famous-psychology-experiments-that-showed-us-so-much-about-society/)
-- [benefits of making mistakes](https://lifestyle.allwomenstalk.com/reasons-you-need-to-make-mistakes-regularly/)
-- [friendship traits](https://lifestyle.allwomenstalk.com/traits-that-will-help-you-make-and-keep-friends/)
-- [5 Things to Make You Smile ...](https://allwomenstalk.com/5-things-to-make-you-smile/)
-- [5 Things to Make You Smile ...](https://allwomenstalk.com/5-things-to-make-you-smile-2/)
+- [5 Things to Make You Smile](https://allwomenstalk.com/5-things-to-make-you-smile/)
+- [5 Things to Make You Smile](https://allwomenstalk.com/5-things-to-make-you-smile-2/)
 
 ## Site Information
 

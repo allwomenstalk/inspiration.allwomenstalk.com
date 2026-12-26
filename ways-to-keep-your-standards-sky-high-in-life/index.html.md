@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Keep Your Standards Sky High in Life ..."
-description: "Know Your Worth; Don't Settle for Less; Know What You Want; Always Have Goals; Have Realistic Standards"
+title: "7 Ways to Keep Your Standards Sky High in Life"
+description: "Having high standards is sometimes thought of a negative thing, but what's so 'bad' or wrong with knowing our worth as individals and making sure we're…"
 url: "https://inspiration.allwomenstalk.com/ways-to-keep-your-standards-sky-high-in-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Keep Your Standards Sky High in Life ...
+# 7 Ways to Keep Your Standards Sky High in Life
 
 Having high standards is sometimes thought of a negative thing, but what's so 'bad' or wrong with knowing our worth as individals and making sure we're always getting what we deserve at the end of the day? Nothing! So please don't let anyone tell you otherwise. Keep reading for just a few great ways on how to keep you standards sky high in life as well as all the totally worthwhile benefits from each of them 😊 💖 ✨
 
@@ -56,16 +56,16 @@ It can also help to recognise any consequences your mistake may have had so that
 
 - [challenges to set yourself](https://inspiration.allwomenstalk.com/tough-challenges-to-set-for-yourself-if-you-aspire-to-go-big/)
 - [signs of a fast thinker](https://inspiration.allwomenstalk.com/clever-ways-to-help-you-be-a-quick-thinker/)
-- [smart ladki ka photo](https://inspiration.allwomenstalk.com/smart-girl-tips-to-always-livea-positive-life/)
-- [dope beauty](https://lifestyle.allwomenstalk.com/ways-to-be-dope/)
-- [being like no other](https://travel.allwomenstalk.com/ways-to-travel-differently-for-people-wanting-more-from-life/)
 - [learn one thing a day](https://inspiration.allwomenstalk.com/fascinating-ways-to-learn-more-about-life-every-single-day/)
-- [coming back from rock bottom](https://inspiration.allwomenstalk.com/ways-to-climb-back-up-when-youve-hit-rock-bottom/)
 - [ways of self reflection](https://inspiration.allwomenstalk.com/important-tips-to-help-you-do-self-reflection-the-right-way/)
+- [smart ladki ka photo](https://inspiration.allwomenstalk.com/smart-girl-tips-to-always-livea-positive-life/)
 - [how to attract someone psychologically](https://inspiration.allwomenstalk.com/mind-blowing-psychological-tips-to-use-if-you-want-to-attract-all-types-of-people/)
 - [invest in yourself](https://inspiration.allwomenstalk.com/ways-to-invest-in-yourself/)
-- [7 Ways to Improve Your Confidence ...](https://allwomenstalk.com/7-ways-to-improve-your-confidence/)
-- [7 Ways to Raise Your Self-Esteem ...](https://allwomenstalk.com/7-ways-to-raise-your-self-esteem/)
+- [being like no other](https://travel.allwomenstalk.com/ways-to-travel-differently-for-people-wanting-more-from-life/)
+- [coming back from rock bottom](https://inspiration.allwomenstalk.com/ways-to-climb-back-up-when-youve-hit-rock-bottom/)
+- [dope beauty](https://lifestyle.allwomenstalk.com/ways-to-be-dope/)
+- [7 Ways to Improve Your Confidence](https://allwomenstalk.com/7-ways-to-improve-your-confidence/)
+- [7 Ways to Raise Your Self-Esteem](https://allwomenstalk.com/7-ways-to-raise-your-self-esteem/)
 
 ## Site Information
 

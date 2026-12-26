@@ -1,12 +1,12 @@
 ---
-title: "7 Simple Motivational Tips for Freelancers ..."
-description: "Separate Work from Play; Hire a Studio or Office Space; Take Regular Breaks; Avoid Caffeine and Sugar; Resist Temptation"
+title: "7 Simple Motivational Tips for Freelancers"
+description: "If you work from home, you'll know that it can often be hard to drag yourself out of bed in the morning - motivational tips for freelancers seem to be…"
 url: "https://inspiration.allwomenstalk.com/simple-motivational-tips-for-freelancers/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Simple Motivational Tips for Freelancers ...
+# 7 Simple Motivational Tips for Freelancers
 
 If you work from home, you'll know that it can often be hard to drag yourself out of bed in the morning - motivational tips for freelancers seem to be everywhere online, but which ones actually work? Whether you're a freelance writer, graphic designer or artist, here are a few simple, motivational tips for freelancers that will really help to keep you on the right track - they work for me so I hope some of them will work for you too!
 
@@ -42,18 +42,18 @@ I hope some of these tips will help you to stay motivated this year - I know I'l
 
 ## Related Posts
 
+- [things to know before a job interview](https://money.allwomenstalk.com/things-to-know-before-your-job-interview/)
+- [how to sound professional on the phone](https://lifestyle.allwomenstalk.com/easy-ways-to-sound-more-professional/)
 - [how to get job references](https://money.allwomenstalk.com/easy-tips-to-help-you-get-a-new-job-without-references/)
 - [competition at work](https://lifestyle.allwomenstalk.com/ways-to-deal-with-competition-at-work/)
-- [how to sound professional on the phone](https://lifestyle.allwomenstalk.com/easy-ways-to-sound-more-professional/)
 - [how to work faster and smarter](https://lifestyle.allwomenstalk.com/ways-to-work-smarter-and-faster-on-your-computer/)
 - [surefire event staffing](https://money.allwomenstalk.com/surefire-ways-to-get-that-promotion-this-year/)
 - [job dignity](https://money.allwomenstalk.com/ways-to-resign-from-your-job-with-dignity/)
 - [advantages of working in different industries](https://lifestyle.allwomenstalk.com/advantages-of-working-for-an-employer/)
 - [when is the syep lottery](https://teen.allwomenstalk.com/types-of-jobs-you-may-receive-from-syep/)
-- [things to know before a job interview](https://money.allwomenstalk.com/things-to-know-before-your-job-interview/)
 - [value in work](https://money.allwomenstalk.com/essential-work-values-employers-look-for/)
-- [7 Tips for a Successful Freelancing Career ...](https://allwomenstalk.com/7-tips-for-a-successful-freelancing-career/)
-- [7 Tips to Survive Working from Home ...](https://allwomenstalk.com/7-tips-to-survive-working-from-home/)
+- [7 Tips for a Successful Freelancing Career](https://allwomenstalk.com/7-tips-for-a-successful-freelancing-career/)
+- [7 Tips to Survive Working from Home](https://allwomenstalk.com/7-tips-to-survive-working-from-home/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "The Monsters in Your Head ..."
-description: "I need a nightlight for my head, For that's where the monsters hide, The one's were all beneath my bed, But now they're all inside, I hear them moving in my…"
+title: "The Monsters in Your Head"
+description: "I need a nightlight for my head, For that's where the monsters hide, The one's were all beneath my bed, But now they're all inside, I hear them moving in…"
 url: "https://inspiration.allwomenstalk.com/the-monsters-in-your-head/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-10-26"
 ---
 
-# The Monsters in Your Head ...
+# The Monsters in Your Head
 
 I need a nightlight for my head,
 For that's where the monsters hide,
@@ -50,18 +50,18 @@ No one has the strength, the power, to restraint, accept, or disperse the demons
 
 ## Related Posts
 
-- [ginger vampire twilight](https://twilight.allwomenstalk.com/5-cool-werewolves/)
-- [10 Surprising Fun Facts About John Oliver and His ...](https://celebs.allwomenstalk.com/fun-facts-john-oliver-last-week-tonight/)
-- [Fewer Flight Delays Due to Ash Clouds ...](https://travel.allwomenstalk.com/fewer-flight-delays-due-to-ash-clouds/)
-- [20 Dying Professions ...](https://money.allwomenstalk.com/dying-professions/)
-- [Revolutionary Love in the Time ⏳ of Revolutionary ...](https://inspiration.allwomenstalk.com/revolutionary-love-in-the-time-of-revolutionary-hate/)
+- [Let's End Gossip Once and for All](https://lifestyle.allwomenstalk.com/how-to-end-gossip-once-and-for-all/)
+- [Revolutionary Love in the Time ⏳ of Revolutionary Hate](https://inspiration.allwomenstalk.com/revolutionary-love-in-the-time-of-revolutionary-hate/)
+- [20 Dying Professions](https://money.allwomenstalk.com/dying-professions/)
 - [newest harry potter](https://apps.allwomenstalk.com/wizards-unite-the-newest-harry-potter-game-fans-will-be-thrilled-by/)
-- [7 Organizations to Help Ukraine Right Now ...](https://allwomenstalk.com/organizations-help-ukraine/)
+- [7 Organizations to Help Ukraine Right Now](https://allwomenstalk.com/organizations-help-ukraine/)
+- [10 Surprising Fun Facts About John Oliver and His Hit Satirical Show](https://celebs.allwomenstalk.com/fun-facts-john-oliver-last-week-tonight/)
+- [Short Story : Attack of the Foyer](https://books.allwomenstalk.com/short-story-called-attack-of-the-foyer/)
 - [twilight character names](https://twilight.allwomenstalk.com/5-interesting-twilight-characters/)
-- [Let's End Gossip Once and for All ...](https://lifestyle.allwomenstalk.com/how-to-end-gossip-once-and-for-all/)
-- [Short Story : Attack of the Foyer ...](https://books.allwomenstalk.com/short-story-called-attack-of-the-foyer/)
-- [5 Reasons People Are Afraid of the Paranormal ...](https://twilight.allwomenstalk.com/5-reasons-people-are-afraid-of-the-paranormal/)
-- [5 Ghostly Facts ...](https://twilight.allwomenstalk.com/5-ghostly-facts/)
+- [ginger vampire twilight](https://twilight.allwomenstalk.com/5-cool-werewolves/)
+- [Fewer Flight Delays Due to Ash Clouds](https://travel.allwomenstalk.com/fewer-flight-delays-due-to-ash-clouds/)
+- [5 Reasons People Are Afraid of the Paranormal](https://twilight.allwomenstalk.com/5-reasons-people-are-afraid-of-the-paranormal/)
+- [5 Ghostly Facts](https://twilight.allwomenstalk.com/5-ghostly-facts/)
 
 ## Site Information
 

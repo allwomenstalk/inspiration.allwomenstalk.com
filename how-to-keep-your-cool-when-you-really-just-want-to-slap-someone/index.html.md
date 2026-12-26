@@ -1,12 +1,12 @@
 ---
-title: "How to Keep Your Cool when You Really Just Want to Slap Someone ..."
-description: "Walk Away 💃🏻; Breath Deeply 🌬; Distract Yourself 🍻📲📺; Get Some Exercise 🏋🏽; Retail Therapy! 👠🎒"
+title: "How to Keep Your Cool when You Really Just Want to Slap Someone"
+description: "People are going to piss you off, it's just a fact of life. One of the hardest things is managing anger when people offend you!"
 url: "https://inspiration.allwomenstalk.com/how-to-keep-your-cool-when-you-really-just-want-to-slap-someone/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Keep Your Cool when You Really Just Want to Slap Someone ...
+# How to Keep Your Cool when You Really Just Want to Slap Someone
 
 People are going to piss you off, it's just a fact of life. One of the hardest things is managing anger when people offend you! After all, there's nothing that can be done to actively remedy many irritating situations, so being angry is all there is! And it's usually people who are close to you who do and say things that cause your anger to rise! Fortunately, there are strategic techniques for managing your anger that won't escalate the situation and in fact, will cool you down and help you think rationally!
 
@@ -42,18 +42,18 @@ Just keep in mind that anger that lasts has no benefits whatsoever. In fact, it 
 
 ## Related Posts
 
-- [getting rid of toxic friends](https://inspiration.allwomenstalk.com/steps-to-removing-a-toxic-friend-from-your-life/)
-- [good and bad customer service stories](https://lifestyle.allwomenstalk.com/how-to-deal-with-bad-customer-service/)
+- [parents dont like me](https://love.allwomenstalk.com/how-to-deal-when-his-parents-dont-like-you/)
 - [moody partner in a relationship](https://love.allwomenstalk.com/how-to-deal-when-your-partner-is-moody/)
 - [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/negative-body-language-postures/)
-- [classy girlfriend](https://inspiration.allwomenstalk.com/how-to-deal-with-mean-girls-in-a-classy-way/)
-- [someone in a bubble](https://inspiration.allwomenstalk.com/how-to-recover-when-someone-bursts-your-bubble/)
+- [good and bad customer service stories](https://lifestyle.allwomenstalk.com/how-to-deal-with-bad-customer-service/)
 - [remove toxic person quotes](https://inspiration.allwomenstalk.com/ways-to-remove-toxic-people-from-your-life/)
 - [things soccer moms say](https://funny.allwomenstalk.com/ways-to-handle-a-crazy-soccer-parent/)
+- [someone in a bubble](https://inspiration.allwomenstalk.com/how-to-recover-when-someone-bursts-your-bubble/)
+- [getting rid of toxic friends](https://inspiration.allwomenstalk.com/steps-to-removing-a-toxic-friend-from-your-life/)
 - [how to get out of speeding tickets](https://lifestyle.allwomenstalk.com/how-to-talk-your-way-out-of-a-speeding-ticket/)
-- [parents dont like me](https://love.allwomenstalk.com/how-to-deal-when-his-parents-dont-like-you/)
-- [7 Reasons for Staying Calm when Someone Has Made Y...](https://lifestyle.allwomenstalk.com/reasons-for-staying-calm-when-someone-has-made-you-angry/)
-- [7 Ways to Stop Insulting Yourself when You're Upse...](https://inspiration.allwomenstalk.com/ways-to-stop-insulting-yourself-when-youre-upset/)
+- [classy girlfriend](https://inspiration.allwomenstalk.com/how-to-deal-with-mean-girls-in-a-classy-way/)
+- [7 Reasons for Staying Calm when Someone Has Made You Angry](https://lifestyle.allwomenstalk.com/reasons-for-staying-calm-when-someone-has-made-you-angry/)
+- [7 Ways to Stop Insulting Yourself when You're Upset](https://inspiration.allwomenstalk.com/ways-to-stop-insulting-yourself-when-youre-upset/)
 
 ## Site Information
 

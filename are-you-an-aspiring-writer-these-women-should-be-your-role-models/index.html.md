@@ -1,12 +1,12 @@
 ---
-title: "Inspiring Women Role Models for Girls Wanting to Be a Writer ..."
-description: "Meg Cabot; Mindy Kaling; Nora Ephron; Maya Angelou; Amy Poehler"
+title: "Inspiring Women Role Models for Girls Wanting to Be a Writer"
+description: "If you’re an aspiring writer, finding role models who do exactly what you want to do can be pretty tough."
 url: "https://inspiration.allwomenstalk.com/are-you-an-aspiring-writer-these-women-should-be-your-role-models/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Inspiring Women Role Models for Girls Wanting to Be a Writer ...
+# Inspiring Women Role Models for Girls Wanting to Be a Writer
 
 If you’re an aspiring writer, finding role models who do exactly what you want to do can be pretty tough. However, there are so many amazing female writers out there who have done a variety of different styles of writing that you’re sure to find someone who has a similar career to the one you’re aspiring towards. If you can’t find your favorite writer role model just yet, this list is sure to help you out!
 
@@ -56,18 +56,18 @@ Who inspires you as an aspiring writer? Let me know in the comments!
 
 ## Related Posts
 
-- [inspirational barbies](https://celebs.allwomenstalk.com/inspirational-dolls-that-beat-barbies/)
-- [mary lou retton plastic surgery](https://fitness.allwomenstalk.com/female-athletes-who-are-forever-our-she-roes/)
 - [channel for girls](https://lifestyle.allwomenstalk.com/most-informative-and-entertaining-youtube-channels-for-the-curious-mind/)
-- [classic female movie stars](https://movies.allwomenstalk.com/the-greatest-female-movie-characters/)
-- [literary heroines](https://books.allwomenstalk.com/every-woman-should-look-up-to-these-literary-heroines/)
+- [mary lou retton plastic surgery](https://fitness.allwomenstalk.com/female-athletes-who-are-forever-our-she-roes/)
 - [best qualities in a woman](https://inspiration.allwomenstalk.com/the-qualities-that-make-a-woman-stand-out/)
 - [taylor swifts squad](https://fashion.allwomenstalk.com/these-women-in-taylor-swifts-squad-may-be-the-ultimate-style-inspo/)
 - [queen bee movies](https://movies.allwomenstalk.com/queen-bees-from-movies-and-tv-you-cant-help-but-love/)
+- [classic female movie stars](https://movies.allwomenstalk.com/the-greatest-female-movie-characters/)
+- [literary heroines](https://books.allwomenstalk.com/every-woman-should-look-up-to-these-literary-heroines/)
 - [best paying jobs for females](https://money.allwomenstalk.com/the-best-paying-jobs-for-women-in/)
 - [dragon tattoos outline](https://beauty.allwomenstalk.com/drop-dead-gorgeous-dragon-tattoos/)
-- [50 Quotes to Empower and Inspire Women ...](https://lifestyle.allwomenstalk.com/quotes-to-empower-and-inspire-women/)
-- [9 Amazing Fictional Women Who Are Inspirational in...](https://inspiration.allwomenstalk.com/amazing-fictional-women-who-are-inspirational-in-my-life/)
+- [inspirational barbies](https://celebs.allwomenstalk.com/inspirational-dolls-that-beat-barbies/)
+- [50 Quotes to Empower and Inspire Women](https://lifestyle.allwomenstalk.com/quotes-to-empower-and-inspire-women/)
+- [9 Amazing Fictional Women Who Are Inspirational in My Life](https://inspiration.allwomenstalk.com/amazing-fictional-women-who-are-inspirational-in-my-life/)
 
 ## Site Information
 

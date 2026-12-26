@@ -1,12 +1,12 @@
 ---
-title: "15 Little Things That Can Make a Big Difference in Your Life ..."
-description: "Make a List of Things You Enjoy Doing and do at Least One Every Day; Learn One New Thing Every Day; Make a Calendar to De-clutter Your Home"
+title: "15 Little Things That Can Make a Big Difference in Your Life"
+description: "Sometimes one of the reasons we don’t change is because we try and take big steps or alter too much in one go and we become overwhelmed."
 url: "https://inspiration.allwomenstalk.com/little-things-that-can-make-a-big-difference-in-your-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-08-15"
 ---
 
-# 15 Little Things That Can Make a Big Difference in Your Life ...
+# 15 Little Things That Can Make a Big Difference in Your Life
 
 Sometimes one of the **reasons we don’t change** is because we try and take big steps or alter too much in one go and we become overwhelmed. If you’re going to eat an elephant, break it down into burgers! Eat a burger and soon the elephant has gone. You have changed habits, developed new ones and your life has improved. Need a menu of elephant burgers? Here you go – 15 **little things that can make a big difference in your life**.
 
@@ -72,18 +72,18 @@ Sometimes one of the **reasons we don’t change** is because we try and take bi
 
 ## Related Posts
 
-- [live luxuriously](https://lifestyle.allwomenstalk.com/how-to-live-a-luxurious-life-every-day/)
-- [how to pick yourself up when feeling low](https://inspiration.allwomenstalk.com/brilliant-ways-to-pick-yourself-up-when-youre-feeling-down/)
-- [tips for better study habits](https://teen.allwomenstalk.com/genius-tips-on-how-to-create-good-study-habits/)
-- [ikigai 10 regeln](https://health.allwomenstalk.com/the-rules-of-ikigai-to-lead-a-long-and-happy-life/)
-- [brilliant ways](https://inspiration.allwomenstalk.com/brilliant-ways-to-be-happier/)
-- [prepared for everything](https://inspiration.allwomenstalk.com/how-to-be-prepared-for-anything-life-throws-at-you/)
-- [sunday habits](https://lifestyle.allwomenstalk.com/sunday-habits-to-prepare-for-the-week-ahead/)
 - [tiger's den meaning](https://inspiration.allwomenstalk.com/chinese-proverbs-that-will-help-you-live-a-better-life/)
-- [how do i feel alive](https://inspiration.allwomenstalk.com/inspiring-ways-to-feel-alive-and-not-just-exist/)
+- [brilliant ways](https://inspiration.allwomenstalk.com/brilliant-ways-to-be-happier/)
+- [how to pick yourself up when feeling low](https://inspiration.allwomenstalk.com/brilliant-ways-to-pick-yourself-up-when-youre-feeling-down/)
+- [live luxuriously](https://lifestyle.allwomenstalk.com/how-to-live-a-luxurious-life-every-day/)
+- [prepared for everything](https://inspiration.allwomenstalk.com/how-to-be-prepared-for-anything-life-throws-at-you/)
 - [inspiring happiness](https://inspiration.allwomenstalk.com/inspiring-steps-to-happiness/)
-- [10 Things That Will Make You Happy ...](https://allwomenstalk.com/10-things-that-will-make-you-happy/)
-- [5 Things to Make You Happy ...](https://allwomenstalk.com/5-things-to-make-you-happy/)
+- [tips for better study habits](https://teen.allwomenstalk.com/genius-tips-on-how-to-create-good-study-habits/)
+- [sunday habits](https://lifestyle.allwomenstalk.com/sunday-habits-to-prepare-for-the-week-ahead/)
+- [how do i feel alive](https://inspiration.allwomenstalk.com/inspiring-ways-to-feel-alive-and-not-just-exist/)
+- [ikigai 10 regeln](https://health.allwomenstalk.com/the-rules-of-ikigai-to-lead-a-long-and-happy-life/)
+- [10 Things That Will Make You Happy](https://allwomenstalk.com/10-things-that-will-make-you-happy/)
+- [5 Things to Make You Happy](https://allwomenstalk.com/5-things-to-make-you-happy/)
 
 ## Site Information
 

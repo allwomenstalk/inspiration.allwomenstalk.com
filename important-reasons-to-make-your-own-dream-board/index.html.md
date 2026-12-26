@@ -1,12 +1,12 @@
 ---
-title: "7 Important Reasons to Make Your Own Dream Board ..."
-description: "Helps You Define Your Dreams; Silences Your Critics; It Engages Your Spirit; It Gives You a Visual; It Shows off Your Skills"
+title: "7 Important Reasons to Make Your Own Dream Board"
+description: "Until I was 27 years old, I had never even heard of a dream board, much less had a reason to make one."
 url: "https://inspiration.allwomenstalk.com/important-reasons-to-make-your-own-dream-board/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Important Reasons to Make Your Own Dream Board ...
+# 7 Important Reasons to Make Your Own Dream Board
 
 Until I was 27 years old, I had never even heard of a dream board, much less had a reason to make one. Then, a counselor I was seeing at the time asked me to make one. I participated, though I wasn’t too thrilled about it to be honest. Sure, I’m very creative, but I didn’t see how making a craft such as a dream board could really help me. After all, I knew what my dreams were, so why did putting them into a nice display really help them come true? I learned that as I clipped magazine images, sayings, and even created my own drawings on my dream board, that it actually wasn’t such a bad idea or a waste of time after all. A dream board is simple to make. All you do is get a large piece of cardboard or poster board, and cut out different images, sayings, and such that speak to you from magazines, books, etc. You can print images online if you want to, or create drawings yourself. Put on your favorite music for a couple hours and make a dream board. What you’ll see is that there are quite a few reasons to make one, and I’m going to tell you exactly what they are!
 
@@ -44,18 +44,18 @@ If you’re not sure how to make a dream board, check out these sources below. H
 
 ## Related Posts
 
-- [not spending christmas with family](https://lifestyle.allwomenstalk.com/reasons-to-stay-close-to-your-family/)
-- [reasons to visit the dominican republic](https://travel.allwomenstalk.com/best-reasons-to-visit-the-dominican-republic/)
-- [traveling the world in your 20s](https://travel.allwomenstalk.com/reasons-to-travel-the-world-solo-in-your-20s/)
-- [is there talking in the nutcracker](https://lifestyle.allwomenstalk.com/reasons-to-see-the-nutcracker-this-holiday-season/)
-- [what is the best thing about being a teenager](https://lifestyle.allwomenstalk.com/reasons-why-being-a-teenager-is-great/)
-- [another way to say follow your dreams](https://inspiration.allwomenstalk.com/reasons-to-follow-your-dreams-no-matter-what/)
 - [good reasons to have kids](https://parenting.allwomenstalk.com/awesome-and-fun-reasons-to-have-kids/)
-- [why should i be kind](https://lifestyle.allwomenstalk.com/reasons-why-being-kind-is-good-for-your-health/)
-- [reasons not to be a stay at home mom](https://parenting.allwomenstalk.com/reasons-to-become-a-stay-at-home-mom/)
+- [reasons to visit the dominican republic](https://travel.allwomenstalk.com/best-reasons-to-visit-the-dominican-republic/)
+- [not spending christmas with family](https://lifestyle.allwomenstalk.com/reasons-to-stay-close-to-your-family/)
+- [traveling the world in your 20s](https://travel.allwomenstalk.com/reasons-to-travel-the-world-solo-in-your-20s/)
+- [what is the best thing about being a teenager](https://lifestyle.allwomenstalk.com/reasons-why-being-a-teenager-is-great/)
 - [why we need faith in our life](https://lifestyle.allwomenstalk.com/important-reasons-you-need-faith-in-your-life/)
-- [8 Tops Reasons to Make Lists ...](https://lifestyle.allwomenstalk.com/tops-reasons-to-make-lists/)
-- [8 Reasons to Start Your Own Business ...](https://allwomenstalk.com/reasons-to-start-your-own-business/)
+- [reasons not to be a stay at home mom](https://parenting.allwomenstalk.com/reasons-to-become-a-stay-at-home-mom/)
+- [is there talking in the nutcracker](https://lifestyle.allwomenstalk.com/reasons-to-see-the-nutcracker-this-holiday-season/)
+- [another way to say follow your dreams](https://inspiration.allwomenstalk.com/reasons-to-follow-your-dreams-no-matter-what/)
+- [why should i be kind](https://lifestyle.allwomenstalk.com/reasons-why-being-kind-is-good-for-your-health/)
+- [8 Tops Reasons to Make Lists](https://lifestyle.allwomenstalk.com/tops-reasons-to-make-lists/)
+- [8 Reasons to Start Your Own Business](https://allwomenstalk.com/reasons-to-start-your-own-business/)
 
 ## Site Information
 

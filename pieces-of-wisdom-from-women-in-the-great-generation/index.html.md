@@ -1,12 +1,12 @@
 ---
-title: "25 Pieces of Wisdom from Great Women ..."
-description: "Live Each Day like It's Your Last One; After All, This is the Only Life You Have; Stay Present; Find the One Good Thing in Every Experience; Embrace Change"
+title: "25 Pieces of Wisdom from Great Women"
+description: "The Great Generation doesn't, to my knowledge, have a set definition in the same way as, say, Baby Boomers, Generation Y, Gen X, or the Greatest…"
 url: "https://inspiration.allwomenstalk.com/pieces-of-wisdom-from-women-in-the-great-generation/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-01-09"
 ---
 
-# 25 Pieces of Wisdom from Great Women ...
+# 25 Pieces of Wisdom from Great Women
 
 The Great Generation doesn't, to my knowledge, have a set definition in the same way as, say, Baby Boomers, Generation Y, Gen X, or the Greatest Generation, which is a term popularized by Tom Brokaw. It refers to people who lived through the Great Depression and World War II. I guess you could say that fits, though. You see, my mother-in-law coined the term to me while expressing her deep interest in the opinions and wisdom of women in their seventies, eighties, and nineties, and certainly centenarians, as well. A conversation with her over Christmas vacation inspired this post because I agree, I think there's much knowledge waiting to be passed down, woman to woman, generation to generation. This is just the start.
 
@@ -114,18 +114,18 @@ Do you know any members of the Great Generation? Have they shared any wisdom wit
 
 ## Related Posts
 
-- [Women Who Changed Your Life and You Didn't Even Kn...](https://lifestyle.allwomenstalk.com/these-women-changed-your-life-and-you-may-never-have-heard-of-them/)
-- [paris riche le bottomless](https://lifestyle.allwomenstalk.com/please-meet-allwomenstalks-perfect-reader/)
-- [Smart Ladies Will Love This Nerdy Version of 50 Sh...](https://books.allwomenstalk.com/smart-ladies-will-love-this-nerdy-version-of-shades/)
-- [22 Women on Fortune's Top 50 List That Have Us Scr...](https://lifestyle.allwomenstalk.com/career-goals-these-women-are-in-fortunes-top-50/)
-- [books about empowered women](https://books.allwomenstalk.com/feminist-books-thatll-make-you-feel-empowered/)
 - [can a woman be happy without a man](https://celebs.allwomenstalk.com/women-who-prove-you-can-be-happy-without-a-husband/)
-- [These Actresses Are the "ones to Watch" ...](https://movies.allwomenstalk.com/these-actresses-are-the-ones-to-watch/)
-- [Every Woman Should Know about the United State of ...](https://lifestyle.allwomenstalk.com/every-woman-should-know-about-the-united-state-of-women/)
-- [Inspiring Artwork to Follow Your Dreams for the Gi...](https://lifestyle.allwomenstalk.com/this-inspiring-artwork-will-push-you-to-follow-your-dreams/)
+- [books about empowered women](https://books.allwomenstalk.com/feminist-books-thatll-make-you-feel-empowered/)
+- [Women Who Changed Your Life and You Didn't Even Know It 🤔](https://lifestyle.allwomenstalk.com/these-women-changed-your-life-and-you-may-never-have-heard-of-them/)
+- [Inspiring Artwork to Follow Your Dreams for the Girls Who Feel They're Too out of Reach](https://lifestyle.allwomenstalk.com/this-inspiring-artwork-will-push-you-to-follow-your-dreams/)
+- [Smart Ladies Will Love This Nerdy Version of 50 Shades](https://books.allwomenstalk.com/smart-ladies-will-love-this-nerdy-version-of-shades/)
+- [22 Women on Fortune's Top 50 List That Have Us Screaming #CareerGoals](https://lifestyle.allwomenstalk.com/career-goals-these-women-are-in-fortunes-top-50/)
 - [misconceptions about women](https://inspiration.allwomenstalk.com/ridiculous-misconceptions-about-independent-women/)
-- [10 Favorite Quotes ...](https://allwomenstalk.com/10-favorite-quotes/)
-- [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)
+- [paris riche le bottomless](https://lifestyle.allwomenstalk.com/please-meet-allwomenstalks-perfect-reader/)
+- [These Actresses Are the "ones to Watch"](https://movies.allwomenstalk.com/these-actresses-are-the-ones-to-watch/)
+- [Every Woman Should Know about the United State of Women](https://lifestyle.allwomenstalk.com/every-woman-should-know-about-the-united-state-of-women/)
+- [10 Favorite Quotes](https://allwomenstalk.com/10-favorite-quotes/)
+- [7 Interesting Quotes](https://allwomenstalk.com/interesting-quotes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "A Plan to Make the Best of 2018 ..."
-description: "Find a Theme; Choose 12 Goals; Bucket List; Check in Monthly"
+title: "A Plan to Make the Best of 2018"
+description: "It's time to make a plan to make the best of 2018 ."
 url: "https://inspiration.allwomenstalk.com/plan-to-make-the-best-of/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# A Plan to Make the Best of 2018 ...
+# A Plan to Make the Best of 2018
 
 It's time to make a **plan to make the best of 2018**. With the end of the year fast approaching, the week between Christmas celebrations and New Year’s Eve celebration can often be a period of downtime where you can reflect on the year that has passed and what your hopes and ambitions are for the year ahead. If you find yourself full of turkey dinner and chocolate with nothing to do between the 26th and the 30th of December, then one great idea is to sit down and make a **plan to make the best of 2018**. Here are some handy tips to help you achieve the best plan possible.
 
@@ -28,18 +28,18 @@ At the end of each month, take a moment to sit down and reflect on the plan that
 
 ## Related Posts
 
-- [bullet journal ideas netflix](https://books.allwomenstalk.com/bullet-journal-spreads-to-inspire-your-own-journal/)
-- [loreal paris riche le stylo eye avant azure](https://inspiration.allwomenstalk.com/finding-where-my-passion-lies/)
+- [new year's bullet journal ideas](https://inspiration.allwomenstalk.com/bullet-journal-inspo-for-all-your-new-years-resolutions/)
 - [start a clean slate](https://apps.allwomenstalk.com/ways-to-get-a-clean-digital-slate/)
-- [over-scheduling](https://inspiration.allwomenstalk.com/how-to-stop-overscheduling-your-life/)
-- [how to get perspective](https://inspiration.allwomenstalk.com/ways-to-gain-more-perspective-in-your-life/)
+- [bullet journal ideas netflix](https://books.allwomenstalk.com/bullet-journal-spreads-to-inspire-your-own-journal/)
+- [how to be better in 2023](https://inspiration.allwomenstalk.com/ways-to-make-better-than/)
+- [loreal paris riche le stylo eye avant azure](https://inspiration.allwomenstalk.com/finding-where-my-passion-lies/)
+- [guerlain daisy red](https://inspiration.allwomenstalk.com/empowering-yojijukugo-to-start-your-day/)
 - [usclouding](https://inspiration.allwomenstalk.com/why-you-should-make-every-step-count/)
 - [starting the year strong](https://inspiration.allwomenstalk.com/how-to-start-the-year-off-strong/)
-- [new year's bullet journal ideas](https://inspiration.allwomenstalk.com/bullet-journal-inspo-for-all-your-new-years-resolutions/)
-- [guerlain daisy red](https://inspiration.allwomenstalk.com/empowering-yojijukugo-to-start-your-day/)
-- [how to be better in 2023](https://inspiration.allwomenstalk.com/ways-to-make-better-than/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [10 Best Destinations for 2012 ...](https://travel.allwomenstalk.com/best-destinations-for/)
+- [how to get perspective](https://inspiration.allwomenstalk.com/ways-to-gain-more-perspective-in-your-life/)
+- [over-scheduling](https://inspiration.allwomenstalk.com/how-to-stop-overscheduling-your-life/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [10 Best Destinations for 2012](https://travel.allwomenstalk.com/best-destinations-for/)
 
 ## Site Information
 

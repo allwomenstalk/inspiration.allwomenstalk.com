@@ -1,12 +1,12 @@
 ---
-title: "11 Most Inspiring Quotes from Albert Einstein to Help You Get Back on Your Feet ..."
-description: "Know Your Self-Worth; Never Give up; Don’t Be Afraid of Failure; Experience; Goals"
+title: "11 Most Inspiring Quotes from Albert Einstein to Help You Get Back on Your Feet"
+description: "Every time I’m feeling a little bit down, I like to read a couple of motivational quotes from Albert Einstein because this always helps me get back on my…"
 url: "https://inspiration.allwomenstalk.com/most-inspiring-quotes-from-albert-einstein-to-help-you-get-back-on-your-feet/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 11 Most Inspiring Quotes from Albert Einstein to Help You Get Back on Your Feet ...
+# 11 Most Inspiring Quotes from Albert Einstein to Help You Get Back on Your Feet
 
 Every time I’m feeling a little bit down, I like to read a couple of motivational quotes from Albert Einstein because this always helps me get back on my feet in no time. A lot of people consider Albert Einstein to be the most influential and most successful scientist to ever live and also, the father of modern physics. In 1921 he received the Nobel Prize in Physics and he published more than 300 scientific works and over 150 non-scientific works. Although he is an incredible scientist, he is also a huge source of motivation. As a child, no one trusted his abilities, his teachers rejected him and his colleagues mocked him. Despite all that, he never gave up; instead he did everything in his power to follow his dreams and now “his discoveries are foundations of the teachings in our science curriculum.” Here are 11 of the most motivational quotes from Albert Einstein that are really inspiring and which will help you see things from a different perspective:
 
@@ -82,18 +82,18 @@ Albert Einstein is definitely one of the most inspirational and motivational peo
 
 ## Related Posts
 
-- [did hazel and augustus sleep together](https://books.allwomenstalk.com/quotes-from-the-fault-in-our-stars-that-will-become-embedded-in-your-mind-forever/)
-- [teenage friendship quotes](https://teen.allwomenstalk.com/life-quotes-for-teenagers-to-abide-by/)
-- [ted talk on creativity](https://inspiration.allwomenstalk.com/ted-talks-about-creativity-that-will-inspire-you/)
-- [passion anais nin quotes](https://inspiration.allwomenstalk.com/captivating-quotes-by-anais-nin-that-will-change-your-life/)
-- [what others think of you quotes?](https://inspiration.allwomenstalk.com/inspiring-quotes-from-eleanor-roosevelt/)
 - [quotes from anna karenina](https://love.allwomenstalk.com/of-the-most-wonderful-quotes-about-love/)
+- [passion anais nin quotes](https://inspiration.allwomenstalk.com/captivating-quotes-by-anais-nin-that-will-change-your-life/)
+- [ted talk on creativity](https://inspiration.allwomenstalk.com/ted-talks-about-creativity-that-will-inspire-you/)
+- [teenage friendship quotes](https://teen.allwomenstalk.com/life-quotes-for-teenagers-to-abide-by/)
+- [did hazel and augustus sleep together](https://books.allwomenstalk.com/quotes-from-the-fault-in-our-stars-that-will-become-embedded-in-your-mind-forever/)
 - [quotes to lift your spirits](https://inspiration.allwomenstalk.com/quotes-from-friends-that-will-lift-your-spirits/)
 - [in every disaster there is an opportunity](https://inspiration.allwomenstalk.com/motivational-quotes-from-john-d-rockefeller/)
-- [motivational quote for tough times](https://inspiration.allwomenstalk.com/inspiring-quotes-that-will-help-you-get-through-tough-times/)
 - [riche le stylo shadow garnet](https://inspiration.allwomenstalk.com/motivational-quotes-on-success-that-will-make-your-day/)
-- [20 Most Amazing Quotes for Inspiration ...](https://lifestyle.allwomenstalk.com/most-amazing-quotes-for-inspiration/)
-- [11 Quotes to Live by ...](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
+- [what others think of you quotes?](https://inspiration.allwomenstalk.com/inspiring-quotes-from-eleanor-roosevelt/)
+- [motivational quote for tough times](https://inspiration.allwomenstalk.com/inspiring-quotes-that-will-help-you-get-through-tough-times/)
+- [20 Most Amazing Quotes for Inspiration](https://lifestyle.allwomenstalk.com/most-amazing-quotes-for-inspiration/)
+- [11 Quotes to Live by](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
 
 ## Site Information
 

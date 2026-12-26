@@ -1,12 +1,12 @@
 ---
-title: "How to Be in Total Control of Your Mind ..."
-description: "Know What You Want; Don't Be Afraid to Be Your Own Person; Speak up when You Don't like Something; Don't Listen to Negative Talk; Don't Stand for Gossip"
+title: "How to Be in Total Control of Your Mind"
+description: "Whether it's your parents, friends or your spouse, you might allow others to control your thinking and actions."
 url: "https://inspiration.allwomenstalk.com/how-to-be-in-total-control-of-your-mind/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2015-07-12"
 ---
 
-# How to Be in Total Control of Your Mind ...
+# How to Be in Total Control of Your Mind
 
 Whether it's your parents, friends or your spouse, you might allow others to control your thinking and actions. At the end of the day, you are your own person. Therefore, you're free to make your own decisions about life. If you feel others are trying to control your thinking, here are seven ways to be in total control of your mind.
 
@@ -44,18 +44,18 @@ What are other ways to be in total control of your mind?
 
 ## Related Posts
 
-- [inspire the uninspired](https://inspiration.allwomenstalk.com/feeling-uninspired-find-inspiration-in-these-things/)
-- [boring life](https://lifestyle.allwomenstalk.com/tips-to-stop-living-a-boring-life/)
+- [how to complete life](https://inspiration.allwomenstalk.com/things-thatll-make-your-life-feel-complete/)
+- [how can you achieve happiness](https://inspiration.allwomenstalk.com/how-keeping-it-real-will-keep-you-happy/)
+- [how to get smarter overnight](https://inspiration.allwomenstalk.com/the-habits-science-says-will-make-you-smarter/)
+- [moderate things](https://health.allwomenstalk.com/moderate-these-things-to-live-a-healthy-life/)
 - [riche le stylo eye primped and previous](https://lifestyle.allwomenstalk.com/do-these-things-tonight-for-a-better-tomorrow/)
+- [inspire the uninspired](https://inspiration.allwomenstalk.com/feeling-uninspired-find-inspiration-in-these-things/)
 - [how to live a happy life alone](https://inspiration.allwomenstalk.com/how-to-be-happy-being-alone/)
 - [beginner chakra](https://health.allwomenstalk.com/the-beginners-guide-to-the-chakras/)
-- [moderate things](https://health.allwomenstalk.com/moderate-these-things-to-live-a-healthy-life/)
-- [how to get smarter overnight](https://inspiration.allwomenstalk.com/the-habits-science-says-will-make-you-smarter/)
-- [how can you achieve happiness](https://inspiration.allwomenstalk.com/how-keeping-it-real-will-keep-you-happy/)
+- [boring life](https://lifestyle.allwomenstalk.com/tips-to-stop-living-a-boring-life/)
 - [embracing my own self worth](https://inspiration.allwomenstalk.com/how-to-realize-and-embrace-your-self-worth/)
-- [how to complete life](https://inspiration.allwomenstalk.com/things-thatll-make-your-life-feel-complete/)
-- [Finding Peace of Mind ...](https://allwomenstalk.com/finding-peace-of-mind-in-2021/)
-- [15 Ways to Declutter Your Mind ...](https://allwomenstalk.com/15-ways-to-declutter-your-mind/)
+- [Finding Peace of Mind](https://allwomenstalk.com/finding-peace-of-mind-in-2021/)
+- [15 Ways to Declutter Your Mind](https://allwomenstalk.com/15-ways-to-declutter-your-mind/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "These Charitable Celebrity Couples Are All about Giving Back ..."
-description: "Brad Pitt & Angelina Jolie; Jay-z & Beyonce; Will & Jada Pinkett Smith; Ben Affleck & Jennifer Garner; Keith Urban & Nicole Kidman"
+title: "These Charitable Celebrity Couples Are All about Giving Back"
+description: "It's so awesome to know that there are so many charitable celebrity couples that make giving back a priority."
 url: "https://inspiration.allwomenstalk.com/these-charitable-celebrity-couples-are-all-about-giving-back/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# These Charitable Celebrity Couples Are All about Giving Back ...
+# These Charitable Celebrity Couples Are All about Giving Back
 
 It's so awesome to know that there are so many charitable celebrity couples that make giving back a priority. Whether they're donating to disaster relief funds, starting foundations, or traveling to developing countries, these celebrities are doing a lot of good in the world and helping to make it a much better place. Here are some of the most charitable celebrity couples:
 
@@ -48,18 +48,18 @@ Can you think of other charitable celebrity couples?
 
 ## Related Posts
 
-- [most influential teenagers](https://celebs.allwomenstalk.com/in-case-you-missed-it-these-are-times-most-influential-teens/)
-- [celebrities photobombing](https://celebs.allwomenstalk.com/celebrity-photobombs-thatll-make-you-lol/)
-- [cameron diaz snoop high school](https://celebs.allwomenstalk.com/celebrities-who-went-to-high-school-together/)
-- [barrie james o'neill height](https://celebs.allwomenstalk.com/celebrity-couples-who-split-in/)
-- [celebrities just like us](https://celebs.allwomenstalk.com/just-like-us-celebrity-couples-who-love-a-little-pda/)
-- [selena gomez no makeup selfie](https://celebs.allwomenstalk.com/what-do-these-celebrities-look-like-without-makeup/)
-- [florence welch natural hair color](https://hair.allwomenstalk.com/these-fiery-celeb-redheads-will-finally-convince-you-to-take-the-plunge/)
-- [julianna hough plastic surgery](https://celebs.allwomenstalk.com/whoa-celebrity-doppelgangers-from-different-generations/)
-- [bromances](https://celebs.allwomenstalk.com/of-the-cutest-celebrity-bromances-of-all-time/)
 - [celebrities with weird kid names](https://celebs.allwomenstalk.com/celebrities-explain-their-reasoning-behind-their-strange-baby-names/)
-- [The Charity Wedding: above and beyond the Wedding ...](https://wedding.allwomenstalk.com/the-charity-wedding-above-and-beyond-the-wedding-industry/)
-- [Top Celebrity Philantrophists ...](https://celebs.allwomenstalk.com/top-celebrity-philantrophists/)
+- [bromances](https://celebs.allwomenstalk.com/of-the-cutest-celebrity-bromances-of-all-time/)
+- [julianna hough plastic surgery](https://celebs.allwomenstalk.com/whoa-celebrity-doppelgangers-from-different-generations/)
+- [cameron diaz snoop high school](https://celebs.allwomenstalk.com/celebrities-who-went-to-high-school-together/)
+- [celebrities photobombing](https://celebs.allwomenstalk.com/celebrity-photobombs-thatll-make-you-lol/)
+- [most influential teenagers](https://celebs.allwomenstalk.com/in-case-you-missed-it-these-are-times-most-influential-teens/)
+- [selena gomez no makeup selfie](https://celebs.allwomenstalk.com/what-do-these-celebrities-look-like-without-makeup/)
+- [celebrities just like us](https://celebs.allwomenstalk.com/just-like-us-celebrity-couples-who-love-a-little-pda/)
+- [barrie james o'neill height](https://celebs.allwomenstalk.com/celebrity-couples-who-split-in/)
+- [florence welch natural hair color](https://hair.allwomenstalk.com/these-fiery-celeb-redheads-will-finally-convince-you-to-take-the-plunge/)
+- [The Charity Wedding: above and beyond the Wedding Industry](https://wedding.allwomenstalk.com/the-charity-wedding-above-and-beyond-the-wedding-industry/)
+- [Top Celebrity Philantrophists](https://celebs.allwomenstalk.com/top-celebrity-philantrophists/)
 
 ## Site Information
 

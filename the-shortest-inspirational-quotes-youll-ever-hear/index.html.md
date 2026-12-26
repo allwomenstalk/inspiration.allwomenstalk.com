@@ -1,12 +1,12 @@
 ---
-title: "The 7 Shortest Inspirational Quotes You'll Ever Hear ..."
-description: "Be Yourself; Temporary Circumstances; Don't Hesitate; Challenges; Fountain"
+title: "The 7 Shortest Inspirational Quotes You'll Ever Hear"
+description: "You don't have to sit through an hourlong speech to be inspired. There are quotes that are short and sweet that'll motivate you."
 url: "https://inspiration.allwomenstalk.com/the-shortest-inspirational-quotes-youll-ever-hear/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# The 7 Shortest Inspirational Quotes You'll Ever Hear ...
+# The 7 Shortest Inspirational Quotes You'll Ever Hear
 
 You don't have to sit through an hourlong speech to be inspired. There are quotes that are short and sweet that'll motivate you. Here are a few brought to you by [realsimple.com](https://www.realsimple.com/work-life/life-strategies/inspiration-motivation/positive-quotes) that are only 6 words long:
 
@@ -56,18 +56,18 @@ What's your favorite quote of all time?
 
 ## Related Posts
 
-- [stories about dreams](https://love.allwomenstalk.com/the-short-story-thatll-urge-you-to-follow-your-dreams/)
-- [quotes about chasing people](https://celebs.allwomenstalk.com/adele-quotes-thatll-skyrocket-your-confidence/)
-- [harper lee quotes](https://celebs.allwomenstalk.com/inspirational-harper-lee-quotes-you-should-remember-her-by/)
-- [quotes about self appreciation](https://beauty.allwomenstalk.com/badass-quotes-thatll-give-your-self-esteem-a-boost/)
-- [powerful toni morrison quotes](https://inspiration.allwomenstalk.com/powerful-toni-morrison-quotes-to-push-you-through-life/)
-- [confusion quotes](https://inspiration.allwomenstalk.com/quotes-to-calm-you-down-when-youre-feeling-confused/)
-- [writing in snow](https://inspiration.allwomenstalk.com/inspirational-messages-written-in-the-snow/)
 - [quotes to help with a breakup](https://love.allwomenstalk.com/pinterest-quotes-to-help-you-through-your-breakup/)
-- [friendship is certainly the finest balm](https://inspiration.allwomenstalk.com/jane-austen-quotes-thatll-give-you-life-changing-advice/)
+- [confusion quotes](https://inspiration.allwomenstalk.com/quotes-to-calm-you-down-when-youre-feeling-confused/)
 - [tattoo keep going](https://beauty.allwomenstalk.com/these-motivational-tattoos-will-make-you-go-after-your-goals/)
-- [7 Stargirl Quotes to Inspire You ...](https://allwomenstalk.com/7-stargirl-quotes-to-inspire-you/)
-- [9 Inspiring Quotes to Lift Your Spirits ...](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
+- [stories about dreams](https://love.allwomenstalk.com/the-short-story-thatll-urge-you-to-follow-your-dreams/)
+- [harper lee quotes](https://celebs.allwomenstalk.com/inspirational-harper-lee-quotes-you-should-remember-her-by/)
+- [writing in snow](https://inspiration.allwomenstalk.com/inspirational-messages-written-in-the-snow/)
+- [powerful toni morrison quotes](https://inspiration.allwomenstalk.com/powerful-toni-morrison-quotes-to-push-you-through-life/)
+- [quotes about chasing people](https://celebs.allwomenstalk.com/adele-quotes-thatll-skyrocket-your-confidence/)
+- [friendship is certainly the finest balm](https://inspiration.allwomenstalk.com/jane-austen-quotes-thatll-give-you-life-changing-advice/)
+- [quotes about self appreciation](https://beauty.allwomenstalk.com/badass-quotes-thatll-give-your-self-esteem-a-boost/)
+- [7 Stargirl Quotes to Inspire You](https://allwomenstalk.com/7-stargirl-quotes-to-inspire-you/)
+- [9 Inspiring Quotes to Lift Your Spirits](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
 
 ## Site Information
 

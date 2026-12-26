@@ -1,12 +1,12 @@
 ---
-title: "7 Little Things to Remember to Raise Your Confidence ..."
-description: "You’re in Control; Music Works Wonders; Outside Influences inside; Others in the Same Boat; Learn to like Yourself"
+title: "7 Little Things to Remember to Raise Your Confidence"
+description: "If your flaws are keeping you up at night, there are ways to raise your confidence."
 url: "https://inspiration.allwomenstalk.com/little-things-to-remember-to-raise-your-confidence/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Little Things to Remember to Raise Your Confidence ...
+# 7 Little Things to Remember to Raise Your Confidence
 
 If your flaws are keeping you up at night, there are ways to raise your confidence. We all get bogged down by our imperfections, and focus more on the negative than the positive. If you want to raise your confidence, you’re going to have to stop criticizing yourself. In order to do so, keep these facts in mind:
 
@@ -42,18 +42,18 @@ Confidence will make you happier, keep your mind healthier, and help you feel mo
 
 ## Related Posts
 
-- [9 Interesting Tricks to Make Your New Habits Stick...](https://inspiration.allwomenstalk.com/interesting-tricks-to-make-your-new-habits-stick/)
-- [7 Important Habits That Will Make Your Life Simple...](https://inspiration.allwomenstalk.com/important-habits-that-will-make-your-life-simpler/)
+- [9 Interesting Tricks to Make Your New Habits Stick](https://inspiration.allwomenstalk.com/interesting-tricks-to-make-your-new-habits-stick/)
+- [7 Important Habits That Will Make Your Life Simpler](https://inspiration.allwomenstalk.com/important-habits-that-will-make-your-life-simpler/)
+- [7 Ways Artists Can Find Inspiration when Life is Mundane](https://inspiration.allwomenstalk.com/ways-artists-can-find-inspiration-when-life-is-mundane/)
+- [7 Stupendous Ways to Live a Better Life](https://inspiration.allwomenstalk.com/stupendous-ways-to-live-a-better-life/)
+- [7 Ways to Feel Younger Every Single Day](https://health.allwomenstalk.com/ways-to-feel-younger-every-single-day/)
 - [thinking positive benefits](https://inspiration.allwomenstalk.com/benefits-of-positive-thinking/)
-- [7 Ways Artists Can Find Inspiration when Life is M...](https://inspiration.allwomenstalk.com/ways-artists-can-find-inspiration-when-life-is-mundane/)
-- [7 Stupendous Ways to Live a Better Life ...](https://inspiration.allwomenstalk.com/stupendous-ways-to-live-a-better-life/)
-- [7 Running Rules I Live by and so Should You ...](https://running.allwomenstalk.com/running-rules-i-live-by-and-so-should-you/)
-- [7 Simple Ways to Boost Your Independence ...](https://inspiration.allwomenstalk.com/simple-ways-to-boost-your-independence/)
-- [7 Ways to Feel Younger Every Single Day ...](https://health.allwomenstalk.com/ways-to-feel-younger-every-single-day/)
 - [change for a better life](https://inspiration.allwomenstalk.com/ways-to-change-to-your-life-for-the-better/)
-- [7 Ways to Be a Student of Life ...](https://inspiration.allwomenstalk.com/ways-to-be-a-student-of-life/)
-- [7 Ways to Be More Confident ...](https://health.allwomenstalk.com/ways-to-be-more-confident/)
-- [7 Ways to Boost Your Sexual Confidence ...](https://allwomenstalk.com/7-ways-to-boost-your-sexual-confidence/)
+- [7 Simple Ways to Boost Your Independence](https://inspiration.allwomenstalk.com/simple-ways-to-boost-your-independence/)
+- [7 Running Rules I Live by and so Should You](https://running.allwomenstalk.com/running-rules-i-live-by-and-so-should-you/)
+- [7 Ways to Be a Student of Life](https://inspiration.allwomenstalk.com/ways-to-be-a-student-of-life/)
+- [7 Ways to Be More Confident](https://health.allwomenstalk.com/ways-to-be-more-confident/)
+- [7 Ways to Boost Your Sexual Confidence](https://allwomenstalk.com/7-ways-to-boost-your-sexual-confidence/)
 
 ## Site Information
 

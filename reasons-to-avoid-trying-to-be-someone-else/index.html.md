@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Avoid Trying to Be Someone else ..."
-description: "It's Not Physically Possible; You'll Never Be Happy; It Causes Long Term Emotional Problems; You Push People Away; You'll Become Lost"
+title: "7 Reasons to Avoid Trying to Be Someone else"
+description: "I spent hours recently going through all the reasons to avoid trying to be someone else. My friend kept comparing herself to those she idolized."
 url: "https://inspiration.allwomenstalk.com/reasons-to-avoid-trying-to-be-someone-else/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-11-04"
 ---
 
-# 7 Reasons to Avoid Trying to Be Someone else ...
+# 7 Reasons to Avoid Trying to Be Someone else
 
 I spent hours recently going through all the reasons to avoid trying to be someone else. My friend kept comparing herself to those she idolized. Of course, she always felt like she was coming up short. The truth is, you'll never be exactly like those you admire. Before you spend years trying, take a look at just a few of the reasons to avoid trying to be someone else. You might just find you're even more amazing than your idols.
 
@@ -42,18 +42,18 @@ It's fine to want to be more like someone else, but it's not healthy to always w
 
 ## Related Posts
 
-- [i swear too much](https://lifestyle.allwomenstalk.com/reasons-to-stop-swearing/)
-- [don't fight with your friends](https://lifestyle.allwomenstalk.com/important-reasons-not-to-fight-with-your-best-friend/)
-- [how to get on the property ladder](https://lifestyle.allwomenstalk.com/reasons-not-to-rush-to-get-on-the-property-ladder/)
-- [funny answer to why are you single](https://funny.allwomenstalk.com/funny-comebacks-to-the-why-are-you-still-single-question/)
 - [how to get rid of pessimism](https://inspiration.allwomenstalk.com/reasons-to-get-rid-of-pessimistic-friends-stat/)
-- [i ain't even mad gif](https://funny.allwomenstalk.com/reasons-im-not-a-bitch-just-sarcastic/)
-- [the longer you postpone working for your dreams](https://inspiration.allwomenstalk.com/reasons-you-might-be-delaying-pursuing-your-dreams/)
-- [how to move back in with your parents](https://lifestyle.allwomenstalk.com/reasons-you-shouldnt-move-back-in-with-your-parents/)
+- [funny answer to why are you single](https://funny.allwomenstalk.com/funny-comebacks-to-the-why-are-you-still-single-question/)
 - [things that are meant to be broken](https://inspiration.allwomenstalk.com/reasons-why-its-okay-to-be-broken/)
+- [don't fight with your friends](https://lifestyle.allwomenstalk.com/important-reasons-not-to-fight-with-your-best-friend/)
+- [how to move back in with your parents](https://lifestyle.allwomenstalk.com/reasons-you-shouldnt-move-back-in-with-your-parents/)
+- [i swear too much](https://lifestyle.allwomenstalk.com/reasons-to-stop-swearing/)
 - [reduced partying by in](https://lifestyle.allwomenstalk.com/reasons-to-party-less/)
-- [8 Reasons Not to Be Influenced by Media Images ...](https://allwomenstalk.com/8-reasons-not-to-be-influenced-by-media-images/)
-- [7 Reasons to Be Thankful for Who You Are ...](https://allwomenstalk.com/reasons-to-be-thankful-about-who-you-are/)
+- [i ain't even mad gif](https://funny.allwomenstalk.com/reasons-im-not-a-bitch-just-sarcastic/)
+- [how to get on the property ladder](https://lifestyle.allwomenstalk.com/reasons-not-to-rush-to-get-on-the-property-ladder/)
+- [the longer you postpone working for your dreams](https://inspiration.allwomenstalk.com/reasons-you-might-be-delaying-pursuing-your-dreams/)
+- [8 Reasons Not to Be Influenced by Media Images](https://allwomenstalk.com/8-reasons-not-to-be-influenced-by-media-images/)
+- [7 Reasons to Be Thankful for Who You Are](https://allwomenstalk.com/reasons-to-be-thankful-about-who-you-are/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Remember when Everything Seems to Be Going Wrong ..."
-description: "Most of Your Problems Are Temporary; You do Have Some Control of the Situation; Not Everything is Going Wrong"
+title: "7 Things to Remember when Everything Seems to Be Going Wrong"
+description: "There are a few things to remember when everything seems to be going wrong, aspects that will help you get through all the hard times you’ll have to face…"
 url: "https://inspiration.allwomenstalk.com/things-to-remember-when-everything-seems-to-be-going-wrong/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 7 Things to Remember when Everything Seems to Be Going Wrong ...
+# 7 Things to Remember when Everything Seems to Be Going Wrong
 
 There are a few things to remember when everything seems to be going wrong, aspects that will help you get through all the hard times you’ll have to face along the way. Sometimes the best thing you can do to brighten up your day is to avoid dwelling on what went wrong and to simply focus on what you want to do next. While I did the research for this little article I came across this very inspiring quote by Henry Ford that summarizes best what I wanted to say: “When everything seems to be going against you, remember that the airplane takes off against the wind, not with it.” A lot of the problems people have to face in life are inevitable and they still have to somehow find the strength to overcome them. Otherwise, by being stressed out and always feeling overwhelmed, they won’t do anything to improve their situation. So, here are a few things to remember when everything seems to be going wrong:
 
@@ -44,18 +44,18 @@ When you’re facing a challenge, it’s extremely important to never lose hope.
 
 ## Related Posts
 
+- [sister wives merchandise](https://movies.allwomenstalk.com/thought-provoking-lessons-learned-from-sister-wives/)
+- [uncomfortable situation at school](https://teen.allwomenstalk.com/awkward-high-school-situations-that-happened-to-most-of-us/)
 - [reminder to be happy](https://inspiration.allwomenstalk.com/powerful-reminders-of-what-matters-in-your-life/)
 - [twlight school](https://movies.allwomenstalk.com/lessons-from-twilight-we-should-all-learn/)
-- [bygones movie](https://movies.allwomenstalk.com/life-lessons-from-ally-mcbeal-you-simply-cant-ignore/)
-- [uncomfortable situation at school](https://teen.allwomenstalk.com/awkward-high-school-situations-that-happened-to-most-of-us/)
 - [it's okay to cry quotes](https://lifestyle.allwomenstalk.com/times-when-its-ok-to-cry/)
-- [things i take for granted](https://inspiration.allwomenstalk.com/things-to-never-take-for-granted/)
-- [beautiful in all aspects](https://inspiration.allwomenstalk.com/beautiful-aspects-about-you-that-make-you-unique/)
+- [bygones movie](https://movies.allwomenstalk.com/life-lessons-from-ally-mcbeal-you-simply-cant-ignore/)
 - [things everybody does](https://funny.allwomenstalk.com/funny-things-everyone-does-when-theyre-alone/)
+- [beautiful in all aspects](https://inspiration.allwomenstalk.com/beautiful-aspects-about-you-that-make-you-unique/)
+- [things i take for granted](https://inspiration.allwomenstalk.com/things-to-never-take-for-granted/)
 - [life skills that can help you save money](https://lifestyle.allwomenstalk.com/valuable-skills-that-could-save-your-life-in-an-emergency/)
-- [sister wives merchandise](https://movies.allwomenstalk.com/thought-provoking-lessons-learned-from-sister-wives/)
-- [7 Ways to Deal with a Bad Day ...](https://allwomenstalk.com/7-ways-to-deal-with-a-bad-day/)
-- [10 Ways to Fix a Bad Day ...](https://allwomenstalk.com/ways-to-fix-a-bad-day/)
+- [7 Ways to Deal with a Bad Day](https://allwomenstalk.com/7-ways-to-deal-with-a-bad-day/)
+- [10 Ways to Fix a Bad Day](https://allwomenstalk.com/ways-to-fix-a-bad-day/)
 
 ## Site Information
 

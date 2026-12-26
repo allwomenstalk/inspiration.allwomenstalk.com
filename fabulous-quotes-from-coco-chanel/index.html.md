@@ -1,12 +1,12 @@
 ---
-title: "7 Fabulous Quotes from Coco Chanel ..."
-description: "Uniqueness; Walls and Doors; Courageousness; Being Rich; Success"
+title: "7 Fabulous Quotes from Coco Chanel"
+description: "Even though she passed away in 1971, Coco Chanel is still one of the most famous female designers, and the quotes from Coco Chanel illustrate what a…"
 url: "https://inspiration.allwomenstalk.com/fabulous-quotes-from-coco-chanel/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Fabulous Quotes from Coco Chanel ...
+# 7 Fabulous Quotes from Coco Chanel
 
 Even though she passed away in 1971, Coco Chanel is still one of the most famous female designers, and the quotes from Coco Chanel illustrate what a strong icon she was. Coco Chanel had a very difficult childhood. Her mother passed away when she was still quite young, and her father placed her in an orphanage. Despite the tragedy of this, being placed in the orphanage may have been the best thing for Coco’s future, because it is where she learned to sew. Coco Chanel opened her first shop in 1910. She began by just selling hats, but she later expanded to perfume and clothes. The famous Chanel no. 5 was launched in the 1920s, and Chanel’s signature suit with a collarless jacket and fitted skirt was first made in 1925. Due to the depression and WWII, Coco did have to close her shop, but years later she was able re-launch her label. Although she never married, Coco is famous for having a relationship with a Nazi officer, for which she was suspected of being a spy. Obviously, she was an interesting, strong and smart woman, and these **quotes from Coco Chanel** reflect her wisdom.
 
@@ -56,18 +56,18 @@ Coco Chanel lived a very full and exciting life. She was a successful woman, who
 
 ## Related Posts
 
+- [olaf quotes from frozen](https://funny.allwomenstalk.com/frozen-quotes-to-use-in-your-everyday-life/)
+- [the boy done good](https://funny.allwomenstalk.com/frequently-misquoted-sayings-youll-love-to-read/)
 - [quote from adele](https://inspiration.allwomenstalk.com/adele-quotes-you-should-pay-attention-to/)
+- [great gatsby quotes about gatsby](https://inspiration.allwomenstalk.com/touching-quotes-from-the-great-gatsby/)
+- [the best thing one can do when it's raining is to let it rain meaning](https://inspiration.allwomenstalk.com/enlightening-quotes-about-acceptance/)
+- [jessica day character traits](https://funny.allwomenstalk.com/most-relatable-jessica-day-quotes-that-prove-youre-just-like-her/)
 - [jane austen quote](https://books.allwomenstalk.com/expressive-quotes-from-jane-austen/)
 - [divergent tris quotes](https://inspiration.allwomenstalk.com/moving-quotes-from-divergent/)
 - [see you in the future quotes](https://inspiration.allwomenstalk.com/quotes-about-the-future-to-help-you-stop-dwelling-on-the-past/)
-- [great gatsby quotes about gatsby](https://inspiration.allwomenstalk.com/touching-quotes-from-the-great-gatsby/)
-- [the best thing one can do when it's raining is to ...](https://inspiration.allwomenstalk.com/enlightening-quotes-about-acceptance/)
-- [the boy done good](https://funny.allwomenstalk.com/frequently-misquoted-sayings-youll-love-to-read/)
 - [quotes body confidence](https://teen.allwomenstalk.com/quotes-on-body-image-every-teen-should-know/)
-- [olaf quotes from frozen](https://funny.allwomenstalk.com/frozen-quotes-to-use-in-your-everyday-life/)
-- [jessica day character traits](https://funny.allwomenstalk.com/most-relatable-jessica-day-quotes-that-prove-youre-just-like-her/)
-- [Fashion Icons - 7 Things You Should Know about Coc...](https://allwomenstalk.com/fashion-icons-ae-7-things-what-you-should-know-about-coco-chanel/)
-- [7 Must Know Fashion Tips ...](https://allwomenstalk.com/7-must-know-fashion-tips/)
+- [Fashion Icons - 7 Things You Should Know about Coco Chanel](https://allwomenstalk.com/fashion-icons-ae-7-things-what-you-should-know-about-coco-chanel/)
+- [7 Must Know Fashion Tips](https://allwomenstalk.com/7-must-know-fashion-tips/)
 
 ## Site Information
 

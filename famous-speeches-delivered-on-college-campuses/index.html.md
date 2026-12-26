@@ -1,12 +1,12 @@
 ---
-title: "7 Famous Speeches Delivered on College Campuses ..."
-description: "John F. Kennedy, Rice University, Sept. 12, 1962; Steve Jobs, Stanford Commencement, June 12, 2005; Ronald Reagan, Moscow State University, May 31, 1988"
+title: "7 Famous Speeches Delivered on College Campuses"
+description: "One of the many differences between the UK and the US that occurred to me recently is that the US can boast a number of famous speeches delivered on…"
 url: "https://inspiration.allwomenstalk.com/famous-speeches-delivered-on-college-campuses/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Famous Speeches Delivered on College Campuses ...
+# 7 Famous Speeches Delivered on College Campuses
 
 One of the many differences between the UK and the US that occurred to me recently is that the US can boast a number of famous speeches delivered on college campuses. We’ve had many great orators in Britain through the ages and I don’t think any of them have had students as their audience. There is some kudos in being invited to address the Oxford Union, and the list of notables who have done this in the past includes US presidents, UK Prime Ministers, foreign heads of state, religious leaders and luminaries from the worlds of art, music, entertainment and the sciences. I think this is the only thing that comes close to famous speeches delivered on college campuses and here are some of the most memorable.
 
@@ -36,24 +36,25 @@ Marshall was the architect of the plan to help Europe rebuild after the devastat
 
 ## 7. Mahatma Gandhi, Banaras Hindu University, Feb. 4, 1916
 
-Obviously with taking place in 1916, there is no video available for this actual speech, but you can read a transcript here: _gandhi-manibhavan.org_. Although this speech did not take place in America, it is so momentous it deserves its place among the great speeches delivered on college campuses. Mahatma Gandhi was a man of extreme modesty but the small man’s speech at the Banaras Hindu University (known as Benares in English) stirred a movement that is undoubtedly the most significant in India’s history. Dressed in just a white cloak and a turban, he asked the rich people of India to put away their ornaments and hold them in trust for their fellow citizens. Though the words stirred a commotion among the listeners, they did set the foundation of India’s campaign for independence from Britain.
+_
+Obviously with taking place in 1916, there is no video available for this actual speech, but you can read a transcript here: gandhi-manibhavan.org_. Although this speech did not take place in America, it is so momentous it deserves its place among the great speeches delivered on college campuses. Mahatma Gandhi was a man of extreme modesty but the small man’s speech at the Banaras Hindu University (known as Benares in English) stirred a movement that is undoubtedly the most significant in India’s history. Dressed in just a white cloak and a turban, he asked the rich people of India to put away their ornaments and hold them in trust for their fellow citizens. Though the words stirred a commotion among the listeners, they did set the foundation of India’s campaign for independence from Britain.
 
 It must have been quite something to have been a student in the audience for these speeches. I wonder if they knew then just how impactful the words they were hearing would be? Have you ever heard an amazing speech? Who delivered it and where?
 
 ## Related Posts
 
-- [7 Awesome Reasons to Take Notes on Your Tablet in ...](https://teen.allwomenstalk.com/awesome-reasons-to-take-notes-on-your-tablet-in-class/)
-- [7 Things to Consider when Picking a University Deg...](https://teen.allwomenstalk.com/things-to-consider-when-picking-a-university-degree/)
-- [7 Lessons to Teach Your Daughter before She Starts...](https://parenting.allwomenstalk.com/lessons-to-teach-your-daughter-before-she-starts-college/)
-- [7 Major Differences between High School and Colleg...](https://teen.allwomenstalk.com/major-differences-between-high-school-and-college/)
-- [7 Tips to Help You Be a Part-Time Student ...](https://teen.allwomenstalk.com/tips-to-help-you-be-a-part-time-student/)
-- [9 Study Tips That Will Help You Pass Every Exam .....](https://teen.allwomenstalk.com/study-tips-that-will-help-you-pass-every-exam/)
-- [7 Tips for Being a Better All around Student ...](https://teen.allwomenstalk.com/tips-for-being-a-better-all-around-student/)
-- [7 Ways to Deal with College Burnout ...](https://teen.allwomenstalk.com/ways-to-deal-with-college-burnout/)
-- [7 Tips to Solve High School Issues ...](https://teen.allwomenstalk.com/tips-to-solve-high-school-issues/)
+- [7 Awesome Reasons to Take Notes on Your Tablet in Class](https://teen.allwomenstalk.com/awesome-reasons-to-take-notes-on-your-tablet-in-class/)
+- [7 Things to Consider when Picking a University Degree](https://teen.allwomenstalk.com/things-to-consider-when-picking-a-university-degree/)
+- [9 Study Tips That Will Help You Pass Every Exam](https://teen.allwomenstalk.com/study-tips-that-will-help-you-pass-every-exam/)
+- [7 Ways to Deal with College Burnout](https://teen.allwomenstalk.com/ways-to-deal-with-college-burnout/)
+- [7 Tips to Solve High School Issues](https://teen.allwomenstalk.com/tips-to-solve-high-school-issues/)
 - [classes that should be taught in school](https://teen.allwomenstalk.com/classes-that-should-be-taught-in-high-school/)
-- [7 Historical Moments ...](https://allwomenstalk.com/7-historical-moments/)
-- [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)
+- [7 Lessons to Teach Your Daughter before She Starts College](https://parenting.allwomenstalk.com/lessons-to-teach-your-daughter-before-she-starts-college/)
+- [7 Major Differences between High School and College](https://teen.allwomenstalk.com/major-differences-between-high-school-and-college/)
+- [7 Tips for Being a Better All around Student](https://teen.allwomenstalk.com/tips-for-being-a-better-all-around-student/)
+- [7 Tips to Help You Be a Part-Time Student](https://teen.allwomenstalk.com/tips-to-help-you-be-a-part-time-student/)
+- [7 Historical Moments](https://allwomenstalk.com/7-historical-moments/)
+- [7 Interesting Quotes](https://allwomenstalk.com/interesting-quotes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "#JustGotJingled: Shoppers Give Back to Strangers in a Beautiful Way ..."
-description: "JCPenny is a big believer in the gift of giving! The company released a new video that will warm your heart. \"We wanted to find out if it’s better to give or…"
+title: "#JustGotJingled: Shoppers Give Back to Strangers in a Beautiful Way"
+description: "JCPenny is a big believer in the gift of giving! The company released a new video that will warm your heart."
 url: "https://inspiration.allwomenstalk.com/justgotjingled-shoppers-surprise-strangers-with-gifts/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-10-23"
 ---
 
-# \#JustGotJingled: Shoppers Give Back to Strangers in a Beautiful Way ...
+# \#JustGotJingled: Shoppers Give Back to Strangers in a Beautiful Way
 
 JCPenny is a big believer in the gift of giving! The company released a new video that will warm your heart. "We wanted to find out if it’s better to give or receive, so we asked a few shoppers to surprise complete strangers with a gift," they wrote on the video's description. See how these unsuspecting customers reacted!
 
@@ -16,18 +16,18 @@ So sweet, right? How do you help give during the holiday season?
 
 ## Related Posts
 
-- [Snag a Great Gift for Your Mom for under $25 ...](https://gifts.allwomenstalk.com/great-christmas-gifts-for-your-mom-under-25/)
-- [7 Great Gifts for Soon-to-be Grads ...](https://gifts.allwomenstalk.com/great-gifts-for-soon-to-be-grads/)
-- [15 Pairs of Christmas Socks to Make You Smile ...](https://fashion.allwomenstalk.com/pairs-of-christmas-socks-to-make-you-smile/)
-- [15 Holiday Gifts for Your Boyfriend ...](https://love.allwomenstalk.com/holiday-gifts-for-your-boyfriend/)
-- [what to do when someone gives you a gift you don't...](https://inspiration.allwomenstalk.com/things-to-do-with-a-christmas-gift-you-dont-want/)
-- [The Lowdown: How to Return Christmas Gifts ...](https://money.allwomenstalk.com/the-lowdown-how-to-return-christmas-gifts/)
-- [46 Funny Christmas T Shirts for Some Festive Giggl...](https://funny.allwomenstalk.com/funny-christmas-t-shirts-for-some-festive-giggles/)
-- [gift ideas for little girls](https://lifestyle.allwomenstalk.com/gift-ideas-for-little-girls/)
-- [Holiday Gift Guide: 7 Cute Texting Gloves for Tech...](https://fashion.allwomenstalk.com/holiday-gift-guide-cute-texting-gloves-for-tech-lovers/)
+- [Snag a Great Gift for Your Mom for under $25](https://gifts.allwomenstalk.com/great-christmas-gifts-for-your-mom-under-25/)
+- [46 Funny Christmas T Shirts for Some Festive Giggles](https://funny.allwomenstalk.com/funny-christmas-t-shirts-for-some-festive-giggles/)
 - [gift wrapping tutorials](https://diy.allwomenstalk.com/fabulous-gift-wrapping-tutorials-for-the-holidays/)
-- [4 Etsy Totes for Your Wedding That Give Back ...](https://wedding.allwomenstalk.com/4-etsy-totes-for-your-wedding-that-give-back/)
-- [Vendor Spotlight: the Favour Shoppe ...](https://wedding.allwomenstalk.com/vendor-spotlight-the-favour-shoppe/)
+- [15 Pairs of Christmas Socks to Make You Smile](https://fashion.allwomenstalk.com/pairs-of-christmas-socks-to-make-you-smile/)
+- [The Lowdown: How to Return Christmas Gifts](https://money.allwomenstalk.com/the-lowdown-how-to-return-christmas-gifts/)
+- [Holiday Gift Guide: 7 Cute Texting Gloves for Tech Lovers](https://fashion.allwomenstalk.com/holiday-gift-guide-cute-texting-gloves-for-tech-lovers/)
+- [7 Great Gifts for Soon-to-be Grads](https://gifts.allwomenstalk.com/great-gifts-for-soon-to-be-grads/)
+- [what to do when someone gives you a gift you don't want](https://inspiration.allwomenstalk.com/things-to-do-with-a-christmas-gift-you-dont-want/)
+- [15 Holiday Gifts for Your Boyfriend](https://love.allwomenstalk.com/holiday-gifts-for-your-boyfriend/)
+- [gift ideas for little girls](https://lifestyle.allwomenstalk.com/gift-ideas-for-little-girls/)
+- [4 Etsy Totes for Your Wedding That Give Back](https://wedding.allwomenstalk.com/4-etsy-totes-for-your-wedding-that-give-back/)
+- [Vendor Spotlight: the Favour Shoppe](https://wedding.allwomenstalk.com/vendor-spotlight-the-favour-shoppe/)
 
 ## Site Information
 

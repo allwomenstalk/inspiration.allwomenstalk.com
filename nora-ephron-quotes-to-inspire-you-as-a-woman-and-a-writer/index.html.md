@@ -1,12 +1,12 @@
 ---
-title: "9 Nora Ephron Quotes to Inspire You as a Woman and a Writer ..."
-description: "“Which is One of the Most Delicious Things Available to Women, and More Particularly to Women than to Men, I Think. It’s Slightly Easier for Us to Shift, to…"
+title: "9 Nora Ephron Quotes to Inspire You as a Woman and a Writer"
+description: "I’m pretty sure that everyone has favorite Nora Ephron quotes. Whether you know it or not, you probably quote her all the time without realizing it."
 url: "https://inspiration.allwomenstalk.com/nora-ephron-quotes-to-inspire-you-as-a-woman-and-a-writer/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-01-11"
 ---
 
-# 9 Nora Ephron Quotes to Inspire You as a Woman and a Writer ...
+# 9 Nora Ephron Quotes to Inspire You as a Woman and a Writer
 
 I’m pretty sure that everyone has favorite Nora Ephron quotes. Whether you know it or not, you probably quote her all the time without realizing it. She’s responsible for some of the most classic romantic comedies, and she’s written a few amazing books. Whether she’s saying something profound about writing or simply writing about the most average topic in the most magical and beautiful way, these Nora Ephron quotes will make you want to drop everything and attempt to be a quarter of the writer she was.
 
@@ -51,17 +51,17 @@ What’s your favorite Nora Ephron quote? What’s your favorite Nora Ephron mov
 ## Related Posts
 
 - [learn to be patient quotes](https://inspiration.allwomenstalk.com/quotes-about-testing-times-to-give-you-the-power-to-persevere/)
-- [when you find someone as weird as you quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-that-help-you-admire-your-quirks/)
-- [love quotes with fire](https://love.allwomenstalk.com/inspiring-quotes-about-relationships-to-spark-the-fire/)
-- [simple quotes to live by](https://inspiration.allwomenstalk.com/simple-quotes-to-live-by/)
-- [regret nothing in french](https://inspiration.allwomenstalk.com/cheery-quotes-to-live-by-for-the-new-year/)
-- [audrey hepburn kindness quotes](https://inspiration.allwomenstalk.com/classic-audrey-hepburn-quotes-that-will-motivate-you/)
 - [yoga everywhere quotes](https://fitness.allwomenstalk.com/great-yoga-quotes-that-inspire-your-practice/)
 - [queen of quotes](https://inspiration.allwomenstalk.com/quotes-from-queen-elizabeth-that-will-make-you-think/)
+- [love quotes with fire](https://love.allwomenstalk.com/inspiring-quotes-about-relationships-to-spark-the-fire/)
 - [first you get the sugar quote](https://health.allwomenstalk.com/helpful-quotes-to-help-you-get-over-sugar-addiction/)
+- [regret nothing in french](https://inspiration.allwomenstalk.com/cheery-quotes-to-live-by-for-the-new-year/)
+- [audrey hepburn kindness quotes](https://inspiration.allwomenstalk.com/classic-audrey-hepburn-quotes-that-will-motivate-you/)
 - [glamour quotes](https://beauty.allwomenstalk.com/quotes-about-glamour-to-help-you-channel-your-inner-glamour-puss/)
-- [Top 10 Books Every Woman Should Read ...](https://allwomenstalk.com/top-10-books-every-woman-should-read/)
-- [9 Career Books Every Young Woman Should Read ...](https://books.allwomenstalk.com/career-books-every-young-woman-should-read/)
+- [when you find someone as weird as you quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-that-help-you-admire-your-quirks/)
+- [simple quotes to live by](https://inspiration.allwomenstalk.com/simple-quotes-to-live-by/)
+- [Top 10 Books Every Woman Should Read](https://allwomenstalk.com/top-10-books-every-woman-should-read/)
+- [9 Career Books Every Young Woman Should Read](https://books.allwomenstalk.com/career-books-every-young-woman-should-read/)
 
 ## Site Information
 

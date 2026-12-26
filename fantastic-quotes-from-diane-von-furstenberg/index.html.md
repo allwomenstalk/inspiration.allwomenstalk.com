@@ -1,12 +1,12 @@
 ---
-title: "7 Fantastic Quotes from Diane Von Furstenberg ..."
-description: "Your Relationship; Who You Want to Be; Be Yourself; Humiliation; Look for Light"
+title: "7 Fantastic Quotes from Diane Von Furstenberg"
+description: "Diane von Furstenberg is a fashion icon who also has a lot of insight into life, which is why the quotes from Diane von Furstenberg are inspiring."
 url: "https://inspiration.allwomenstalk.com/fantastic-quotes-from-diane-von-furstenberg/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 7 Fantastic Quotes from Diane Von Furstenberg ...
+# 7 Fantastic Quotes from Diane Von Furstenberg
 
 Diane von Furstenberg is a fashion icon who also has a lot of insight into life, which is why the quotes from Diane von Furstenberg are inspiring. In 1974 Diane created her signature wrap dress that put her name on the map. She quickly became a famous fashion designer and expanded her line. In 2005 she was given the Lifetime Achievement Award from the Council of Fashion Designers, and in 2012 she was named the most powerful woman in fashion. In addition to fashion, Diane has also established herself as a philanthropist and provides grants to women who display leadership and commitment to their causes. Because she is a successful and benevolent woman, the quotes from Diane von Furstenberg are incredibly inspirational.
 
@@ -58,18 +58,18 @@ Diane von Furstenberg is a woman for everyone to look up to. Not only is she suc
 
 ## Related Posts
 
-- [orange is the new black quotes](https://funny.allwomenstalk.com/funny-quotes-from-orange-is-the-new-black/)
-- [famous thoreau quotes](https://inspiration.allwomenstalk.com/contemplative-quotes-from-henry-david-thoreau-that-are-thought-provoking/)
-- [famous quotes on time management](https://inspiration.allwomenstalk.com/inspirational-time-management-quotes-that-will-help-you-stay-focused/)
-- [words for meditate](https://inspiration.allwomenstalk.com/single-inspirational-words-to-meditate-on/)
-- [end of school year quotes](https://teen.allwomenstalk.com/inspirational-quotes-to-help-you-finish-the-school-year/)
-- [anger buddha](https://inspiration.allwomenstalk.com/enlightening-words-of-wisdom-from-buddha/)
-- [7 Inspirational People Who Will Change Your Outloo...](https://inspiration.allwomenstalk.com/inspirational-people-who-will-change-your-outlook/)
-- [inspirational broken heart quotes](https://love.allwomenstalk.com/inspirational-quotes-for-the-broken-hearted/)
-- [best quotes by confucius](https://inspiration.allwomenstalk.com/philosophical-quotes-from-confucius/)
 - [ayn rand atlas shrugged quotes](https://inspiration.allwomenstalk.com/ayn-rand-quotes-to-inspire-your-inner-objectivist/)
-- [7 Daring Shoe Designs ...](https://shoes.allwomenstalk.com/daring-shoe-designs/)
-- [7 Fashionably Iconic Prints ...](https://fashion.allwomenstalk.com/7-fashionably-iconic-prints/)
+- [anger buddha](https://inspiration.allwomenstalk.com/enlightening-words-of-wisdom-from-buddha/)
+- [orange is the new black quotes](https://funny.allwomenstalk.com/funny-quotes-from-orange-is-the-new-black/)
+- [inspirational broken heart quotes](https://love.allwomenstalk.com/inspirational-quotes-for-the-broken-hearted/)
+- [famous quotes on time management](https://inspiration.allwomenstalk.com/inspirational-time-management-quotes-that-will-help-you-stay-focused/)
+- [end of school year quotes](https://teen.allwomenstalk.com/inspirational-quotes-to-help-you-finish-the-school-year/)
+- [words for meditate](https://inspiration.allwomenstalk.com/single-inspirational-words-to-meditate-on/)
+- [7 Inspirational People Who Will Change Your Outlook](https://inspiration.allwomenstalk.com/inspirational-people-who-will-change-your-outlook/)
+- [best quotes by confucius](https://inspiration.allwomenstalk.com/philosophical-quotes-from-confucius/)
+- [famous thoreau quotes](https://inspiration.allwomenstalk.com/contemplative-quotes-from-henry-david-thoreau-that-are-thought-provoking/)
+- [7 Daring Shoe Designs](https://shoes.allwomenstalk.com/daring-shoe-designs/)
+- [7 Fashionably Iconic Prints](https://fashion.allwomenstalk.com/7-fashionably-iconic-prints/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Inspirational Words on How to Embrace Being a Redhead ..."
-description: "Growing up a redhead, curly hair (most often frizzy due to humidity), freckles, and ridiculously white skin that never had any intention of turning into a…"
+title: "Inspirational Words on How to Embrace Being a Redhead"
+description: "Growing up a redhead, curly hair (most often frizzy due to humidity), freckles, and ridiculously white skin that never had any intention of turning into…"
 url: "https://inspiration.allwomenstalk.com/how-to-embrace-being-a-redhead/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
-# Inspirational Words on How to Embrace Being a Redhead ...
+# Inspirational Words on How to Embrace Being a Redhead
 
 Growing up a redhead, curly hair (most often frizzy due to humidity), freckles, and ridiculously white skin that never had any intention of turning into a tan, one could say I had no choice but to develop a personality first. As I hit puberty, I looked to beauty magazines to advise me on **how to embrace being a redhead** and a multitude of areas that I seriously needed help with. But the girls in those magazines looked nothing like me, and the advice I read about was completely useless. Honestly, by the time I followed their makeup guidelines I looked like a clown, and I would inevitably rub it off before an hour was even up. One time I rubbed a lemon all over my face and arms to “lighten” my freckles, as recommended by one of the magazines. I ended up with a nice thick layer of pulp, I was sticky, and best of all...my freckles got even bigger once I stepped outside. I was certain I was doomed to be single for the rest of my life. (All of that advice on getting a boyfriend was clearly a joke at that moment in time!).
 
@@ -20,18 +20,18 @@ I can honestly say that I have worked a lot on myself, always looking for improv
 
 ## Related Posts
 
+- [marilyn monroe body quotes](https://celebs.allwomenstalk.com/quotes-from-marilyn-monroe/)
+- [adultery book quotes](https://inspiration.allwomenstalk.com/quotes-from-paulo-coelho/)
+- [don t worry about things you can t control quotes](https://inspiration.allwomenstalk.com/quotes-about-worrying/)
+- [the two most important days in your life are the day you were born and the day you find out why.](https://inspiration.allwomenstalk.com/love-is-louder-quotes-for-when-youre-at-your-lowest/)
+- [you beautiful tropical fish](https://inspiration.allwomenstalk.com/quotes-from-leslie-knope/)
+- [boost up your day](https://inspiration.allwomenstalk.com/quotes-for-when-you-need-a-boost/)
+- [quotes about everything being ok](https://inspiration.allwomenstalk.com/quotes-to-remind-you-that-everything-will-be-ok/)
 - [tell it like it is quotes](https://love.allwomenstalk.com/quotes-about-love-that-tell-it-how-it-is/)
 - [dont quit poem meaning](https://books.allwomenstalk.com/dont-quit-a-poem-by-anonymous/)
 - [audrey hepburn i believe in being strong](https://celebs.allwomenstalk.com/audrey-hepburn-quote/)
-- [adultery book quotes](https://inspiration.allwomenstalk.com/quotes-from-paulo-coelho/)
-- [boost up your day](https://inspiration.allwomenstalk.com/quotes-for-when-you-need-a-boost/)
-- [don t worry about things you can t control quotes](https://inspiration.allwomenstalk.com/quotes-about-worrying/)
-- [you beautiful tropical fish](https://inspiration.allwomenstalk.com/quotes-from-leslie-knope/)
-- [the two most important days in your life are the d...](https://inspiration.allwomenstalk.com/love-is-louder-quotes-for-when-youre-at-your-lowest/)
-- [marilyn monroe body quotes](https://celebs.allwomenstalk.com/quotes-from-marilyn-monroe/)
-- [quotes about everything being ok](https://inspiration.allwomenstalk.com/quotes-to-remind-you-that-everything-will-be-ok/)
-- [9 Inspirational Quotes to Help Build Your Self-Est...](https://inspiration.allwomenstalk.com/inspirational-quotes-to-help-build-your-self-esteem/)
-- [7 Inspirational Quotes to Be the Best You Can Be ....](https://inspiration.allwomenstalk.com/inspirational-quotes-to-be-the-best-you-can-be/)
+- [9 Inspirational Quotes to Help Build Your Self-Esteem](https://inspiration.allwomenstalk.com/inspirational-quotes-to-help-build-your-self-esteem/)
+- [7 Inspirational Quotes to Be the Best You Can Be](https://inspiration.allwomenstalk.com/inspirational-quotes-to-be-the-best-you-can-be/)
 
 ## Site Information
 

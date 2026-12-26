@@ -1,12 +1,12 @@
 ---
-title: "17 Pieces of Advice I Would Give Any Teenage Girl out There ..."
-description: "Don't Give into Peer Pressure; Don't Dress Trashy; Don't Eat Diet Food; Your Skin Will Even Itself out Someday; Don't Allow a Guy to Ruin You"
+title: "17 Pieces of Advice I Would Give Any Teenage Girl out There"
+description: "Alright girls, whlie I may not be extremely wise just yet, I have reached the point of being an adult woman, and have tons of helpful advice for teenage…"
 url: "https://inspiration.allwomenstalk.com/pieces-of-advice-i-would-give-any-teenage-girl-out-there/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-04-15"
 ---
 
-# 17 Pieces of Advice I Would Give Any Teenage Girl out There ...
+# 17 Pieces of Advice I Would Give Any Teenage Girl out There
 
 Alright girls, whlie I may not be extremely wise just yet, I have reached the point of being an adult woman, and have tons of helpful advice for teenage girls to shell out. Oh, and if you think I don't know all about life's ups and downs, let me prove you wrong! I came from a perfect childhood, I'll admit, but my early childhood was disrupted by sexual abuse. Dealing with that in secret for years was hard enough, until divorce between my parents hit at age 16. Insecurity also led me to developing an eating disorder and going through a major depression at age 18, which left me dealing with an eating disorder for five years. Then at age 25, I lost my father in a car accident and went through a personal life crisis. To top it off, after that I was unemployed for two years with a college degree, and swarming in uncertainty, debt and fear. Yet, over the last three years of my life, I came through on top, recovered from my disorder, am now working in a career I'm passionate about, and somehow, by a miracle, I found the strength to survive it all. Yet, everyday I still feel deeply humbled by the grace I was shown by other people and am thankful I was stronger than I realized. As a teenage girl who had terrible self esteem, I can tell you that I've got tons of advice I would have given my former self, and while I may not be an expert on so many things, I am on a few! So, if it's okay, I would like to give any of you teenage ladies out there a few little pieces of advice to get you through the years when it can feel like the world is on the weight of your shoulders, but is really in the palm of your hands.
 
@@ -82,18 +82,18 @@ I realize I may have left a few things out, but based on my experiences, these a
 
 ## Related Posts
 
-- [of website girls](https://lifestyle.allwomenstalk.com/amazing-websites-every-girl-should-know-about-and-use/)
-- [teach your daughter to be strong](https://parenting.allwomenstalk.com/girl-power-messages-to-teach-your-daughter/)
-- [books to empower your daughter](https://parenting.allwomenstalk.com/fabulous-ways-to-empower-your-daughter/)
-- [names for aunts](https://teen.allwomenstalk.com/reasons-why-every-girl-needs-an-aunt/)
-- [starter wife phenomenon](https://inspiration.allwomenstalk.com/lessons-from-oprah-every-woman-can-learn-from/)
-- [things to do on your own as a woman](https://lifestyle.allwomenstalk.com/things-a-woman-should-do-on-her-own-at-least-once/)
-- [girls night out meaning](https://lifestyle.allwomenstalk.com/tips-for-planning-a-great-girls-night-out/)
 - [her bucket list](https://inspiration.allwomenstalk.com/things-every-woman-should-put-on-her-bucket-list-for/)
+- [girls night out meaning](https://lifestyle.allwomenstalk.com/tips-for-planning-a-great-girls-night-out/)
+- [starter wife phenomenon](https://inspiration.allwomenstalk.com/lessons-from-oprah-every-woman-can-learn-from/)
+- [books to empower your daughter](https://parenting.allwomenstalk.com/fabulous-ways-to-empower-your-daughter/)
 - [women buying cars](https://lifestyle.allwomenstalk.com/crucial-things-to-consider-before-buying-a-car-for-a-woman/)
 - [college girls making out](https://lifestyle.allwomenstalk.com/mistakes-every-college-girl-needs-to-make/)
-- [7 Tips on How to Be a Lady ...](https://lifestyle.allwomenstalk.com/tips-on-how-to-be-a-lady/)
-- [8 Tips for Sexually Active Teenage Girls ...](https://allwomenstalk.com/8-tips-to-teenage-girls-that-are-having-sex/)
+- [things to do on your own as a woman](https://lifestyle.allwomenstalk.com/things-a-woman-should-do-on-her-own-at-least-once/)
+- [of website girls](https://lifestyle.allwomenstalk.com/amazing-websites-every-girl-should-know-about-and-use/)
+- [teach your daughter to be strong](https://parenting.allwomenstalk.com/girl-power-messages-to-teach-your-daughter/)
+- [names for aunts](https://teen.allwomenstalk.com/reasons-why-every-girl-needs-an-aunt/)
+- [7 Tips on How to Be a Lady](https://lifestyle.allwomenstalk.com/tips-on-how-to-be-a-lady/)
+- [8 Tips for Sexually Active Teenage Girls](https://allwomenstalk.com/8-tips-to-teenage-girls-that-are-having-sex/)
 
 ## Site Information
 

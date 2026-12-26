@@ -1,12 +1,12 @@
 ---
-title: "21 Inspirational Quotes to Keep You Thankful in Life ..."
-description: "Small Heart; Be Thankful All Day; Appreciate What You Have; You've Come so Far; Gratitude Feeds Other Virtues"
+title: "21 Inspirational Quotes to Keep You Thankful in Life"
+description: "It's almost Thanksgiving and chances are you're evaluating what you're thankful for this year. Feeling a little down?"
 url: "https://inspiration.allwomenstalk.com/inspirational-quotes-thatll-help-you-stay-thankful/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-10-12"
 ---
 
-# 21 Inspirational Quotes to Keep You Thankful in Life ...
+# 21 Inspirational Quotes to Keep You Thankful in Life
 
 It's almost Thanksgiving and chances are you're evaluating what you're thankful for this year. Feeling a little down? Having trouble feeling gratitude? The truth is that the holidays can make people feel depressed and sad. Whether you need a reminder to stay thankful or you just want to do your best at feeling grateful this year, these quotes should help a lot.
 
@@ -140,18 +140,18 @@ Which of these quotes will you live by this Thanksgiving?
 
 ## Related Posts
 
-- [tattoo keep going](https://beauty.allwomenstalk.com/these-motivational-tattoos-will-make-you-go-after-your-goals/)
-- [confusion quotes](https://inspiration.allwomenstalk.com/quotes-to-calm-you-down-when-youre-feeling-confused/)
-- [stories about dreams](https://love.allwomenstalk.com/the-short-story-thatll-urge-you-to-follow-your-dreams/)
-- [friendship is certainly the finest balm](https://inspiration.allwomenstalk.com/jane-austen-quotes-thatll-give-you-life-changing-advice/)
-- [powerful toni morrison quotes](https://inspiration.allwomenstalk.com/powerful-toni-morrison-quotes-to-push-you-through-life/)
-- [quotes to help with a breakup](https://love.allwomenstalk.com/pinterest-quotes-to-help-you-through-your-breakup/)
 - [never hesitate quotes](https://inspiration.allwomenstalk.com/the-shortest-inspirational-quotes-youll-ever-hear/)
+- [quotes to help with a breakup](https://love.allwomenstalk.com/pinterest-quotes-to-help-you-through-your-breakup/)
+- [confusion quotes](https://inspiration.allwomenstalk.com/quotes-to-calm-you-down-when-youre-feeling-confused/)
+- [tattoo keep going](https://beauty.allwomenstalk.com/these-motivational-tattoos-will-make-you-go-after-your-goals/)
+- [stories about dreams](https://love.allwomenstalk.com/the-short-story-thatll-urge-you-to-follow-your-dreams/)
 - [harper lee quotes](https://celebs.allwomenstalk.com/inspirational-harper-lee-quotes-you-should-remember-her-by/)
-- [quotes about chasing people](https://celebs.allwomenstalk.com/adele-quotes-thatll-skyrocket-your-confidence/)
 - [writing in snow](https://inspiration.allwomenstalk.com/inspirational-messages-written-in-the-snow/)
-- [11 Quotes to Live by ...](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
-- [10 Funny Quotes to Live by ...](https://lifestyle.allwomenstalk.com/funny-quotes-to-live-by/)
+- [powerful toni morrison quotes](https://inspiration.allwomenstalk.com/powerful-toni-morrison-quotes-to-push-you-through-life/)
+- [quotes about chasing people](https://celebs.allwomenstalk.com/adele-quotes-thatll-skyrocket-your-confidence/)
+- [friendship is certainly the finest balm](https://inspiration.allwomenstalk.com/jane-austen-quotes-thatll-give-you-life-changing-advice/)
+- [11 Quotes to Live by](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
+- [10 Funny Quotes to Live by](https://lifestyle.allwomenstalk.com/funny-quotes-to-live-by/)
 
 ## Site Information
 

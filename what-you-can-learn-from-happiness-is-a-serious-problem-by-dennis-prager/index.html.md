@@ -1,12 +1,12 @@
 ---
-title: "A Serious Look at Happiness ..."
-description: "You Have Full Control over the Mood You Project; The Mood You Project Will Affect Everybody else in Your Vicinity; Acting How You Feel is Childish"
+title: "A Serious Look at Happiness"
+description: "You might not give it much conscious thought as you go about your daily life but the issue of happiness is with you always."
 url: "https://inspiration.allwomenstalk.com/what-you-can-learn-from-happiness-is-a-serious-problem-by-dennis-prager/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-04-04"
 ---
 
-# A Serious Look at Happiness ...
+# A Serious Look at Happiness
 
 You might not give it much conscious thought as you go about your daily life but the issue of happiness is with you always. Everything you do, every action you take, every decision you make, will impact your happiness either positively or negatively even though you don't think it at the time. Dennis Prager has some interesting thoughts on happiness in his book "Happiness is a Serious Problem" I'd like to share with you.
 
@@ -76,16 +76,16 @@ I find the idea that you can control your happiness and it also influences peopl
 
 - [success what people think it looks like](https://inspiration.allwomenstalk.com/this-is-what-success-looks-like/)
 - [thoughts of a man](https://love.allwomenstalk.com/the-right-man-will-make-you-think-these-happy-thoughts/)
-- [is it illegal to drive by someone's house](https://lifestyle.allwomenstalk.com/weve-all-done-these-stalkerish-things-once-or-twice/)
-- [eyes too big for stomach](https://food.allwomenstalk.com/truths-youll-recognize-if-your-eyes-are-bigger-than-your-stomach/)
-- [hard truth about life](https://lifestyle.allwomenstalk.com/the-cold-hard-truth-about-life-as-a-millennial/)
-- [out of the abundance of the heart the mouth speak](https://lifestyle.allwomenstalk.com/reasons-you-should-always-speak-from-the-heart/)
 - [judge judy if it doesn't make sense](https://inspiration.allwomenstalk.com/learn-your-own-self-worth-according-to-judge-judy/)
-- [a thing to remember](https://lifestyle.allwomenstalk.com/things-you-should-always-remember/)
-- [your tears are precious](https://lifestyle.allwomenstalk.com/if-you-are-sensitive-dont-waste-your-tears-on-these-things/)
 - [things millenials like](https://lifestyle.allwomenstalk.com/millennials-are-sick-and-tired-of-hearing-these-things/)
-- [Finding Peace of Mind ...](https://allwomenstalk.com/finding-peace-of-mind-in-2021/)
-- [It's a Happier World, after All ...](https://allwomenstalk.com/its-a-happier-world-after-all/)
+- [eyes too big for stomach](https://food.allwomenstalk.com/truths-youll-recognize-if-your-eyes-are-bigger-than-your-stomach/)
+- [your tears are precious](https://lifestyle.allwomenstalk.com/if-you-are-sensitive-dont-waste-your-tears-on-these-things/)
+- [out of the abundance of the heart the mouth speak](https://lifestyle.allwomenstalk.com/reasons-you-should-always-speak-from-the-heart/)
+- [a thing to remember](https://lifestyle.allwomenstalk.com/things-you-should-always-remember/)
+- [hard truth about life](https://lifestyle.allwomenstalk.com/the-cold-hard-truth-about-life-as-a-millennial/)
+- [is it illegal to drive by someone's house](https://lifestyle.allwomenstalk.com/weve-all-done-these-stalkerish-things-once-or-twice/)
+- [Finding Peace of Mind](https://allwomenstalk.com/finding-peace-of-mind-in-2021/)
+- [It's a Happier World, after All](https://allwomenstalk.com/its-a-happier-world-after-all/)
 
 ## Site Information
 

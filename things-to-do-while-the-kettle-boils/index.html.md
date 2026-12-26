@@ -1,12 +1,12 @@
 ---
-title: "7 Things to do While the Kettle Boils ..."
-description: "Get a Mini Workout in; Tidy up; Get Educated or Be Inspired; Make a Phone Call; Write Your Grocery List"
+title: "7 Things to do While the Kettle Boils"
+description: "Things to do while the kettle boils fill those few minutes that would otherwise be wasted."
 url: "https://inspiration.allwomenstalk.com/things-to-do-while-the-kettle-boils/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Things to do While the Kettle Boils ...
+# 7 Things to do While the Kettle Boils
 
 Things to do while the kettle boils fill those few minutes that would otherwise be wasted. When you’re under time pressure, every second matters and while everyone shouts “learn to multi-task,” this isn’t always the most productive way to maximize your time. Waiting for water to boil, however, is a perfect opportunity to get something done. Instead of hanging around the kitchen waiting for the steam to appear, there are things to do while the kettle boils.
 
@@ -44,18 +44,18 @@ I’m sure if you put your mind to it, there are lots of things you can do while
 
 ## Related Posts
 
-- [7 Frugal Ways to Attack Boredom This Weekend ...](https://money.allwomenstalk.com/frugal-ways-to-attack-boredom-this-weekend/)
-- [what things to do on christmas eve](https://lifestyle.allwomenstalk.com/simple-cozy-things-to-do-on-christmas-eve/)
+- [7 Frugal Ways to Attack Boredom This Weekend](https://money.allwomenstalk.com/frugal-ways-to-attack-boredom-this-weekend/)
 - [kids cooking thanksgiving](https://parenting.allwomenstalk.com/ways-to-entertain-kids-while-thanksgiving-cooks/)
-- [7 Things to do in the Shower Other than Just Wash ...](https://beauty.allwomenstalk.com/things-to-do-in-the-shower-other-than-just-wash/)
+- [7 Things to do in the Shower Other than Just Wash](https://beauty.allwomenstalk.com/things-to-do-in-the-shower-other-than-just-wash/)
 - [best infographics ever](https://lifestyle.allwomenstalk.com/best-party-infographics-for-the-best-party-ever/)
-- [7 Ways to Celebrate New Year with the Kids ...](https://parenting.allwomenstalk.com/ways-to-celebrate-new-year-with-the-kids/)
-- [7 Christmassy Things to do This December ...](https://lifestyle.allwomenstalk.com/christmassy-things-to-do-this-december/)
+- [7 Christmassy Things to do This December](https://lifestyle.allwomenstalk.com/christmassy-things-to-do-this-december/)
 - [things to do during winter break college students](https://lifestyle.allwomenstalk.com/fun-ideas-for-students-stuck-on-campus-during-winter-break/)
-- [7 Ways to Celebrate the Holidays with Presence Not...](https://inspiration.allwomenstalk.com/ways-to-celebrate-the-holidays-with-presence-not-presents/)
-- [Try This if You Need to Get into the Holiday Spiri...](https://inspiration.allwomenstalk.com/ways-to-get-into-the-holiday-spirit-quickly/)
-- [10 Summer Activities to Keep Cool ...](https://lifestyle.allwomenstalk.com/summer-activities-to-keep-cool/)
-- [7 Ways to Have Fun This Winter ...](https://allwomenstalk.com/7-ways-to-have-fun-this-winter/)
+- [Try This if You Need to Get into the Holiday Spirit Quickly](https://inspiration.allwomenstalk.com/ways-to-get-into-the-holiday-spirit-quickly/)
+- [7 Ways to Celebrate New Year with the Kids](https://parenting.allwomenstalk.com/ways-to-celebrate-new-year-with-the-kids/)
+- [what things to do on christmas eve](https://lifestyle.allwomenstalk.com/simple-cozy-things-to-do-on-christmas-eve/)
+- [7 Ways to Celebrate the Holidays with Presence Not Presents](https://inspiration.allwomenstalk.com/ways-to-celebrate-the-holidays-with-presence-not-presents/)
+- [10 Summer Activities to Keep Cool](https://lifestyle.allwomenstalk.com/summer-activities-to-keep-cool/)
+- [7 Ways to Have Fun This Winter](https://allwomenstalk.com/7-ways-to-have-fun-this-winter/)
 
 ## Site Information
 

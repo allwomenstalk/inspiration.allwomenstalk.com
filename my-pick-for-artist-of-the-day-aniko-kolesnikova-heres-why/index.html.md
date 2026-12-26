@@ -1,12 +1,12 @@
 ---
-title: "My Pick for Artist of the Day? Aniko Kolesnikova... Here's Why ..."
-description: "Indian Elephant Cover; Indian Elephant Detail; Floral Journal Cover; Floral Journal Detail; Nature's Footprint Cover"
+title: "My Pick for Artist of the Day? Aniko Kolesnikova... Here's Why"
+description: "Latvian artist Aniko Kolesnikova (also known as Mandarin Duck) is my artist of the day, for her awe-inspiring, incredibly detailed... book covers!"
 url: "https://inspiration.allwomenstalk.com/my-pick-for-artist-of-the-day-aniko-kolesnikova-heres-why/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-29"
 ---
 
-# My Pick for Artist of the Day? Aniko Kolesnikova... Here's Why ...
+# My Pick for Artist of the Day? Aniko Kolesnikova... Here's Why
 
 Latvian artist Aniko Kolesnikova (also known as Mandarin Duck) is my artist of the day, for her awe-inspiring, incredibly detailed... book covers! I know it sounds like an odd medium, but truly, her polymer clay book covers are true art. Behold a few of her covers, below. And while we're at it, a few of her trinket boxes, too, because they're amazing, too.
 
@@ -104,24 +104,24 @@ To see more of Aniko's work, visit [mandarin-duck.com](http://www.mandarin-duck.
 
 ## Related Posts
 
-- [maxim taylor swift](https://celebs.allwomenstalk.com/this-is-why-taylor-swift-topped-maxims-hot/)
 - [kate mara white dress](https://celebs.allwomenstalk.com/youve-got-to-swipe-a-few-of-kate-maras-looks-this-summer/)
-- [cara delevingne victoria's secret](https://celebs.allwomenstalk.com/here-are-multiple-talents-of-cara-delevingne/)
 - [kim k highlights](https://celebs.allwomenstalk.com/kim-k-is-pregnant-again-how-about-some-highlights-from-her-first-time-around/)
-- [lea seydoux christian louboutin](https://movies.allwomenstalk.com/meet-lea-seydoux-the-new-bond-girl/)
-- [celebsfor](https://hair.allwomenstalk.com/check-out-these-gorgeous-celebs-with-killer-side-parts/)
-- [taylor swift long hair with bangs](https://hair.allwomenstalk.com/lets-take-a-moment-to-admire-taylor-swifts-hair-shall-we/)
+- [maxim taylor swift](https://celebs.allwomenstalk.com/this-is-why-taylor-swift-topped-maxims-hot/)
 - [priceless stone](https://jewelry.allwomenstalk.com/priceless-stones-even-jennifer-aniston-would-be-jealous-of/)
 - [deepika padukone fashion style](https://fashion.allwomenstalk.com/fabulous-looks-from-deepika-padukone/)
+- [taylor swift long hair with bangs](https://hair.allwomenstalk.com/lets-take-a-moment-to-admire-taylor-swifts-hair-shall-we/)
 - [kyle jenner weight](https://celebs.allwomenstalk.com/times-kylie-jenner-proved-that-some-weight-gain-is-hot/)
+- [celebsfor](https://hair.allwomenstalk.com/check-out-these-gorgeous-celebs-with-killer-side-parts/)
+- [cara delevingne victoria's secret](https://celebs.allwomenstalk.com/here-are-multiple-talents-of-cara-delevingne/)
+- [lea seydoux christian louboutin](https://movies.allwomenstalk.com/meet-lea-seydoux-the-new-bond-girl/)
 - [The Weekend Read
 
 the Weekend Read
 
-Today's Frid...](https://allwomenstalk.com/the-weekend-readthe-weekend-readtodays-frid/)
+Today's Frid](https://allwomenstalk.com/the-weekend-readthe-weekend-readtodays-frid/)
 - [The Weekend Read:
 
-from the Best of the Best in...](https://allwomenstalk.com/the-weekend-readfrom-the-best-of-the-best-in/)
+from the Best of the Best in](https://allwomenstalk.com/the-weekend-readfrom-the-best-of-the-best-in/)
 
 ## Site Information
 

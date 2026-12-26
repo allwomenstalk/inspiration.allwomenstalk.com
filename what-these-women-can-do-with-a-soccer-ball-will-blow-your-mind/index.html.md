@@ -1,12 +1,12 @@
 ---
-title: "What These Women Can do with a Soccer Ball Will Blow Your Mind ..."
-description: "Red Bulls' 2014 Street Style World Final was home to the best of the best freestyler soccer jugglers. It was held in Salvador, Brazil this year and the…"
+title: "What These Women Can do with a Soccer Ball Will Blow Your Mind"
+description: "Red Bulls' 2014 Street Style World Final was home to the best of the best freestyler soccer jugglers."
 url: "https://inspiration.allwomenstalk.com/what-these-women-can-do-with-a-soccer-ball-will-blow-your-mind/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# What These Women Can do with a Soccer Ball Will Blow Your Mind ...
+# What These Women Can do with a Soccer Ball Will Blow Your Mind
 
 Red Bulls' 2014 Street Style World Final was home to the best of the best freestyler soccer jugglers. It was held in Salvador, Brazil this year and the finalists in the female division will make your jaw drop. If you're wondering how it all works, here are the rules: both competitors have three minutes (three rounds of 30 seconds each) to show off their best moves and tricks. The hype of the crowd makes this awesome video even cooler to watch.
 
@@ -16,18 +16,18 @@ Unbelievable, right?! Do you think Melody deserved the win?
 
 ## Related Posts
 
-- [loreal riche le stylo smoky endless pearl](https://music.allwomenstalk.com/bitch-in-business-all-about-that-bass-parody-is-all-about-girl-power/)
-- [turban trend](https://fashion.allwomenstalk.com/women-rocking-the-turban-trend/)
-- [feminist zines](https://lifestyle.allwomenstalk.com/feminst-zines-you-need-to-check-out/)
-- [female comedy youtubers](https://funny.allwomenstalk.com/funny-women-on-youtube-worth-subscribing-to/)
-- [marigay mckee powers](https://fashion.allwomenstalk.com/women-bosses-in-the-fashion-world-to-inspire-you/)
 - [octogenarian woman](https://inspiration.allwomenstalk.com/absolutely-admirable-octogenarian-women/)
-- [funny female empowerment quotes](https://funny.allwomenstalk.com/funny-quotes-from-female-comedians-about-womanhood/)
-- [ashley buzzfeed](https://apps.allwomenstalk.com/funny-women-on-twitter-you-should-be-following/)
-- [who played the women’s parts in the theater?](https://movies.allwomenstalk.com/crossdressing-female-roles-played-by-male-actors/)
+- [female comedy youtubers](https://funny.allwomenstalk.com/funny-women-on-youtube-worth-subscribing-to/)
+- [loreal riche le stylo smoky endless pearl](https://music.allwomenstalk.com/bitch-in-business-all-about-that-bass-parody-is-all-about-girl-power/)
 - [misconceptions about feminism](https://lifestyle.allwomenstalk.com/common-misconceptions-about-feminism/)
-- [Three Things Every Woman Should Give a Try ...](https://allwomenstalk.com/three-things-every-woman-should-give-a-try/)
-- [Here's How These Women do It All with a Jam-Packed...](https://inspiration.allwomenstalk.com/heres-how-these-women-do-it-all-with-a-jam-packed-schedule/)
+- [marigay mckee powers](https://fashion.allwomenstalk.com/women-bosses-in-the-fashion-world-to-inspire-you/)
+- [turban trend](https://fashion.allwomenstalk.com/women-rocking-the-turban-trend/)
+- [funny female empowerment quotes](https://funny.allwomenstalk.com/funny-quotes-from-female-comedians-about-womanhood/)
+- [who played the women’s parts in the theater?](https://movies.allwomenstalk.com/crossdressing-female-roles-played-by-male-actors/)
+- [ashley buzzfeed](https://apps.allwomenstalk.com/funny-women-on-twitter-you-should-be-following/)
+- [feminist zines](https://lifestyle.allwomenstalk.com/feminst-zines-you-need-to-check-out/)
+- [Three Things Every Woman Should Give a Try](https://allwomenstalk.com/three-things-every-woman-should-give-a-try/)
+- [Here's How These Women do It All with a Jam-Packed Schedule](https://inspiration.allwomenstalk.com/heres-how-these-women-do-it-all-with-a-jam-packed-schedule/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Why Lying is Bad for Your Self-Esteem ..."
-description: "Lying Breaks down Trust; Telling the Truth Makes You Appear Brave; Telling the Truth Reduces Stress; Lying is a Symptom of a Bigger Problem"
+title: "7 Reasons Why Lying is Bad for Your Self-Esteem"
+description: "There are a lot of reasons why lying is bad for your self-esteem."
 url: "https://inspiration.allwomenstalk.com/reasons-why-lying-is-bad-for-your-self-esteem/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Reasons Why Lying is Bad for Your Self\-Esteem ...
+# 7 Reasons Why Lying is Bad for Your Self\-Esteem
 
 There are a lot of reasons why lying is bad for your self-esteem. Lying is never a good decision; it can cost you money, friends and in the long term, it can seriously affect your well-being. Sadly, lying is a common behavior problem for people nowadays, and even though a lot of people agree that lying is bad, they just can’t stop. This behavior actually affects their choices, impacts their happiness and damages their self-esteem. Here are a few very obvious reasons why lying is bad for your self-esteem that you should consider, especially if your goal is to live a happy, meaningful and fulfilled life:
 
@@ -44,18 +44,18 @@ Lying can seriously affect your self-esteem and cause you a lot of harm in the l
 
 ## Related Posts
 
-- [ex is in a rebound relationship](https://love.allwomenstalk.com/reasons-why-rebound-relationships-are-a-mistake/)
-- [stepmom problems](https://parenting.allwomenstalk.com/difficulties-of-being-a-stepmother-and-why-you-encounter-them/)
-- [men who can t commit](https://love.allwomenstalk.com/reasons-he-wont-commit/)
-- [why does my parents compare me to others](https://parenting.allwomenstalk.com/reasons-not-to-compare-your-child-with-others/)
-- [is it wrong to date your best friend's ex](https://love.allwomenstalk.com/reasons-never-to-date-a-friends-ex/)
-- [why won''t my weight budge](https://weightloss.allwomenstalk.com/real-reasons-why-the-scale-wont-budge/)
 - [my daughter blames me for everything](https://parenting.allwomenstalk.com/reasons-to-stop-blaming-your-parents/)
+- [ex is in a rebound relationship](https://love.allwomenstalk.com/reasons-why-rebound-relationships-are-a-mistake/)
+- [men who can t commit](https://love.allwomenstalk.com/reasons-he-wont-commit/)
+- [why won''t my weight budge](https://weightloss.allwomenstalk.com/real-reasons-why-the-scale-wont-budge/)
+- [is it wrong to date your best friend's ex](https://love.allwomenstalk.com/reasons-never-to-date-a-friends-ex/)
+- [why does my parents compare me to others](https://parenting.allwomenstalk.com/reasons-not-to-compare-your-child-with-others/)
 - [deserve to be loved](https://love.allwomenstalk.com/reasons-why-you-deserve-love/)
+- [stepmom problems](https://parenting.allwomenstalk.com/difficulties-of-being-a-stepmother-and-why-you-encounter-them/)
 - [is forced affection abuse](https://parenting.allwomenstalk.com/reasons-not-to-force-physical-affection-from-children/)
 - [signs you're being taken advantage of at work](https://money.allwomenstalk.com/signs-youre-too-nice-at-work-and-why-thats-a-bad-thing/)
-- [7 Reasons Never to Lie to Your Teen ...](https://parenting.allwomenstalk.com/7-reasons-never-to-lie-to-your-teen/)
-- [7 Reasons People Lie ...](https://allwomenstalk.com/7-reasons-people-lie/)
+- [7 Reasons Never to Lie to Your Teen](https://parenting.allwomenstalk.com/7-reasons-never-to-lie-to-your-teen/)
+- [7 Reasons People Lie](https://allwomenstalk.com/7-reasons-people-lie/)
 
 ## Site Information
 

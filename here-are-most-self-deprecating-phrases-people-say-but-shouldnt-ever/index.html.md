@@ -1,12 +1,12 @@
 ---
-title: "Here Are 7 Most Self Deprecating Phrases People Say, but Shouldn't, Ever ..."
-description: "I Look so Fat; I'm Not Good Enough; Don't Worry about Me; Anyone Could Have Done It; I'll Never Be as Good as …"
+title: "Here Are 7 Most Self Deprecating Phrases People Say, but Shouldn't, Ever"
+description: "Do you say self-deprecating things about yourself? Plenty of us do, and it's time we stopped."
 url: "https://inspiration.allwomenstalk.com/here-are-most-self-deprecating-phrases-people-say-but-shouldnt-ever/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2015-04-25"
 ---
 
-# Here Are 7 Most Self Deprecating Phrases People Say, but Shouldn't, Ever ...
+# Here Are 7 Most Self Deprecating Phrases People Say, but Shouldn't, Ever
 
 Do you say self-deprecating things about yourself? Plenty of us do, and it's time we stopped. We wouldn't be as rude to other people as we are about ourselves, yet we criticise our looks, abilities and achievements. So be wary of saying any of the following things - they're phrases you should never use about yourself …
 
@@ -43,17 +43,17 @@ So have more faith in yourself, and stop saying these self-deprecating things! I
 ## Related Posts
 
 - [cute smooth pick up lines](https://funny.allwomenstalk.com/the-fast-track-to-a-fling-pickup-lines-that-are-perfect-for-the-beach/)
-- [strange language](https://lifestyle.allwomenstalk.com/strange-languages-youve-never-heard-of-until-now/)
-- [british slang for goodbye](https://lifestyle.allwomenstalk.com/british-slang-words-that-should-be-used-all-around-the-world/)
-- [flow chart quizzes](https://funny.allwomenstalk.com/need-a-laugh-these-funny-flow-charts-can-help/)
 - [catcall examples](https://funny.allwomenstalk.com/its-time-to-take-a-stand-the-ultimate-list-of-comebacks-to-catcalls/)
-- [feel like royalty](https://lifestyle.allwomenstalk.com/fancy-words-to-use-thatll-make-you-feel-like-royalty/)
 - [el emoji nervioso](https://lifestyle.allwomenstalk.com/emojis-you-didnt-know-you-were-using-wrong/)
-- [substitute cuss words](https://lifestyle.allwomenstalk.com/stop-cursing-by-using-these-alternative-insult-words-instead/)
+- [feel like royalty](https://lifestyle.allwomenstalk.com/fancy-words-to-use-thatll-make-you-feel-like-royalty/)
 - [hawaii saying](https://lifestyle.allwomenstalk.com/hawaiian-words-to-learn-besides-aloha/)
+- [british slang for goodbye](https://lifestyle.allwomenstalk.com/british-slang-words-that-should-be-used-all-around-the-world/)
 - [words aesthetic](https://lifestyle.allwomenstalk.com/aesthetically-pleasing-words-youll-love-to-say/)
-- [7 Verbal Mistakes You Make ...](https://lifestyle.allwomenstalk.com/verbal-mistakes-you-make/)
-- [10 Negative Things You Should Stop Saying ...](https://lifestyle.allwomenstalk.com/negative-things-you-should-stop-saying/)
+- [substitute cuss words](https://lifestyle.allwomenstalk.com/stop-cursing-by-using-these-alternative-insult-words-instead/)
+- [flow chart quizzes](https://funny.allwomenstalk.com/need-a-laugh-these-funny-flow-charts-can-help/)
+- [strange language](https://lifestyle.allwomenstalk.com/strange-languages-youve-never-heard-of-until-now/)
+- [7 Verbal Mistakes You Make](https://lifestyle.allwomenstalk.com/verbal-mistakes-you-make/)
+- [10 Negative Things You Should Stop Saying](https://lifestyle.allwomenstalk.com/negative-things-you-should-stop-saying/)
 
 ## Site Information
 

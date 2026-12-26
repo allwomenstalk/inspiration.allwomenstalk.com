@@ -1,9 +1,9 @@
 ---
 title: "7 Best Quotes From Narnia Creator C.S. Lewis That Will Change Your Life"
-description: "Happiness is within; Age Ain't Nothing but a Number; Doing Good for the Greater Good; We're All the Same; Self Belief"
+description: "It might be well over fifty years since the Chronicles of Narnia began making their way into bookshops and swiftly into the hands of children globally…"
 url: "https://inspiration.allwomenstalk.com/best-quotes-by-c-s-lewis-the-creator-of-narnia/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2026-06-06"
 ---
 
 # 7 Best Quotes From Narnia Creator C.S. Lewis That Will Change Your Life
@@ -70,18 +70,18 @@ These are just a few of the great quotes by the wonderful writer. Whether you ar
 
 ## Related Posts
 
-- [yoda quote try or try not](https://inspiration.allwomenstalk.com/powerful-quotes-from-yoda-that-are-lessons-in-life/)
-- [sad dr seuss quotes](https://love.allwomenstalk.com/beautiful-quotes-about-lost-love/)
-- [be truthful quotes](https://inspiration.allwomenstalk.com/quotes-about-life-that-are-all-too-true/)
 - [don't believe in everything you hear quotes](https://music.allwomenstalk.com/best-tupac-quotes-which-show-he-was-a-wise-man/)
-- [math quotes by albert einstein](https://funny.allwomenstalk.com/quotes-about-math-to-make-even-the-math-haters-smile/)
-- [a poem to make someone feel better](https://inspiration.allwomenstalk.com/poems-to-make-you-feel-stronger/)
-- [laura ingalls wilder quote](https://inspiration.allwomenstalk.com/heartfelt-quotes-from-laura-ingalls-wilder/)
-- [quotes on clever person](https://inspiration.allwomenstalk.com/sayings-about-intelligence-that-will-make-you-feel-better/)
 - [quotes on worry](https://inspiration.allwomenstalk.com/best-quotes-about-worry-to-help-stop-it-in-its-tracks/)
+- [math quotes by albert einstein](https://funny.allwomenstalk.com/quotes-about-math-to-make-even-the-math-haters-smile/)
 - [rayron mindy project](https://funny.allwomenstalk.com/hilarious-and-relatable-quotes-from-the-mindy-project-to-brighten-your-day/)
-- [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)
-- [7 Inspirational Quotes from Lost That You Will Lov...](https://inspiration.allwomenstalk.com/inspirational-quotes-from-lost-that-you-will-love/)
+- [be truthful quotes](https://inspiration.allwomenstalk.com/quotes-about-life-that-are-all-too-true/)
+- [yoda quote try or try not](https://inspiration.allwomenstalk.com/powerful-quotes-from-yoda-that-are-lessons-in-life/)
+- [laura ingalls wilder quote](https://inspiration.allwomenstalk.com/heartfelt-quotes-from-laura-ingalls-wilder/)
+- [a poem to make someone feel better](https://inspiration.allwomenstalk.com/poems-to-make-you-feel-stronger/)
+- [quotes on clever person](https://inspiration.allwomenstalk.com/sayings-about-intelligence-that-will-make-you-feel-better/)
+- [sad dr seuss quotes](https://love.allwomenstalk.com/beautiful-quotes-about-lost-love/)
+- [7 Interesting Quotes](https://allwomenstalk.com/interesting-quotes/)
+- [7 Inspirational Quotes from Lost That You Will Love](https://inspiration.allwomenstalk.com/inspirational-quotes-from-lost-that-you-will-love/)
 
 ## Site Information
 

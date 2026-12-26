@@ -1,12 +1,12 @@
 ---
-title: "Escapism is the New Self Care ..."
-description: "Read a Book; Nature Documentaries; Redecorate; Walk; Comfort Food"
+title: "Escapism is the New Self Care"
+description: "When you hear the words self care, the first kinds of things that come to mind are probably things like getting a massage, getting good sleep at night…"
 url: "https://inspiration.allwomenstalk.com/escapism-is-the-new-self-care/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# Escapism is the New Self Care ...
+# Escapism is the New Self Care
 
 When you hear the words self care, the first kinds of things that come to mind are probably things like getting a massage, getting good sleep at night, exercising, eating well, and treating yourself when you need and deserve it. Of course, all of these are brilliant forms of self care that should be practised as often as possible, but they aren’t the be all and end all of making yourself feel better. Haven’t you heard? **Escapism is the new self care**! Here is how to escape for yourself!
 
@@ -54,18 +54,18 @@ Don’t mistake yoga for just another trendy form of exercise. It encourages you
 
 ## Related Posts
 
-- [5 Ways to Reduce Your Screen Time ...](https://health.allwomenstalk.com/ways-to-reduce-your-screen-time/)
-- [7 Ways to Give Your Brain a Workout ...](https://health.allwomenstalk.com/ways-to-give-your-brain-a-workout/)
-- [6 Natural Ways to Reduce Stress ...](https://health.allwomenstalk.com/natural-ways-to-reduce-stress/)
-- [Finding Peace of Mind ...](https://allwomenstalk.com/finding-peace-of-mind-in-2021/)
-- [It Takes Only 10 Minutes to Clear Your Mental Clut...](https://inspiration.allwomenstalk.com/it-takes-only-minutes-to-clear-your-mental-clutter/)
-- [How to Get through a Stressful Time ...](https://allwomenstalk.com/how-to-get-through-a-stressful-time-2/)
-- [Introduction to Mindful Meditation ...](https://health.allwomenstalk.com/introduction-to-mindful-meditation/)
-- [How to Deal with Negative Emotions ...](https://inspiration.allwomenstalk.com/how-to-deal-with-negative-emotions/)
-- [8 Ways to Stay Mindful in the Digital World of Con...](https://gadgets.allwomenstalk.com/ways-to-stay-mindful-in-a-digital-world-of-confusion/)
-- [23 Best Ways to Maximize Your Me Time ...](https://inspiration.allwomenstalk.com/best-ways-to-maximize-your-me-time/)
-- [Taking a Little Time to #TreatYourself ...](https://allwomenstalk.com/taking-a-little-time-to-treatyourself/)
-- [9 Ways to Emotionally Heal Yourself and Be Set Fre...](https://inspiration.allwomenstalk.com/ways-to-emotionally-heal-yourself-and-be-set-free/)
+- [23 Best Ways to Maximize Your Me Time](https://inspiration.allwomenstalk.com/best-ways-to-maximize-your-me-time/)
+- [How to Deal with Negative Emotions](https://inspiration.allwomenstalk.com/how-to-deal-with-negative-emotions/)
+- [5 Ways to Reduce Your Screen Time](https://health.allwomenstalk.com/ways-to-reduce-your-screen-time/)
+- [7 Ways to Give Your Brain a Workout](https://health.allwomenstalk.com/ways-to-give-your-brain-a-workout/)
+- [8 Ways to Stay Mindful in the Digital World of Confusion](https://gadgets.allwomenstalk.com/ways-to-stay-mindful-in-a-digital-world-of-confusion/)
+- [It Takes Only 10 Minutes to Clear Your Mental Clutter](https://inspiration.allwomenstalk.com/it-takes-only-minutes-to-clear-your-mental-clutter/)
+- [Introduction to Mindful Meditation](https://health.allwomenstalk.com/introduction-to-mindful-meditation/)
+- [How to Get through a Stressful Time](https://allwomenstalk.com/how-to-get-through-a-stressful-time-2/)
+- [6 Natural Ways to Reduce Stress](https://health.allwomenstalk.com/natural-ways-to-reduce-stress/)
+- [Finding Peace of Mind](https://allwomenstalk.com/finding-peace-of-mind-in-2021/)
+- [Taking a Little Time to #TreatYourself](https://allwomenstalk.com/taking-a-little-time-to-treatyourself/)
+- [9 Ways to Emotionally Heal Yourself and Be Set Free](https://inspiration.allwomenstalk.com/ways-to-emotionally-heal-yourself-and-be-set-free/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Tips on How to Stop Criticizing Yourself ..."
-description: "Stop the Negative Talk; Find Your Talents; Give; Be Honest; Find Inspiration"
+title: "7 Tips on How to Stop Criticizing Yourself"
+description: "Being my own critic for years, and having to overcome low self esteem, I’ve learned some helpful ways for how to stop criticizing yourself."
 url: "https://inspiration.allwomenstalk.com/tips-on-how-to-stop-criticizing-yourself/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-01-01"
 ---
 
-# 7 Tips on How to Stop Criticizing Yourself ...
+# 7 Tips on How to Stop Criticizing Yourself
 
 Being my own critic for years, and having to overcome low self esteem, I’ve learned some helpful ways for how to stop criticizing yourself. I think as women, it’s natural for many of us to automatically see ourselves as inferior. From the media, to pressures in the workforce, to the constant need to provide for ourselves, and expectations from family, it can be tough to sort through things and see how amazing we all are, just as we are. If you need some helpful ways to learn how to stop criticizing yourself, try some of my tips below. They’ve helped me dramatically over the years and slowly, over time, I've learned to not be so critical of myself. Criticizing yourself gets you absolutely no where, so better to quit now and save yourself the heartache later!
 
@@ -42,18 +42,18 @@ Low self esteem is one of the hardest things to overcome, and I can understand t
 
 ## Related Posts
 
-- [how do you find your own happiness](https://lifestyle.allwomenstalk.com/ways-to-be-in-charge-of-your-own-happiness/)
-- [law of attraction book](https://inspiration.allwomenstalk.com/ways-the-law-of-attraction-actually-works/)
-- [things to do that make you feel alive](https://lifestyle.allwomenstalk.com/cute-ways-to-make-you-feel-alive/)
-- [add color to your life](https://lifestyle.allwomenstalk.com/ways-color-can-bring-meaning-to-your-life/)
 - [7 habits of unhappy person](https://inspiration.allwomenstalk.com/tips-on-how-to-overcome-the-habits-that-make-you-unhappy/)
-- [dealing with destruction](https://lifestyle.allwomenstalk.com/ways-to-avoid-self-destruction/)
+- [things to do that make you feel alive](https://lifestyle.allwomenstalk.com/cute-ways-to-make-you-feel-alive/)
 - [examples of operant conditioning](https://lifestyle.allwomenstalk.com/ways-to-use-operant-conditioning-principles-to-reach-a-goal/)
+- [law of attraction book](https://inspiration.allwomenstalk.com/ways-the-law-of-attraction-actually-works/)
 - [how to be more grateful](https://inspiration.allwomenstalk.com/very-helpful-tips-on-how-to-be-more-grateful-in-life/)
-- [what real life experience have you gained after a ...](https://lifestyle.allwomenstalk.com/ways-to-really-get-involved-with-your-community/)
+- [what real life experience have you gained after a particular community engagement](https://lifestyle.allwomenstalk.com/ways-to-really-get-involved-with-your-community/)
 - [embrace talent](https://inspiration.allwomenstalk.com/tips-to-embrace-your-talent-and-be-successful-this-year/)
-- [7 Ways to Improve Your Confidence ...](https://allwomenstalk.com/7-ways-to-improve-your-confidence/)
-- [7 Ways to Raise Your Self-Esteem ...](https://allwomenstalk.com/7-ways-to-raise-your-self-esteem/)
+- [dealing with destruction](https://lifestyle.allwomenstalk.com/ways-to-avoid-self-destruction/)
+- [how do you find your own happiness](https://lifestyle.allwomenstalk.com/ways-to-be-in-charge-of-your-own-happiness/)
+- [add color to your life](https://lifestyle.allwomenstalk.com/ways-color-can-bring-meaning-to-your-life/)
+- [7 Ways to Improve Your Confidence](https://allwomenstalk.com/7-ways-to-improve-your-confidence/)
+- [7 Ways to Raise Your Self-Esteem](https://allwomenstalk.com/7-ways-to-raise-your-self-esteem/)
 
 ## Site Information
 

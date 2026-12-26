@@ -1,12 +1,12 @@
 ---
-title: "39 Powerful Affirmations to Help Shift Your Mind-set ..."
-description: "Peace Surrounds Me and I Am Always at Peace with Myself and Others; I Love My Career and Find Ways to Make Every Day Exciting in My Work"
+title: "39 Powerful Affirmations to Help Shift Your Mind-set"
+description: "Affirmations are statements of intention that we can use to manifest great things into our lives and there are some powerful affirmations I would like to…"
 url: "https://inspiration.allwomenstalk.com/powerful-affirmations-to-help-shift-your-mind-set/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-04-22"
 ---
 
-# 39 Powerful Affirmations to Help Shift Your Mind\-set ...
+# 39 Powerful Affirmations to Help Shift Your Mind\-set
 
 Affirmations are statements of intention that we can use to manifest great things into our lives and there are some powerful affirmations I would like to share. Whether you write your own affirmations or choose one that has already been written, the key is to use it consistently by writing it down over and over again, saying it out loud to yourself and putting it where you can see it on a regular basis. This then becomes part of your thought processes and can help shift your mind-set. The following powerful affirmations can help make your dreams a reality.
 
@@ -170,18 +170,18 @@ Affirmations can be used to manifest love, money, a new job, peace - anything yo
 
 ## Related Posts
 
-- [How to Make Sure Every Day is a Good Day ...](https://lifestyle.allwomenstalk.com/how-to-make-sure-every-day-is-a-good-day/)
-- [7 Ways to Change Your Luck and Start Living a Happ...](https://inspiration.allwomenstalk.com/ways-to-change-your-luck-and-start-living-a-happier-life/)
-- [7 Steps to Writing Awesome Affirmations ...](https://inspiration.allwomenstalk.com/steps-to-writing-awesome-affirmations/)
-- [Centenarians Share Secrets for a Longer, Fuller Li...](https://lifestyle.allwomenstalk.com/life-secrets-of-centenarians/)
+- [How to Make Sure Every Day is a Good Day](https://lifestyle.allwomenstalk.com/how-to-make-sure-every-day-is-a-good-day/)
+- [7 Steps to Writing Awesome Affirmations](https://inspiration.allwomenstalk.com/steps-to-writing-awesome-affirmations/)
+- [Centenarians Share Secrets for a Longer, Fuller Life](https://lifestyle.allwomenstalk.com/life-secrets-of-centenarians/)
+- [7 Ways to Change Your Luck and Start Living a Happier Life](https://inspiration.allwomenstalk.com/ways-to-change-your-luck-and-start-living-a-happier-life/)
+- [7 Ways to Make Your Life a Little Better](https://inspiration.allwomenstalk.com/ways-to-make-your-life-a-little-better/)
 - [le stylo spark](https://inspiration.allwomenstalk.com/creative-ways-to-spark-new-ideas/)
-- [7 Tips on Living a Simple Life ...](https://lifestyle.allwomenstalk.com/tips-on-living-a-simple-life/)
-- [Pick a Random Act of Kindness to Perform Today ...](https://lifestyle.allwomenstalk.com/random-acts-of-kindness-to-perform-today/)
-- [7 Motivators to Start Loving Your Life Again ...](https://inspiration.allwomenstalk.com/motivators-to-start-loving-your-life-again/)
-- [7 Ways to Become a Self Validator ...](https://inspiration.allwomenstalk.com/ways-to-become-a-self-validator/)
-- [7 Ways to Make Your Life a Little Better ...](https://inspiration.allwomenstalk.com/ways-to-make-your-life-a-little-better/)
-- [31 Ways to Change Your Life for the Better ...](https://allwomenstalk.com/ways-to-change-your-life-for-the-better/)
-- [27 Positive Self-Affirmations for 11 Aspects of Li...](https://allwomenstalk.com/27-positive-self-affirmations-for-11-aspects-of-life/)
+- [7 Ways to Become a Self Validator](https://inspiration.allwomenstalk.com/ways-to-become-a-self-validator/)
+- [Pick a Random Act of Kindness to Perform Today](https://lifestyle.allwomenstalk.com/random-acts-of-kindness-to-perform-today/)
+- [7 Tips on Living a Simple Life](https://lifestyle.allwomenstalk.com/tips-on-living-a-simple-life/)
+- [7 Motivators to Start Loving Your Life Again](https://inspiration.allwomenstalk.com/motivators-to-start-loving-your-life-again/)
+- [31 Ways to Change Your Life for the Better](https://allwomenstalk.com/ways-to-change-your-life-for-the-better/)
+- [27 Positive Self-Affirmations for 11 Aspects of Life](https://allwomenstalk.com/27-positive-self-affirmations-for-11-aspects-of-life/)
 
 ## Site Information
 

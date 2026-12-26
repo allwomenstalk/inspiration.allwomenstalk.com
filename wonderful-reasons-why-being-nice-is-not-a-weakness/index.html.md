@@ -1,12 +1,12 @@
 ---
-title: "7 Wonderful Reasons Why Being Nice is Not a Weakness ..."
-description: "Being Nice is the Smart Thing to do; By Being Nice You’ll Feel Good about Yourself; By Being Nice You Can Help More People; Nice People Are Not Inferior"
+title: "7 Wonderful Reasons Why Being Nice is Not a Weakness"
+description: "I’m sure that you’ve noticed that most people who are kind to others are often perceived as being weak, and they are often treated accordingly, but that…"
 url: "https://inspiration.allwomenstalk.com/wonderful-reasons-why-being-nice-is-not-a-weakness/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-09-14"
 ---
 
-# 7 Wonderful Reasons Why Being Nice is Not a Weakness ...
+# 7 Wonderful Reasons Why Being Nice is Not a Weakness
 
 I’m sure that you’ve noticed that most people who are kind to others are often perceived as being weak, and they are often treated accordingly, but that belief is completely false and I will prove that there are in fact quite a few reasons why being nice is not a weakness. Samuel Johnson once said, "The true measure of a man is how he treats someone who can do him absolutely no good." A lot of people associate kindness with weakness, although they have no reason for doing that and thus, goodness and politeness are not what they used to be. I believe that because we are always too busy, we tend not to appreciate the people around us for who they really are and often we make mistakes, but, in order to avoid making them over and over again, here are a few reasons why being nice is not a weakness.
 
@@ -42,18 +42,18 @@ Remember that being nice is definitely not a weakness and that by being kind to 
 
 ## Related Posts
 
-- [not taking compliments well](https://lifestyle.allwomenstalk.com/pretty-stupid-reasons-why-some-people-hate-receiving-compliments/)
-- [is it ok not to want a baby](https://parenting.allwomenstalk.com/reasons-why-its-okay-to-not-have-children/)
+- [7 Reasons to Bite Your Tongue and Avoid Bashing Your Ex](https://love.allwomenstalk.com/reasons-to-bite-your-tongue-and-avoid-bashing-your-ex/)
 - [how to overlook things](https://love.allwomenstalk.com/reasons-you-should-overlook-faults-in-your-partner/)
+- [is it ok not to want a baby](https://parenting.allwomenstalk.com/reasons-why-its-okay-to-not-have-children/)
 - [how to make someone a family member on facebook](https://lifestyle.allwomenstalk.com/reasons-why-you-shouldnt-add-close-family-members-on-facebook/)
-- [7 Reasons to Bite Your Tongue and Avoid Bashing Yo...](https://love.allwomenstalk.com/reasons-to-bite-your-tongue-and-avoid-bashing-your-ex/)
 - [shiwees](https://lifestyle.allwomenstalk.com/reasons-why-tattoos-shouldnt-be-taboo/)
-- [he's scared to commit](https://love.allwomenstalk.com/possible-reasons-why-hes-scared-of-commitment/)
+- [not taking compliments well](https://lifestyle.allwomenstalk.com/pretty-stupid-reasons-why-some-people-hate-receiving-compliments/)
 - [married in 40s](https://love.allwomenstalk.com/reasons-why-its-okay-to-get-married-after-40/)
 - [someone who is desperate for love](https://love.allwomenstalk.com/reasons-why-being-desperate-to-find-love-wont-work/)
+- [he's scared to commit](https://love.allwomenstalk.com/possible-reasons-why-hes-scared-of-commitment/)
 - [why do i feel so unloveable](https://inspiration.allwomenstalk.com/reasons-you-shouldnt-feel-unloved/)
-- [8 Reasons to Be Nice to Your Neighbours ...](https://allwomenstalk.com/8-reasons-to-be-nice-to-your-neighbours/)
-- [7 Amazing Advantages of Having Friends ...](https://lifestyle.allwomenstalk.com/amazing-advantages-of-having-friends/)
+- [8 Reasons to Be Nice to Your Neighbours](https://allwomenstalk.com/8-reasons-to-be-nice-to-your-neighbours/)
+- [7 Amazing Advantages of Having Friends](https://lifestyle.allwomenstalk.com/amazing-advantages-of-having-friends/)
 
 ## Site Information
 

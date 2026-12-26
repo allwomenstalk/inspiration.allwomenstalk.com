@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Be an Independent Thinker ..."
-description: "To Uncover the Truth; Independent Thinkers Are Visionaries; They Are Self-Confident; They Don't Believe Everything They Hear; They Don't Conform"
+title: "7 Reasons to Be an Independent Thinker"
+description: "Independent thinkers are not commonplace in today's culture, however there are outstanding reasons to be an independent thinker based on the qualities…"
 url: "https://inspiration.allwomenstalk.com/reasons-to-be-an-independent-thinker/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-04-25"
 ---
 
-# 7 Reasons to Be an Independent Thinker ...
+# 7 Reasons to Be an Independent Thinker
 
 Independent thinkers are not commonplace in today's culture, however there are outstanding reasons to be an independent thinker based on the qualities they posses! Even if thinking independently doesn't come naturally to you, there is some benefit to thinking outside the box, apart from what's commonly accepted. If you know someone who is an independent thinker, you probably know how intelligent they are and how they question everything. Here are some great reasons to be an independent thinker that might just get your gears going!
 
@@ -44,16 +44,16 @@ You don't have to be labeled as an independent thinker to have some of the chara
 
 - [benefits of playing the drums](https://music.allwomenstalk.com/reasons-you-should-take-up-the-drums/)
 - [why i wear black](https://fashion.allwomenstalk.com/worthwhile-reasons-to-wear-black/)
-- [importance of local community](https://lifestyle.allwomenstalk.com/reasons-to-support-your-local-community/)
-- [vitamix quiz](https://food.allwomenstalk.com/reasons-to-own-a-vitamix-blender/)
-- [pros and cons of dating an athlete](https://fitness.allwomenstalk.com/awesome-reasons-to-date-an-athlete/)
 - [benefits of doing what you love](https://money.allwomenstalk.com/reasons-to-do-what-you-love-for-a-living/)
 - [why should i write a book](https://books.allwomenstalk.com/reasons-why-you-should-start-writing-a-book/)
-- [how does integrity help you in life](https://inspiration.allwomenstalk.com/reasons-why-integrity-is-important/)
-- [why you should visit the philippines](https://travel.allwomenstalk.com/reasons-why-you-should-visit-the-philippines-after-the-typhoon/)
+- [pros and cons of dating an athlete](https://fitness.allwomenstalk.com/awesome-reasons-to-date-an-athlete/)
 - [its not too late](https://inspiration.allwomenstalk.com/reasons-why-its-never-too-late-to-do-anything/)
-- [7 Reasons to Blog ...](https://allwomenstalk.com/7-reasons-to-blog/)
-- [7 Reasons to Work for Yourself ...](https://allwomenstalk.com/7-reasons-to-work-for-yourself/)
+- [how does integrity help you in life](https://inspiration.allwomenstalk.com/reasons-why-integrity-is-important/)
+- [vitamix quiz](https://food.allwomenstalk.com/reasons-to-own-a-vitamix-blender/)
+- [why you should visit the philippines](https://travel.allwomenstalk.com/reasons-why-you-should-visit-the-philippines-after-the-typhoon/)
+- [importance of local community](https://lifestyle.allwomenstalk.com/reasons-to-support-your-local-community/)
+- [7 Reasons to Blog](https://allwomenstalk.com/7-reasons-to-blog/)
+- [7 Reasons to Work for Yourself](https://allwomenstalk.com/7-reasons-to-work-for-yourself/)
 
 ## Site Information
 

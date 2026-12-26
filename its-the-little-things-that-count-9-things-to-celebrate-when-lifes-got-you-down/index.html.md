@@ -1,12 +1,12 @@
 ---
-title: "It's the Little Things That Count; 9️⃣️ Things to Celebrate when Life's Got You down ..."
-description: "You're a Goal Setter. ✔️☑️; Forget N🚫 New Friends, You've Formed Genuine Friendships with New People; Signing up for a New Class/finding a New Hobby 💃🎶"
+title: "It's the Little Things That Count; 9️⃣️ Things to Celebrate when Life's Got You down"
+description: "When I was younger, I thought I had my life all figured out."
 url: "https://inspiration.allwomenstalk.com/its-the-little-things-that-count-9-things-to-celebrate-when-lifes-got-you-down/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# It's the Little Things That Count; 9️⃣️ Things to Celebrate when Life's Got You down ...
+# It's the Little Things That Count; 9️⃣️ Things to Celebrate when Life's Got You down
 
 When I was younger, I thought I had my life all figured out. I knew I was going to write 🖋 for a living, become a published author 📚 and maybe even find love 💕 along the way. I didn't know how or when it would happen, just that everything would eventually fall into place.
 
@@ -48,18 +48,18 @@ Whether it's making a home cooked meal for yourself or binge-watching Jessica Jo
 
 ## Related Posts
 
+- [Inspiring Career Advice from Super-Successful People Every 20-Something Must See](https://money.allwomenstalk.com/inspiring-career-advice-from-super-successful-people-every-20-something-must-see/)
+- [Everyday Things 🤔 That Make You Age Much Quicker without You Realizing](https://beauty.allwomenstalk.com/everyday-things-that-make-you-age-much-quicker-without-you-realizing/)
+- [Netflix and 6 Other Daily Things That Are Ageing You Prematurely](https://skincare.allwomenstalk.com/netflix-and-other-daily-things-that-are-ageing-you-prematurely/)
 - [approval-seeking personality](https://inspiration.allwomenstalk.com/approval-seeking-behaviors-that-hold-you-back/)
-- [Valuable Lessons We Can All Learn from Failure ...](https://inspiration.allwomenstalk.com/valuable-lessons-we-can-all-learn-from-failure/)
-- [If You Suppress ⬇️ Your Feelings , You'll Understa...](https://inspiration.allwomenstalk.com/if-you-suppress-your-feelings-youll-understand-this/)
-- [Netflix and 6 Other Daily Things That Are Ageing Y...](https://skincare.allwomenstalk.com/netflix-and-other-daily-things-that-are-ageing-you-prematurely/)
-- [Everyday Things 🤔 That Make You Age Much Quicker ...](https://beauty.allwomenstalk.com/everyday-things-that-make-you-age-much-quicker-without-you-realizing/)
+- [Valuable Lessons We Can All Learn from Failure](https://inspiration.allwomenstalk.com/valuable-lessons-we-can-all-learn-from-failure/)
+- [What Your Doodling Says about You](https://inspiration.allwomenstalk.com/what-your-doodling-says-about-you/)
+- [The Scary Yet Real Facts on Gaslighting That We Need to Discuss](https://love.allwomenstalk.com/the-scary-yet-real-facts-on-gaslighting-that-we-need-to-discuss/)
+- [If You Suppress ⬇️ Your Feelings , You'll Understand This](https://inspiration.allwomenstalk.com/if-you-suppress-your-feelings-youll-understand-this/)
+- [7 Important Things to Consider when It Comes to Giving Second Chances](https://love.allwomenstalk.com/important-things-to-consider-when-it-comes-to-giving-second-chances/)
 - [psychological hacks](https://inspiration.allwomenstalk.com/psychological-hacks-you-need-to-know-in-life/)
-- [The Scary Yet Real Facts on Gaslighting That We Ne...](https://love.allwomenstalk.com/the-scary-yet-real-facts-on-gaslighting-that-we-need-to-discuss/)
-- [What Your Doodling Says about You ...](https://inspiration.allwomenstalk.com/what-your-doodling-says-about-you/)
-- [Inspiring Career Advice from Super-Successful Peop...](https://money.allwomenstalk.com/inspiring-career-advice-from-super-successful-people-every-20-something-must-see/)
-- [7 Important Things to Consider when It Comes to Gi...](https://love.allwomenstalk.com/important-things-to-consider-when-it-comes-to-giving-second-chances/)
-- [9 Simple Ways to Feel Good ...](https://allwomenstalk.com/9-simple-ways-to-feel-good/)
-- [9 Ways to Make a Bad Day Better ...](https://allwomenstalk.com/9-ways-to-make-a-bad-day-better/)
+- [9 Simple Ways to Feel Good](https://allwomenstalk.com/9-simple-ways-to-feel-good/)
+- [9 Ways to Make a Bad Day Better](https://allwomenstalk.com/9-ways-to-make-a-bad-day-better/)
 
 ## Site Information
 

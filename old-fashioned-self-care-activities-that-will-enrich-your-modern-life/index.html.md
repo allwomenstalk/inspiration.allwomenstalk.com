@@ -1,12 +1,12 @@
 ---
-title: "15 Old Fashioned Self-Care Activities That Will Enrich Your Modern Life ..."
-description: "Go out and Get Your Hair Done by a Professional. It Feels so Much Better than Doing It at Home, and You Also Get a Little Bit of Human Care and Attention from…"
+title: "15 Old Fashioned Self-Care Activities That Will Enrich Your Modern Life"
+description: "In this super modern age of technology and cutting edge everything, it is often the case that people tend to forget that it is the little things in life…"
 url: "https://inspiration.allwomenstalk.com/old-fashioned-self-care-activities-that-will-enrich-your-modern-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-06-14"
 ---
 
-# 15 Old Fashioned Self\-Care Activities That Will Enrich Your Modern Life ...
+# 15 Old Fashioned Self\-Care Activities That Will Enrich Your Modern Life
 
 In this super modern age of technology and cutting edge everything, it is often the case that people tend to forget that it is the little things in life that can really make a big difference! This is especially the case when it comes to self care. Forget what the latest online guru is trying to make you do in order to realign your energies or whatever the new fad is, sometimes all it takes to find some satisfaction and fulfilment is to take things back to basics! Here are 15 **old fashioned self-care activities** that will enrich your modern life!
 
@@ -72,18 +72,18 @@ In this super modern age of technology and cutting edge everything, it is often 
 
 ## Related Posts
 
-- [5 Personal Investments That Will Improve Your Life...](https://inspiration.allwomenstalk.com/personal-investments-that-will-improve-your-life/)
-- [8 Awesome Ways to Strengthen Your Heart for a Long...](https://health.allwomenstalk.com/awesome-ways-to-strengthen-your-heart-for-a-longer-life/)
+- [10 Notes to Self That Will Make You Happier and Stronger](https://inspiration.allwomenstalk.com/notes-to-self-that-will-make-you-happier-and-stronger/)
 - [how to wake up happier](https://inspiration.allwomenstalk.com/ways-to-wake-up-happier-than-you-did-yesterday/)
-- [10 Notes to Self That Will Make You Happier and St...](https://inspiration.allwomenstalk.com/notes-to-self-that-will-make-you-happier-and-stronger/)
-- [Awesome Ways to French-ify Your Life ...](https://lifestyle.allwomenstalk.com/awesome-ways-to-french-ify-your-life/)
-- [Inspirational Ways to Attract Friends ...](https://lifestyle.allwomenstalk.com/inspirational-ways-to-attract-friends/)
-- [Awesome Morning Self Care Routine for a Better Day...](https://health.allwomenstalk.com/awesome-morning-self-care-routine-for-a-better-day/)
-- [Things Everyone 🤗 Can do to Feel More Productive ...](https://inspiration.allwomenstalk.com/things-everyone-can-do-to-feel-more-productive/)
 - [how to break the habit of being lazy](https://inspiration.allwomenstalk.com/important-habits-to-help-you-stop-being-so-damn-lazy/)
-- [The Tricks to Making Yourself Happier ...](https://inspiration.allwomenstalk.com/the-tricks-to-making-yourself-happier/)
-- [8 Delightful and Fun Ways to Pamper Yourself ...](https://health.allwomenstalk.com/delightful-and-fun-ways-to-pamper-yourself/)
-- [7 Easy Ways to Improve Your Health Today ...](https://allwomenstalk.com/7-easy-ways-to-improve-your-health-today/)
+- [Things Everyone 🤗 Can do to Feel More Productive](https://inspiration.allwomenstalk.com/things-everyone-can-do-to-feel-more-productive/)
+- [Inspirational Ways to Attract Friends](https://lifestyle.allwomenstalk.com/inspirational-ways-to-attract-friends/)
+- [Awesome Morning Self Care Routine for a Better Day](https://health.allwomenstalk.com/awesome-morning-self-care-routine-for-a-better-day/)
+- [The Tricks to Making Yourself Happier](https://inspiration.allwomenstalk.com/the-tricks-to-making-yourself-happier/)
+- [8 Awesome Ways to Strengthen Your Heart for a Longer Life](https://health.allwomenstalk.com/awesome-ways-to-strengthen-your-heart-for-a-longer-life/)
+- [5 Personal Investments That Will Improve Your Life](https://inspiration.allwomenstalk.com/personal-investments-that-will-improve-your-life/)
+- [Awesome Ways to French-ify Your Life](https://lifestyle.allwomenstalk.com/awesome-ways-to-french-ify-your-life/)
+- [8 Delightful and Fun Ways to Pamper Yourself](https://health.allwomenstalk.com/delightful-and-fun-ways-to-pamper-yourself/)
+- [7 Easy Ways to Improve Your Health Today](https://allwomenstalk.com/7-easy-ways-to-improve-your-health-today/)
 
 ## Site Information
 

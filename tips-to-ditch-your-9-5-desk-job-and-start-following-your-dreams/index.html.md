@@ -1,12 +1,12 @@
 ---
-title: "7 Tips to Ditch Your 9-5 Desk Job and Start following Your Dreams ..."
-description: "Consider Your Options; Research Your Dream Field; Find out What It Would Take; Look at Your Budget; Make Some Plans"
+title: "7 Tips to Ditch Your 9-5 Desk Job and Start following Your Dreams"
+description: "There’s no time like the present to start following your dreams and the best way to do that is to find a career in the area."
 url: "https://inspiration.allwomenstalk.com/tips-to-ditch-your-9-5-desk-job-and-start-following-your-dreams/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-08-29"
 ---
 
-# 7 Tips to Ditch Your 9\-5 Desk Job and Start following Your Dreams ...
+# 7 Tips to Ditch Your 9\-5 Desk Job and Start following Your Dreams
 
 There’s no time like the present to start following your dreams and the best way to do that is to find a career in the area. Many of us work jobs everyday that leave us stressed, moody, unfulfilled and routinely bored. If this is you and you’re tired of the mundane, let me give you a few pointers for making your dream career your next career! It can be scary to leave a comforting, reliable 9-5 gig for the unknown possibilities behind working in your dream field. I know, because I’ve done it twice. I once left a desk job at a modeling agency that left me tired, bored and stagnant, to sell my car and work at a market near my home to save up money and move to New York for awhile. Yes, my family thought I was crazy as I walked to work each day, but I paid my way for my move and ended up living in a city I absolutely adore. Though I don’t live there right now for personal family reasons, I’d do it all again in a heartbeat. Most recently, I ditched a corporate job I held that had insurance and benefits, but low pay and no satisfaction, for a freelance writing career, which has been my lifelong dream. I’m not only happier, but also more confident now than ever that taking these risks is completely worth the initial fear in the long run. If you’re looking to start following your dreams, read my tips and then make your decision. It could just be the best one you ever make!
 
@@ -42,18 +42,18 @@ Have you ever left a 9-5 job for your dream job? I want to hear about it. Tell m
 
 ## Related Posts
 
-- [what is fearless entrepreneur](https://inspiration.allwomenstalk.com/qualities-you-need-to-be-a-fearless-entrepreneur/)
-- [jobs you can do at home](https://lifestyle.allwomenstalk.com/work-from-home-jobs-you-can-do/)
-- [embark my career](https://lifestyle.allwomenstalk.com/vital-things-to-consider-before-embarking-on-an-exciting-career-change/)
-- [what is my career calling](https://lifestyle.allwomenstalk.com/tips-for-finding-your-career-calling-in-life/)
-- [how to become a team player at work](https://lifestyle.allwomenstalk.com/ways-to-be-a-team-player-at-work/)
 - [how to react to being fired](https://money.allwomenstalk.com/professional-ways-to-handle-being-fired-and-take-it-in-your-stride/)
-- [productive things to do when unemployed](https://lifestyle.allwomenstalk.com/ways-to-pass-the-time-while-youre-unemployed-that-might-just-help-you-find-a-job-too/)
-- [7 Most Common Lies Job Interviewers Tell You ...](https://lifestyle.allwomenstalk.com/most-common-lies-job-interviewers-tell-you/)
+- [what is my career calling](https://lifestyle.allwomenstalk.com/tips-for-finding-your-career-calling-in-life/)
+- [what is fearless entrepreneur](https://inspiration.allwomenstalk.com/qualities-you-need-to-be-a-fearless-entrepreneur/)
 - [starting a new job important tips i wish i knew](https://lifestyle.allwomenstalk.com/tips-when-you-start-a-new-job/)
+- [embark my career](https://lifestyle.allwomenstalk.com/vital-things-to-consider-before-embarking-on-an-exciting-career-change/)
+- [productive things to do when unemployed](https://lifestyle.allwomenstalk.com/ways-to-pass-the-time-while-youre-unemployed-that-might-just-help-you-find-a-job-too/)
+- [jobs you can do at home](https://lifestyle.allwomenstalk.com/work-from-home-jobs-you-can-do/)
+- [how to become a team player at work](https://lifestyle.allwomenstalk.com/ways-to-be-a-team-player-at-work/)
 - [things to consider before accepting job offer](https://money.allwomenstalk.com/very-important-things-to-consider-before-accepting-a-job-offer/)
-- [9 Tips on How to Find a Job You'll like ...](https://money.allwomenstalk.com/tips-on-how-to-find-a-job-youll-like/)
-- [Steps into Your Dream Job ...](https://allwomenstalk.com/steps-into-your-dream-job/)
+- [7 Most Common Lies Job Interviewers Tell You](https://lifestyle.allwomenstalk.com/most-common-lies-job-interviewers-tell-you/)
+- [9 Tips on How to Find a Job You'll like](https://money.allwomenstalk.com/tips-on-how-to-find-a-job-youll-like/)
+- [Steps into Your Dream Job](https://allwomenstalk.com/steps-into-your-dream-job/)
 
 ## Site Information
 

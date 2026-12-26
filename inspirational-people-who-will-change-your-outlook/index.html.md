@@ -1,12 +1,12 @@
 ---
-title: "7 Inspirational People Who Will Change Your Outlook ..."
-description: "Dr. Sean Stephenson; Andrea Albright; Dr. Wayne Dyer; Jerrold Mundis; Dr. Tara Brach"
+title: "7 Inspirational People Who Will Change Your Outlook"
+description: "Are you looking for inspirational people who can change your outlook?"
 url: "https://inspiration.allwomenstalk.com/inspirational-people-who-will-change-your-outlook/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Inspirational People Who Will Change Your Outlook ...
+# 7 Inspirational People Who Will Change Your Outlook
 
 Are you looking for inspirational people who can change your outlook? Over the years, I’ve discovered teachers, motivational speakers and authors who have inspired me to grow in all sorts of ways. It wasn’t easy, but I managed to narrow them down for this list. These are the top 7 inspirational people who have had the greatest impact on my life.
 
@@ -56,18 +56,18 @@ So there you have it. These 7 (actually 8) people have changed my outlook in so 
 
 ## Related Posts
 
-- [emerson quote](https://inspiration.allwomenstalk.com/quotes-from-ralph-waldo-emerson-that-will-change-the-way-you-think/)
-- [positive life quotes love](https://love.allwomenstalk.com/positive-quotes-for-your-love-life/)
-- [happiness thought of the day](https://inspiration.allwomenstalk.com/quotes-about-happiness-that-will-drive-away-your-blues/)
+- [best quotes by confucius](https://inspiration.allwomenstalk.com/philosophical-quotes-from-confucius/)
+- [famous thoreau quotes](https://inspiration.allwomenstalk.com/contemplative-quotes-from-henry-david-thoreau-that-are-thought-provoking/)
 - [insecure qoutes](https://teen.allwomenstalk.com/quotes-about-insecurity-for-teens/)
+- [happiness thought of the day](https://inspiration.allwomenstalk.com/quotes-about-happiness-that-will-drive-away-your-blues/)
+- [everyone has flaws but](https://beauty.allwomenstalk.com/quotes-about-beauty-to-stick-to-your-mirror/)
 - [quotes from ellen degeneres](https://funny.allwomenstalk.com/hilarious-quotes-from-ellen-degeneres-about-life/)
 - [groucho marx quotes about life](https://funny.allwomenstalk.com/sharp-witted-quotes-from-groucho-marx/)
-- [everyone has flaws but](https://beauty.allwomenstalk.com/quotes-about-beauty-to-stick-to-your-mirror/)
-- [famous thoreau quotes](https://inspiration.allwomenstalk.com/contemplative-quotes-from-henry-david-thoreau-that-are-thought-provoking/)
-- [best quotes by confucius](https://inspiration.allwomenstalk.com/philosophical-quotes-from-confucius/)
+- [emerson quote](https://inspiration.allwomenstalk.com/quotes-from-ralph-waldo-emerson-that-will-change-the-way-you-think/)
 - [queen b quotes](https://movies.allwomenstalk.com/very-memorable-quotes-from-blair-waldorf/)
-- [7 Athletes Who Make Great Role Models ...](https://allwomenstalk.com/7-athletes-who-make-great-role-models/)
-- [7 Life Changing Biographies You Must Read ...](https://allwomenstalk.com/life-changing-biographies-you-must-read/)
+- [positive life quotes love](https://love.allwomenstalk.com/positive-quotes-for-your-love-life/)
+- [7 Athletes Who Make Great Role Models](https://allwomenstalk.com/7-athletes-who-make-great-role-models/)
+- [7 Life Changing Biographies You Must Read](https://allwomenstalk.com/life-changing-biographies-you-must-read/)
 
 ## Site Information
 

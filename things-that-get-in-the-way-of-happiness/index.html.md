@@ -1,12 +1,12 @@
 ---
-title: "5 Things Getting in the Way of Your Happiness ..."
-description: "The People around You; Lack of Sleep; Letting Stress Build; Being Scared; Putting Yourself Last"
+title: "5 Things Getting in the Way of Your Happiness"
+description: "You know what makes you happy, but did you know that there are some things getting in the way of your happiness that you might not expect."
 url: "https://inspiration.allwomenstalk.com/things-that-get-in-the-way-of-happiness/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-07-02"
 ---
 
-# 5 Things Getting in the Way of Your Happiness ...
+# 5 Things Getting in the Way of Your Happiness
 
 You know what makes you happy, but did you know that there are some **things getting in the way of your happiness** that you might not expect. Even if you don't realize it, these are things that are interfering with a positive life and are definitely something to assess going forward. If you don't feel like you're living your best life, consider these **things that get in the way of happiness**.
 
@@ -34,18 +34,18 @@ What's getting in the way of your happiness?
 
 ## Related Posts
 
-- [20 things you learn too late in life](https://inspiration.allwomenstalk.com/life-lessons-people-often-learn-too-late/)
-- [20 life lessons](https://inspiration.allwomenstalk.com/life-lessons-to-learn-before-you-turn-20/)
-- [8 Ways the Nudge Theory Influences You without You...](https://lifestyle.allwomenstalk.com/ways-the-nudge-theory-influences-you-without-you-realizing-it/)
-- [Stop Apologizing! 20 Things You Never Have to Say ...](https://inspiration.allwomenstalk.com/stop-apologizing-things-you-never-have-to-say-sorry-for/)
 - [advice for your 20s](https://inspiration.allwomenstalk.com/the-most-sensible-advice-youll-receive-in-your-20s/)
-- [6 Awesome Traits Successful Entrepreneurs Have ...](https://money.allwomenstalk.com/awesome-traits-successful-entrepreneurs-have/)
-- [The Pain of Losing a Loved One ...](https://inspiration.allwomenstalk.com/the-pain-of-losing-a-loved-one/)
-- [Don't Underestimate How Gifted You Are ...](https://inspiration.allwomenstalk.com/dont-underestimate-how-gifted-you-are/)
+- [Stop Apologizing! 20 Things You Never Have to Say Sorry for](https://inspiration.allwomenstalk.com/stop-apologizing-things-you-never-have-to-say-sorry-for/)
+- [6 Awesome Traits Successful Entrepreneurs Have](https://money.allwomenstalk.com/awesome-traits-successful-entrepreneurs-have/)
+- [20 things you learn too late in life](https://inspiration.allwomenstalk.com/life-lessons-people-often-learn-too-late/)
+- [8 Ways the Nudge Theory Influences You without You Realizing It](https://lifestyle.allwomenstalk.com/ways-the-nudge-theory-influences-you-without-you-realizing-it/)
+- [Don't Underestimate How Gifted You Are](https://inspiration.allwomenstalk.com/dont-underestimate-how-gifted-you-are/)
+- [The Pain of Losing a Loved One](https://inspiration.allwomenstalk.com/the-pain-of-losing-a-loved-one/)
 - [quotes for when you need a good cry](https://inspiration.allwomenstalk.com/things-that-show-you-are-strong-even-when-you-cry/)
-- [Moments in Life That Will Define You ...](https://inspiration.allwomenstalk.com/moments-in-life-that-will-define-you/)
-- [10 Things That Are Ruining Your Smile ...](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
-- [10 Things That Will Make You Happy ...](https://allwomenstalk.com/10-things-that-will-make-you-happy/)
+- [Moments in Life That Will Define You](https://inspiration.allwomenstalk.com/moments-in-life-that-will-define-you/)
+- [20 life lessons](https://inspiration.allwomenstalk.com/life-lessons-to-learn-before-you-turn-20/)
+- [10 Things That Are Ruining Your Smile](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
+- [10 Things That Will Make You Happy](https://allwomenstalk.com/10-things-that-will-make-you-happy/)
 
 ## Site Information
 

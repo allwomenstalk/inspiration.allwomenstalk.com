@@ -1,12 +1,12 @@
 ---
-title: "7 Simple Steps to Banish Negative Thoughts Today ..."
-description: "Start a Gratitude Journal; Think Positive; Wear Bright Colors; Be More Self Aware; Surround Yourself with Positive People"
+title: "7 Simple Steps to Banish Negative Thoughts Today"
+description: "If you're a glass half-empty kinda girl, then the good news is that you can take positive steps to banish negative thoughts!"
 url: "https://inspiration.allwomenstalk.com/simple-steps-to-banish-negative-thoughts-today/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Simple Steps to Banish Negative Thoughts Today ...
+# 7 Simple Steps to Banish Negative Thoughts Today
 
 If you're a glass half-empty kinda girl, then the good news is that you can take positive steps to banish negative thoughts! Whether you love to moan about the weather, think that your problems are the worst or simply hate your job, there are ways to be more positive, and these steps to banish negative thoughts will help you to be less doom and gloom, more Little Miss Sunshine!
 
@@ -43,17 +43,17 @@ We all get negative thoughts from time to time, but from my personal experience 
 ## Related Posts
 
 - [rough day bad day quotes](https://inspiration.allwomenstalk.com/reassuring-things-to-tell-yourself-on-a-bad-day/)
-- [stop insulting me](https://inspiration.allwomenstalk.com/ways-to-stop-insulting-yourself-when-youre-upset/)
-- [how to keep busy yourself](https://lifestyle.allwomenstalk.com/ways-to-keep-yourself-busy-and-productive/)
-- [smallstuffgirl](https://health.allwomenstalk.com/tips-on-how-to-stress-less/)
-- [meditation podcast for beginners](https://lifestyle.allwomenstalk.com/meditation-podcasts-to-help-you-ease-into-practicing-meditation/)
-- [how do i free my mind](https://inspiration.allwomenstalk.com/ways-to-free-your-mind-immediately-that-really-do-work/)
-- [not feeling yourself](https://inspiration.allwomenstalk.com/ways-to-feel-like-yourself-again/)
 - [letting your guard down in a relationship](https://love.allwomenstalk.com/ways-to-let-your-guard-down-while-avoiding-getting-hurt/)
-- [how to have a relaxing bath](https://beauty.allwomenstalk.com/ways-to-have-a-relaxing-bath/)
+- [not feeling yourself](https://inspiration.allwomenstalk.com/ways-to-feel-like-yourself-again/)
 - [physical activities that reduce stress](https://fitness.allwomenstalk.com/activities-that-reduce-stress-and-give-you-exercise/)
-- [7 Ways to Stop Overthinking Everything ...](https://allwomenstalk.com/ways-to-stop-overthinking-everything/)
-- [9 Ways to Be More Positive ...](https://allwomenstalk.com/ways-to-be-more-positive/)
+- [how to keep busy yourself](https://lifestyle.allwomenstalk.com/ways-to-keep-yourself-busy-and-productive/)
+- [how do i free my mind](https://inspiration.allwomenstalk.com/ways-to-free-your-mind-immediately-that-really-do-work/)
+- [meditation podcast for beginners](https://lifestyle.allwomenstalk.com/meditation-podcasts-to-help-you-ease-into-practicing-meditation/)
+- [smallstuffgirl](https://health.allwomenstalk.com/tips-on-how-to-stress-less/)
+- [how to have a relaxing bath](https://beauty.allwomenstalk.com/ways-to-have-a-relaxing-bath/)
+- [stop insulting me](https://inspiration.allwomenstalk.com/ways-to-stop-insulting-yourself-when-youre-upset/)
+- [7 Ways to Stop Overthinking Everything](https://allwomenstalk.com/ways-to-stop-overthinking-everything/)
+- [9 Ways to Be More Positive](https://allwomenstalk.com/ways-to-be-more-positive/)
 
 ## Site Information
 

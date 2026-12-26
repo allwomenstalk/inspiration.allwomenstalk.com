@@ -1,12 +1,12 @@
 ---
-title: "7 Signs You May Be Using Social Media for the Wrong Reasons ..."
-description: "You Crave the Attention; You Neglect in Person Friends; You Use Social Media to Indirectly Insult Others; You Use Social Media to Brag about Yourself"
+title: "7 Signs You May Be Using Social Media for the Wrong Reasons"
+description: "Are you using social media for the wrong reasons? Don’t worry; it happens to the best of us from time to time."
 url: "https://inspiration.allwomenstalk.com/signs-you-may-be-using-social-media-for-the-wrong-reasons/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-05-23"
 ---
 
-# 7 Signs You May Be Using Social Media for the Wrong Reasons ...
+# 7 Signs You May Be Using Social Media for the Wrong Reasons
 
 Are you using social media for the wrong reasons? Don’t worry; it happens to the best of us from time to time. The trick is to identify that you are doing this and stop it before it becomes a habit. You will get much more enjoyment out of using social media when it isn’t for the wrong reasons.
 
@@ -42,18 +42,18 @@ Social media can be fun and useful but you have to be careful not to use it for 
 
 ## Related Posts
 
-- [what is a high maintenance girlfriend](https://love.allwomenstalk.com/signs-you-are-a-high-maintenance-woman/)
 - [how to tell if someone is a hater](https://inspiration.allwomenstalk.com/signs-you-might-be-a-hater-and-how-to-break-that-habit/)
-- [how to know if your a picky eater](https://food.allwomenstalk.com/sure-signs-youre-a-picky-eater/)
 - [am i wasting my life](https://inspiration.allwomenstalk.com/signs-youre-wasting-your-life-even-if-you-wont-admit-it/)
-- [signage for food trucks](https://food.allwomenstalk.com/sure-signs-that-prove-youre-a-foodie/)
-- [signs you're mature](https://inspiration.allwomenstalk.com/signs-that-you-have-matured-that-you-should-consider/)
-- [my coworkers suddenly acting strange](https://money.allwomenstalk.com/top-signs-that-a-pink-slip-is-coming/)
 - [signs you should see a therapist](https://health.allwomenstalk.com/sure-signs-you-should-see-a-therapist/)
 - [signs of a bad driver](https://funny.allwomenstalk.com/funny-but-real-signs-youre-a-bad-driver/)
+- [signage for food trucks](https://food.allwomenstalk.com/sure-signs-that-prove-youre-a-foodie/)
+- [how to know if your a picky eater](https://food.allwomenstalk.com/sure-signs-youre-a-picky-eater/)
+- [signs you're mature](https://inspiration.allwomenstalk.com/signs-that-you-have-matured-that-you-should-consider/)
+- [my coworkers suddenly acting strange](https://money.allwomenstalk.com/top-signs-that-a-pink-slip-is-coming/)
+- [what is a high maintenance girlfriend](https://love.allwomenstalk.com/signs-you-are-a-high-maintenance-woman/)
 - [wedding high](https://wedding.allwomenstalk.com/obvious-signs-that-you-are-high-on-wedding-fever/)
-- [7 Things You Shouldn't do on Facebook ...](https://allwomenstalk.com/7-things-you-shouldnt-do-on-facebook/)
-- [8 Compelling Reasons to Switch off Your Phone ...](https://allwomenstalk.com/8-compelling-reasons-to-switch-off-your-phone/)
+- [7 Things You Shouldn't do on Facebook](https://allwomenstalk.com/7-things-you-shouldnt-do-on-facebook/)
+- [8 Compelling Reasons to Switch off Your Phone](https://allwomenstalk.com/8-compelling-reasons-to-switch-off-your-phone/)
 
 ## Site Information
 

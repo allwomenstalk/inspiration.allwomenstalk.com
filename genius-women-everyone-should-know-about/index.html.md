@@ -1,12 +1,12 @@
 ---
-title: "10 Genius Women You Never Heard of ..."
-description: "Augusta Ada Lovelace 1815-1852; Amalie Emmy Noether 1882-1935; Dorothy Hodgkin 1910-1994; Sappho of Ancient Greece; Dr. Katherine Johnson"
+title: "10 Genius Women You Never Heard of"
+description: "There are lots of genius women everyone should know about ."
 url: "https://inspiration.allwomenstalk.com/genius-women-everyone-should-know-about/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 10 Genius Women You Never Heard of ...
+# 10 Genius Women You Never Heard of
 
 There are lots of **genius women everyone should know about**. We’re familiar with names like Madame Curie, but some of us can’t even name a single woman who is a genius, even though don’t think being a genius is only for guys. There are plenty of women geniuses past and present. Here are ten women who fought against sexism and made a name for themselves thanks to their brains. Perhaps they’ll inspire you. Is there a genius in you waiting to be unleashed? Let these **genius women everyone should know about** motivate you.
 
@@ -54,18 +54,18 @@ Born in 1952, Edith Stern has an IQ over 200. She talked in full sentences befor
 
 ## Related Posts
 
-- [women's investment club](https://money.allwomenstalk.com/how-women-led-investment-clubs-are-making-a-difference-in-the-investing-world/)
-- [mia name meaning](https://lifestyle.allwomenstalk.com/african-girl-names/)
-- [brielle name](https://parenting.allwomenstalk.com/unique-and-meaningful-baby-girl-names/)
-- [baby girl names korean](https://lifestyle.allwomenstalk.com/korean-girl-names/)
-- [2 types of women](https://lifestyle.allwomenstalk.com/types-of-women-according-to-psychology/)
-- [beautiful edgy girl names](https://lifestyle.allwomenstalk.com/badass-girl-names/)
-- [bridget jones quotes](https://funny.allwomenstalk.com/why-every-woman-really-is-bridget-jones/)
 - [game of throne heroine](https://movies.allwomenstalk.com/kick-ass-got-heroines/)
+- [2 types of women](https://lifestyle.allwomenstalk.com/types-of-women-according-to-psychology/)
 - [business boss woman](https://money.allwomenstalk.com/inspirational-lady-bosses/)
+- [bridget jones quotes](https://funny.allwomenstalk.com/why-every-woman-really-is-bridget-jones/)
+- [brielle name](https://parenting.allwomenstalk.com/unique-and-meaningful-baby-girl-names/)
+- [mia name meaning](https://lifestyle.allwomenstalk.com/african-girl-names/)
 - [cute unique anime girl names](https://lifestyle.allwomenstalk.com/anime-girl-names/)
-- [10 Stunning Leading Ladies ...](https://movies.allwomenstalk.com/stunning-leading-ladies/)
-- [8 Notorious Women ...](https://celebs.allwomenstalk.com/8-notorious-women/)
+- [baby girl names korean](https://lifestyle.allwomenstalk.com/korean-girl-names/)
+- [beautiful edgy girl names](https://lifestyle.allwomenstalk.com/badass-girl-names/)
+- [women's investment club](https://money.allwomenstalk.com/how-women-led-investment-clubs-are-making-a-difference-in-the-investing-world/)
+- [10 Stunning Leading Ladies](https://movies.allwomenstalk.com/stunning-leading-ladies/)
+- [8 Notorious Women](https://celebs.allwomenstalk.com/8-notorious-women/)
 
 ## Site Information
 

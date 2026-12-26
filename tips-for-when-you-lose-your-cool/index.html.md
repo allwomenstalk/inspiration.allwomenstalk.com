@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for when You Lose Your Cool ..."
-description: "Walk Away; Count; Breathe; Meditate; Lower Your Voice when You Want to Scream"
+title: "7 Tips for when You Lose Your Cool"
+description: "Do you need tips for when you lose your cool? I can help you because I have had to learn these."
 url: "https://inspiration.allwomenstalk.com/tips-for-when-you-lose-your-cool/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips for when You Lose Your Cool ...
+# 7 Tips for when You Lose Your Cool
 
 Do you need tips for when you lose your cool? I can help you because I have had to learn these. I have a bit of a temper that I have had to learn to deal with over the years. These tips for when you lose your cool are what I use to deal with my anger.
 
@@ -42,18 +42,18 @@ Although I have come a long way in learning what to do when I am ready to lose m
 
 ## Related Posts
 
-- [respect peoples boundaries](https://lifestyle.allwomenstalk.com/helpful-tips-on-how-to-respect-boundaries/)
+- [be kind on social media](https://inspiration.allwomenstalk.com/ways-to-use-social-media-to-spread-kindness/)
 - [thoughtful vs kind](https://inspiration.allwomenstalk.com/ways-to-be-more-thoughtful-and-kind/)
+- [respect peoples boundaries](https://lifestyle.allwomenstalk.com/helpful-tips-on-how-to-respect-boundaries/)
+- [dont expect too much from people](https://inspiration.allwomenstalk.com/tips-on-how-to-stop-expecting-too-much-from-people/)
+- [helping out the neighbour](https://lifestyle.allwomenstalk.com/ways-to-help-out-a-neighbor-who-is-lonely/)
+- [how to help someone in a codependent relationship](https://lifestyle.allwomenstalk.com/tips-on-how-to-deal-with-a-codependent-family-member/)
+- [inner introvert](https://lifestyle.allwomenstalk.com/tips-for-dealing-with-your-inner-introvert/)
 - [how to show a friend you care](https://inspiration.allwomenstalk.com/thoughtful-things-you-can-do-to-show-your-friends-you-care/)
 - [how to practice standing up for yourself](https://lifestyle.allwomenstalk.com/very-useful-tips-on-how-to-stand-up-for-yourself/)
-- [inner introvert](https://lifestyle.allwomenstalk.com/tips-for-dealing-with-your-inner-introvert/)
-- [how to help someone in a codependent relationship](https://lifestyle.allwomenstalk.com/tips-on-how-to-deal-with-a-codependent-family-member/)
-- [be kind on social media](https://inspiration.allwomenstalk.com/ways-to-use-social-media-to-spread-kindness/)
 - [how to deal with online bullies](https://lifestyle.allwomenstalk.com/extremely-efficient-ways-to-deal-with-online-bullies/)
-- [helping out the neighbour](https://lifestyle.allwomenstalk.com/ways-to-help-out-a-neighbor-who-is-lonely/)
-- [dont expect too much from people](https://inspiration.allwomenstalk.com/tips-on-how-to-stop-expecting-too-much-from-people/)
-- [7 Ways to Deal with Anger ...](https://allwomenstalk.com/7-ways-to-deal-with-anger/)
-- [7 Tips on Dealing with Frustration ...](https://allwomenstalk.com/7-tips-on-dealing-with-frustration/)
+- [7 Ways to Deal with Anger](https://allwomenstalk.com/7-ways-to-deal-with-anger/)
+- [7 Tips on Dealing with Frustration](https://allwomenstalk.com/7-tips-on-dealing-with-frustration/)
 
 ## Site Information
 

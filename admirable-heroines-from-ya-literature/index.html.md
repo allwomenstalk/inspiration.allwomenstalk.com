@@ -1,12 +1,12 @@
 ---
-title: "7 Admirable Heroines from YA Literature ..."
-description: "Kay from Kaydreaming; Luna Lovegood from Harry Potter and the Order of the Phoenix; Primrose Everdeen from the Hunger Games; Jo March from Little Women"
+title: "7 Admirable Heroines from YA Literature"
+description: "Growing up, my heroines from YA literature were like my best friends."
 url: "https://inspiration.allwomenstalk.com/admirable-heroines-from-ya-literature/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Admirable Heroines from YA Literature ...
+# 7 Admirable Heroines from YA Literature
 
 Growing up, my heroines from YA literature were like my best friends. Even now, when YA lit is still a guilty pleasure, I look up to some of the young heroines emerging from the novels specifically geared toward younger girls. If you ever identified with a Jo March, a Hermione Granger, or even a Nancy Drew, you know what it's like to look up to a fictional character. These are some of the heroines from YA literature I find most admirable. I'm sure you've all read and been inspired by books that I haven't, so please share your heroines too!
 
@@ -56,18 +56,18 @@ It's important to find worthwhile role models in literature – of all ages. The
 
 ## Related Posts
 
-- [7 Things to Love about Girl Meets World's Leading ...](https://celebs.allwomenstalk.com/things-to-love-about-girl-meets-worlds-leading-ladies/)
-- [These Choices WIll Make You a Role Model to Women ...](https://inspiration.allwomenstalk.com/ways-to-be-a-good-role-model/)
-- [Girl Power: Taylor Swift's Cutest BFF Photos ...](https://celebs.allwomenstalk.com/girl-power-taylor-swifts-cutest-bff-photos/)
-- [9 Fun Facts about Tina Fey and Amy Poehler's Epic ...](https://7fun.net/fun-facts-about-tina-fey-and-amy-poehlers-epic-friendship/)
-- [famous female aviation pioneers](https://celebs.allwomenstalk.com/amazing-pioneers-of-female-aviation/)
-- [9 Amazing Biographical Movies about Women ...](https://movies.allwomenstalk.com/amazing-biographical-movies-about-women/)
-- [7 Stereotypes about Women That Are Actually True ....](https://lifestyle.allwomenstalk.com/stereotypes-about-women-that-are-actually-true/)
-- [9 Heroic Women from World War I and II ...](https://celebs.allwomenstalk.com/heroic-women-from-world-war-i-and-ii/)
+- [9 Firsts for Women in Politics in the USA](https://lifestyle.allwomenstalk.com/firsts-for-women-in-politics-in-the-usa/)
+- [9 Fun Facts about Tina Fey and Amy Poehler's Epic Friendship](https://7fun.net/fun-facts-about-tina-fey-and-amy-poehlers-epic-friendship/)
+- [7 Stereotypes about Women That Are Actually True](https://lifestyle.allwomenstalk.com/stereotypes-about-women-that-are-actually-true/)
+- [7 Things to Love about Girl Meets World's Leading Ladies](https://celebs.allwomenstalk.com/things-to-love-about-girl-meets-worlds-leading-ladies/)
+- [9 Amazing Biographical Movies about Women](https://movies.allwomenstalk.com/amazing-biographical-movies-about-women/)
 - [joan trumpauer mulholland husband](https://movies.allwomenstalk.com/movies-that-empower-women/)
-- [9 Firsts for Women in Politics in the USA ...](https://lifestyle.allwomenstalk.com/firsts-for-women-in-politics-in-the-usa/)
-- [7 Top Action Heros ...](https://movies.allwomenstalk.com/7-top-action-heros/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [famous female aviation pioneers](https://celebs.allwomenstalk.com/amazing-pioneers-of-female-aviation/)
+- [These Choices WIll Make You a Role Model to Women Everywhere](https://inspiration.allwomenstalk.com/ways-to-be-a-good-role-model/)
+- [9 Heroic Women from World War I and II](https://celebs.allwomenstalk.com/heroic-women-from-world-war-i-and-ii/)
+- [Girl Power: Taylor Swift's Cutest BFF Photos](https://celebs.allwomenstalk.com/girl-power-taylor-swifts-cutest-bff-photos/)
+- [7 Top Action Heros](https://movies.allwomenstalk.com/7-top-action-heros/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
 
 ## Site Information
 

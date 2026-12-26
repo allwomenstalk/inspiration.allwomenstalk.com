@@ -1,12 +1,12 @@
 ---
-title: "9 Tips on How to Be More Assertive in Everyday Life ..."
-description: "Learn How to Give and Receive a Compliment; Don’t Be Afraid to Make Demands; Don’t Try to Change Other People!; Find Your Balance"
+title: "9 Tips on How to Be More Assertive in Everyday Life"
+description: "Usually, anxious people tend to behave in a non-assertive manner, or in a passive way, but this type of behavior couldn’t be more wrong and that’s why in…"
 url: "https://inspiration.allwomenstalk.com/tips-on-how-to-be-more-assertive-in-everyday-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-08-01"
 ---
 
-# 9 Tips on How to Be More Assertive in Everyday Life ...
+# 9 Tips on How to Be More Assertive in Everyday Life
 
 Usually, anxious people tend to behave in a non-assertive manner, or in a passive way, but this type of behavior couldn’t be more wrong and that’s why in this little article, I will give a few tips on how to be more assertive that I’m sure you’ll find very useful. On the other hand, it’s not good to behave in an aggressive manner either; you must always try to find a balance between being too nice and standing up for yourself. Because I’ve always been very shy and pretty anxious person way too often, I always had trouble supporting my views because I’ve always been afraid of not upsetting other people. Recently though, I understood that there is nothing wrong with standing up for yourself as long as you take into consideration other people’s needs, but still, yours should always come first and I hope that these tips that I will give you on how to be more assertive will only do you good. So, here goes...
 
@@ -50,18 +50,18 @@ The biggest trap of being assertive is to mistake assertiveness with aggressiven
 
 ## Related Posts
 
-- [7 Incredible Ways to Turn Your Dreams into Reality...](https://inspiration.allwomenstalk.com/incredible-ways-to-turn-your-dreams-into-reality/)
+- [7 Unbeatable Ways to Boost Your Outlook & Change Your Mood](https://inspiration.allwomenstalk.com/unbeatable-ways-to-boost-your-outlook-change-your-mood/)
 - [psychological benefits of sports](https://health.allwomenstalk.com/psychological-benefits-of-playing-sports-thatll-turn-you-into-a-believer/)
-- [7 Smart-Assed Ways to Make Procrastination Product...](https://inspiration.allwomenstalk.com/smart-assed-ways-to-make-procrastination-productive/)
-- [7 Tips on How to Get in the Best Shape of Your Lif...](https://weightloss.allwomenstalk.com/tips-on-how-to-get-in-the-best-shape-of-your-life/)
-- [rock bottom self esteem](https://inspiration.allwomenstalk.com/simple-extremely-efficient-ways-to-improve-your-self-esteem/)
-- [7 Unbeatable Ways to Boost Your Outlook & Change Y...](https://inspiration.allwomenstalk.com/unbeatable-ways-to-boost-your-outlook-change-your-mood/)
+- [7 Incredible Ways to Turn Your Dreams into Reality](https://inspiration.allwomenstalk.com/incredible-ways-to-turn-your-dreams-into-reality/)
+- [7 Simple Tips for Brightening Every "Cloudy" Day](https://health.allwomenstalk.com/simple-tips-for-brightening-every-cloudy-day/)
+- [7 Tips on How to Get in the Best Shape of Your Life](https://weightloss.allwomenstalk.com/tips-on-how-to-get-in-the-best-shape-of-your-life/)
+- [9 Little Ways to Feel Happier during the Week](https://inspiration.allwomenstalk.com/little-ways-to-feel-happier-during-the-week/)
+- [7 Essential Ways to Live Each Day Intentionally](https://inspiration.allwomenstalk.com/essential-ways-to-live-each-day-intentionally/)
+- [7 Smart-Assed Ways to Make Procrastination Productive](https://inspiration.allwomenstalk.com/smart-assed-ways-to-make-procrastination-productive/)
 - [things to do every morning](https://inspiration.allwomenstalk.com/things-to-do-every-morning-to-be-successful/)
-- [7 Simple Tips for Brightening Every "Cloudy" Day ....](https://health.allwomenstalk.com/simple-tips-for-brightening-every-cloudy-day/)
-- [7 Essential Ways to Live Each Day Intentionally .....](https://inspiration.allwomenstalk.com/essential-ways-to-live-each-day-intentionally/)
-- [9 Little Ways to Feel Happier during the Week ...](https://inspiration.allwomenstalk.com/little-ways-to-feel-happier-during-the-week/)
-- [10 Top Ways to Take Control of Your Life ...](https://health.allwomenstalk.com/top-ways-to-take-control-of-your-life/)
-- [7 Ways to Be More Confident ...](https://health.allwomenstalk.com/ways-to-be-more-confident/)
+- [rock bottom self esteem](https://inspiration.allwomenstalk.com/simple-extremely-efficient-ways-to-improve-your-self-esteem/)
+- [10 Top Ways to Take Control of Your Life](https://health.allwomenstalk.com/top-ways-to-take-control-of-your-life/)
+- [7 Ways to Be More Confident](https://health.allwomenstalk.com/ways-to-be-more-confident/)
 
 ## Site Information
 

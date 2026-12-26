@@ -1,12 +1,12 @@
 ---
-title: "7 Things Every Woman Should do at Least Once a Week ..."
-description: "Exercise; See Friends; Get Pampered; Write; Do Something Nice"
+title: "7 Things Every Woman Should do at Least Once a Week"
+description: "You don't want your life to consist of a boring string of events that you hate dealing with."
 url: "https://inspiration.allwomenstalk.com/things-every-woman-should-do-at-least-once-a-week/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2015-01-31"
 ---
 
-# 7 Things Every Woman Should do at Least Once a Week ...
+# 7 Things Every Woman Should do at Least Once a Week
 
 You don't want your life to consist of a boring string of events that you hate dealing with. Yes, it's necessary to go to work and to pay taxes, but that doesn't have to be all that you're life is about. Your days are what you make them, so start doing things that will benefit you. There's no reason to wait! Here are a few things every woman should do at least once a week to live a happier life:
 
@@ -42,18 +42,18 @@ Most of these things should be done more than once a week, but you should feel g
 
 ## Related Posts
 
-- [how to spread positivity](https://inspiration.allwomenstalk.com/simple-ways-to-spread-positivity-everywhere-you-go/)
-- [feminine skills to learn](https://lifestyle.allwomenstalk.com/traditionally-female-skills-you-dont-actually-need-to-have/)
-- [lip kiss black and white](https://love.allwomenstalk.com/lessons-in-kissing-ways-to-lock-lips-like-a-pro-with-kisses-every-girl-should-know/)
-- [things to say to your sister](https://inspiration.allwomenstalk.com/things-you-can-always-count-on-your-sister-for/)
-- [single gifs](https://funny.allwomenstalk.com/gifs-that-only-single-ladies-will-understand/)
-- [a lady should be two things](https://inspiration.allwomenstalk.com/things-women-should-take-more-pride-in-to-be-happier/)
-- [aeroplane girl](https://travel.allwomenstalk.com/ways-to-be-a-lady-on-a-plane/)
-- [riot rose name meaning](https://gardening.allwomenstalk.com/january-to-december-months-of-birth-flowers-whats-yours/)
-- [deruking classy lady](https://lifestyle.allwomenstalk.com/heres-how-a-true-lady-can-remain-classy-while-drunk/)
 - [how to have a happy wife](https://love.allwomenstalk.com/habits-of-very-happy-wives/)
-- [10 Routines Every Woman (and Even Every Man) Shoul...](https://allwomenstalk.com/10-routines-every-woman-and-even-every-man-should-have/)
-- [7 Things Every Woman Should Put on Her Bucket List...](https://inspiration.allwomenstalk.com/things-every-woman-should-put-on-her-bucket-list-for/)
+- [aeroplane girl](https://travel.allwomenstalk.com/ways-to-be-a-lady-on-a-plane/)
+- [single gifs](https://funny.allwomenstalk.com/gifs-that-only-single-ladies-will-understand/)
+- [feminine skills to learn](https://lifestyle.allwomenstalk.com/traditionally-female-skills-you-dont-actually-need-to-have/)
+- [riot rose name meaning](https://gardening.allwomenstalk.com/january-to-december-months-of-birth-flowers-whats-yours/)
+- [a lady should be two things](https://inspiration.allwomenstalk.com/things-women-should-take-more-pride-in-to-be-happier/)
+- [how to spread positivity](https://inspiration.allwomenstalk.com/simple-ways-to-spread-positivity-everywhere-you-go/)
+- [lip kiss black and white](https://love.allwomenstalk.com/lessons-in-kissing-ways-to-lock-lips-like-a-pro-with-kisses-every-girl-should-know/)
+- [deruking classy lady](https://lifestyle.allwomenstalk.com/heres-how-a-true-lady-can-remain-classy-while-drunk/)
+- [things to say to your sister](https://inspiration.allwomenstalk.com/things-you-can-always-count-on-your-sister-for/)
+- [10 Routines Every Woman (and Even Every Man) Should Have](https://allwomenstalk.com/10-routines-every-woman-and-even-every-man-should-have/)
+- [7 Things Every Woman Should Put on Her Bucket List for 2019](https://inspiration.allwomenstalk.com/things-every-woman-should-put-on-her-bucket-list-for/)
 
 ## Site Information
 

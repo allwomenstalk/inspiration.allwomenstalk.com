@@ -1,12 +1,12 @@
 ---
-title: "3 Ways to Deal with Peer Pressure in Your Friends Group ..."
-description: "Be Assertive; Validate Yourself; Re-evaluate Your Social Circle"
+title: "3 Ways to Deal with Peer Pressure in Your Friends Group"
+description: "Growing up, to put it simply, can be a real drag, but there are ways to deal with peer pressure in your friends group ."
 url: "https://inspiration.allwomenstalk.com/ways-to-deal-with-peer-pressure-in-your-friends-group/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 3 Ways to Deal with Peer Pressure in Your Friends Group ...
+# 3 Ways to Deal with Peer Pressure in Your Friends Group
 
 Growing up, to put it simply, can be a real drag, but there are **ways to deal with peer pressure in your friends group**. Not only is it the period in your life when you are trying to figure out and discover what kind of person you are as an individual, you are also trying to make as many friends and connections as you can to build a social life that will sustain you through all of the tricky moments in childhood and puberty. As you are making your way through this crazy journey of growing up, something that you will almost certainly encounter at one time or another is the tricky subject of peer pressure.
 
@@ -26,18 +26,18 @@ If peer pressure is something that you find yourself having to combat on a regul
 
 ## Related Posts
 
-- [How to Fight over Text without Breaking up ...](https://love.allwomenstalk.com/how-to-fight-over-text-without-breaking-up/)
-- [How to 🤔 Let Someone down Easily ...](https://love.allwomenstalk.com/how-to-let-someone-down-easily/)
-- [Perfect Ways to Remove Toxic People from Your Life...](https://inspiration.allwomenstalk.com/removing-toxic-people-from-your-life/)
-- [Crucial Tips for Dealing with Workplace Bullying ....](https://lifestyle.allwomenstalk.com/tips-to-deal-with-bullying-in-the-workplace/)
-- [3 Ways to Deal when You're Experiencing Gaslightin...](https://love.allwomenstalk.com/ways-to-deal-with-gaslighting/)
-- [Perfect Ways on How to Deal 🤔 with a Depressed Fr...](https://health.allwomenstalk.com/how-to-deal-with-a-depressed-friend/)
-- [Perfect Tips on How to Stop Apologizing All the Ti...](https://inspiration.allwomenstalk.com/how-to-stop-apologising-all-the-time/)
-- [Pro Tips for Dealing with Toxic People ...](https://inspiration.allwomenstalk.com/tips-for-dealing-with-toxic-people/)
+- [3 Ways to Deal when You're Experiencing Gaslighting](https://love.allwomenstalk.com/ways-to-deal-with-gaslighting/)
+- [How to 🤔 Let Someone down Easily](https://love.allwomenstalk.com/how-to-let-someone-down-easily/)
+- [Perfect Ways on How to Deal 🤔 with a Depressed Friend You Just Want to Help](https://health.allwomenstalk.com/how-to-deal-with-a-depressed-friend/)
+- [Pro Tips for Dealing with Toxic People](https://inspiration.allwomenstalk.com/tips-for-dealing-with-toxic-people/)
+- [Perfect Tips on How to Stop Apologizing All the Time](https://inspiration.allwomenstalk.com/how-to-stop-apologising-all-the-time/)
+- [Perfect Ways to Remove Toxic People from Your Life](https://inspiration.allwomenstalk.com/removing-toxic-people-from-your-life/)
 - [how to show trustworthiness](https://inspiration.allwomenstalk.com/ways-to-show-you-are-trustworthy/)
-- [Smart 🤓 Ways to Handle Social Media Negativity .....](https://apps.allwomenstalk.com/smart-ways-to-handle-social-media-negativity/)
-- [10 Ways to Deal with Negative People ...](https://allwomenstalk.com/10-ways-to-deal-with-negative-people/)
-- [7 Effective Ways to Deal with a Jealous Friend ...](https://lifestyle.allwomenstalk.com/effective-ways-to-deal-with-a-jealous-friend/)
+- [Smart 🤓 Ways to Handle Social Media Negativity](https://apps.allwomenstalk.com/smart-ways-to-handle-social-media-negativity/)
+- [Crucial Tips for Dealing with Workplace Bullying](https://lifestyle.allwomenstalk.com/tips-to-deal-with-bullying-in-the-workplace/)
+- [How to Fight over Text without Breaking up](https://love.allwomenstalk.com/how-to-fight-over-text-without-breaking-up/)
+- [10 Ways to Deal with Negative People](https://allwomenstalk.com/10-ways-to-deal-with-negative-people/)
+- [7 Effective Ways to Deal with a Jealous Friend](https://lifestyle.allwomenstalk.com/effective-ways-to-deal-with-a-jealous-friend/)
 
 ## Site Information
 

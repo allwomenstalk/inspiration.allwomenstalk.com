@@ -1,12 +1,12 @@
 ---
-title: "7 Steps to Healing from an Abusive Relationship and Moving on with Your Life ..."
-description: "Give Yourself Time; Talk about It; Look Forward; Take Time to Heal; Have Fun"
+title: "7 Steps to Healing from an Abusive Relationship and Moving on with Your Life"
+description: "Healing from an abusive relationship is not something that is simple and easily done. I know this well because I have been in an abusive relationship."
 url: "https://inspiration.allwomenstalk.com/steps-to-healing-from-an-abusive-relationship-and-moving-on-with-your-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-01-16"
 ---
 
-# 7 Steps to Healing from an Abusive Relationship and Moving on with Your Life ...
+# 7 Steps to Healing from an Abusive Relationship and Moving on with Your Life
 
 Healing from an abusive relationship is not something that is simple and easily done. I know this well because I have been in an abusive relationship. It was many years ago but it did do a lot of damage that I had to heal from. But I did heal and that is proof that you can heal, too. Healing from an abusive relationship is difficult but possible.
 
@@ -42,18 +42,18 @@ Healing from an abusive relationship is possible. What do you think helps? Pleas
 
 ## Related Posts
 
-- [how to start friendship](https://inspiration.allwomenstalk.com/ways-to-heal-and-friendship-and-start-over/)
-- [how to not rebound](https://love.allwomenstalk.com/ways-to-handle-a-rebound-relationship-without-hurting-anyone/)
-- [how to cope with an ex moving on](https://love.allwomenstalk.com/tips-on-dealing-with-your-feelings-when-your-ex-moves-on/)
-- [breakup gifts for friend](https://love.allwomenstalk.com/ways-to-get-through-valentines-day-after-a-breakup/)
-- [my spirit is broken](https://love.allwomenstalk.com/ways-to-mend-your-spirit-after-a-breakup/)
-- [obsessing over an ex](https://love.allwomenstalk.com/ways-to-obsessing-over-your-ex-after-a-breakup/)
-- [breakup wuotes](https://teen.allwomenstalk.com/quotes-for-a-first-breakup/)
 - [should i make peace with my ex](https://love.allwomenstalk.com/ways-to-make-peace-with-your-ex/)
-- [posting after a breakup](https://love.allwomenstalk.com/things-not-to-post-on-facebook-after-a-breakup/)
+- [breakup gifts for friend](https://love.allwomenstalk.com/ways-to-get-through-valentines-day-after-a-breakup/)
+- [how to cope with an ex moving on](https://love.allwomenstalk.com/tips-on-dealing-with-your-feelings-when-your-ex-moves-on/)
+- [how to not rebound](https://love.allwomenstalk.com/ways-to-handle-a-rebound-relationship-without-hurting-anyone/)
 - [what if i regret breaking up](https://love.allwomenstalk.com/tips-for-when-you-regret-breaking-up-with-your-ex/)
-- [7 Ways to Help a Friend in an Abusive Relationship...](https://love.allwomenstalk.com/ways-to-help-a-friend-in-an-abusive-relationship/)
-- [7 Ways to Move past a Breakup ...](https://love.allwomenstalk.com/ways-to-move-past-a-breakup/)
+- [my spirit is broken](https://love.allwomenstalk.com/ways-to-mend-your-spirit-after-a-breakup/)
+- [how to start friendship](https://inspiration.allwomenstalk.com/ways-to-heal-and-friendship-and-start-over/)
+- [breakup wuotes](https://teen.allwomenstalk.com/quotes-for-a-first-breakup/)
+- [posting after a breakup](https://love.allwomenstalk.com/things-not-to-post-on-facebook-after-a-breakup/)
+- [obsessing over an ex](https://love.allwomenstalk.com/ways-to-obsessing-over-your-ex-after-a-breakup/)
+- [7 Ways to Help a Friend in an Abusive Relationship](https://love.allwomenstalk.com/ways-to-help-a-friend-in-an-abusive-relationship/)
+- [7 Ways to Move past a Breakup](https://love.allwomenstalk.com/ways-to-move-past-a-breakup/)
 
 ## Site Information
 

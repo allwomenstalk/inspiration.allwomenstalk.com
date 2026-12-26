@@ -1,12 +1,12 @@
 ---
-title: "7 Tales of Survival You Won't Believe ..."
-description: "Shark Attack; Self-Amputation; Stuck on a Raft; Lost in the Desert; Castaway"
+title: "7 Tales of Survival You Won't Believe"
+description: "These tales of survival will inspire you and leave you gobsmacked."
 url: "https://inspiration.allwomenstalk.com/tales-of-survival-you-wont-believe/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tales of Survival You Won't Believe ...
+# 7 Tales of Survival You Won't Believe
 
 These tales of survival will inspire you and leave you gobsmacked. It is hard to believe that anyone can survive these kinds of ordeals, not only physically but mentally too. These people have endured so much and have lived to tell the tale. These true tales of survival will prove to you that the human body can withstand so much more than we give it credit for.
 
@@ -42,18 +42,18 @@ Can you believe these!? Just reading about these amazing tales of survival astou
 
 ## Related Posts
 
-- [funny french commercials](https://movies.allwomenstalk.com/strangest-tv-commercials-to-ever-exist/)
 - [the real mccoy sketch show](https://movies.allwomenstalk.com/british-sketch-shows-that-will-get-you-laughing/)
+- [funny french commercials](https://movies.allwomenstalk.com/strangest-tv-commercials-to-ever-exist/)
+- [old disney cartoons shows](https://movies.allwomenstalk.com/old-disney-tv-shows-that-i-wish-came-back/)
 - [girl meets world free online](https://movies.allwomenstalk.com/ways-girl-meets-world-is-living-up-to-boy-meets-world/)
-- [which of celestina's biggest hits speaks to you th...](https://lifestyle.allwomenstalk.com/fresh-harry-potter-news-finally/)
 - [andrew davies: rewriting the classics](https://movies.allwomenstalk.com/excellent-adaptations-by-andrew-davies/)
-- [robin williams sad movies](https://movies.allwomenstalk.com/most-memorable-characters-played-by-robin-williams/)
 - [17 cartoons not for children](https://movies.allwomenstalk.com/great-cartoons-that-are-not-for-kids/)
 - [high iq tv series](https://movies.allwomenstalk.com/tv-shows-that-will-make-you-smarter/)
-- [old disney cartoons shows](https://movies.allwomenstalk.com/old-disney-tv-shows-that-i-wish-came-back/)
+- [robin williams sad movies](https://movies.allwomenstalk.com/most-memorable-characters-played-by-robin-williams/)
+- [which of celestina's biggest hits speaks to you the most](https://lifestyle.allwomenstalk.com/fresh-harry-potter-news-finally/)
 - [shonda rhimes how to get away](https://movies.allwomenstalk.com/shonda-rhimes-hot-cast-teaches-us-how-to-get-away-with-murder/)
-- [7 Tips on Camping out in the Jungle ...](https://travel.allwomenstalk.com/tips-on-camping-out-in-the-jungle/)
-- [7 Ghost Stories Supposedly Proven ...](https://paranormal.allwomenstalk.com/ghost-stories-supposedly-proven/)
+- [7 Tips on Camping out in the Jungle](https://travel.allwomenstalk.com/tips-on-camping-out-in-the-jungle/)
+- [7 Ghost Stories Supposedly Proven](https://paranormal.allwomenstalk.com/ghost-stories-supposedly-proven/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Simple Quotes to Live by ..."
-description: "“Know when to Pick Your Battles”; “Beggars Can’t Be Choosers”; “a Setback is a Setup for a Comeback”; “Impossible is Nothing”; “You Are What You Eat”"
+title: "7 Simple Quotes to Live by"
+description: "Life can be complicated but ironically enough there are simple quotes to live by that make life easier to digest."
 url: "https://inspiration.allwomenstalk.com/simple-quotes-to-live-by/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-02-11"
 ---
 
-# 7 Simple Quotes to Live by ...
+# 7 Simple Quotes to Live by
 
 Life can be complicated but ironically enough there are simple quotes to live by that make life easier to digest. What’s the meaning of life, you may wonder? Personally, I don’t know, but what I do know is that you never need to over think about life. Instead, keep calm and remember these simple quotes to live by.
 
@@ -42,18 +42,18 @@ I have many quotes that I love and keep in mind during good and bad times in my 
 
 ## Related Posts
 
-- [einstein quotes about change](https://inspiration.allwomenstalk.com/most-inspiring-quotes-from-albert-einstein-to-help-you-get-back-on-your-feet/)
-- [elizabeth taylor famous quotes](https://inspiration.allwomenstalk.com/compelling-quotes-by-elizabeth-taylor/)
-- [in every disaster there is an opportunity](https://inspiration.allwomenstalk.com/motivational-quotes-from-john-d-rockefeller/)
-- [did hazel and augustus sleep together](https://books.allwomenstalk.com/quotes-from-the-fault-in-our-stars-that-will-become-embedded-in-your-mind-forever/)
 - [fire in belly quotes](https://inspiration.allwomenstalk.com/quotes-about-power-to-put-some-fire-in-your-belly/)
-- [quotes to lift your spirits](https://inspiration.allwomenstalk.com/quotes-from-friends-that-will-lift-your-spirits/)
-- [passion anais nin quotes](https://inspiration.allwomenstalk.com/captivating-quotes-by-anais-nin-that-will-change-your-life/)
+- [elizabeth taylor famous quotes](https://inspiration.allwomenstalk.com/compelling-quotes-by-elizabeth-taylor/)
+- [einstein quotes about change](https://inspiration.allwomenstalk.com/most-inspiring-quotes-from-albert-einstein-to-help-you-get-back-on-your-feet/)
 - [quotes from anna karenina](https://love.allwomenstalk.com/of-the-most-wonderful-quotes-about-love/)
+- [passion anais nin quotes](https://inspiration.allwomenstalk.com/captivating-quotes-by-anais-nin-that-will-change-your-life/)
 - [ted talk on creativity](https://inspiration.allwomenstalk.com/ted-talks-about-creativity-that-will-inspire-you/)
 - [teenage friendship quotes](https://teen.allwomenstalk.com/life-quotes-for-teenagers-to-abide-by/)
-- [7 Celebrity Quotes We Should Actually Live by ...](https://celebs.allwomenstalk.com/celebrity-quotes-we-should-actually-live-by/)
-- [7 Inspiring Career Quotes ...](https://lifestyle.allwomenstalk.com/inspiring-career-quotes/)
+- [did hazel and augustus sleep together](https://books.allwomenstalk.com/quotes-from-the-fault-in-our-stars-that-will-become-embedded-in-your-mind-forever/)
+- [quotes to lift your spirits](https://inspiration.allwomenstalk.com/quotes-from-friends-that-will-lift-your-spirits/)
+- [in every disaster there is an opportunity](https://inspiration.allwomenstalk.com/motivational-quotes-from-john-d-rockefeller/)
+- [7 Celebrity Quotes We Should Actually Live by](https://celebs.allwomenstalk.com/celebrity-quotes-we-should-actually-live-by/)
+- [7 Inspiring Career Quotes](https://lifestyle.allwomenstalk.com/inspiring-career-quotes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Look Forward to January ..."
-description: "Bargains Galore; Spring/Summer Fashion; Fresh Starts; Summer Holidays; Snow Games"
+title: "7 Reasons to Look Forward to January"
+description: "When the festivities end, the New Year blues begin for some people but there are some reasons to look forward to January that are sure to make those…"
 url: "https://inspiration.allwomenstalk.com/reasons-to-look-forward-to-january/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-12-22"
 ---
 
-# 7 Reasons to Look Forward to January ...
+# 7 Reasons to Look Forward to January
 
 When the festivities end, the New Year blues begin for some people but there are some reasons to look forward to January that are sure to make those people feel excited about the coming year. The atmosphere in January is always a little morose. Everyone has spent their money, those jeans are just too darn tight and the weather is miserable. Fear not. These are some of my reasons to look forward to January.
 
@@ -42,18 +42,18 @@ So, if you're feeling a little blue about the thought of January, these are just
 
 ## Related Posts
 
-- [why 2015 was the best year](https://inspiration.allwomenstalk.com/reasons-why-will-be-a-great-year/)
-- [are online relationships as valuable as in-person ...](https://love.allwomenstalk.com/benefits-of-internet-relationships/)
-- [writing thank you cards](https://lifestyle.allwomenstalk.com/wonderful-benefits-of-writing-thank-you-notes/)
-- [new new haircut](https://hair.allwomenstalk.com/reasons-to-get-a-great-new-haircut/)
 - [should i have a personal website](https://apps.allwomenstalk.com/reasons-to-have-a-personal-website/)
 - [house party new years](https://lifestyle.allwomenstalk.com/reasons-to-have-a-house-party-on-new-years-eve/)
+- [guest experience lead](https://money.allwomenstalk.com/reasons-to-take-a-lower-paying-job/)
+- [why 2015 was the best year](https://inspiration.allwomenstalk.com/reasons-why-will-be-a-great-year/)
+- [are online relationships as valuable as in-person relationships](https://love.allwomenstalk.com/benefits-of-internet-relationships/)
+- [get excited and make things](https://lifestyle.allwomenstalk.com/reasons-to-get-excited-for-february/)
+- [writing thank you cards](https://lifestyle.allwomenstalk.com/wonderful-benefits-of-writing-thank-you-notes/)
+- [new new haircut](https://hair.allwomenstalk.com/reasons-to-get-a-great-new-haircut/)
 - [why visit luxembourg](https://travel.allwomenstalk.com/reasons-to-visit-luxembourg/)
 - [is solo travel fun](https://travel.allwomenstalk.com/reasons-why-solo-travel-is-fun/)
-- [guest experience lead](https://money.allwomenstalk.com/reasons-to-take-a-lower-paying-job/)
-- [get excited and make things](https://lifestyle.allwomenstalk.com/reasons-to-get-excited-for-february/)
-- [9 Reasons to Go Camping ...](https://allwomenstalk.com/9-reasons-to-go-camping/)
-- [10 Predictions for 2011 ...](https://allwomenstalk.com/predictions-for/)
+- [9 Reasons to Go Camping](https://allwomenstalk.com/9-reasons-to-go-camping/)
+- [10 Predictions for 2011](https://allwomenstalk.com/predictions-for/)
 
 ## Site Information
 

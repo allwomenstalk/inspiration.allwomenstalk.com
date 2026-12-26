@@ -1,9 +1,9 @@
 ---
 title: "What to Say to Someone Who Is Worried About the Future: 7 Reassuring Things to Tell Yourself"
-description: "You shouldn't be so worried about the future that it stresses you out until you cry. If you want to live a fulfilled life, you shouldn't focus too strongly on…"
+description: "You shouldn't be so worried about the future that it stresses you out until you cry."
 url: "https://inspiration.allwomenstalk.com/reassuring-things-to-tell-yourself-when-youre-worried-about-your-future/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2026-06-16"
 ---
 
 # What to Say to Someone Who Is Worried About the Future: 7 Reassuring Things to Tell Yourself
@@ -61,17 +61,17 @@ Instead of sitting around worrying about your future, enjoy your day. There's no
 ## Related Posts
 
 - ["as the year draws to a close"](https://inspiration.allwomenstalk.com/important-questions-to-ask-yourself-as-the-year-draws-to-a-close/)
-- [what is your favourite memory from your childhood ...](https://lifestyle.allwomenstalk.com/childhood-memories-you-never-forget/)
-- [irritating facebook posts](https://funny.allwomenstalk.com/annoying-facebook-habits-we-all-have/)
 - [learn from defeat](https://inspiration.allwomenstalk.com/lessons-we-learn-about-ourselves-in-defeat/)
-- [why not everyone can be successful](https://lifestyle.allwomenstalk.com/interesting-reasons-why-some-people-will-never-succeed/)
-- [technophobes](https://funny.allwomenstalk.com/problems-faced-by-technophobes/)
 - [assume meaning](https://inspiration.allwomenstalk.com/reasons-to-assume-the-best-of-others/)
+- [technophobes](https://funny.allwomenstalk.com/problems-faced-by-technophobes/)
+- [what is your favourite memory from your childhood answer in 9 words](https://lifestyle.allwomenstalk.com/childhood-memories-you-never-forget/)
+- [why not everyone can be successful](https://lifestyle.allwomenstalk.com/interesting-reasons-why-some-people-will-never-succeed/)
 - [the funny one in the group](https://inspiration.allwomenstalk.com/awesome-things-about-being-the-funny-one/)
-- [taylor swift philosophy in life](https://inspiration.allwomenstalk.com/inspirational-things-taylor-swift-has-taught-us/)
 - [the struggles of a younger top](https://funny.allwomenstalk.com/very-real-struggles-of-being-short/)
-- [7 Ways to Be More Confident ...](https://health.allwomenstalk.com/ways-to-be-more-confident/)
-- [7 Ways to Improve Your Confidence ...](https://allwomenstalk.com/7-ways-to-improve-your-confidence/)
+- [irritating facebook posts](https://funny.allwomenstalk.com/annoying-facebook-habits-we-all-have/)
+- [taylor swift philosophy in life](https://inspiration.allwomenstalk.com/inspirational-things-taylor-swift-has-taught-us/)
+- [7 Ways to Be More Confident](https://health.allwomenstalk.com/ways-to-be-more-confident/)
+- [7 Ways to Improve Your Confidence](https://allwomenstalk.com/7-ways-to-improve-your-confidence/)
 
 ## Site Information
 

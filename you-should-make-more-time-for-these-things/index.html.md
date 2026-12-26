@@ -1,12 +1,12 @@
 ---
-title: "17 Things You Should Make More Time for in Life ..."
-description: "Read a Lot; Pay Attention to Your Body; Witness a Sunset over the Water; Witness a Sunrise over the Water; Indulge in a Passion You Didn't Know about"
+title: "17 Things You Should Make More Time for in Life"
+description: "I have two jobs, a wife, five animals and no time for anything it seems like. Are you like me?"
 url: "https://inspiration.allwomenstalk.com/you-should-make-more-time-for-these-things/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-02-15"
 ---
 
-# 17 Things You Should Make More Time for in Life ...
+# 17 Things You Should Make More Time for in Life
 
 I have two jobs, a wife, five animals and no time for anything it seems like. Are you like me? It gets old REALLY quick and I promise that you'll be burnt out in no time. So girls, take some time for yourself! Take some time for some of the things below – TAKE IT, your brain will need it.
 
@@ -114,18 +114,18 @@ Themed or not!
 
 ## Related Posts
 
-- [Memorable Ways to Open Your Mind and Take on the W...](https://inspiration.allwomenstalk.com/ways-to-open-your-mind-and-take-on-the-world/)
-- [Inspiring Tips to Turn Your Pain into a Lesson on ...](https://inspiration.allwomenstalk.com/how-to-gain-from-pain/)
-- [How to Be Fearless to Get What You Want ...](https://inspiration.allwomenstalk.com/you-have-to-be-fearless-to-get-what-you-want/)
-- [Praiseworthy Tips to a New You in Only a Week ...](https://fitness.allwomenstalk.com/detox-lose-weight-and-feel-younger-in-days-fitness/)
-- [Crystals to Keep in Your Home if You Want a Well-B...](https://health.allwomenstalk.com/keep-these-crystals-in-the-house-for-a-well-balanced-life/)
-- [Fab Tricks for Going from Unmotivated to Unstoppab...](https://inspiration.allwomenstalk.com/the-tricks-for-going-from-unmotivated-to-unstoppable/)
-- [10 Things You Need to Get out and do Right Now ins...](https://lifestyle.allwomenstalk.com/things-you-must-do-right-now/)
-- [How to Embrace #BrunchLife Every Day of the Week ....](https://food.allwomenstalk.com/how-to-embrace-brunchlife-every-day-of-the-week/)
-- [Transform Your Life by Supercharging Your Energy L...](https://health.allwomenstalk.com/transform-your-life-by-surging-your-energy/)
-- [Smart Ways 🤓 to Improve Your Mental Health ...](https://health.allwomenstalk.com/smart-ways-to-improve-your-mental-health/)
-- [10 Things You Should do Every Day ...](https://allwomenstalk.com/10-things-you-should-do-every-day/)
-- [7 Things I Wish I Had Time for ...](https://allwomenstalk.com/7-things-i-wish-i-had-time-for/)
+- [Memorable Ways to Open Your Mind and Take on the World](https://inspiration.allwomenstalk.com/ways-to-open-your-mind-and-take-on-the-world/)
+- [Inspiring Tips to Turn Your Pain into a Lesson on Growing](https://inspiration.allwomenstalk.com/how-to-gain-from-pain/)
+- [Crystals to Keep in Your Home if You Want a Well-Balanced Life](https://health.allwomenstalk.com/keep-these-crystals-in-the-house-for-a-well-balanced-life/)
+- [How to Embrace #BrunchLife Every Day of the Week](https://food.allwomenstalk.com/how-to-embrace-brunchlife-every-day-of-the-week/)
+- [Transform Your Life by Supercharging Your Energy Levels](https://health.allwomenstalk.com/transform-your-life-by-surging-your-energy/)
+- [Praiseworthy Tips to a New You in Only a Week](https://fitness.allwomenstalk.com/detox-lose-weight-and-feel-younger-in-days-fitness/)
+- [Fab Tricks for Going from Unmotivated to Unstoppable](https://inspiration.allwomenstalk.com/the-tricks-for-going-from-unmotivated-to-unstoppable/)
+- [Smart Ways 🤓 to Improve Your Mental Health](https://health.allwomenstalk.com/smart-ways-to-improve-your-mental-health/)
+- [10 Things You Need to Get out and do Right Now instead of Waiting for New Year's Resolutions](https://lifestyle.allwomenstalk.com/things-you-must-do-right-now/)
+- [How to Be Fearless to Get What You Want](https://inspiration.allwomenstalk.com/you-have-to-be-fearless-to-get-what-you-want/)
+- [10 Things You Should do Every Day](https://allwomenstalk.com/10-things-you-should-do-every-day/)
+- [7 Things I Wish I Had Time for](https://allwomenstalk.com/7-things-i-wish-i-had-time-for/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Stop Worrying! Some Things Just Aren't Worth It ..."
-description: "Will You Find the One?; People's Opinions; Looks; Exams; Money"
+title: "Stop Worrying! Some Things Just Aren't Worth It"
+description: "Do you ever find yourself worrying about all the small details in life?"
 url: "https://inspiration.allwomenstalk.com/stop-worrying-some-things-just-arent-worth-it/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Stop Worrying! Some Things Just Aren't Worth It ...
+# Stop Worrying! Some Things Just Aren't Worth It
 
 Do you ever find yourself worrying about all the small details in life? Things like does your boyfriend love you, what college major you should pick or whether you need to lose weight? Sometimes we can’t help but get caught up wondering and worrying if things will work out. But the truth is, worrying too much is not healthy. It can make you feel stressed and anxious and actually prohibit you from achieving your goals. So my message to you is to STOP stressing about the things that you can’t control and keep your heart and mind in the present. Here are 7 things to stop worrying about.
 
@@ -42,18 +42,18 @@ It may seem impossible to quiet your mind and stop worrying about all life has i
 
 ## Related Posts
 
-- [7 Things No One Should Overlook when Becoming Succ...](https://lifestyle.allwomenstalk.com/things-no-one-should-overlook-when-becoming-successful/)
-- [Here's What Anyone Dealing with Depression Should ...](https://health.allwomenstalk.com/heres-what-anyone-dealing-with-depression-should-remember/)
-- [Why You Need to Make a Will (Whatever Your Age) .....](https://money.allwomenstalk.com/why-you-need-to-make-a-will-whatever-your-age/)
-- [What Everyone Should do before They Hit 20 ...](https://lifestyle.allwomenstalk.com/what-everyone-should-do-before-they-hit/)
-- [stylo smoky amber rush](https://inspiration.allwomenstalk.com/in-honor-of-mothers-day-things-mom-really-was-right-about/)
-- [It's Not All Bad - What Being the Middle Child Say...](https://inspiration.allwomenstalk.com/its-not-all-bad-what-being-the-middle-child-says-about-you/)
-- [7 Inspiring Charitable Moments That Will Make You ...](https://inspiration.allwomenstalk.com/inspiring-charitable-moments-that-will-make-you-proud-to-be-a-human/)
-- [Basic HTML Everyone Should Learn Right Away ...](https://lifestyle.allwomenstalk.com/basic-html-everyone-should-learn-right-away/)
-- [Who Are You? These Personality Infographics Will H...](https://inspiration.allwomenstalk.com/who-are-you-these-personality-infographics-will-help-you-find-out/)
+- [It's Not All Bad - What Being the Middle Child Says about You](https://inspiration.allwomenstalk.com/its-not-all-bad-what-being-the-middle-child-says-about-you/)
+- [Basic HTML Everyone Should Learn Right Away](https://lifestyle.allwomenstalk.com/basic-html-everyone-should-learn-right-away/)
+- [7 Things No One Should Overlook when Becoming Successful](https://lifestyle.allwomenstalk.com/things-no-one-should-overlook-when-becoming-successful/)
+- [Why You Need to Make a Will (Whatever Your Age)](https://money.allwomenstalk.com/why-you-need-to-make-a-will-whatever-your-age/)
+- [What Everyone Should do before They Hit 20](https://lifestyle.allwomenstalk.com/what-everyone-should-do-before-they-hit/)
+- [7 Inspiring Charitable Moments That Will Make You Proud to Be a Human](https://inspiration.allwomenstalk.com/inspiring-charitable-moments-that-will-make-you-proud-to-be-a-human/)
+- [Who Are You? These Personality Infographics Will Help You Find out](https://inspiration.allwomenstalk.com/who-are-you-these-personality-infographics-will-help-you-find-out/)
 - [keep your lips sealed](https://inspiration.allwomenstalk.com/silence-is-golden-times-in-life-when-you-should-keep-those-lips-sealed/)
-- [9 Tips to Stop Chronic Worrying ...](https://allwomenstalk.com/9-tips-to-stop-chronic-worrying/)
-- [10 Things That Shouldn't Ruin Your Day ...](https://allwomenstalk.com/things-that-shouldnt-ruin-your-day/)
+- [stylo smoky amber rush](https://inspiration.allwomenstalk.com/in-honor-of-mothers-day-things-mom-really-was-right-about/)
+- [Here's What Anyone Dealing with Depression Should Remember](https://health.allwomenstalk.com/heres-what-anyone-dealing-with-depression-should-remember/)
+- [9 Tips to Stop Chronic Worrying](https://allwomenstalk.com/9-tips-to-stop-chronic-worrying/)
+- [10 Things That Shouldn't Ruin Your Day](https://allwomenstalk.com/things-that-shouldnt-ruin-your-day/)
 
 ## Site Information
 

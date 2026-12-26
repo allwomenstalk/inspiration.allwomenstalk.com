@@ -1,12 +1,12 @@
 ---
-title: "Assertive People Never Say These 7 Things ..."
-description: "“Yes, of Course I’ll do That”; “What I Want is Not Important.”; “It’s My Way or the Highway.”; Nothing; “I Don’t Need Any Help”"
+title: "Assertive People Never Say These 7 Things"
+description: "Even though people often mistake being assertive with being aggressive or with being passive, you should know that assertiveness refers to the ability of…"
 url: "https://inspiration.allwomenstalk.com/assertive-people-never-say-these-things/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# Assertive People Never Say These 7 Things ...
+# Assertive People Never Say These 7 Things
 
 Even though people often mistake being assertive with being aggressive or with being passive, you should know that assertiveness refers to the ability of expressing one’s desires while respecting the needs of others; this way, you will have a better chance of getting what you want and deserve. By being assertive, you’ll be able to communicate your needs in a way that is fair to both yourself and to others. You will learn how to establish clear boundaries and how to communicate your ideas respectfully and clearly. Here are 7 things that assertive people never say that you should consider:
 
@@ -48,17 +48,17 @@ Sources:
 ## Related Posts
 
 - [bad table manners meme](https://lifestyle.allwomenstalk.com/never-make-these-etiquette-mistakes-again/)
+- [mature women love](https://love.allwomenstalk.com/mature-women-never-do-these-things-while-dating/)
+- [old fashioned dating rules](https://love.allwomenstalk.com/old-fashioned-dating-habits-we-actually-shouldnt-bring-back/)
+- [what to say while making out](https://funny.allwomenstalk.com/things-you-should-never-say-while-kissing-a-guy/)
+- [things not to post on social media](https://lifestyle.allwomenstalk.com/things-you-should-never-post-on-social-media/)
+- [forced relationship](https://love.allwomenstalk.com/you-dont-belong-together-if-youre-forcing-these-things/)
 - [what to do at 12 am with friends](https://lifestyle.allwomenstalk.com/things-you-should-never-do-after-midnight/)
+- [how to make him lose interest in you](https://love.allwomenstalk.com/things-thatll-make-him-lose-interest-in-you-right-away/)
 - [short dress thong](https://fashion.allwomenstalk.com/times-when-you-shouldnt-wear-a-thong/)
 - [condom mistakes](https://love.allwomenstalk.com/condom-mistakes-you-dont-want-to-make/)
-- [forced relationship](https://love.allwomenstalk.com/you-dont-belong-together-if-youre-forcing-these-things/)
-- [what to say while making out](https://funny.allwomenstalk.com/things-you-should-never-say-while-kissing-a-guy/)
-- [old fashioned dating rules](https://love.allwomenstalk.com/old-fashioned-dating-habits-we-actually-shouldnt-bring-back/)
-- [mature women love](https://love.allwomenstalk.com/mature-women-never-do-these-things-while-dating/)
-- [things not to post on social media](https://lifestyle.allwomenstalk.com/things-you-should-never-post-on-social-media/)
-- [how to make him lose interest in you](https://love.allwomenstalk.com/things-thatll-make-him-lose-interest-in-you-right-away/)
-- [7 Verbal Mistakes You Make ...](https://lifestyle.allwomenstalk.com/verbal-mistakes-you-make/)
-- [10 Negative Things You Should Stop Saying ...](https://lifestyle.allwomenstalk.com/negative-things-you-should-stop-saying/)
+- [7 Verbal Mistakes You Make](https://lifestyle.allwomenstalk.com/verbal-mistakes-you-make/)
+- [10 Negative Things You Should Stop Saying](https://lifestyle.allwomenstalk.com/negative-things-you-should-stop-saying/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Quotes about Testing Times to Give You the Power to Persevere ..."
-description: "\"Man Needs Difficulties: They Are Necessary for Health.\" - Jung; “if the Road is Easy, You're Likely Going the Wrong Way.” - Terry Goodkind"
+title: "7 Quotes about Testing Times to Give You the Power to Persevere"
+description: "When we go through a difficult time, it can be easy to wallow in self pity; we can sometimes find it hard to pick ourselves up and dust ourselves off…"
 url: "https://inspiration.allwomenstalk.com/quotes-about-testing-times-to-give-you-the-power-to-persevere/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Quotes about Testing Times to Give You the Power to Persevere ...
+# 7 Quotes about Testing Times to Give You the Power to Persevere
 
 When we go through a difficult time, it can be easy to wallow in self pity; we can sometimes find it hard to pick ourselves up and dust ourselves off, but there are some fabulous quotes about testing times to give you the power to persevere in these times of trouble. Life can throw various things at us along the way, but these quotes about testing times are there to remind us that more often than not, a negative can be turned into a positive.
 
@@ -56,18 +56,18 @@ So, these are my favourite quotes about testing times that remind me to be stron
 
 ## Related Posts
 
-- [when you find someone as weird as you quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-that-help-you-admire-your-quirks/)
-- [love quotes with fire](https://love.allwomenstalk.com/inspiring-quotes-about-relationships-to-spark-the-fire/)
-- [simple quotes to live by](https://inspiration.allwomenstalk.com/simple-quotes-to-live-by/)
-- [first you get the sugar quote](https://health.allwomenstalk.com/helpful-quotes-to-help-you-get-over-sugar-addiction/)
-- [fire in belly quotes](https://inspiration.allwomenstalk.com/quotes-about-power-to-put-some-fire-in-your-belly/)
-- [glamour quotes](https://beauty.allwomenstalk.com/quotes-about-glamour-to-help-you-channel-your-inner-glamour-puss/)
-- [queen of quotes](https://inspiration.allwomenstalk.com/quotes-from-queen-elizabeth-that-will-make-you-think/)
 - [yoga everywhere quotes](https://fitness.allwomenstalk.com/great-yoga-quotes-that-inspire-your-practice/)
+- [queen of quotes](https://inspiration.allwomenstalk.com/quotes-from-queen-elizabeth-that-will-make-you-think/)
+- [love quotes with fire](https://love.allwomenstalk.com/inspiring-quotes-about-relationships-to-spark-the-fire/)
+- [first you get the sugar quote](https://health.allwomenstalk.com/helpful-quotes-to-help-you-get-over-sugar-addiction/)
 - [regret nothing in french](https://inspiration.allwomenstalk.com/cheery-quotes-to-live-by-for-the-new-year/)
 - [audrey hepburn kindness quotes](https://inspiration.allwomenstalk.com/classic-audrey-hepburn-quotes-that-will-motivate-you/)
-- [8 Reasons to Keep Going when You're Feeling down ....](https://health.allwomenstalk.com/reasons-to-keep-going-when-youre-feeling-down/)
-- [12 Inspirational Life Quotes to Get You through An...](https://lifestyle.allwomenstalk.com/inspirational-life-quotes/)
+- [glamour quotes](https://beauty.allwomenstalk.com/quotes-about-glamour-to-help-you-channel-your-inner-glamour-puss/)
+- [when you find someone as weird as you quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-that-help-you-admire-your-quirks/)
+- [simple quotes to live by](https://inspiration.allwomenstalk.com/simple-quotes-to-live-by/)
+- [fire in belly quotes](https://inspiration.allwomenstalk.com/quotes-about-power-to-put-some-fire-in-your-belly/)
+- [8 Reasons to Keep Going when You're Feeling down](https://health.allwomenstalk.com/reasons-to-keep-going-when-youre-feeling-down/)
+- [12 Inspirational Life Quotes to Get You through Anything](https://lifestyle.allwomenstalk.com/inspirational-life-quotes/)
 
 ## Site Information
 

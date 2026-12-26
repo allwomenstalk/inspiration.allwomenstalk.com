@@ -1,12 +1,12 @@
 ---
-title: "Make a Difference in 2019 with These Meaningful Resolutions ..."
-description: "Don’t Be Flaky; Don’t over Commit; Have Humility; Learn from Mistakes; Don’t Dwell"
+title: "Make a Difference in 2019 with These Meaningful Resolutions"
+description: "“I want to lose weight”, “I’m going to give up smoking”, “I am going to work out regularly” … all familiar resolutions at this time of year."
 url: "https://inspiration.allwomenstalk.com/make-a-difference-in-with-these-meaningful-resolutions/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Make a Difference in 2019 with These Meaningful Resolutions ...
+# Make a Difference in 2019 with These Meaningful Resolutions
 
 “I want to lose weight”, “I’m going to give up smoking”, “I am going to work out regularly” … all familiar resolutions at this time of year. Many of us set ourselves **challenging New Year's resolutions** and many of us fail to achieve them. How about trying something new in 2019? Set yourself a set of smaller goals that you really can achieve. Small they might be but they can make a difference.
 
@@ -150,18 +150,18 @@ Today’s music age has become really focused on individual singles, but you sho
 
 ## Related Posts
 
-- [best list maker](https://lifestyle.allwomenstalk.com/become-a-list-maker-and-reap-the-rewards/)
-- [17 New Year's Resolutions That'll Make You Happier...](https://inspiration.allwomenstalk.com/new-years-resolutions-thatll-make-you-happier/)
-- [Rules for Setting New Year's Resolutions That You'...](https://inspiration.allwomenstalk.com/rules-for-setting-new-years-resolutions-that-youll-actually-keep/)
-- [The Science of Motivation ...](https://inspiration.allwomenstalk.com/the-science-of-motivation/)
-- [Nix These Things to Be Instantly ⏱ Happier ...](https://inspiration.allwomenstalk.com/nix-these-things-to-be-instantly-happier/)
-- [10 Habits That'll Start Your Year off the Right Wa...](https://health.allwomenstalk.com/habits-thatll-start-your-year-off-the-right-way/)
-- [Check out These Websites to Boost Brain Power 🤓 ....](https://7fun.net/want-to-be-smarter-check-out-these-websites/)
-- [Websites That Will Help You Keep Your New Year's R...](https://lifestyle.allwomenstalk.com/websites-that-will-help-keep-your-new-years-resolutions/)
+- [17 New Year's Resolutions That'll Make You Happier](https://inspiration.allwomenstalk.com/new-years-resolutions-thatll-make-you-happier/)
+- [Rules for Setting New Year's Resolutions That You'll Actually Keep](https://inspiration.allwomenstalk.com/rules-for-setting-new-years-resolutions-that-youll-actually-keep/)
+- [Websites That Will Help You Keep Your New Year's Resolutions](https://lifestyle.allwomenstalk.com/websites-that-will-help-keep-your-new-years-resolutions/)
+- [The Science of Motivation](https://inspiration.allwomenstalk.com/the-science-of-motivation/)
+- [10 Habits That'll Start Your Year off the Right Way](https://health.allwomenstalk.com/habits-thatll-start-your-year-off-the-right-way/)
+- [Check out These Websites to Boost Brain Power 🤓](https://7fun.net/want-to-be-smarter-check-out-these-websites/)
 - [energy makeover](https://health.allwomenstalk.com/the-total-energy-makeover-thatll-change-your-life/)
-- [The Best Ways to Develop Mental Strength ...](https://vityle.com/the-best-ways-to-develop-mental-strength/)
-- [Impeccable Ideas to Turn Your Life around ...](https://inspiration.allwomenstalk.com/energizing-ideas-for-turning-your-life-around/)
-- [9 Things That Will Make You a Better Person ...](https://inspiration.allwomenstalk.com/things-that-will-make-you-a-better-person/)
+- [best list maker](https://lifestyle.allwomenstalk.com/become-a-list-maker-and-reap-the-rewards/)
+- [The Best Ways to Develop Mental Strength](https://vityle.com/the-best-ways-to-develop-mental-strength/)
+- [Nix These Things to Be Instantly ⏱ Happier](https://inspiration.allwomenstalk.com/nix-these-things-to-be-instantly-happier/)
+- [Impeccable Ideas to Turn Your Life around](https://inspiration.allwomenstalk.com/energizing-ideas-for-turning-your-life-around/)
+- [9 Things That Will Make You a Better Person](https://inspiration.allwomenstalk.com/things-that-will-make-you-a-better-person/)
 
 ## Site Information
 

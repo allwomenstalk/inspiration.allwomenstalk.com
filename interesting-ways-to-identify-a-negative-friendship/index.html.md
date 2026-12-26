@@ -1,12 +1,12 @@
 ---
-title: "11 Interesting Ways to Identify a Negative Friendship ..."
-description: "The Opportunist; Me, Me, Me!; Always the Victim; Never the Villain; You're All Mine; Superiority Complex"
+title: "11 Interesting Ways to Identify a Negative Friendship"
+description: "When everything just doesn't add up, it is time to discover the eleven interesting ways to identify a negative friendship."
 url: "https://inspiration.allwomenstalk.com/interesting-ways-to-identify-a-negative-friendship/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 11 Interesting Ways to Identify a Negative Friendship ...
+# 11 Interesting Ways to Identify a Negative Friendship
 
 When everything just doesn't add up, it is time to discover the eleven interesting ways to identify a negative friendship. You have always been their best girl friend; you've helped them every time they've asked. But why do you keep receiving the short end of the stick? To establish whether it is time to walk away, let's learn the eleven ways to identify a negative friendship.
 
@@ -59,17 +59,17 @@ Negative friends will only bring you down to their level if you stick around. Th
 ## Related Posts
 
 - [how to deal with narcissists](https://inspiration.allwomenstalk.com/ways-to-deal-with-narcissists-in-your-life/)
-- [how to be less socially awkward](https://lifestyle.allwomenstalk.com/ways-to-be-less-socially-awkward/)
-- [7 Ways to Get Your Voice Heard ...](https://inspiration.allwomenstalk.com/ways-to-get-your-voice-heard/)
+- [7 Ways to Get Your Voice Heard](https://inspiration.allwomenstalk.com/ways-to-get-your-voice-heard/)
 - [manage others](https://inspiration.allwomenstalk.com/ways-to-manage-others-and-get-the-very-best-from-them/)
-- [7 Ways to Be Kind to Writers ...](https://lifestyle.allwomenstalk.com/ways-to-be-kind-to-writers/)
-- [7 Ways to Say No Gracefully for Common Situations ...](https://inspiration.allwomenstalk.com/ways-to-say-no-gracefully-for-common-situations/)
-- [7 Interesting Ways to Help a Friend in a Crisis .....](https://inspiration.allwomenstalk.com/interesting-ways-to-help-a-friend-in-a-crisis/)
-- [7 Ways to Avoid Conflict as Much as Possible ...](https://inspiration.allwomenstalk.com/ways-to-avoid-conflict-as-much-as-possible/)
-- [7 Helpful Ways to Stop Caring about What Others Th...](https://inspiration.allwomenstalk.com/helpful-ways-to-stop-caring-about-what-others-think-of-you/)
-- [7 Ways for  How to Deal with a Difficult Workmate ...](https://inspiration.allwomenstalk.com/ways-on-how-to-deal-with-a-difficult-workmate/)
-- [10 Ways to Spot a Frenemy ...](https://allwomenstalk.com/10-ways-to-spot-a-frenemy/)
-- [7 Types of Bad Friends and How to Dump Them ...](https://allwomenstalk.com/7-types-of-bad-friends-and-how-to-dump-them/)
+- [7 Helpful Ways to Stop Caring about What Others Think of You](https://inspiration.allwomenstalk.com/helpful-ways-to-stop-caring-about-what-others-think-of-you/)
+- [7 Ways to Say No Gracefully for Common Situations](https://inspiration.allwomenstalk.com/ways-to-say-no-gracefully-for-common-situations/)
+- [7 Ways for  How to Deal with a Difficult Workmate](https://inspiration.allwomenstalk.com/ways-on-how-to-deal-with-a-difficult-workmate/)
+- [7 Ways to Be Kind to Writers](https://lifestyle.allwomenstalk.com/ways-to-be-kind-to-writers/)
+- [7 Interesting Ways to Help a Friend in a Crisis](https://inspiration.allwomenstalk.com/interesting-ways-to-help-a-friend-in-a-crisis/)
+- [how to be less socially awkward](https://lifestyle.allwomenstalk.com/ways-to-be-less-socially-awkward/)
+- [7 Ways to Avoid Conflict as Much as Possible](https://inspiration.allwomenstalk.com/ways-to-avoid-conflict-as-much-as-possible/)
+- [10 Ways to Spot a Frenemy](https://allwomenstalk.com/10-ways-to-spot-a-frenemy/)
+- [7 Types of Bad Friends and How to Dump Them](https://allwomenstalk.com/7-types-of-bad-friends-and-how-to-dump-them/)
 
 ## Site Information
 

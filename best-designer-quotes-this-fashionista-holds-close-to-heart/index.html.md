@@ -1,12 +1,12 @@
 ---
-title: "9 Best Designer Quotes This Fashionista Holds Close to Heart ..."
-description: "Marc Jacobs; Karl Lagerfeld; Coco Chanel; Gianni Versace; Alexander McQueen"
+title: "9 Best Designer Quotes This Fashionista Holds Close to Heart"
+description: "The best designer quotes always have a place in my inspiration book and, before you ask, yes I do have a little old-school diary-like thingy I use to…"
 url: "https://inspiration.allwomenstalk.com/best-designer-quotes-this-fashionista-holds-close-to-heart/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Best Designer Quotes This Fashionista Holds Close to Heart ...
+# 9 Best Designer Quotes This Fashionista Holds Close to Heart
 
 The best designer quotes always have a place in my inspiration book and, before you ask, yes I do have a little old-school diary-like thingy I use to write down nice, wise, thought-provoking or simply mood-lifting things people say. It’s a habit my literature teacher encouraged us students to embrace and a nice practice I think all creative souls could benefit from. If you’re a fashionista like me, you might want to include some quotes about fashion too, starting with these you’ll find here. Check them out, they truly are the best designer quotes ever:
 
@@ -68,18 +68,18 @@ What other quotes about fashion do you find inspiring? I absolutely enjoy collec
 
 ## Related Posts
 
+- [religion outfits](https://celebs.allwomenstalk.com/quirkiest-paloma-faith-outfits-that-we-adore/)
 - [unique looking celebrities](https://fashion.allwomenstalk.com/celebrities-with-a-unique-style-who-wear-fashion-with-no-apologies/)
 - [fashion faux paux](https://celebs.allwomenstalk.com/celebrity-fashion-faux-pas-that-you-wont-forget/)
-- [fashion runway grand junction](https://fashion.allwomenstalk.com/unconventional-project-runway-outfits-you-have-to-see-to-believe/)
 - [loreal le smoky hollywood icon](https://celebs.allwomenstalk.com/of-hollywoods-newest-fashion-icons/)
-- [stylewe clothing reviews](https://fashion.allwomenstalk.com/models-whose-off-duty-style-we-cant-get-enough-of/)
-- [gwen adore](https://celebs.allwomenstalk.com/of-gwen-stefanis-best-looks-that-we-adore/)
-- [ahs coven looks](https://fashion.allwomenstalk.com/witchy-fashion-pieces-inspired-by-american-horror-story-coven/)
-- [religion outfits](https://celebs.allwomenstalk.com/quirkiest-paloma-faith-outfits-that-we-adore/)
 - [project runway outfits](https://fashion.allwomenstalk.com/project-runway-outfits-wed-love-to-wear/)
+- [ahs coven looks](https://fashion.allwomenstalk.com/witchy-fashion-pieces-inspired-by-american-horror-story-coven/)
+- [fashion runway grand junction](https://fashion.allwomenstalk.com/unconventional-project-runway-outfits-you-have-to-see-to-believe/)
+- [gwen adore](https://celebs.allwomenstalk.com/of-gwen-stefanis-best-looks-that-we-adore/)
+- [stylewe clothing reviews](https://fashion.allwomenstalk.com/models-whose-off-duty-style-we-cant-get-enough-of/)
 - [most fashionable celebrities](https://streetstyle.allwomenstalk.com/celebrities-with-the-best-street-style/)
-- [10 Highly Influential and Most Famous Fashion Desi...](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
-- [9 Most Gorgeous Designer Clothing Sale Bargains .....](https://fashion.allwomenstalk.com/most-gorgeous-designer-clothing-sale-bargains/)
+- [10 Highly Influential and Most Famous Fashion Designers](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
+- [9 Most Gorgeous Designer Clothing Sale Bargains](https://fashion.allwomenstalk.com/most-gorgeous-designer-clothing-sale-bargains/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Life Lessons from Mindy Kaling ..."
-description: "You Don’t Need to Be Cool in High School to Be Cool in Real Life; Work Hard to Live Your Dream; You Can Be Nice and a Professional Woman"
+title: "7 Life Lessons from Mindy Kaling"
+description: "Thankfully, we are always learning little life lessons from Mindy Kaling."
 url: "https://inspiration.allwomenstalk.com/life-lessons-from-mindy-kaling/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Life Lessons from Mindy Kaling ...
+# 7 Life Lessons from Mindy Kaling
 
 Thankfully, we are always learning little [life lessons](https://lifestyle.allwomenstalk.com/life-lessons-only-your-best-friends-can-teach-you/) from Mindy Kaling. In fact, I think it’s safe to say that she is currently the woman we should all be looking to when it comes to life lessons. Whether you’re looking for something serious, like working hard, or something trivial, like finding your inner warrior, these life lessons from Mindy Kaling will teach you how to live life a little bit more colorfully!
 
@@ -46,14 +46,14 @@ What have you learned from Mindy Kaling? Let me know your favorite Mindy Kaling 
 - [fables morals](https://books.allwomenstalk.com/of-aesops-fables-and-the-lessons-they-teach/)
 - [lady gaga myers briggs](https://lifestyle.allwomenstalk.com/fantastic-things-we-can-learn-from-lady-gaga/)
 - [summary of pride and prejudice in 500 words](https://books.allwomenstalk.com/lessons-we-can-learn-from-jane-austen-today/)
-- [how to stop the fear of missing out](https://inspiration.allwomenstalk.com/ways-to-fight-fomo-fear-of-missing-out/)
 - [mary poppins i never explain anything](https://inspiration.allwomenstalk.com/lessons-you-can-learn-from-mary-poppins/)
 - [people are quick to judge](https://inspiration.allwomenstalk.com/categories-of-people-we-shouldnt-be-so-quick-to-judge/)
-- [colorgenics cube test](https://inspiration.allwomenstalk.com/personality-tests-you-can-take-online/)
 - [true facts about friendship](https://lifestyle.allwomenstalk.com/friendship-myths-that-arent-true/)
+- [colorgenics cube test](https://inspiration.allwomenstalk.com/personality-tests-you-can-take-online/)
+- [how to stop the fear of missing out](https://inspiration.allwomenstalk.com/ways-to-fight-fomo-fear-of-missing-out/)
 - [funny points to ponder](https://funny.allwomenstalk.com/hysterical-unanswerable-questions-to-ponder-about-life/)
-- [7 Life Lessons from Awkward ...](https://lifestyle.allwomenstalk.com/life-lessons-from-awkward/)
-- [7 Things I Learned from Mean Girls ...](https://movies.allwomenstalk.com/things-i-learned-from-mean-girls/)
+- [7 Life Lessons from Awkward](https://lifestyle.allwomenstalk.com/life-lessons-from-awkward/)
+- [7 Things I Learned from Mean Girls](https://movies.allwomenstalk.com/things-i-learned-from-mean-girls/)
 
 ## Site Information
 

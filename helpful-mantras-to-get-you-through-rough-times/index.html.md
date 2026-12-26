@@ -1,12 +1,12 @@
 ---
-title: "7 Helpful Mantras to Get You through Rough Times ..."
-description: "It’s a Good Day to Have a Good Day; Head up, Heart Open; I Am Beautiful; I Choose Happiness; I Deserve Greatness"
+title: "7 Helpful Mantras to Get You through Rough Times"
+description: "If you have rough moment in your day, there are many helpful mantras that can help you get through."
 url: "https://inspiration.allwomenstalk.com/helpful-mantras-to-get-you-through-rough-times/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Helpful Mantras to Get You through Rough Times ...
+# 7 Helpful Mantras to Get You through Rough Times
 
 If you have rough moment in your day, there are many helpful mantras that can help you get through. A mantra is an utterance of a word or group of words to yourself that have the power to shape your frame of mind in order to achieve a desired outcome. If you are having a rough time, wake up with a bad thought, or are presented with a challenge at any point during your day, take a moment to center yourself with a mantra. Remember who you are, your goals, and your dreams. Having a mantra or two in your back pocket for times like these is incredibly helpful to refocus your day and reshape the energy you want around you. The power of intent is amazing. If you are interested, below is a list of seven helpful mantras to help you get through rough times.
 
@@ -44,18 +44,18 @@ Times of stress and self-doubt interrupt our pursuit of a full, happy, and healt
 
 ## Related Posts
 
+- [couple goals christmas](https://lifestyle.allwomenstalk.com/ways-to-cope-with-the-post-christmas-come-down/)
+- [how to banish negative thoughts](https://inspiration.allwomenstalk.com/simple-steps-to-banish-negative-thoughts-today/)
+- [rough day bad day quotes](https://inspiration.allwomenstalk.com/reassuring-things-to-tell-yourself-on-a-bad-day/)
+- [letting your guard down in a relationship](https://love.allwomenstalk.com/ways-to-let-your-guard-down-while-avoiding-getting-hurt/)
 - [not feeling yourself](https://inspiration.allwomenstalk.com/ways-to-feel-like-yourself-again/)
 - [physical activities that reduce stress](https://fitness.allwomenstalk.com/activities-that-reduce-stress-and-give-you-exercise/)
 - [how to keep busy yourself](https://lifestyle.allwomenstalk.com/ways-to-keep-yourself-busy-and-productive/)
-- [meditation podcast for beginners](https://lifestyle.allwomenstalk.com/meditation-podcasts-to-help-you-ease-into-practicing-meditation/)
-- [couple goals christmas](https://lifestyle.allwomenstalk.com/ways-to-cope-with-the-post-christmas-come-down/)
-- [smallstuffgirl](https://health.allwomenstalk.com/tips-on-how-to-stress-less/)
-- [how to banish negative thoughts](https://inspiration.allwomenstalk.com/simple-steps-to-banish-negative-thoughts-today/)
-- [letting your guard down in a relationship](https://love.allwomenstalk.com/ways-to-let-your-guard-down-while-avoiding-getting-hurt/)
 - [how do i free my mind](https://inspiration.allwomenstalk.com/ways-to-free-your-mind-immediately-that-really-do-work/)
-- [rough day bad day quotes](https://inspiration.allwomenstalk.com/reassuring-things-to-tell-yourself-on-a-bad-day/)
-- [7 Techniques to Help You Get through a Difficult D...](https://lifestyle.allwomenstalk.com/techniques-to-help-you-get-through-a-difficult-day/)
-- [9 Quotes to Help You Get through the Day ...](https://inspiration.allwomenstalk.com/quotes-to-help-you-get-through-the-day/)
+- [meditation podcast for beginners](https://lifestyle.allwomenstalk.com/meditation-podcasts-to-help-you-ease-into-practicing-meditation/)
+- [smallstuffgirl](https://health.allwomenstalk.com/tips-on-how-to-stress-less/)
+- [7 Techniques to Help You Get through a Difficult Day](https://lifestyle.allwomenstalk.com/techniques-to-help-you-get-through-a-difficult-day/)
+- [9 Quotes to Help You Get through the Day](https://inspiration.allwomenstalk.com/quotes-to-help-you-get-through-the-day/)
 
 ## Site Information
 

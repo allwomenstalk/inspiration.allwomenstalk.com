@@ -1,12 +1,12 @@
 ---
-title: "7 Ways We Shame Other Women ..."
-description: "The Scourge of Slut-Shaming; The Bitchy Beat down; Body Image Bashing; Success Equals Sex; Shamed for Sexuality"
+title: "7 Ways We Shame Other Women"
+description: "The tendency to shame other women for a variety of things seems to be the current trend. Have you noticed that?"
 url: "https://inspiration.allwomenstalk.com/ways-we-shame-other-women/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-06-10"
 ---
 
-# 7 Ways We Shame Other Women ...
+# 7 Ways We Shame Other Women
 
 The tendency to shame other women for a variety of things seems to be the current trend. Have you noticed that? I'm sensitive to it, as I'm sure many of you are, not because I've been on the receiving end of it (although I have, and I'm sure all of you can relate) but because I look at the women in my life and recognize how beautiful they are, and how angry I get when someone hurts them. This might sound squishy, but it's only recently that I've reconnected with the absolute joy of female friendship, which in turn makes me appreciate being a woman even more. So when I see women shaming other women, judging them and insulting them and putting them down, it makes me sad. Here are some of the most common ways women shame other women – and why we should stop.
 
@@ -42,18 +42,18 @@ If you've ever been on the receiving end of any of the shaming tactics mentioned
 
 ## Related Posts
 
-- [7 Female Health Bloggers That Can Change Your Life...](https://mindfulness.allwomenstalk.com/female-health-bloggers-that-can-change-your-life-and-help-you-love-your-body/)
-- [what was katy perry's childhood like](https://celebs.allwomenstalk.com/things-a-girl-can-learn-about-katy-perrys-life/)
-- [7 Tips for Raising a Confident Daughter Who Loves ...](https://inspiration.allwomenstalk.com/tips-for-raising-a-confident-daughter-who-loves-herself/)
+- [7 Amazing Tips for Digestion That Every Girl Should Practice](https://vityle.com/amazing-tips-for-digestion-that-every-girl-should-practice/)
+- [7 Delightful Detox Therapies Every Woman Should Try](https://health.allwomenstalk.com/delightful-detox-therapies-every-woman-should-try/)
+- [7 Tips for Raising a Confident Daughter Who Loves Herself](https://inspiration.allwomenstalk.com/tips-for-raising-a-confident-daughter-who-loves-herself/)
+- [7 Period Essentials to Carry ️ around during That Time of the Month ️](https://lifestyle.allwomenstalk.com/period-essentials-to-carry-around-during-that-time-of-the-month/)
+- [name something every woman should know how to do for herself](https://inspiration.allwomenstalk.com/things-every-woman-should-tell-herself-at-the-beginning-of-each-day/)
 - [health tips every woman should know](https://health.allwomenstalk.com/womens-health-tips-that-every-lady-out-there-should-remember/)
-- [7 Secrets of Fit Women That You Should Know ...](https://weightloss.allwomenstalk.com/secrets-of-fit-women-that-you-should-know/)
-- [7 Delightful Detox Therapies Every Woman Should Tr...](https://health.allwomenstalk.com/delightful-detox-therapies-every-woman-should-try/)
-- [7 Amazing Tips for Digestion That Every Girl Shoul...](https://vityle.com/amazing-tips-for-digestion-that-every-girl-should-practice/)
+- [what was katy perry's childhood like](https://celebs.allwomenstalk.com/things-a-girl-can-learn-about-katy-perrys-life/)
+- [7 Female Health Bloggers That Can Change Your Life and Help You Love Your Body](https://mindfulness.allwomenstalk.com/female-health-bloggers-that-can-change-your-life-and-help-you-love-your-body/)
+- [7 Secrets of Fit Women That You Should Know](https://weightloss.allwomenstalk.com/secrets-of-fit-women-that-you-should-know/)
 - [things every woman should own by 30](https://lifestyle.allwomenstalk.com/things-every-woman-in-her-30s-should-spend-money-on/)
-- [name something every woman should know how to do f...](https://inspiration.allwomenstalk.com/things-every-woman-should-tell-herself-at-the-beginning-of-each-day/)
-- [7 Period Essentials to Carry ️ around during That ...](https://lifestyle.allwomenstalk.com/period-essentials-to-carry-around-during-that-time-of-the-month/)
-- [7 Classic White Lies Women Tell ...](https://love.allwomenstalk.com/classic-white-lies-women-tell/)
-- [Top 7 Things to Never Say to Women ...](https://allwomenstalk.com/top-7-things-to-never-say-to-women/)
+- [7 Classic White Lies Women Tell](https://love.allwomenstalk.com/classic-white-lies-women-tell/)
+- [Top 7 Things to Never Say to Women](https://allwomenstalk.com/top-7-things-to-never-say-to-women/)
 
 ## Site Information
 

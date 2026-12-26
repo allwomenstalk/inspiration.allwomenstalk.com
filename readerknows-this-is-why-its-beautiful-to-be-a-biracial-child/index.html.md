@@ -1,12 +1,12 @@
 ---
-title: "This is Why It's Beautiful to Be a Biracial Child ..."
-description: "Best of Both Worlds; Living Proof of Progress; Merge Cultures; Understand and Relate to More People; Beautiful Contrast"
+title: "This is Why It's Beautiful to Be a Biracial Child"
+description: "Let me begin with a quick disclaimer: I don’t think biracial or multiracial children are more beautiful than children with one heritage."
 url: "https://inspiration.allwomenstalk.com/readerknows-this-is-why-its-beautiful-to-be-a-biracial-child/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# This is Why It's Beautiful to Be a Biracial Child ...
+# This is Why It's Beautiful to Be a Biracial Child
 
 Let me begin with a quick disclaimer: I don’t think biracial or multiracial children are more beautiful than children with one heritage. Whether you are a mixture of eighteen different ethnicities, as white as snow, or black as charcoal, you’re beautiful! But historically, biracial children have faced loads of criticism from society, so I’d like to take some time to explain why I find multiracial children so stunning!
 
@@ -42,18 +42,18 @@ Being multi-racial still isn’t easy; you may feel like you need to choose side
 
 ## Related Posts
 
-- [i wish i was curvy](https://lifestyle.allwomenstalk.com/heres-why-its-great-to-be-a-curvy-girl/)
-- [girls who lift](https://fitness.allwomenstalk.com/why-girls-who-lift-are-super-sexy/)
-- [the cutest couple in the world](https://celebs.allwomenstalk.com/this-is-why-chip-and-joanna-are-the-cutest-couple-around/)
-- [how many people watch the pll](https://movies.allwomenstalk.com/this-is-why-young-women-will-love-to-watch-pretty-little-liars/)
-- [better than your boyfriend](https://funny.allwomenstalk.com/reasons-netflix-is-better-than-a-boyfriend/)
-- [chandler dance gif](https://lifestyle.allwomenstalk.com/why-its-oh-so-easy-to-relate-to-chandler-bing/)
-- [always saying i love you](https://love.allwomenstalk.com/phrases-that-are-more-meaningful-than-saying-i-love-you/)
-- [the boyfriend netflix](https://funny.allwomenstalk.com/why-netflix-is-even-better-than-a-boyfriend/)
-- [diary of a genius](https://inspiration.allwomenstalk.com/why-bridget-jones-is-a-genius-for-keeping-a-diary/)
 - [how long should you hug](https://love.allwomenstalk.com/why-a-hug-is-better-than-a-kiss/)
-- [8 Reasons Why I Love Being a Mom ...](https://parenting.allwomenstalk.com/8-reasons-why-i-love-being-a-mom/)
-- [7 Reasons I Love Being a Mommy ...](https://allwomenstalk.com/7-reasons-i-love-being-a-mommy/)
+- [the boyfriend netflix](https://funny.allwomenstalk.com/why-netflix-is-even-better-than-a-boyfriend/)
+- [chandler dance gif](https://lifestyle.allwomenstalk.com/why-its-oh-so-easy-to-relate-to-chandler-bing/)
+- [better than your boyfriend](https://funny.allwomenstalk.com/reasons-netflix-is-better-than-a-boyfriend/)
+- [the cutest couple in the world](https://celebs.allwomenstalk.com/this-is-why-chip-and-joanna-are-the-cutest-couple-around/)
+- [girls who lift](https://fitness.allwomenstalk.com/why-girls-who-lift-are-super-sexy/)
+- [i wish i was curvy](https://lifestyle.allwomenstalk.com/heres-why-its-great-to-be-a-curvy-girl/)
+- [how many people watch the pll](https://movies.allwomenstalk.com/this-is-why-young-women-will-love-to-watch-pretty-little-liars/)
+- [diary of a genius](https://inspiration.allwomenstalk.com/why-bridget-jones-is-a-genius-for-keeping-a-diary/)
+- [always saying i love you](https://love.allwomenstalk.com/phrases-that-are-more-meaningful-than-saying-i-love-you/)
+- [8 Reasons Why I Love Being a Mom](https://parenting.allwomenstalk.com/8-reasons-why-i-love-being-a-mom/)
+- [7 Reasons I Love Being a Mommy](https://allwomenstalk.com/7-reasons-i-love-being-a-mommy/)
 
 ## Site Information
 

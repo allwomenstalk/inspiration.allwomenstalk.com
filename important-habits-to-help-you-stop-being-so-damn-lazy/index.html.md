@@ -1,12 +1,12 @@
 ---
-title: "10 Important Habits to Help You Stop Being so Damn Lazy ..."
-description: "Be Kind to Yourself; Small Steps; Do What Matters Most First; Small Breaks; Eliminate Distractions"
+title: "10 Important Habits to Help You Stop Being so Damn Lazy"
+description: "If we were all being totally honest with ourselves, many of us would admit that we are much lazier than we should be or want to be!"
 url: "https://inspiration.allwomenstalk.com/important-habits-to-help-you-stop-being-so-damn-lazy/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 10 Important Habits to Help You Stop Being so Damn Lazy ...
+# 10 Important Habits to Help You Stop Being so Damn Lazy
 
 If we were all being totally honest with ourselves, many of us would admit that we are much lazier than we should be or want to be! Sometimes it can be nice to indulge in a little self care and slouch around the house to recharge for a bit, but when that starts to become your normal routine, then you know that things have gone too far in the wrong direction! Form these ten **important habits to help you stop being so damned lazy**!
 
@@ -52,18 +52,18 @@ Rather than beating yourself for having downtime and starting a vicious cycle th
 
 ## Related Posts
 
-- [Awesome Ways to French-ify Your Life ...](https://lifestyle.allwomenstalk.com/awesome-ways-to-french-ify-your-life/)
-- [5 Personal Investments That Will Improve Your Life...](https://inspiration.allwomenstalk.com/personal-investments-that-will-improve-your-life/)
-- [10 Brilliant Ways to Stimulate Your Personal Devel...](https://inspiration.allwomenstalk.com/brilliant-ways-to-stimulate-your-personal-development/)
-- [Inspirational Ways to Attract Friends ...](https://lifestyle.allwomenstalk.com/inspirational-ways-to-attract-friends/)
-- [Awesome Morning Self Care Routine for a Better Day...](https://health.allwomenstalk.com/awesome-morning-self-care-routine-for-a-better-day/)
-- [5 Genius Ways to Make Time ⏰ for Your Passions ...](https://lifestyle.allwomenstalk.com/genius-ways-to-make-time-for-your-passions/)
-- [Quite Simply - How to Be a Better Person ...](https://inspiration.allwomenstalk.com/quite-simply-how-to-be-a-better-person/)
-- [8 Awesome Ways to Strengthen Your Heart for a Long...](https://health.allwomenstalk.com/awesome-ways-to-strengthen-your-heart-for-a-longer-life/)
-- [Things Everyone 🤗 Can do to Feel More Productive ...](https://inspiration.allwomenstalk.com/things-everyone-can-do-to-feel-more-productive/)
-- [The Tricks to Making Yourself Happier ...](https://inspiration.allwomenstalk.com/the-tricks-to-making-yourself-happier/)
-- [10 Easy Ways to Be a Better Person ...](https://allwomenstalk.com/10-easy-ways-to-be-a-better-person/)
-- [10 Singleton Habits You Shouldn't Lose ...](https://allwomenstalk.com/10-singleton-habits-you-shouldnt-lose/)
+- [Things Everyone 🤗 Can do to Feel More Productive](https://inspiration.allwomenstalk.com/things-everyone-can-do-to-feel-more-productive/)
+- [Inspirational Ways to Attract Friends](https://lifestyle.allwomenstalk.com/inspirational-ways-to-attract-friends/)
+- [Awesome Morning Self Care Routine for a Better Day](https://health.allwomenstalk.com/awesome-morning-self-care-routine-for-a-better-day/)
+- [The Tricks to Making Yourself Happier](https://inspiration.allwomenstalk.com/the-tricks-to-making-yourself-happier/)
+- [8 Awesome Ways to Strengthen Your Heart for a Longer Life](https://health.allwomenstalk.com/awesome-ways-to-strengthen-your-heart-for-a-longer-life/)
+- [5 Personal Investments That Will Improve Your Life](https://inspiration.allwomenstalk.com/personal-investments-that-will-improve-your-life/)
+- [Awesome Ways to French-ify Your Life](https://lifestyle.allwomenstalk.com/awesome-ways-to-french-ify-your-life/)
+- [Quite Simply - How to Be a Better Person](https://inspiration.allwomenstalk.com/quite-simply-how-to-be-a-better-person/)
+- [10 Brilliant Ways to Stimulate Your Personal Development](https://inspiration.allwomenstalk.com/brilliant-ways-to-stimulate-your-personal-development/)
+- [5 Genius Ways to Make Time ⏰ for Your Passions](https://lifestyle.allwomenstalk.com/genius-ways-to-make-time-for-your-passions/)
+- [10 Easy Ways to Be a Better Person](https://allwomenstalk.com/10-easy-ways-to-be-a-better-person/)
+- [10 Singleton Habits You Shouldn't Lose](https://allwomenstalk.com/10-singleton-habits-you-shouldnt-lose/)
 
 ## Site Information
 

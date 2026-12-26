@@ -1,12 +1,12 @@
 ---
-title: "Forget FOMO! 10 Women to Follow on Instagram Who Will Inspire You ..."
-description: "Rupi Kaur (@rupikaur_); Dr. Anita Mitra (@gynaegeek); Mona Chalabi (@monachalabi); Bryony Gordon (@bryonygordon); Em Carey (@em_carey)"
+title: "Forget FOMO! 10 Women to Follow on Instagram Who Will Inspire You"
+description: "The problem with social media sometimes is that you spend all of your time scrolling through other people’s lives and developing a jealousy about the…"
 url: "https://inspiration.allwomenstalk.com/forget-fomo-women-to-follow-on-instagram-who-will-inspire-you/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# Forget FOMO! 10 Women to Follow on Instagram Who Will Inspire You ...
+# Forget FOMO! 10 Women to Follow on Instagram Who Will Inspire You
 
 The problem with social media sometimes is that you spend all of your time scrolling through other people’s lives and developing a jealousy about the amazing things that people get up to whilst you are sat at home. FOMO, or fear of missing out, can be a really damaging thing because it makes you jealous but also demotivates you from doing your own stuff. However, not all online presences make you jealous in a bad way; some influencers can motivate instead! Here are some **inspirational women to follow on Instagram.**
 
@@ -76,14 +76,14 @@ Bella is the perfect example of a relatable modern woman, and rather than being 
 - [how to take pics for instagram](https://allwomenstalk.com/tips-for-taking-instagram-worthy-couple-pics/)
 - [buy. instagram. likes. uk.](https://cooking.allwomenstalk.com/guide-buying-instagram-likes/)
 - [holland photo](https://allwomenstalk.com/holland-photo-arts/)
-- [5 Cuties to Make You Drool or Go "Aww"...](https://allwomenstalk.com/5-cuties-to-make-you-drool-or-go-aww/)
-- [7 Darling Baby Pictures ...](https://allwomenstalk.com/7-darling-baby-pictures/)
 - [Photography for Everyone else!](https://allwomenstalk.com/photography-for-everyone-else/)
-- [7 Social Networks You Should Be Logging on to ...](https://allwomenstalk.com/7-social-networks-you-should-be-logging-on-to/)
 - [paris stylo blinged](https://allwomenstalk.com/5-ridiculous-photo-retouching/)
 - [loreal paris color stylo unforgettable](https://allwomenstalk.com/7-unforgettable-looks-you-must-try-now/)
-- [8 Movies to Inspire You to Get Fit ...](https://movies.allwomenstalk.com/movies-to-inspire-you-to-get-fit/)
-- [How to Stop Suffering from FoMo (Fear of Missing o...](https://inspiration.allwomenstalk.com/ways-to-fight-fomo-fear-of-missing-out/)
+- [5 Cuties to Make You Drool or Go "Aww"](https://allwomenstalk.com/5-cuties-to-make-you-drool-or-go-aww/)
+- [7 Darling Baby Pictures](https://allwomenstalk.com/7-darling-baby-pictures/)
+- [7 Social Networks You Should Be Logging on to](https://allwomenstalk.com/7-social-networks-you-should-be-logging-on-to/)
+- [8 Movies to Inspire You to Get Fit](https://movies.allwomenstalk.com/movies-to-inspire-you-to-get-fit/)
+- [How to Stop Suffering from FoMo (Fear of Missing out)](https://inspiration.allwomenstalk.com/ways-to-fight-fomo-fear-of-missing-out/)
 
 ## Site Information
 

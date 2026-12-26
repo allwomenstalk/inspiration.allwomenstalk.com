@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons You Might Have a Wall around Your Heart ..."
-description: "Your Heart's Been Broken; You've Suffered through the Death of a Loved One; Someone Cheated on You; You've Been Abused; You've Been Betrayed by Friends"
+title: "7 Reasons You Might Have a Wall around Your Heart"
+description: "Do you have a wall around your heart? Many people do, making it hard for you to let people in and for others to get close to you."
 url: "https://inspiration.allwomenstalk.com/reasons-you-might-have-a-wall-around-your-heart/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-29"
 ---
 
-# 7 Reasons You Might Have a Wall around Your Heart ...
+# 7 Reasons You Might Have a Wall around Your Heart
 
 Do you have a wall around your heart? Many people do, making it hard for you to let people in and for others to get close to you. Do you understand why it's in place? Perhaps there was a singular, traumatic event that caused you to build emotional walls around your heart, or perhaps those walls are the product of systematic hurts over the years. There are hundreds of reasons you might have a wall around your heart, but these are the most common – and understanding them might make it easier to let people get close to you, when their intentions are good.
 
@@ -42,18 +42,18 @@ Having a wall around your heart makes you feel protected, like nothing can hurt 
 
 ## Related Posts
 
+- [why are you jealous](https://inspiration.allwomenstalk.com/life-changing-reasons-why-you-shouldnt-be-jealous-and-comparative/)
+- [does being nice make you weak](https://inspiration.allwomenstalk.com/wonderful-reasons-why-being-nice-is-not-a-weakness/)
+- [7 Reasons to Bite Your Tongue and Avoid Bashing Your Ex](https://love.allwomenstalk.com/reasons-to-bite-your-tongue-and-avoid-bashing-your-ex/)
+- [how to overlook things](https://love.allwomenstalk.com/reasons-you-should-overlook-faults-in-your-partner/)
 - [is it ok not to want a baby](https://parenting.allwomenstalk.com/reasons-why-its-okay-to-not-have-children/)
 - [how to make someone a family member on facebook](https://lifestyle.allwomenstalk.com/reasons-why-you-shouldnt-add-close-family-members-on-facebook/)
-- [how to overlook things](https://love.allwomenstalk.com/reasons-you-should-overlook-faults-in-your-partner/)
-- [married in 40s](https://love.allwomenstalk.com/reasons-why-its-okay-to-get-married-after-40/)
-- [7 Reasons to Bite Your Tongue and Avoid Bashing Yo...](https://love.allwomenstalk.com/reasons-to-bite-your-tongue-and-avoid-bashing-your-ex/)
-- [someone who is desperate for love](https://love.allwomenstalk.com/reasons-why-being-desperate-to-find-love-wont-work/)
-- [does being nice make you weak](https://inspiration.allwomenstalk.com/wonderful-reasons-why-being-nice-is-not-a-weakness/)
 - [shiwees](https://lifestyle.allwomenstalk.com/reasons-why-tattoos-shouldnt-be-taboo/)
-- [why are you jealous](https://inspiration.allwomenstalk.com/life-changing-reasons-why-you-shouldnt-be-jealous-and-comparative/)
 - [not taking compliments well](https://lifestyle.allwomenstalk.com/pretty-stupid-reasons-why-some-people-hate-receiving-compliments/)
-- [7 Reasons Why You Should Pray ...](https://allwomenstalk.com/7-reasons-why-you-should-pray/)
-- [8 Reasons Why You Can't Sleep at Night ...](https://allwomenstalk.com/reasons-why-you-cant-sleep-at-night/)
+- [married in 40s](https://love.allwomenstalk.com/reasons-why-its-okay-to-get-married-after-40/)
+- [someone who is desperate for love](https://love.allwomenstalk.com/reasons-why-being-desperate-to-find-love-wont-work/)
+- [7 Reasons Why You Should Pray](https://allwomenstalk.com/7-reasons-why-you-should-pray/)
+- [8 Reasons Why You Can't Sleep at Night](https://allwomenstalk.com/reasons-why-you-cant-sleep-at-night/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Unintentional Actions That May Be Pushing People Away from You ..."
-description: "Slow or No Response; Depressed during Dates; Bad Habits Emerging; Obsessing over Everything; Mystery Won't Die"
+title: "7 Unintentional Actions That May Be Pushing People Away from You"
+description: "If you’re feeling lonely, you should make sure you’re not performing actions that may be pushing people away."
 url: "https://inspiration.allwomenstalk.com/unintentional-actions-that-may-be-pushing-people-away-from-you/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-02-04"
 ---
 
-# 7 Unintentional Actions That May Be Pushing People Away from You ...
+# 7 Unintentional Actions That May Be Pushing People Away from You
 
 If you’re feeling lonely, you should make sure you’re not performing actions that may be pushing people away. You could be isolating yourself without realizing it. No one wants to feel like they’re alone. We need human interaction, whether we want it or not. In order to rebuild your social life, stop performing these actions that may be pushing people away:
 
@@ -44,16 +44,16 @@ You don’t want to go too long without associating with your friends. They’re
 
 - [who not to date](https://love.allwomenstalk.com/reasons-not-to-date-within-your-circle-of-friends/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/critical-reasons-to-avoid-agave/)
-- [who said i cried when i had no shoes quote](https://inspiration.allwomenstalk.com/completely-acceptable-reasons-to-cry/)
-- [empty nester divorce rate](https://parenting.allwomenstalk.com/reasons-being-an-empty-nester-is-not-so-bad/)
-- [andys band names](https://movies.allwomenstalk.com/reasons-andy-dwyer-should-be-making-your-life-decisions/)
-- [single high school](https://teen.allwomenstalk.com/reasons-to-stay-single-in-high-school/)
-- [how to purge](https://health.allwomenstalk.com/reasons-to-resist-the-urge-to-purge/)
 - [guy playing hard to get signs](https://love.allwomenstalk.com/reasons-to-play-hard-to-get-that-may-intrigue-you/)
 - [why is it bad to gossip](https://lifestyle.allwomenstalk.com/reasons-why-gossiping-is-bad-and-why-you-should-stop/)
+- [single high school](https://teen.allwomenstalk.com/reasons-to-stay-single-in-high-school/)
+- [andys band names](https://movies.allwomenstalk.com/reasons-andy-dwyer-should-be-making-your-life-decisions/)
 - [avoid oversharing on social media](https://lifestyle.allwomenstalk.com/reasons-to-be-careful-about-what-you-post-on-the-internet/)
-- [7 Ways People Manipulate You ...](https://allwomenstalk.com/7-ways-people-manipulate-you/)
-- [7 Conversation Killers You Must Avoid ...](https://allwomenstalk.com/7-conversation-killers-you-must-avoid/)
+- [empty nester divorce rate](https://parenting.allwomenstalk.com/reasons-being-an-empty-nester-is-not-so-bad/)
+- [who said i cried when i had no shoes quote](https://inspiration.allwomenstalk.com/completely-acceptable-reasons-to-cry/)
+- [how to purge](https://health.allwomenstalk.com/reasons-to-resist-the-urge-to-purge/)
+- [7 Ways People Manipulate You](https://allwomenstalk.com/7-ways-people-manipulate-you/)
+- [7 Conversation Killers You Must Avoid](https://allwomenstalk.com/7-conversation-killers-you-must-avoid/)
 
 ## Site Information
 

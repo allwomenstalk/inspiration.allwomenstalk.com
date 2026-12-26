@@ -1,12 +1,12 @@
 ---
-title: "7 Inspiring and Uplifting Quotes by Princess Diana ..."
-description: "Kindness; Heart Rules; Hugs; Family; Princesses"
+title: "7 Inspiring and Uplifting Quotes by Princess Diana"
+description: "Even though she was only with us for a short time, there are many quotes by Princess Diana that we're able to enjoy today."
 url: "https://inspiration.allwomenstalk.com/inspiring-and-uplifting-quotes-by-princess-diana/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Inspiring and Uplifting Quotes by Princess Diana ...
+# 7 Inspiring and Uplifting Quotes by Princess Diana
 
 Even though she was only with us for a short time, there are many quotes by Princess Diana that we're able to enjoy today. (Although technically she should be called Diana, Princess of Wales, I'm sure she won't mind us being a little less formal.) Each of these quotes gives us an opportunity to see why she is one most beloved public figures of all time. She was such a loving person and seemed to [bring joy](https://inspiration.allwomenstalk.com/simple-ways-to-bring-joy-to-others/) to everyone she met. Here's 7 inspiring quotes by Princess Diana.
 
@@ -56,18 +56,18 @@ Princess Diana was such a wise woman. Do you have a favorite Princess Diana quot
 
 ## Related Posts
 
-- [quotes on alaska](https://books.allwomenstalk.com/brilliant-quotes-from-looking-for-alaska/)
-- [it's our choices harry potter quotes](https://books.allwomenstalk.com/uplifting-quotes-from-the-harry-potter-series/)
-- [inspirational quotes star wars](https://inspiration.allwomenstalk.com/incredibly-amazing-quotes-from-star-wars-that-are-humbling/)
-- [grey's anatomy motivational quotes](https://inspiration.allwomenstalk.com/profoundly-relatable-and-inspiring-quotes-from-greys-anatomy/)
 - [what is thomas jefferson's famous quote](https://inspiration.allwomenstalk.com/quotes-from-thomas-jefferson-that-we-can-still-learn-from/)
 - [zelda love quotes](https://books.allwomenstalk.com/beautiful-quotes-from-zelda-fitzgeralds-writings/)
 - [socrates quotes on youth](https://inspiration.allwomenstalk.com/wise-words-from-socrates-that-ring-true-even-today/)
+- [the fault in our stars book quotes](https://books.allwomenstalk.com/heartfelt-quotes-from-john-greens-books/)
 - [quotes when things are hard](https://inspiration.allwomenstalk.com/quotes-for-when-times-are-hard/)
 - [love quotes from classic literature](https://books.allwomenstalk.com/incredible-quotes-from-classic-novels/)
-- [the fault in our stars book quotes](https://books.allwomenstalk.com/heartfelt-quotes-from-john-greens-books/)
-- [50 Quotes to Empower and Inspire Women ...](https://lifestyle.allwomenstalk.com/quotes-to-empower-and-inspire-women/)
-- [20 Most Amazing Quotes for Inspiration ...](https://lifestyle.allwomenstalk.com/most-amazing-quotes-for-inspiration/)
+- [it's our choices harry potter quotes](https://books.allwomenstalk.com/uplifting-quotes-from-the-harry-potter-series/)
+- [grey's anatomy motivational quotes](https://inspiration.allwomenstalk.com/profoundly-relatable-and-inspiring-quotes-from-greys-anatomy/)
+- [quotes on alaska](https://books.allwomenstalk.com/brilliant-quotes-from-looking-for-alaska/)
+- [inspirational quotes star wars](https://inspiration.allwomenstalk.com/incredibly-amazing-quotes-from-star-wars-that-are-humbling/)
+- [50 Quotes to Empower and Inspire Women](https://lifestyle.allwomenstalk.com/quotes-to-empower-and-inspire-women/)
+- [20 Most Amazing Quotes for Inspiration](https://lifestyle.allwomenstalk.com/most-amazing-quotes-for-inspiration/)
 
 ## Site Information
 

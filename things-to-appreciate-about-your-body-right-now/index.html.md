@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Appreciate about Your Body Right Now ..."
-description: "It is Ever Changing; It Adjusts as Needed; It Sends You Messages; It is Made to Prevent Famine; It Takes Care of the Small Stuff"
+title: "7 Things to Appreciate about Your Body Right Now"
+description: "Believe it or not, there are more things to appreciate about your body than what size jeans you wear, what men may think of your body, or how your body…"
 url: "https://inspiration.allwomenstalk.com/things-to-appreciate-about-your-body-right-now/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-08-22"
 ---
 
-# 7 Things to Appreciate about Your Body Right Now ...
+# 7 Things to Appreciate about Your Body Right Now
 
 Believe it or not, there are more things to appreciate about your body than what size jeans you wear, what men may think of your body, or how your body compares to the latest fashion model’s body. I’m here to tell you something, ladies: your body is one amazing piece of work for more reasons than you could imagine. Overcoming negative body image after having low self esteem my entire life, I have finally learned just what it feels like to be thankful for my body instead of cursing it mad every single day for years on end. Gaining body confidence is one of the best gifts you can give yourself, along with finally managing a healthy relationship with food, weight and health. Think about these things to appreciate about your body and consider these things whenever you need a little self love!
 
@@ -42,18 +42,18 @@ Now, I want to hear some body love from you! What is your favorite thing about y
 
 ## Related Posts
 
-- [how to not be embarrassed](https://lifestyle.allwomenstalk.com/useful-tips-on-how-to-stop-being-embarrassed-about-yourself/)
-- [80s rocker chick hair](https://fashion.allwomenstalk.com/fun-ways-to-bring-out-your-inner-rock-chick/)
-- [sexy smile gif](https://beauty.allwomenstalk.com/reasons-your-smile-is-your-sexiest-feature/)
-- [how to behave feminine](https://lifestyle.allwomenstalk.com/ways-you-can-be-more-feminine-and-the-magic-of-following-this-advice/)
-- [dress up everyday](https://fashion.allwomenstalk.com/ways-to-feel-motivated-to-dress-better-everyday/)
-- [how to hide cankles in summer](https://fashion.allwomenstalk.com/ways-to-address-common-body-image-issues-when-getting-dressed/)
-- [best drugstore lotion for spray tan](https://beauty.allwomenstalk.com/tips-for-getting-the-perfect-fake-tan-that-every-girl-will-envy/)
-- [how to look cute camping](https://beauty.allwomenstalk.com/awesome-tips-for-looking-good-while-camping/)
 - [how to look older as a kid](https://lifestyle.allwomenstalk.com/ways-to-appear-older-if-youre-always-mistaken-for-a-teen/)
+- [how to look cute camping](https://beauty.allwomenstalk.com/awesome-tips-for-looking-good-while-camping/)
+- [best drugstore lotion for spray tan](https://beauty.allwomenstalk.com/tips-for-getting-the-perfect-fake-tan-that-every-girl-will-envy/)
+- [how to behave feminine](https://lifestyle.allwomenstalk.com/ways-you-can-be-more-feminine-and-the-magic-of-following-this-advice/)
+- [sexy smile gif](https://beauty.allwomenstalk.com/reasons-your-smile-is-your-sexiest-feature/)
+- [80s rocker chick hair](https://fashion.allwomenstalk.com/fun-ways-to-bring-out-your-inner-rock-chick/)
+- [how to hide cankles in summer](https://fashion.allwomenstalk.com/ways-to-address-common-body-image-issues-when-getting-dressed/)
+- [how to not be embarrassed](https://lifestyle.allwomenstalk.com/useful-tips-on-how-to-stop-being-embarrassed-about-yourself/)
+- [dress up everyday](https://fashion.allwomenstalk.com/ways-to-feel-motivated-to-dress-better-everyday/)
 - [how to be more photogenic female](https://lifestyle.allwomenstalk.com/ways-to-be-more-photogenic-in-snapshots/)
-- [7 Tips to Stop Hating Your Body ...](https://health.allwomenstalk.com/tips-to-stop-hating-your-body/)
-- [5 Ways to Be Nicer to Your Body ...](https://allwomenstalk.com/5-ways-to-be-nicer-to-your-body/)
+- [7 Tips to Stop Hating Your Body](https://health.allwomenstalk.com/tips-to-stop-hating-your-body/)
+- [5 Ways to Be Nicer to Your Body](https://allwomenstalk.com/5-ways-to-be-nicer-to-your-body/)
 
 ## Site Information
 

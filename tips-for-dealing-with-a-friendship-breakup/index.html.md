@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Dealing with a Friendship Breakup ..."
-description: "Allow Yourself to Grieve; Reflect; Learn from It; Find Closure; Be Kind to Yourself"
+title: "7 Tips for Dealing with a Friendship Breakup"
+description: "Dealing with a friendship breakup is not easy. It is sad to see a relationship that was a big part of your life ending."
 url: "https://inspiration.allwomenstalk.com/tips-for-dealing-with-a-friendship-breakup/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips for Dealing with a Friendship Breakup ...
+# 7 Tips for Dealing with a Friendship Breakup
 
 Dealing with a friendship breakup is not easy. It is sad to see a relationship that was a big part of your life ending. This is something that almost everyone goes through at some point in their life and sometimes more than once. Dealing with a friendship breakup is hard, but these tips can help you to get through it.
 
@@ -42,18 +42,18 @@ Dealing with a friendship ending is never easy. What did you do to get yourself 
 
 ## Related Posts
 
-- [7 Positive Ways to Rebound from Disappointment ...](https://inspiration.allwomenstalk.com/positive-ways-to-rebound-from-disappointment/)
 - [how to forget the ex](https://love.allwomenstalk.com/ways-to-forget-about-your-ex-and-move-on/)
+- [7 Positive Ways to Rebound from Disappointment](https://inspiration.allwomenstalk.com/positive-ways-to-rebound-from-disappointment/)
+- [7 Ways to Get along with Your Spouse's Ex](https://love.allwomenstalk.com/ways-to-get-along-with-your-spouses-ex/)
+- [7 Completely Honest and Blunt Break up Lines](https://funny.allwomenstalk.com/completely-honest-and-blunt-break-up-lines/)
+- [loreal paris color riche le stylo eye shadow glistening garnet](https://love.allwomenstalk.com/ways-to-comfort-a-friend-going-through-a-breakup/)
 - [best ways to get over a guy](https://love.allwomenstalk.com/tips-to-get-over-a-guy-you-cant-be-with/)
-- [loreal paris color riche le stylo eye shadow glist...](https://love.allwomenstalk.com/ways-to-comfort-a-friend-going-through-a-breakup/)
-- [7 Ways to Get over Your First Love ...](https://love.allwomenstalk.com/ways-to-get-over-your-first-love/)
-- [7 Ways to Get along with Your Spouse's Ex ...](https://love.allwomenstalk.com/ways-to-get-along-with-your-spouses-ex/)
-- [7 Completely Honest and Blunt Break up Lines ...](https://funny.allwomenstalk.com/completely-honest-and-blunt-break-up-lines/)
-- [7 Biggest Breakup Mistakes to Avoid like the Plagu...](https://love.allwomenstalk.com/biggest-breakup-mistakes-to-avoid-like-the-plague/)
-- [7 Tips on Maintaining Relationships when You're De...](https://love.allwomenstalk.com/tips-on-maintaining-relationships-when-youre-depressed/)
-- [7 Ways to Heal after Your First Big Heartbreak ...](https://love.allwomenstalk.com/ways-to-heal-after-your-first-big-heartbreak/)
-- [7 Ways to Deal with Mutual Friends after a Breakup...](https://allwomenstalk.com/7-ways-to-deal-with-mutual-friends-after-a-breakup/)
-- [7 Ways to Gracefully End a Friendship ...](https://allwomenstalk.com/7-ways-to-gracefully-end-a-friendship/)
+- [7 Ways to Heal after Your First Big Heartbreak](https://love.allwomenstalk.com/ways-to-heal-after-your-first-big-heartbreak/)
+- [7 Ways to Get over Your First Love](https://love.allwomenstalk.com/ways-to-get-over-your-first-love/)
+- [7 Biggest Breakup Mistakes to Avoid like the Plague](https://love.allwomenstalk.com/biggest-breakup-mistakes-to-avoid-like-the-plague/)
+- [7 Tips on Maintaining Relationships when You're Depressed](https://love.allwomenstalk.com/tips-on-maintaining-relationships-when-youre-depressed/)
+- [7 Ways to Deal with Mutual Friends after a Breakup](https://allwomenstalk.com/7-ways-to-deal-with-mutual-friends-after-a-breakup/)
+- [7 Ways to Gracefully End a Friendship](https://allwomenstalk.com/7-ways-to-gracefully-end-a-friendship/)
 
 ## Site Information
 

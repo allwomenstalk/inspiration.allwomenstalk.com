@@ -1,12 +1,12 @@
 ---
-title: "9 Ways Nervous People Can Fake Confidence ..."
-description: "Be Prepared with Stories; Wear Something Slightly Loud or Revealing; Take up a Little Too Much Space Wherever You Are; Move Slowly but Deliberately"
+title: "9 Ways Nervous People Can Fake Confidence"
+description: "Need some ways to fake confidence?"
 url: "https://inspiration.allwomenstalk.com/ways-nervous-people-can-fake-confidence/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-03-15"
 ---
 
-# 9 Ways Nervous People Can Fake Confidence ...
+# 9 Ways Nervous People Can Fake Confidence
 
 Need some ways to fake confidence? There are times you so much want to be in control and present a self-assured, confident persona but you’re naturally shy, nervous or uptight, or your resolve just fails you in front of an audience. No matter how many butterflies are dancing a jig in your stomach, how many liters of sweat have troubled your palms, or how much you are trembling in anticipation, there are ways to fake confidence and get through your ordeal without anyone noticing the turmoil you’re going through.
 
@@ -51,17 +51,17 @@ There are things you can do to build your confidence and in recognizing that it 
 ## Related Posts
 
 - [how to look good in photographs](https://diy.allwomenstalk.com/easy-ways-to-look-good-in-photographs/)
-- [7 Essential Health Tips from Top Models ...](https://health.allwomenstalk.com/essential-health-tips-from-top-models/)
 - [you look fabulous](https://fashion.allwomenstalk.com/ways-to-look-fabulous-in-a-swimsuit/)
+- [transforming your body](https://fitness.allwomenstalk.com/things-to-remember-when-transforming-your-body/)
+- [how to get a nice body](https://fitness.allwomenstalk.com/steps-to-a-great-body/)
+- [beautiful traits](https://beauty.allwomenstalk.com/quirky-physical-traits-that-make-you-beautiful/)
+- [7 Essential Health Tips from Top Models](https://health.allwomenstalk.com/essential-health-tips-from-top-models/)
 - [how to be a pretty sleeper](https://beauty.allwomenstalk.com/ways-to-look-good-before-bed/)
 - [kate middleton classy](https://celebs.allwomenstalk.com/ways-to-become-as-classy-as-kate-middleton/)
-- [transforming your body](https://fitness.allwomenstalk.com/things-to-remember-when-transforming-your-body/)
 - [how to look your best in 7 days](https://health.allwomenstalk.com/ways-to-look-and-feel-better-in-7-days/)
-- [beautiful traits](https://beauty.allwomenstalk.com/quirky-physical-traits-that-make-you-beautiful/)
-- [how to get a nice body](https://fitness.allwomenstalk.com/steps-to-a-great-body/)
 - [sculpted shoulders](https://fitness.allwomenstalk.com/ways-to-get-sculpted-shoulders-like-the-celebrities/)
-- [7 Ways to Be More Confident ...](https://health.allwomenstalk.com/ways-to-be-more-confident/)
-- [7 Ways to Radiate Killer Confidence ...](https://lifestyle.allwomenstalk.com/ways-to-radiate-killer-confidence/)
+- [7 Ways to Be More Confident](https://health.allwomenstalk.com/ways-to-be-more-confident/)
+- [7 Ways to Radiate Killer Confidence](https://lifestyle.allwomenstalk.com/ways-to-radiate-killer-confidence/)
 
 ## Site Information
 

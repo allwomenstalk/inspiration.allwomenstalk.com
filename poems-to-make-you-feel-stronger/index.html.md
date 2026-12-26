@@ -1,12 +1,12 @@
 ---
-title: "Turn to Poems to Make Yourself Feel Stronger ..."
-description: "Still I Rise by Maya Angelou; Phenomenal Woman by Maya Angelou; Invictus by William Earnest Henley; Desiderata by Max Ehrman; If by Rudyard Kipling"
+title: "Turn to Poems to Make Yourself Feel Stronger"
+description: "Poems have the power to lift your spirits when you're feeling low and there are some fabulous poems to make you feel stronger that I would like to share…"
 url: "https://inspiration.allwomenstalk.com/poems-to-make-you-feel-stronger/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# Turn to Poems to Make Yourself Feel Stronger ...
+# Turn to Poems to Make Yourself Feel Stronger
 
 Poems have the power to lift your spirits when you're feeling low and there are some fabulous poems to make you feel stronger that I would like to share for that very reason. Their brevity doesn't mean they're any less profound and they can still have as much impact on you as a full length novel. So whether you take a book of poetry out with you or have your favorite poem on a piece of paper in your bag, these poems to make you feel stronger should help you through times of trouble.
 
@@ -42,18 +42,18 @@ These are my favorite poems which make me feel stronger. Which is your favorite?
 
 ## Related Posts
 
-- [keira knightley quotes](https://celebs.allwomenstalk.com/celebrity-quotes-on-feminism-you-need-to-read/)
-- [sad dr seuss quotes](https://love.allwomenstalk.com/beautiful-quotes-about-lost-love/)
 - [quotes on clever person](https://inspiration.allwomenstalk.com/sayings-about-intelligence-that-will-make-you-feel-better/)
-- [working hard for something quotes](https://inspiration.allwomenstalk.com/motivational-quotes-about-hard-work/)
+- [sad dr seuss quotes](https://love.allwomenstalk.com/beautiful-quotes-about-lost-love/)
 - [quote on fall season](https://inspiration.allwomenstalk.com/beautiful-quotes-about-the-fall-season/)
-- [you will inspire some and annoy others](https://funny.allwomenstalk.com/silly-words-of-wisdom-that-will-inspire-you-to-succeed/)
-- [amy poehler legs](https://inspiration.allwomenstalk.com/quotes-from-amy-poehler-to-inspire-you/)
-- [budding picasso meaning](https://inspiration.allwomenstalk.com/inspirational-quotes-for-budding-artists/)
 - [quotes about broken relationship](https://love.allwomenstalk.com/quotes-you-can-relate-to-if-youve-experienced-a-broken-heart/)
 - [romantic passionate quotes](https://love.allwomenstalk.com/passionate-quotes-about-love/)
-- [9 Inspirational Quotes to Help Build Your Self-Est...](https://inspiration.allwomenstalk.com/inspirational-quotes-to-help-build-your-self-esteem/)
-- [11 Uplifting Quotes to Make You Feel Better ...](https://inspiration.allwomenstalk.com/uplifting-quotes-to-make-you-feel-better/)
+- [keira knightley quotes](https://celebs.allwomenstalk.com/celebrity-quotes-on-feminism-you-need-to-read/)
+- [amy poehler legs](https://inspiration.allwomenstalk.com/quotes-from-amy-poehler-to-inspire-you/)
+- [working hard for something quotes](https://inspiration.allwomenstalk.com/motivational-quotes-about-hard-work/)
+- [budding picasso meaning](https://inspiration.allwomenstalk.com/inspirational-quotes-for-budding-artists/)
+- [you will inspire some and annoy others](https://funny.allwomenstalk.com/silly-words-of-wisdom-that-will-inspire-you-to-succeed/)
+- [9 Inspirational Quotes to Help Build Your Self-Esteem](https://inspiration.allwomenstalk.com/inspirational-quotes-to-help-build-your-self-esteem/)
+- [11 Uplifting Quotes to Make You Feel Better](https://inspiration.allwomenstalk.com/uplifting-quotes-to-make-you-feel-better/)
 
 ## Site Information
 

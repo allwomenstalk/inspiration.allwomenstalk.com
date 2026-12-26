@@ -1,12 +1,12 @@
 ---
-title: "Inspiring Maya Angelou Quotes for the Modern Woman ..."
-description: "I Am Grateful to Be a Woman. I Must Have Done Something Great in Another Life; I Got My Own Back"
+title: "Inspiring Maya Angelou Quotes for the Modern Woman"
+description: "There are so many inspiring quotes from Maya Angelou . Women of this generation are lucky to be alive at this time."
 url: "https://inspiration.allwomenstalk.com/inspiring-quotes-from-maya-angelou/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-04-06"
 ---
 
-# Inspiring Maya Angelou Quotes for the Modern Woman ...
+# Inspiring Maya Angelou Quotes for the Modern Woman
 
 There are so many **inspiring quotes from Maya Angelou**. Women of this generation are lucky to be alive at this time. There are so many opportunities. Most importantly there are so many other women to look up to who broke barriers and did well for themselves and their generation. One of them is Maya Angelou. In honor of her 90th birthday let us look at the best **inspiring quotes from Maya Angelou**.
 
@@ -42,16 +42,16 @@ It is up to you to take care of all areas of your life.
 
 - [feeling down quotes about life](https://inspiration.allwomenstalk.com/quotes-to-live-by-when-youre-feeling-down/)
 - [ponder vs wonder](https://inspiration.allwomenstalk.com/words-of-wonder-to-ponder/)
-- [things that are inspiring](https://allwomenstalk.com/8-things-that-really-inspire-me/)
-- [5 Gray to Lift up Your Day...](https://allwomenstalk.com/5-gray-to-lift-up-your-day/)
+- [Unleash Your Inner Warrior: Inspiring Nordic Tattoo Ideas](https://bodyart.allwomenstalk.com/nordic-tattoo-ideas/)
 - [kaiser quotes](https://allwomenstalk.com/the-kaiser-of-quotable-quotes/)
-- [Unleash Your Inner Warrior: Inspiring Nordic Tatto...](https://bodyart.allwomenstalk.com/nordic-tattoo-ideas/)
 - [erykah badu cakes](https://allwomenstalk.com/in-the-wise-words-of-erykah-badu-what-a-day-what-a-day/)
-- [8 of My Favorite Quotes ...](https://allwomenstalk.com/8-of-my-favorite-quotes/)
-- [7 Places to Find Writing Inspiration ...](https://allwomenstalk.com/7-places-to-find-writing-inspiration/)
-- [8 Inspirational Sayings ...](https://allwomenstalk.com/8-inspirational-sayings/)
-- [9 Interesting Quotes from Celebrities Who Support ...](https://celebs.allwomenstalk.com/quotes-from-celebrities-who-support-feminism/)
-- [7 Amazing and Inspirational Women That Every Girl ...](https://inspiration.allwomenstalk.com/amazing-and-inspirational-women-that-every-girl-can-look-up-to-in-todays-society/)
+- [8 Inspirational Sayings](https://allwomenstalk.com/8-inspirational-sayings/)
+- [5 Gray to Lift up Your Day](https://allwomenstalk.com/5-gray-to-lift-up-your-day/)
+- [8 of My Favorite Quotes](https://allwomenstalk.com/8-of-my-favorite-quotes/)
+- [things that are inspiring](https://allwomenstalk.com/8-things-that-really-inspire-me/)
+- [7 Places to Find Writing Inspiration](https://allwomenstalk.com/7-places-to-find-writing-inspiration/)
+- [9 Interesting Quotes from Celebrities Who Support Feminism](https://celebs.allwomenstalk.com/quotes-from-celebrities-who-support-feminism/)
+- [7 Amazing and Inspirational Women That Every Girl Can Look up to in Today's Society](https://inspiration.allwomenstalk.com/amazing-and-inspirational-women-that-every-girl-can-look-up-to-in-todays-society/)
 
 ## Site Information
 

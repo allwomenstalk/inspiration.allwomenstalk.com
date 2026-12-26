@@ -1,12 +1,12 @@
 ---
-title: "19 Lovely Quotes about Autumn ..."
-description: "Second Spring; Beautiful October; Falling in Love; Smile; Dark Evenings"
+title: "19 Lovely Quotes about Autumn"
+description: "I'm sad that the summer has come to an end, so I thought a post featuring some of my favourite quotes about autumn would cheer me up and, hopefully, get…"
 url: "https://inspiration.allwomenstalk.com/lovely-quotes-about-autumn/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-16"
 ---
 
-# 19 Lovely Quotes about Autumn ...
+# 19 Lovely Quotes about Autumn
 
 I'm sad that the summer has come to an end, so I thought a post featuring some of my favourite quotes about autumn would cheer me up and, hopefully, get the rest of you looking forward to the chillier weather as well. I hate the cold - two weeks a year would be enough for me - so I tend to dread the time where the nights start to get longer and the days run away from me. There's something lovely about autumn though; we know it's an ending, but it's such a beautiful one that we don't always mind. Here are a few of my favourite quotes about autumn - I hope they get you looking forward to the day when the leaves start to change!
 
@@ -128,18 +128,18 @@ Feeling more excited about autumn yet? It’s such a beautiful season – a litt
 
 ## Related Posts
 
-- [don't stress quotes funny](https://funny.allwomenstalk.com/silly-quotes-about-stress-that-will-calm-you-down/)
-- [accept where you are quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-about-learning-to-accept-yourself/)
-- [blake lively quotes](https://celebs.allwomenstalk.com/awesome-quotes-from-blake-lively-you-need-to-read/)
 - [memes about college](https://funny.allwomenstalk.com/funny-quotes-for-high-school-and-college-kids/)
-- [i am not single quotes](https://love.allwomenstalk.com/quotes-for-singles-when-you-need-faith-that-love-will-still-come/)
 - [never forget your past](https://inspiration.allwomenstalk.com/inspirational-quotes-about-letting-go-of-the-past/)
-- [quotes about not forgiving someone](https://inspiration.allwomenstalk.com/quotes-about-forgiveness-when-its-not-easy-to-find/)
 - [be different quotes](https://inspiration.allwomenstalk.com/fantastic-quotes-that-celebrate-being-unique/)
-- [phrases about missing someone](https://inspiration.allwomenstalk.com/calming-quotes-for-when-youre-missing-someone-special/)
+- [blake lively quotes](https://celebs.allwomenstalk.com/awesome-quotes-from-blake-lively-you-need-to-read/)
 - [gone girl ebook](https://books.allwomenstalk.com/thought-provoking-quotes-from-gone-girl-about-life/)
-- [6 Great Ideas for a Whimsical Fall Wedding ...](https://wedding.allwomenstalk.com/great-ideas-for-a-whimsical-fall-wedding/)
-- [7 Beautiful Fall Wedding Flower Ideas ...](https://wedding.allwomenstalk.com/beautiful-fall-wedding-flower-ideas/)
+- [i am not single quotes](https://love.allwomenstalk.com/quotes-for-singles-when-you-need-faith-that-love-will-still-come/)
+- [quotes about not forgiving someone](https://inspiration.allwomenstalk.com/quotes-about-forgiveness-when-its-not-easy-to-find/)
+- [accept where you are quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-about-learning-to-accept-yourself/)
+- [don't stress quotes funny](https://funny.allwomenstalk.com/silly-quotes-about-stress-that-will-calm-you-down/)
+- [phrases about missing someone](https://inspiration.allwomenstalk.com/calming-quotes-for-when-youre-missing-someone-special/)
+- [6 Great Ideas for a Whimsical Fall Wedding](https://wedding.allwomenstalk.com/great-ideas-for-a-whimsical-fall-wedding/)
+- [7 Beautiful Fall Wedding Flower Ideas](https://wedding.allwomenstalk.com/beautiful-fall-wedding-flower-ideas/)
 
 ## Site Information
 

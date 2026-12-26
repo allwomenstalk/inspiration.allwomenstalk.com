@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Be Grateful for about Being a Woman in 2014 ..."
-description: "Career Freedom; Freedom through Fashion; Healthy Food Choices; Leadership; Education"
+title: "7 Things to Be Grateful for about Being a Woman in 2014"
+description: "Women have so many things to be grateful for that have nothing to do with whether they have the perfect marriage or a top CEO career."
 url: "https://inspiration.allwomenstalk.com/things-to-be-grateful-for-about-being-a-woman-in/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Be Grateful for about Being a Woman in 2014 ...
+# 7 Things to Be Grateful for about Being a Woman in 2014
 
 Women have so many things to be grateful for that have nothing to do with whether they have the perfect marriage or a top CEO career. In fact, recently, I’ve been thinking just how grateful I am to be a woman in today’s times, with more opportunities than ever. Day in and day out, we let things stress us out, but when you really sit back and think about how many things to be grateful for there are right at your feet, it can feel pretty amazing. Want to know some of my favorites? Check them out below, and then share yours with me in the comments section!
 
@@ -42,18 +42,18 @@ Of course I’m also grateful for physical traits like long hair, natural curves
 
 ## Related Posts
 
-- [9 Fun Facts about Tina Fey and Amy Poehler's Epic ...](https://7fun.net/fun-facts-about-tina-fey-and-amy-poehlers-epic-friendship/)
-- [7 Female Comedians That Keep Us Laughing ...](https://funny.allwomenstalk.com/female-comedians-that-keep-us-laughing/)
-- [7 Funny Women Changing the Game Right Now ...](https://celebs.allwomenstalk.com/funny-women-changing-the-game-right-now/)
-- [7 Important Reasons We Still Need Feminism ...](https://inspiration.allwomenstalk.com/important-reasons-we-still-need-feminism/)
-- [7 Women-Led Shows That Are Changing the Course of ...](https://movies.allwomenstalk.com/women-led-shows-that-are-changing-the-course-of-television/)
-- [7 of the Most Influential Women in History ...](https://inspiration.allwomenstalk.com/of-the-most-wonderful-things-women-have-done/)
+- [7 Female Comedians That Keep Us Laughing](https://funny.allwomenstalk.com/female-comedians-that-keep-us-laughing/)
+- [7 Women-Led Shows That Are Changing the Course of Television](https://movies.allwomenstalk.com/women-led-shows-that-are-changing-the-course-of-television/)
+- [7 Awesome Ways to Celebrate International Women's Day](https://inspiration.allwomenstalk.com/awesome-ways-to-celebrate-international-womens-day/)
+- [7 Important Reasons We Still Need Feminism](https://inspiration.allwomenstalk.com/important-reasons-we-still-need-feminism/)
+- [7 of the Most Influential Women in History](https://inspiration.allwomenstalk.com/of-the-most-wonderful-things-women-have-done/)
 - [mindy lahiri and danny castellano](https://celebs.allwomenstalk.com/times-mindy-lahiri-is-your-spirit-animal/)
-- [9 Firsts for Women in Politics in the USA ...](https://lifestyle.allwomenstalk.com/firsts-for-women-in-politics-in-the-usa/)
-- [7 Admirable Heroines from YA Literature ...](https://inspiration.allwomenstalk.com/admirable-heroines-from-ya-literature/)
-- [7 Awesome Ways to Celebrate International Women's ...](https://inspiration.allwomenstalk.com/awesome-ways-to-celebrate-international-womens-day/)
-- [10 Reasons Why Being a Woman is Great ...](https://allwomenstalk.com/10-reasons-why-being-a-woman-is-great/)
-- [7 Reasons to Be Thankful for Who You Are ...](https://allwomenstalk.com/reasons-to-be-thankful-about-who-you-are/)
+- [7 Funny Women Changing the Game Right Now](https://celebs.allwomenstalk.com/funny-women-changing-the-game-right-now/)
+- [7 Admirable Heroines from YA Literature](https://inspiration.allwomenstalk.com/admirable-heroines-from-ya-literature/)
+- [9 Firsts for Women in Politics in the USA](https://lifestyle.allwomenstalk.com/firsts-for-women-in-politics-in-the-usa/)
+- [9 Fun Facts about Tina Fey and Amy Poehler's Epic Friendship](https://7fun.net/fun-facts-about-tina-fey-and-amy-poehlers-epic-friendship/)
+- [10 Reasons Why Being a Woman is Great](https://allwomenstalk.com/10-reasons-why-being-a-woman-is-great/)
+- [7 Reasons to Be Thankful for Who You Are](https://allwomenstalk.com/reasons-to-be-thankful-about-who-you-are/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Encouraging Quotes for when Your Day is Shitty AF ..."
-description: "I May Not Be Perfect but Parts of Me Are Pretty Awesome; YOU ARE AMAZING ...REMEMBER THAT; I Am Stronger than This Challenge; Fear Has Two Meanings"
+title: "Encouraging Quotes for when Your Day is Shitty AF"
+description: "Sometimes after a hard day, all you really need is some encouragement. Fixing the problem is beside the point, you just need to feel better, right?"
 url: "https://inspiration.allwomenstalk.com/these-encouraging-quotes-for-a-hard-day-will-make-you-feel-so-much-better/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Encouraging Quotes for when Your Day is Shitty AF ...
+# Encouraging Quotes for when Your Day is Shitty AF
 
 Sometimes after a hard day, all you really need is some encouragement. Fixing the problem is beside the point, you just need to feel better, right? Quotes from other people are the perfect way to bring yourself up and make things look a little sunnier. Read through any of these quotes anytime you have a hard day and things will instantly look better. Check it out!
 
@@ -137,18 +137,18 @@ Feeling better? Which quote is your favorite?
 
 ## Related Posts
 
-- [inspirational calm quotes](https://inspiration.allwomenstalk.com/keep-calm-and-carry-on-with-these-quotes/)
+- [big words for strong](https://lifestyle.allwomenstalk.com/strong-words-thatll-help-you-win-arguments/)
 - [shes right you know](https://funny.allwomenstalk.com/shes-right-you-know-check-out-these-quotes-from-amy-poehler/)
-- [inspire never stop learning quotes](https://inspiration.allwomenstalk.com/stimulating-quotes-thatll-inspire-you-to-learn/)
+- [quotes from frida kahlo](https://inspiration.allwomenstalk.com/have-a-peek-at-these-frida-kahlo-quotes-to-inspire-your-inner-artist/)
 - [one day is good one day is bad](https://inspiration.allwomenstalk.com/read-these-quotes-after-a-really-rough-day/)
 - [nail quotes sayings](https://travel.allwomenstalk.com/these-beachy-quotes-will-make-you-feel-like-youre-on-vacay-even-when-youre-not/)
-- [big words for strong](https://lifestyle.allwomenstalk.com/strong-words-thatll-help-you-win-arguments/)
-- [quotes from frida kahlo](https://inspiration.allwomenstalk.com/have-a-peek-at-these-frida-kahlo-quotes-to-inspire-your-inner-artist/)
+- [amy schumer quotes](https://funny.allwomenstalk.com/quotes-from-amy-schumer-that-will-make-you-think/)
+- [inspirational calm quotes](https://inspiration.allwomenstalk.com/keep-calm-and-carry-on-with-these-quotes/)
+- [inspire never stop learning quotes](https://inspiration.allwomenstalk.com/stimulating-quotes-thatll-inspire-you-to-learn/)
 - [uplifting posters](https://inspiration.allwomenstalk.com/the-most-uplifting-quotes-from-motivational-posters/)
 - [a bad day doesn't mean a bad life](https://inspiration.allwomenstalk.com/quotes-for-when-youre-sad/)
-- [amy schumer quotes](https://funny.allwomenstalk.com/quotes-from-amy-schumer-that-will-make-you-think/)
-- [30 Motivational Quotes for when You're Feeling dow...](https://health.allwomenstalk.com/motivational-quotes-for-when-youre-feeling-down/)
-- [11 Uplifting Quotes to Make You Feel Better ...](https://inspiration.allwomenstalk.com/uplifting-quotes-to-make-you-feel-better/)
+- [30 Motivational Quotes for when You're Feeling down](https://health.allwomenstalk.com/motivational-quotes-for-when-youre-feeling-down/)
+- [11 Uplifting Quotes to Make You Feel Better](https://inspiration.allwomenstalk.com/uplifting-quotes-to-make-you-feel-better/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Dr. Romance on Spreading Kindness ..."
-description: "Yourself; Words; Grief; Gratitude"
+title: "Dr. Romance on Spreading Kindness"
+description: "Tina B. Tessina, known as Dr."
 url: "https://inspiration.allwomenstalk.com/dr-romance-on-spreading-kindness/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2020-12-30"
 ---
 
-# Dr. Romance on Spreading Kindness ...
+# Dr. Romance on Spreading Kindness
 
 Tina B. Tessina, known as Dr. Romance, shares with we gals, the way kindness is a gift whether we give it or receive it.
 
@@ -32,18 +32,18 @@ Thank you for reading this review. I appreciate you!
 
 ## Related Posts
 
-- [fall anniversary gifts](https://allwomenstalk.com/anniversary-gifts-for-her/)
-- [Love, Appreciation and an Unhappy Valentine?](https://love.allwomenstalk.com/love-appreciation-and-an-unhappy-valentine/)
-- [First Dates That Are Better than Dinner and a Movi...](https://love.allwomenstalk.com/first-dates-that-are-better-than-dinner-and-a-movie/)
-- [15 Gestures That Will Make Him Feel Loved ...](https://love.allwomenstalk.com/gestures-that-will-make-him-feel-loved/)
-- [best lines from christmas movies](https://love.allwomenstalk.com/best-christmas-movie-quotes-for-flirting/)
-- [couple gifts under $20](https://love.allwomenstalk.com/romantic-gifts-under-20-to-show-your-love-on-a-budget/)
-- [cute date ideas for christmas](https://love.allwomenstalk.com/super-cute-christmas-date-ideas/)
 - [gif couple cuisine](https://love.allwomenstalk.com/cheap-ways-to-treat-your-valentine-but-still-show-your-love/)
-- [An Open Letter to the Gay Man I Love ...](https://love.allwomenstalk.com/an-open-letter-to-the-gay-man-i-love/)
-- [12 Unconventional Date Ideas for when You Want to ...](https://love.allwomenstalk.com/unconventional-date-ideas-for-when-you-want-to-date-outside-the-box/)
-- [The Scent of Love ...](https://allwomenstalk.com/the-scent-of-love/)
-- [Valentine's Kisses ...](https://allwomenstalk.com/valentines-kisses/)
+- [couple gifts under $20](https://love.allwomenstalk.com/romantic-gifts-under-20-to-show-your-love-on-a-budget/)
+- [Love, Appreciation and an Unhappy Valentine?](https://love.allwomenstalk.com/love-appreciation-and-an-unhappy-valentine/)
+- [First Dates That Are Better than Dinner and a Movie](https://love.allwomenstalk.com/first-dates-that-are-better-than-dinner-and-a-movie/)
+- [15 Gestures That Will Make Him Feel Loved](https://love.allwomenstalk.com/gestures-that-will-make-him-feel-loved/)
+- [12 Unconventional Date Ideas for when You Want to Date outside the Box](https://love.allwomenstalk.com/unconventional-date-ideas-for-when-you-want-to-date-outside-the-box/)
+- [An Open Letter to the Gay Man I Love](https://love.allwomenstalk.com/an-open-letter-to-the-gay-man-i-love/)
+- [fall anniversary gifts](https://allwomenstalk.com/anniversary-gifts-for-her/)
+- [best lines from christmas movies](https://love.allwomenstalk.com/best-christmas-movie-quotes-for-flirting/)
+- [cute date ideas for christmas](https://love.allwomenstalk.com/super-cute-christmas-date-ideas/)
+- [The Scent of Love](https://allwomenstalk.com/the-scent-of-love/)
+- [Valentine's Kisses](https://allwomenstalk.com/valentines-kisses/)
 
 ## Site Information
 

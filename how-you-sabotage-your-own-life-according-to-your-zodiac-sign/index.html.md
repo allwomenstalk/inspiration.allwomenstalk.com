@@ -1,12 +1,12 @@
 ---
-title: "How You Sabotage Your Own Life According to Your Zodiac Sign ..."
-description: "Aries; Taurus; Gemini; Cancer; Leo"
+title: "How You Sabotage Your Own Life According to Your Zodiac Sign"
+description: "I have a theory."
 url: "https://inspiration.allwomenstalk.com/how-you-sabotage-your-own-life-according-to-your-zodiac-sign/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-09-30"
 ---
 
-# How You Sabotage Your Own Life According to Your Zodiac Sign ...
+# How You Sabotage Your Own Life According to Your Zodiac Sign
 
 I have a theory. No matter who you are, and no matter how positive you are on a daily basis, there is always a little voice in the back of your mind that is trying to bring out the negative. In my opinion, this is the self-saboteur inside you, trying to become the loudest voice in your head to get you to do things and make decisions that aren’t in your most logical and best interest! We all have this little voice inside us, though it might manifest in lots of different ways. This is **how you sabotage your own life according to your zodiac sign**!
 
@@ -60,18 +60,18 @@ You have your head in the clouds way too much. You don’t like confrontation, b
 
 ## Related Posts
 
-- [zodiac signs comfort food](https://food.allwomenstalk.com/the-best-healthy-breakfast-for-your-zodiac-sign/)
-- [zodiac signs lips](https://lifestyle.allwomenstalk.com/the-kind-of-roommate-you-are-according-to-your-zodiac-sign/)
-- [is shopping a guilty pleasure](https://money.allwomenstalk.com/the-shopping-guilty-pleasure-of-your-zodiac-sign/)
-- [how do leos flirt](https://love.allwomenstalk.com/signs-he-is-only-flirting-with-you-according-to-his-zodiac-sign/)
-- [might guy zodiac sign](https://love.allwomenstalk.com/the-type-of-guy-your-zodiac-sign-attracts/)
-- [reverse scoop position](https://love.allwomenstalk.com/the-sex-position-your-zodiac-sign-must-try/)
-- [most jealous zodiac sign in relationship](https://love.allwomenstalk.com/how-jealous-you-are-in-relationships-according-to-your-zodiac-sign/)
-- [candle scents for zodiac signs](https://lifestyle.allwomenstalk.com/the-best-candle-scent-for-your-zodiac-sign/)
-- [melly zodiac sign](https://inspiration.allwomenstalk.com/the-meaning-of-life-according-to-your-zodiac-sign/)
 - [zodiac signs as candy](https://food.allwomenstalk.com/the-best-halloween-candy-for-your-zodiac-sign/)
-- [The Secret Reason You Aren't Happy with Life Accor...](https://inspiration.allwomenstalk.com/the-secret-reason-you-arent-happy-with-life-according-to-zodiacs/)
-- [The Insecurities of Your Zodiac Sign ...](https://inspiration.allwomenstalk.com/the-insecurities-of-each-zodiac-sign/)
+- [melly zodiac sign](https://inspiration.allwomenstalk.com/the-meaning-of-life-according-to-your-zodiac-sign/)
+- [might guy zodiac sign](https://love.allwomenstalk.com/the-type-of-guy-your-zodiac-sign-attracts/)
+- [is shopping a guilty pleasure](https://money.allwomenstalk.com/the-shopping-guilty-pleasure-of-your-zodiac-sign/)
+- [zodiac signs lips](https://lifestyle.allwomenstalk.com/the-kind-of-roommate-you-are-according-to-your-zodiac-sign/)
+- [how do leos flirt](https://love.allwomenstalk.com/signs-he-is-only-flirting-with-you-according-to-his-zodiac-sign/)
+- [zodiac signs comfort food](https://food.allwomenstalk.com/the-best-healthy-breakfast-for-your-zodiac-sign/)
+- [reverse scoop position](https://love.allwomenstalk.com/the-sex-position-your-zodiac-sign-must-try/)
+- [candle scents for zodiac signs](https://lifestyle.allwomenstalk.com/the-best-candle-scent-for-your-zodiac-sign/)
+- [most jealous zodiac sign in relationship](https://love.allwomenstalk.com/how-jealous-you-are-in-relationships-according-to-your-zodiac-sign/)
+- [The Secret Reason You Aren't Happy with Life According to Zodiacs](https://inspiration.allwomenstalk.com/the-secret-reason-you-arent-happy-with-life-according-to-zodiacs/)
+- [The Insecurities of Your Zodiac Sign](https://inspiration.allwomenstalk.com/the-insecurities-of-each-zodiac-sign/)
 
 ## Site Information
 

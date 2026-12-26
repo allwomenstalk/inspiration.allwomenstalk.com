@@ -1,12 +1,12 @@
 ---
-title: "12 Life Changing Resolutions You Will Want to Keep ..."
-description: "Get outside for Five Minutes a Day; Turn Your Phone off before Bed; Eat More Fruits and Vegetables; Look for Solutions, Not Problems; Say I Love You More"
+title: "12 Life Changing Resolutions You Will Want to Keep"
+description: "The beginning of a new year is that time when you and everyone you know starts to think about things that they are going to try to achieve in the next 12…"
 url: "https://inspiration.allwomenstalk.com/life-changing-resolutions-you-will-want-to-keep/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2020-12-16"
 ---
 
-# 12 Life Changing Resolutions You Will Want to Keep ...
+# 12 Life Changing Resolutions You Will Want to Keep
 
 The beginning of a new year is that time when you and everyone you know starts to think about things that they are going to try to achieve in the next 12 months, about new habits that they are going to pick up and about changes that they are going to make. You know as well as I do that the majority of resolutions are broken by the end of January, but if you are looking to really make a difference in your life next year, then I’ve got a few suggestions for you. Here are twelve **life-changing resolutions** that you will want to keep!
 
@@ -60,18 +60,18 @@ Making an appointment with your couch might feel like you aren’t being product
 
 ## Related Posts
 
-- [how to level up life](https://inspiration.allwomenstalk.com/ways-to-level-up-in-the-game-of-life-in/)
-- [Step out of Your Comfort Zone One Foot at a Time ....](https://inspiration.allwomenstalk.com/step-out-of-your-comfort-zone-one-foot-at-a-time/)
-- [10 Things You Should do to Be the Best Version of ...](https://inspiration.allwomenstalk.com/things-you-should-do-to-be-the-best-version-of-yourself/)
-- [How to Apply Feng Shui for a Peaceful and Prospero...](https://lifestyle.allwomenstalk.com/how-to-apply-feng-shui-for-a-peaceful-and-prosperous-life/)
-- [Steal These Habits of Happy People for Yourself .....](https://inspiration.allwomenstalk.com/steal-these-habits-of-happy-people-for-yourself/)
-- [The Health Resolutions You Should Be Making in 201...](https://health.allwomenstalk.com/the-health-resolutions-you-should-be-making-in/)
-- [How to Conquer the Challenges of Life like a Super...](https://inspiration.allwomenstalk.com/how-to-conquer-the-challenges-of-life-like-a-superstar/)
+- [How to Apply Feng Shui for a Peaceful and Prosperous Life](https://lifestyle.allwomenstalk.com/how-to-apply-feng-shui-for-a-peaceful-and-prosperous-life/)
+- [The Health Resolutions You Should Be Making in 2019](https://health.allwomenstalk.com/the-health-resolutions-you-should-be-making-in/)
 - [habits to start in your 20s](https://inspiration.allwomenstalk.com/habits-you-need-to-master-in-your-20s-for-an-awesome-future/)
-- [How to Be More Adaptable for a More "go with the F...](https://inspiration.allwomenstalk.com/how-to-be-more-adaptable-for-a-more-go-with-the-flow-life/)
-- [21 Super Easy Ways to Take Better Care of Yourself...](https://health.allwomenstalk.com/super-easy-ways-to-take-better-care-of-yourself/)
-- [9 Classic New Years Resolutions You Should Conside...](https://lifestyle.allwomenstalk.com/classic-new-years-resolutions-you-should-consider/)
-- [8 Tips to Change Your Life ...](https://lifestyle.allwomenstalk.com/tips-to-change-your-life/)
+- [How to Conquer the Challenges of Life like a Superstar](https://inspiration.allwomenstalk.com/how-to-conquer-the-challenges-of-life-like-a-superstar/)
+- [Step out of Your Comfort Zone One Foot at a Time](https://inspiration.allwomenstalk.com/step-out-of-your-comfort-zone-one-foot-at-a-time/)
+- [how to level up life](https://inspiration.allwomenstalk.com/ways-to-level-up-in-the-game-of-life-in/)
+- [How to Be More Adaptable for a More "go with the Flow" Life](https://inspiration.allwomenstalk.com/how-to-be-more-adaptable-for-a-more-go-with-the-flow-life/)
+- [10 Things You Should do to Be the Best Version of Yourself](https://inspiration.allwomenstalk.com/things-you-should-do-to-be-the-best-version-of-yourself/)
+- [21 Super Easy Ways to Take Better Care of Yourself](https://health.allwomenstalk.com/super-easy-ways-to-take-better-care-of-yourself/)
+- [Steal These Habits of Happy People for Yourself](https://inspiration.allwomenstalk.com/steal-these-habits-of-happy-people-for-yourself/)
+- [9 Classic New Years Resolutions You Should Consider](https://lifestyle.allwomenstalk.com/classic-new-years-resolutions-you-should-consider/)
+- [8 Tips to Change Your Life](https://lifestyle.allwomenstalk.com/tips-to-change-your-life/)
 
 ## Site Information
 

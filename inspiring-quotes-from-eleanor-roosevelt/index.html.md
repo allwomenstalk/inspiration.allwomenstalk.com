@@ -1,12 +1,12 @@
 ---
-title: "11 Inspiring Quotes from Eleanor Roosevelt ..."
-description: "“a Woman is like a Tea Bag; You Never Know How Strong It is until It’s in Hot Water.”; “No One Can Make You Feel Inferior without Your Consent.”"
+title: "11 Inspiring Quotes from Eleanor Roosevelt"
+description: "I have always loved quotes from Eleanor Roosevelt. She was such an empowering, insightful and intelligent woman!"
 url: "https://inspiration.allwomenstalk.com/inspiring-quotes-from-eleanor-roosevelt/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 11 Inspiring Quotes from Eleanor Roosevelt ...
+# 11 Inspiring Quotes from Eleanor Roosevelt
 
 I have always loved quotes from Eleanor Roosevelt. She was such an empowering, insightful and intelligent woman! She was the longest serving first lady of the U.S., and picked up so many nuggets of wisdom along the way, she did what any good woman would do – shared it! Everything from your dreams, your love life, ambitions, this lady had a way of putting everything you’re feeling in to words. So here are 11 inspiring quotes from Eleanor Roosevelt.
 
@@ -80,18 +80,18 @@ There are so many quotes out there from this lady that are absolutely inspiring!
 
 ## Related Posts
 
-- [socrates quotes on youth](https://inspiration.allwomenstalk.com/wise-words-from-socrates-that-ring-true-even-today/)
-- [quotes when things are hard](https://inspiration.allwomenstalk.com/quotes-for-when-times-are-hard/)
-- [zelda love quotes](https://books.allwomenstalk.com/beautiful-quotes-from-zelda-fitzgeralds-writings/)
-- [parks and rec pick up lines](https://funny.allwomenstalk.com/hilarious-leslie-knope-quotes-thatll-make-you-love-her/)
-- [love quotes from classic literature](https://books.allwomenstalk.com/incredible-quotes-from-classic-novels/)
-- [what is thomas jefferson's famous quote](https://inspiration.allwomenstalk.com/quotes-from-thomas-jefferson-that-we-can-still-learn-from/)
-- [the fault in our stars book quotes](https://books.allwomenstalk.com/heartfelt-quotes-from-john-greens-books/)
-- [princess diana quotes kindness](https://inspiration.allwomenstalk.com/inspiring-and-uplifting-quotes-by-princess-diana/)
-- [it's our choices harry potter quotes](https://books.allwomenstalk.com/uplifting-quotes-from-the-harry-potter-series/)
 - [motivational quote for tough times](https://inspiration.allwomenstalk.com/inspiring-quotes-that-will-help-you-get-through-tough-times/)
-- [10 Favorite Quotes ...](https://allwomenstalk.com/10-favorite-quotes/)
-- [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)
+- [parks and rec pick up lines](https://funny.allwomenstalk.com/hilarious-leslie-knope-quotes-thatll-make-you-love-her/)
+- [princess diana quotes kindness](https://inspiration.allwomenstalk.com/inspiring-and-uplifting-quotes-by-princess-diana/)
+- [what is thomas jefferson's famous quote](https://inspiration.allwomenstalk.com/quotes-from-thomas-jefferson-that-we-can-still-learn-from/)
+- [zelda love quotes](https://books.allwomenstalk.com/beautiful-quotes-from-zelda-fitzgeralds-writings/)
+- [socrates quotes on youth](https://inspiration.allwomenstalk.com/wise-words-from-socrates-that-ring-true-even-today/)
+- [the fault in our stars book quotes](https://books.allwomenstalk.com/heartfelt-quotes-from-john-greens-books/)
+- [quotes when things are hard](https://inspiration.allwomenstalk.com/quotes-for-when-times-are-hard/)
+- [love quotes from classic literature](https://books.allwomenstalk.com/incredible-quotes-from-classic-novels/)
+- [it's our choices harry potter quotes](https://books.allwomenstalk.com/uplifting-quotes-from-the-harry-potter-series/)
+- [10 Favorite Quotes](https://allwomenstalk.com/10-favorite-quotes/)
+- [7 Interesting Quotes](https://allwomenstalk.com/interesting-quotes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things Every Woman Should Put on Her Bucket List for 2019 ..."
-description: "Visit a Special Place; Spend Time with a New Friend; Find a Cause You Care about; Do Something to Nourish Yourself; Let Go of Your “shoulds”"
+title: "7 Things Every Woman Should Put on Her Bucket List for 2019"
+description: "Do you have a bucket list for 2019 yet?"
 url: "https://inspiration.allwomenstalk.com/things-every-woman-should-put-on-her-bucket-list-for/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2019-01-16"
 ---
 
-# 7 Things Every Woman Should Put on Her Bucket List for 2019 ...
+# 7 Things Every Woman Should Put on Her Bucket List for 2019
 
 Do you have a bucket list for 2019 yet? I know it can seem a bit early to make one, but I’m all about planning ahead when I’ve got everything together, and this year, my bucket list is one thing I’ve already started on. Perhaps I should do this with my Christmas list first, but let’s be honest, a bucket list is a bit less stressful than that! A bucket list is all about doing the things you want to do that you haven’t done yet, that are either really big things, or even small things. A bucket list isn’t so much of a resolution list, but it kind of can be. As long as whatever is on your bucket list is something you really want to do that is a deep desire in your heart, it belongs there. It’s not a to-do list, “I should” list, or a resolution to lose 5 pounds because your old jeans don’t fit. A bucket list is a list of your dreams, so make it one. If you need some ideas, here’s some things I think every woman alive should put on her bucket list for 2019.
 
@@ -42,18 +42,18 @@ Do you have a bucket list for 2019 yet? What’s on it?
 
 ## Related Posts
 
-- [names for aunts](https://teen.allwomenstalk.com/reasons-why-every-girl-needs-an-aunt/)
-- [women buying cars](https://lifestyle.allwomenstalk.com/crucial-things-to-consider-before-buying-a-car-for-a-woman/)
-- [teach your daughter to be strong](https://parenting.allwomenstalk.com/girl-power-messages-to-teach-your-daughter/)
 - [girls night out meaning](https://lifestyle.allwomenstalk.com/tips-for-planning-a-great-girls-night-out/)
-- [books to empower your daughter](https://parenting.allwomenstalk.com/fabulous-ways-to-empower-your-daughter/)
-- [of website girls](https://lifestyle.allwomenstalk.com/amazing-websites-every-girl-should-know-about-and-use/)
 - [starter wife phenomenon](https://inspiration.allwomenstalk.com/lessons-from-oprah-every-woman-can-learn-from/)
-- [girl code rules about guys](https://lifestyle.allwomenstalk.com/rules-of-the-girl-code-book-every-female-needs-to-know-about/)
-- [things to do on your own as a woman](https://lifestyle.allwomenstalk.com/things-a-woman-should-do-on-her-own-at-least-once/)
+- [books to empower your daughter](https://parenting.allwomenstalk.com/fabulous-ways-to-empower-your-daughter/)
+- [women buying cars](https://lifestyle.allwomenstalk.com/crucial-things-to-consider-before-buying-a-car-for-a-woman/)
 - [college girls making out](https://lifestyle.allwomenstalk.com/mistakes-every-college-girl-needs-to-make/)
-- [Top 10 Books Every Woman Should Read ...](https://allwomenstalk.com/top-10-books-every-woman-should-read/)
-- [8 Things to do on International Woman’s Day …](https://allwomenstalk.com/8-things-to-do-on-international-womans-day/)
+- [things to do on your own as a woman](https://lifestyle.allwomenstalk.com/things-a-woman-should-do-on-her-own-at-least-once/)
+- [of website girls](https://lifestyle.allwomenstalk.com/amazing-websites-every-girl-should-know-about-and-use/)
+- [teach your daughter to be strong](https://parenting.allwomenstalk.com/girl-power-messages-to-teach-your-daughter/)
+- [names for aunts](https://teen.allwomenstalk.com/reasons-why-every-girl-needs-an-aunt/)
+- [girl code rules about guys](https://lifestyle.allwomenstalk.com/rules-of-the-girl-code-book-every-female-needs-to-know-about/)
+- [Top 10 Books Every Woman Should Read](https://allwomenstalk.com/top-10-books-every-woman-should-read/)
+- [8 Things to do on International Woman’s Day](https://allwomenstalk.com/8-things-to-do-on-international-womans-day/)
 
 ## Site Information
 

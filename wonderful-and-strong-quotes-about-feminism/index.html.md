@@ -1,12 +1,12 @@
 ---
-title: "8 Wonderful and Strong Quotes about Feminism ..."
-description: "Women Making History; Women Leaders; Feminism is Powerful; Women's Needs; Women as Solutions"
+title: "8 Wonderful and Strong Quotes about Feminism"
+description: "There are many quotes about feminism that are beautiful and strong."
 url: "https://inspiration.allwomenstalk.com/wonderful-and-strong-quotes-about-feminism/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 8 Wonderful and Strong Quotes about Feminism ...
+# 8 Wonderful and Strong Quotes about Feminism
 
 There are many quotes about feminism that are beautiful and strong. I love it when I come across a quote about women that portrays our strengths rather than our weaknesses. Many men and women have shed light on the power of women throughout the centuries, and here are a few wonderful quotes about feminism, from both well-known and lesser known figures.
 
@@ -62,18 +62,18 @@ I love all of these strong quotes about women and feminism. What other quotes ha
 
 ## Related Posts
 
-- [quotes on worry](https://inspiration.allwomenstalk.com/best-quotes-about-worry-to-help-stop-it-in-its-tracks/)
-- [yoda quote try or try not](https://inspiration.allwomenstalk.com/powerful-quotes-from-yoda-that-are-lessons-in-life/)
-- [narnia quotes](https://inspiration.allwomenstalk.com/best-quotes-by-c-s-lewis-the-creator-of-narnia/)
-- [math quotes by albert einstein](https://funny.allwomenstalk.com/quotes-about-math-to-make-even-the-math-haters-smile/)
-- [a poem to make someone feel better](https://inspiration.allwomenstalk.com/poems-to-make-you-feel-stronger/)
 - [life is but a journey quote](https://inspiration.allwomenstalk.com/quotes-to-remind-you-that-life-is-a-journey/)
+- [narnia quotes](https://inspiration.allwomenstalk.com/best-quotes-by-c-s-lewis-the-creator-of-narnia/)
 - [don't believe in everything you hear quotes](https://music.allwomenstalk.com/best-tupac-quotes-which-show-he-was-a-wise-man/)
+- [quotes on worry](https://inspiration.allwomenstalk.com/best-quotes-about-worry-to-help-stop-it-in-its-tracks/)
+- [math quotes by albert einstein](https://funny.allwomenstalk.com/quotes-about-math-to-make-even-the-math-haters-smile/)
 - [rayron mindy project](https://funny.allwomenstalk.com/hilarious-and-relatable-quotes-from-the-mindy-project-to-brighten-your-day/)
-- [laura ingalls wilder quote](https://inspiration.allwomenstalk.com/heartfelt-quotes-from-laura-ingalls-wilder/)
 - [be truthful quotes](https://inspiration.allwomenstalk.com/quotes-about-life-that-are-all-too-true/)
-- [50 Quotes to Empower and Inspire Women ...](https://lifestyle.allwomenstalk.com/quotes-to-empower-and-inspire-women/)
-- [8 Awesome Quotes about Being Single ...](https://love.allwomenstalk.com/awesome-quotes-about-being-single/)
+- [yoda quote try or try not](https://inspiration.allwomenstalk.com/powerful-quotes-from-yoda-that-are-lessons-in-life/)
+- [laura ingalls wilder quote](https://inspiration.allwomenstalk.com/heartfelt-quotes-from-laura-ingalls-wilder/)
+- [a poem to make someone feel better](https://inspiration.allwomenstalk.com/poems-to-make-you-feel-stronger/)
+- [50 Quotes to Empower and Inspire Women](https://lifestyle.allwomenstalk.com/quotes-to-empower-and-inspire-women/)
+- [8 Awesome Quotes about Being Single](https://love.allwomenstalk.com/awesome-quotes-about-being-single/)
 
 ## Site Information
 

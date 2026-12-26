@@ -1,9 +1,9 @@
 ---
 title: "Where Are You Going to Be in Five Years?"
-description: "Specific; Measurable; Attainable; Relevant; Timely"
+description: "It was Brian Tracy, author of Eat That Frog, who once said that: “Goals are the fire in the furnace of achievement.” And he couldn’t be more correct."
 url: "https://inspiration.allwomenstalk.com/where-are-you-going-to-be-in-five-years/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2019-03-04"
 ---
 
 # Where Are You Going to Be in Five Years?
@@ -94,18 +94,18 @@ You still might fail to achieve your aim, but it doesn’t mean anything. There�
 
 ## Related Posts
 
-- [So You Have a Date? Yay! Now It's Time to Prepare!](https://love.allwomenstalk.com/so-you-have-a-date-yay-now-its-time-to-prepare/)
-- [Who Are You when Nobody is Looking?](https://inspiration.allwomenstalk.com/who-are-you-when-nobody-is-looking/)
-- [Should You Follow the Kombucha Trend?](https://food.allwomenstalk.com/should-you-follow-the-kombucha-trend/)
-- [Are You Unhealthy and Don't Know It?](https://health.allwomenstalk.com/are-you-unhealthy-and-dont-know-it/)
-- [Why do We Kiss? Science Says ...](https://love.allwomenstalk.com/why-do-we-kiss/)
-- [argue behind coconut](https://food.allwomenstalk.com/the-coconut-debate-are-they-really-that-good-for-you/)
-- [Would You Benefit from Wearing Compression Stockin...](https://fashion.allwomenstalk.com/would-you-benefit-from-wearing-compression-stockings/)
-- [Guess What They Are Doing in Florida?](https://food.allwomenstalk.com/guess-what-they-are-doing-in-florida/)
-- [What Happened to the Peace Movement?](https://inspiration.allwomenstalk.com/what-happened-to-the-peace-movement/)
 - [The Dating Game: What's It's All about then?](https://love.allwomenstalk.com/the-dating-game/)
-- [5 Perfect Ideas for Summer...](https://allwomenstalk.com/perfect-ideas-for-summer/)
-- [7 Careers with the Best Growth Potential ...](https://money.allwomenstalk.com/careers-with-the-best-growth-potential/)
+- [Guess What They Are Doing in Florida?](https://food.allwomenstalk.com/guess-what-they-are-doing-in-florida/)
+- [Would You Benefit from Wearing Compression Stockings?](https://fashion.allwomenstalk.com/would-you-benefit-from-wearing-compression-stockings/)
+- [Why do We Kiss? Science Says](https://love.allwomenstalk.com/why-do-we-kiss/)
+- [Are You Unhealthy and Don't Know It?](https://health.allwomenstalk.com/are-you-unhealthy-and-dont-know-it/)
+- [So You Have a Date? Yay! Now It's Time to Prepare!](https://love.allwomenstalk.com/so-you-have-a-date-yay-now-its-time-to-prepare/)
+- [What Happened to the Peace Movement?](https://inspiration.allwomenstalk.com/what-happened-to-the-peace-movement/)
+- [Who Are You when Nobody is Looking?](https://inspiration.allwomenstalk.com/who-are-you-when-nobody-is-looking/)
+- [argue behind coconut](https://food.allwomenstalk.com/the-coconut-debate-are-they-really-that-good-for-you/)
+- [Should You Follow the Kombucha Trend?](https://food.allwomenstalk.com/should-you-follow-the-kombucha-trend/)
+- [5 Perfect Ideas for Summer](https://allwomenstalk.com/perfect-ideas-for-summer/)
+- [7 Careers with the Best Growth Potential](https://money.allwomenstalk.com/careers-with-the-best-growth-potential/)
 
 ## Site Information
 

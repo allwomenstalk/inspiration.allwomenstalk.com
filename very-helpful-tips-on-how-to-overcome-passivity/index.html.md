@@ -1,12 +1,12 @@
 ---
-title: "7 Very Helpful Tips on How to Overcome Passivity ..."
-description: "Asses Your Behavior; Gain Willpower; Have Hope; Learn to Be More Assertive; Keep a Journal"
+title: "7 Very Helpful Tips on How to Overcome Passivity"
+description: "I always wanted to learn how to overcome passivity, since I used to have quite a big tendency to procrastinate and sometimes, I even avoided doing the…"
 url: "https://inspiration.allwomenstalk.com/very-helpful-tips-on-how-to-overcome-passivity/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Very Helpful Tips on How to Overcome Passivity ...
+# 7 Very Helpful Tips on How to Overcome Passivity
 
 I always wanted to learn how to overcome passivity, since I used to have quite a big tendency to procrastinate and sometimes, I even avoided doing the things I love, because I often doubted myself. That’s why, most of the time, I didn’t take responsibility for my actions and I chose to do nothing at all rather than dealing with the possible consequences of a failure. This is until one day, when I realized that I was actually sabotaging myself and I had to do something in order to correct my behavior. While I did my research for this article I found a very interesting definition of passivity, which apparently is “a compulsion or learned tendency to live at half-speed which ultimately leaves people feeling their glass is half-empty and thus half-heartedly committing to projects, plans and goals.” Once I realized I have a problem, I tried to do something about it and this is how I discovered what assertiveness means and I started working towards becoming the person I always wanted to be. I am still doing this, but I can definitely say that I’ve learned a lot of things about how to overcome passivity, things I want to share with you in this little article. I hope that my tips will motivate you enough to get rid of this dysfunctional behavior.
 
@@ -46,16 +46,16 @@ Sometimes it might not be that easy to work on overcoming your passivity, but so
 
 - [7 best friend picture](https://inspiration.allwomenstalk.com/ways-to-become-your-own-best-friend/)
 - [365 days of positive self talk](https://inspiration.allwomenstalk.com/steps-to-positive-self-talk-that-you-should-always-keep-in-mind/)
-- [examples of operant conditioning](https://lifestyle.allwomenstalk.com/ways-to-use-operant-conditioning-principles-to-reach-a-goal/)
-- [january blues quotes](https://inspiration.allwomenstalk.com/inspirational-day-challenges-to-beat-the-january-blues/)
-- [law of attraction book](https://inspiration.allwomenstalk.com/ways-the-law-of-attraction-actually-works/)
-- [7 habits of unhappy person](https://inspiration.allwomenstalk.com/tips-on-how-to-overcome-the-habits-that-make-you-unhappy/)
 - [learning to enjoy life](https://inspiration.allwomenstalk.com/ways-to-learn-to-let-go-and-enjoy-life-more/)
 - [to dwell on the past](https://lifestyle.allwomenstalk.com/helpful-and-effective-tips-on-how-to-not-dwell-on-your-past/)
+- [january blues quotes](https://inspiration.allwomenstalk.com/inspirational-day-challenges-to-beat-the-january-blues/)
 - [stop criticizing yourself](https://inspiration.allwomenstalk.com/tips-on-how-to-stop-criticizing-yourself/)
+- [7 habits of unhappy person](https://inspiration.allwomenstalk.com/tips-on-how-to-overcome-the-habits-that-make-you-unhappy/)
 - [things to do that make you feel alive](https://lifestyle.allwomenstalk.com/cute-ways-to-make-you-feel-alive/)
-- [7 Ways to Prevent Procrastination ...](https://allwomenstalk.com/7-ways-to-prevent-procrastination/)
-- [7 Tips on Dealing with Frustration ...](https://allwomenstalk.com/7-tips-on-dealing-with-frustration/)
+- [examples of operant conditioning](https://lifestyle.allwomenstalk.com/ways-to-use-operant-conditioning-principles-to-reach-a-goal/)
+- [law of attraction book](https://inspiration.allwomenstalk.com/ways-the-law-of-attraction-actually-works/)
+- [7 Ways to Prevent Procrastination](https://allwomenstalk.com/7-ways-to-prevent-procrastination/)
+- [7 Tips on Dealing with Frustration](https://allwomenstalk.com/7-tips-on-dealing-with-frustration/)
 
 ## Site Information
 

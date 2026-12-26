@@ -1,12 +1,12 @@
 ---
-title: "7 Things Your Childhood Self Would Love about You Now ..."
-description: "Looking Good; Learning Experience; Granted Independence; Move along; Real Relationships"
+title: "7 Things Your Childhood Self Would Love about You Now"
+description: "Your childhood self would be proud of all of your current accomplishments. When you’re feeling bad about yourself, think of how far you’ve come in life."
 url: "https://inspiration.allwomenstalk.com/things-your-childhood-self-would-love-about-you-now/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things Your Childhood Self Would Love about You Now ...
+# 7 Things Your Childhood Self Would Love about You Now
 
 Your childhood self would be proud of all of your current accomplishments. When you’re feeling bad about yourself, think of how far you’ve come in life. There have been so many great things that you’ve done and tough moments that you’ve gotten through. The next time you feel poorly about yourself, think of how proud your childhood self would be of everything that you’ve accomplished.
 
@@ -43,17 +43,17 @@ We have a different set of goals when we’re children, but that doesn’t chang
 ## Related Posts
 
 - [last day of 30s meme](https://lifestyle.allwomenstalk.com/fabulous-things-to-love-about-your-30s/)
-- [don't let the past steal your present](https://inspiration.allwomenstalk.com/habits-that-steal-your-happiness-that-you-never-considered-before/)
-- [as i've gotten older](https://lifestyle.allwomenstalk.com/lessons-ive-learnt-as-ive-gotten-older/)
 - [habit okay regret](https://lifestyle.allwomenstalk.com/bad-habits-you-will-regret-later-in-life/)
-- [successful athlete](https://inspiration.allwomenstalk.com/secrets-of-successful-athletes-we-can-all-learn-from/)
 - [asian stereotype funny](https://lifestyle.allwomenstalk.com/ridiculous-asian-stereotypes-people-need-to-get-over/)
-- [small charities that need help](https://lifestyle.allwomenstalk.com/lesser-known-charities-youll-want-to-be-a-part-of/)
 - [life questions to think about](https://inspiration.allwomenstalk.com/deep-and-thought-provoking-questions-to-think-about/)
+- [as i've gotten older](https://lifestyle.allwomenstalk.com/lessons-ive-learnt-as-ive-gotten-older/)
 - [daddy lessons beyonce meaning](https://celebs.allwomenstalk.com/things-we-can-all-learn-from-beyonce/)
+- [don't let the past steal your present](https://inspiration.allwomenstalk.com/habits-that-steal-your-happiness-that-you-never-considered-before/)
+- [small charities that need help](https://lifestyle.allwomenstalk.com/lesser-known-charities-youll-want-to-be-a-part-of/)
 - [how to get magical powers](https://lifestyle.allwomenstalk.com/times-when-you-think-you-might-just-have-magical-powers/)
-- [5 Things We'd Love for You to Love...](https://allwomenstalk.com/5-things-wed-love-for-you-to-love/)
-- [7 Things That Make You Beautiful ...](https://allwomenstalk.com/7-things-that-make-you-beautiful/)
+- [successful athlete](https://inspiration.allwomenstalk.com/secrets-of-successful-athletes-we-can-all-learn-from/)
+- [5 Things We'd Love for You to Love](https://allwomenstalk.com/5-things-wed-love-for-you-to-love/)
+- [7 Things That Make You Beautiful](https://allwomenstalk.com/7-things-that-make-you-beautiful/)
 
 ## Site Information
 

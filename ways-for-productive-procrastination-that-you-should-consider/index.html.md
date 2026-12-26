@@ -1,12 +1,12 @@
 ---
-title: "7 Ways for Productive Procrastination That You Should Consider ..."
-description: "Go to the Gym; Send an E-mail; Plan Ahead; Errands; Clean up"
+title: "7 Ways for Productive Procrastination That You Should Consider"
+description: "Even though you might think that there isn’t such a thing as productive procrastination, I must tell you that you are wrong."
 url: "https://inspiration.allwomenstalk.com/ways-for-productive-procrastination-that-you-should-consider/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 7 Ways for Productive Procrastination That You Should Consider ...
+# 7 Ways for Productive Procrastination That You Should Consider
 
 Even though you might think that there isn’t such a thing as productive procrastination, I must tell you that you are wrong. Even though sometimes, when you procrastinate, you might have the impression that you are only wasting your time, I will show you how you can spend that time in a more productive way. There are times when you have a lot of work to do and a lot of tasks you need to take care of, but too little time to do them all. At that point you usually find yourself doing anything to avoid them for a few more minutes. Procrastination doesn’t have to be a negative thing, you could make it work in your advantage, since that time when you procrastinate can be responsible for your best ideas. Sometimes it can even be a powerful motivator and a source of inspiration. Just like Samuel Butler said, “If we attend continually and promptly to the little that we can do, we shall ere long be surprised to find how little remains that we cannot do.” Here are a few very useful ways for productive procrastination that you should consider, so you’ll be able to get more things done and not freak out about how much time you’ve wasted:
 
@@ -44,18 +44,18 @@ There are a lot of things you can do to procrastinate in a more productive way. 
 
 ## Related Posts
 
-- [10 Awesome Ways to Eliminate Stress during Pregnan...](https://parenting.allwomenstalk.com/awesome-ways-to-eliminate-stress-during-pregnancy/)
-- [how to practise patience](https://inspiration.allwomenstalk.com/simple-ways-to-practice-patience-that-will-benefit-you/)
-- [7 Simple Ways to Stay Positive when Times Get Toug...](https://money.allwomenstalk.com/simple-ways-to-stay-positive-when-times-get-tough/)
-- [9 Tips for Getting through a Deployment and Saving...](https://love.allwomenstalk.com/tips-for-getting-through-a-deployment-and-saving-your-sanity/)
-- [7 Ways to Train Your Brain ...](https://health.allwomenstalk.com/ways-to-train-your-brain/)
-- [7 Very Useful Ways to Achieve Peace of Mind and In...](https://mindfulness.allwomenstalk.com/very-useful-ways-to-achieve-peace-of-mind-and-inner-calm/)
+- [7 Ways to Stop Binging Due to Stress](https://mindfulness.allwomenstalk.com/ways-to-stop-binging-due-to-stress/)
 - [how to stop complaining about everything](https://inspiration.allwomenstalk.com/extremely-useful-tips-on-how-to-stop-complaining-all-the-time/)
-- [7 Budget-Friendly Ways to Relax after a Long Day ....](https://health.allwomenstalk.com/cost-friendly-ways-to-relax-after-a-long-day/)
-- [7 Amazing Meditation Tips for Beginners ...](https://health.allwomenstalk.com/amazing-meditation-tips-for-beginners/)
-- [7 Ways to Stop Binging Due to Stress ...](https://mindfulness.allwomenstalk.com/ways-to-stop-binging-due-to-stress/)
-- [7 Ways to Prevent Procrastination ...](https://allwomenstalk.com/7-ways-to-prevent-procrastination/)
-- [7 Tips to Keep from Procrastinating …](https://allwomenstalk.com/tips-to-keep-from-procrastinating/)
+- [7 Ways to Train Your Brain](https://health.allwomenstalk.com/ways-to-train-your-brain/)
+- [9 Tips for Getting through a Deployment and Saving Your Sanity](https://love.allwomenstalk.com/tips-for-getting-through-a-deployment-and-saving-your-sanity/)
+- [7 Simple Ways to Stay Positive when Times Get Tough](https://money.allwomenstalk.com/simple-ways-to-stay-positive-when-times-get-tough/)
+- [how to practise patience](https://inspiration.allwomenstalk.com/simple-ways-to-practice-patience-that-will-benefit-you/)
+- [7 Very Useful Ways to Achieve Peace of Mind and Inner Calm](https://mindfulness.allwomenstalk.com/very-useful-ways-to-achieve-peace-of-mind-and-inner-calm/)
+- [7 Amazing Meditation Tips for Beginners](https://health.allwomenstalk.com/amazing-meditation-tips-for-beginners/)
+- [7 Budget-Friendly Ways to Relax after a Long Day](https://health.allwomenstalk.com/cost-friendly-ways-to-relax-after-a-long-day/)
+- [10 Awesome Ways to Eliminate Stress during Pregnancy](https://parenting.allwomenstalk.com/awesome-ways-to-eliminate-stress-during-pregnancy/)
+- [7 Ways to Prevent Procrastination](https://allwomenstalk.com/7-ways-to-prevent-procrastination/)
+- [7 Tips to Keep from Procrastinating](https://allwomenstalk.com/tips-to-keep-from-procrastinating/)
 
 ## Site Information
 

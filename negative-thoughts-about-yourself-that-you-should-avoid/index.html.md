@@ -1,12 +1,12 @@
 ---
-title: "7 Negative Thoughts about Yourself That You Should Avoid ..."
-description: "I’m Not ___ Enough; I Deserve It; He’d Never like Me; I Can’t do It; I'm a Bad Person"
+title: "7 Negative Thoughts about Yourself That You Should Avoid"
+description: "You should never think negative thoughts about yourself. It’s fine to pinpoint your flaws in hopes of fixing them, but never dwell on your weak points."
 url: "https://inspiration.allwomenstalk.com/negative-thoughts-about-yourself-that-you-should-avoid/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-08-26"
 ---
 
-# 7 Negative Thoughts about Yourself That You Should Avoid ...
+# 7 Negative Thoughts about Yourself That You Should Avoid
 
 You should never think negative thoughts about yourself. It’s fine to pinpoint your flaws in hopes of fixing them, but never dwell on your weak points. It’s unhealthy and will put you in the wrong frame of mind. In order to be happier, avoid thinking negative thoughts about yourself.
 
@@ -42,18 +42,18 @@ Once you stop telling yourself the things listed above, you’ll be happier. The
 
 ## Related Posts
 
-- [7 Things to Never do on Facebook when You're in a ...](https://love.allwomenstalk.com/things-to-never-do-on-facebook-when-youre-in-a-relationship/)
-- [7 Worst Foods to Eat on a First Date ...](https://love.allwomenstalk.com/worst-foods-to-eat-on-a-first-date-2/)
-- [7 Things You Shouldn't Buy Used for Your Children ...](https://parenting.allwomenstalk.com/things-you-shouldnt-buy-used-for-your-children/)
-- [7 Things You Shouldn't Say in the Beginning of a N...](https://love.allwomenstalk.com/things-you-shouldnt-say-in-the-beginning-of-a-new-relationship/)
-- [crummy day](https://lifestyle.allwomenstalk.com/crummy-events-that-can-ruin-your-day/)
+- [7 Things You Shouldn't Buy Used for Your Children](https://parenting.allwomenstalk.com/things-you-shouldnt-buy-used-for-your-children/)
 - [what to say to a woman who miscarried](https://parenting.allwomenstalk.com/worst-things-to-say-to-a-woman-whos-had-a-miscarriage/)
-- [9 Remarkably Annoying Guy Habits That We Simply Ca...](https://love.allwomenstalk.com/remarkably-annoying-guy-habits-that-we-simply-cannot-stand/)
-- [9 Important Things Every Woman Should Stop Doing ....](https://inspiration.allwomenstalk.com/important-things-every-woman-should-stop-doing/)
-- [7 Things That Are Not Worth Your Jealousy ...](https://lifestyle.allwomenstalk.com/things-that-are-not-worth-your-jealousy/)
+- [7 Things That Are Not Worth Your Jealousy](https://lifestyle.allwomenstalk.com/things-that-are-not-worth-your-jealousy/)
+- [7 Worst Foods to Eat on a First Date](https://love.allwomenstalk.com/worst-foods-to-eat-on-a-first-date-2/)
 - [things to do as single woman](https://love.allwomenstalk.com/things-not-to-say-to-a-single-woman/)
-- [10 Negative Things You Should Stop Saying ...](https://lifestyle.allwomenstalk.com/negative-things-you-should-stop-saying/)
-- [5 Things You Want to Avoid ...](https://allwomenstalk.com/5-things-you-want-to-avoid/)
+- [crummy day](https://lifestyle.allwomenstalk.com/crummy-events-that-can-ruin-your-day/)
+- [9 Remarkably Annoying Guy Habits That We Simply Cannot Stand](https://love.allwomenstalk.com/remarkably-annoying-guy-habits-that-we-simply-cannot-stand/)
+- [7 Things to Never do on Facebook when You're in a Relationship](https://love.allwomenstalk.com/things-to-never-do-on-facebook-when-youre-in-a-relationship/)
+- [9 Important Things Every Woman Should Stop Doing](https://inspiration.allwomenstalk.com/important-things-every-woman-should-stop-doing/)
+- [7 Things You Shouldn't Say in the Beginning of a New Relationship](https://love.allwomenstalk.com/things-you-shouldnt-say-in-the-beginning-of-a-new-relationship/)
+- [10 Negative Things You Should Stop Saying](https://lifestyle.allwomenstalk.com/negative-things-you-should-stop-saying/)
+- [5 Things You Want to Avoid](https://allwomenstalk.com/5-things-you-want-to-avoid/)
 
 ## Site Information
 

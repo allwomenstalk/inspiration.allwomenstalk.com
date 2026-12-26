@@ -1,12 +1,12 @@
 ---
-title: "7 Latin Phrases about Finding Strength within Yourself ..."
-description: "Non Est Ad Astra Mollis E Terris via; Dum Vita Est, Spes Est; A Posse Ad Esse; Alis Volat Propris; Vincit Qui Se Vincit"
+title: "7 Latin Phrases about Finding Strength within Yourself"
+description: "You're much stronger than you give yourself credit for. I mean, haven't you survived all of the hardships that you've faced so far in life?"
 url: "https://inspiration.allwomenstalk.com/latin-phrases-about-finding-strength-within-yourself/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-03-03"
 ---
 
-# 7 Latin Phrases about Finding Strength within Yourself ...
+# 7 Latin Phrases about Finding Strength within Yourself
 
 You're much stronger than you give yourself credit for. I mean, haven't you survived all of the hardships that you've faced so far in life? It takes a lot of guts to deal with the craziness the world throws at us. If you still consider yourself weak, despite all the things you've made it through, here are a few motivational Latin phrases about finding strength within yourself:
 
@@ -38,18 +38,18 @@ You're stronger than you think you are, and you'll prove it to yourself once har
 
 ## Related Posts
 
-- [steven hawking quotes](https://inspiration.allwomenstalk.com/inspirational-stephen-hawking-quotes/)
-- [happy fathers day to my king quotes](https://lifestyle.allwomenstalk.com/love-you-dad-quotes-to-include-in-your-fathers-day-card/)
-- [good coochie quotes](https://health.allwomenstalk.com/confidence-building-quotes-thatll-make-you-cherish-your-vagina/)
 - [stargazing truck bed date](https://inspiration.allwomenstalk.com/heres-a-little-stargazing-inspo-to-make-your-day-or-night/)
-- [never experienced love reddit](https://love.allwomenstalk.com/love-quotes-every-girl-should-experience-at-least-once-in-her-life/)
-- [proud of your strength quotes](https://inspiration.allwomenstalk.com/quotes-thatll-make-you-see-your-strength/)
 - [famous j.k. rowling quotes](https://inspiration.allwomenstalk.com/inspirational-j-k-rowling-quotes-to-help-you-reach-your-potential/)
-- [when you feel loved quotes](https://inspiration.allwomenstalk.com/quotes-thatll-make-you-feel-loved/)
+- [steven hawking quotes](https://inspiration.allwomenstalk.com/inspirational-stephen-hawking-quotes/)
 - [following your dreams quotes](https://inspiration.allwomenstalk.com/the-most-motivational-quotes-about-following-your-dreams/)
+- [never experienced love reddit](https://love.allwomenstalk.com/love-quotes-every-girl-should-experience-at-least-once-in-her-life/)
+- [good coochie quotes](https://health.allwomenstalk.com/confidence-building-quotes-thatll-make-you-cherish-your-vagina/)
+- [happy fathers day to my king quotes](https://lifestyle.allwomenstalk.com/love-you-dad-quotes-to-include-in-your-fathers-day-card/)
 - [dad vs father quotes](https://inspiration.allwomenstalk.com/these-quotes-about-dads-will-give-you-warm-fuzzies/)
-- [7 Ways You Can Motivate Yourself ...](https://allwomenstalk.com/7-ways-you-can-motivate-yourself/)
-- [9 Inspirational Quotes to Help Build Your Self-Est...](https://inspiration.allwomenstalk.com/inspirational-quotes-to-help-build-your-self-esteem/)
+- [proud of your strength quotes](https://inspiration.allwomenstalk.com/quotes-thatll-make-you-see-your-strength/)
+- [when you feel loved quotes](https://inspiration.allwomenstalk.com/quotes-thatll-make-you-feel-loved/)
+- [7 Ways You Can Motivate Yourself](https://allwomenstalk.com/7-ways-you-can-motivate-yourself/)
+- [9 Inspirational Quotes to Help Build Your Self-Esteem](https://inspiration.allwomenstalk.com/inspirational-quotes-to-help-build-your-self-esteem/)
 
 ## Site Information
 

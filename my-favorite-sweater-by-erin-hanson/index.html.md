@@ -1,12 +1,12 @@
 ---
-title: "My Favorite Sweater by Erin Hanson ..."
-description: "My Favorite Sweater by Erin Hanson You're like my favorite sweater, That smells of places it has been, With my tears caught in its fabric, And my life sewn at…"
+title: "My Favorite Sweater by Erin Hanson"
+description: "My Favorite Sweater by Erin Hanson You're like my favorite sweater, That smells of places it has been, With my tears caught in its fabric, And my life…"
 url: "https://inspiration.allwomenstalk.com/my-favorite-sweater-by-erin-hanson/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
-# My Favorite Sweater by Erin Hanson ...
+# My Favorite Sweater by Erin Hanson
 
 **My Favorite Sweater by Erin Hanson**
 
@@ -40,18 +40,18 @@ This poem is a good example of how you've got to let go of things and people tha
 
 ## Related Posts
 
-- [Get Your Coat on, We're Going out for the Day ...](https://allwomenstalk.com/get-your-coat-on-were-going-out-for-the-day/)
-- [Haute Holiday Gift Guide: for Staying Warm ...](https://allwomenstalk.com/haute-holiday-gift-guide-for-staying-warm/)
-- [Fall-Winter Accessories to Die for!](https://allwomenstalk.com/fall-winter-accessories-to-die-for/)
-- [Compare & Contrast: Wearing a Winter White Coa...](https://allwomenstalk.com/compare-contrast-wearing-a-winter-white-coat/)
-- [Fall 2007: Leather Jackets ...](https://allwomenstalk.com/fall-leather-jackets/)
-- [Denim and a Dress - Tried and Tested for Winter an...](https://allwomenstalk.com/denim-and-a-dress-tried-and-tested-for-winter-and-spring/)
-- [15 Hot Purple Must-Have Accessories for Fall!](https://allwomenstalk.com/hot-purple-must-have-accessories-for-fall/)
-- [10 Fashionable Finds for Winter ...](https://allwomenstalk.com/10-fashionable-finds-for-winter/)
-- [aesthetic winter clothing](https://allwomenstalk.com/winter-clothes-20-coolest-picks/)
 - [what to wear if you don't like jeans](https://fashion.allwomenstalk.com/what-to-wear-in-winter-when-you-hate-jeans/)
-- [Cropped Fur Jackets ...](https://allwomenstalk.com/cropped-fur-jackets-stylecrazy-a-fashion-diary/)
-- [I Shop like a Celebrity Â€" Vintage Clothing Ephip...](https://allwomenstalk.com/i-shop-like-a-celebrity-vintage-clothing-ephiphany/)
+- [Denim and a Dress - Tried and Tested for Winter and Spring](https://allwomenstalk.com/denim-and-a-dress-tried-and-tested-for-winter-and-spring/)
+- [Fall 2007: Leather Jackets](https://allwomenstalk.com/fall-leather-jackets/)
+- [Get Your Coat on, We're Going out for the Day](https://allwomenstalk.com/get-your-coat-on-were-going-out-for-the-day/)
+- [Haute Holiday Gift Guide: for Staying Warm](https://allwomenstalk.com/haute-holiday-gift-guide-for-staying-warm/)
+- [Compare & Contrast: Wearing a Winter White Coat](https://allwomenstalk.com/compare-contrast-wearing-a-winter-white-coat/)
+- [10 Fashionable Finds for Winter](https://allwomenstalk.com/10-fashionable-finds-for-winter/)
+- [15 Hot Purple Must-Have Accessories for Fall!](https://allwomenstalk.com/hot-purple-must-have-accessories-for-fall/)
+- [Fall-Winter Accessories to Die for!](https://allwomenstalk.com/fall-winter-accessories-to-die-for/)
+- [aesthetic winter clothing](https://allwomenstalk.com/winter-clothes-20-coolest-picks/)
+- [Cropped Fur Jackets](https://allwomenstalk.com/cropped-fur-jackets-stylecrazy-a-fashion-diary/)
+- [I Shop like a Celebrity Â€" Vintage Clothing Ephiphany](https://allwomenstalk.com/i-shop-like-a-celebrity-vintage-clothing-ephiphany/)
 
 ## Site Information
 

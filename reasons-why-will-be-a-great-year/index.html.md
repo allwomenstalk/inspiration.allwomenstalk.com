@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Why 2015 Will Be a Great Year ..."
-description: "It’s the Year of the Goat!; The Avengers and Star Wars Return; The Stock Market Has Gone Nuts!; Bitcoin Boom; The Rise of AI"
+title: "7 Reasons Why 2015 Will Be a Great Year"
+description: "I am no expert in the subjects of economics or love, but I have reasons why 2015 will be a great year for us."
 url: "https://inspiration.allwomenstalk.com/reasons-why-will-be-a-great-year/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons Why 2015 Will Be a Great Year ...
+# 7 Reasons Why 2015 Will Be a Great Year
 
 I am no expert in the subjects of economics or love, but I have reasons why 2015 will be a great year for us. One, because I am a serial optimist; and two, hope spring eternal. It’s a crazy world out there, but always remember that there is a good spot in every person. If every bit of craziness could be balanced by some pure intention, that would make this world a better place to thrive in. Here are seven reasons why 2015 will be a great year:
 
@@ -42,18 +42,18 @@ So…what will 2015 really be like? What do you think?
 
 ## Related Posts
 
-- [are online relationships as valuable as in-person ...](https://love.allwomenstalk.com/benefits-of-internet-relationships/)
+- [are online relationships as valuable as in-person relationships](https://love.allwomenstalk.com/benefits-of-internet-relationships/)
 - [get excited and make things](https://lifestyle.allwomenstalk.com/reasons-to-get-excited-for-february/)
-- [ballerina tumblr](https://fitness.allwomenstalk.com/reasons-youre-never-too-old-for-ballet/)
-- [go out on your own](https://inspiration.allwomenstalk.com/advantages-of-going-out-by-yourself/)
 - [writing thank you cards](https://lifestyle.allwomenstalk.com/wonderful-benefits-of-writing-thank-you-notes/)
 - [new new haircut](https://hair.allwomenstalk.com/reasons-to-get-a-great-new-haircut/)
 - [why visit luxembourg](https://travel.allwomenstalk.com/reasons-to-visit-luxembourg/)
 - [is solo travel fun](https://travel.allwomenstalk.com/reasons-why-solo-travel-is-fun/)
 - [serving the people](https://money.allwomenstalk.com/reasons-to-be-nice-to-people-serving-you/)
 - [benefits of living in the south](https://lifestyle.allwomenstalk.com/advantages-of-living-in-the-south-v-life-in-the-north/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [10 Reasons to Visit Australia ...](https://travel.allwomenstalk.com/reasons-to-visit-australia/)
+- [go out on your own](https://inspiration.allwomenstalk.com/advantages-of-going-out-by-yourself/)
+- [ballerina tumblr](https://fitness.allwomenstalk.com/reasons-youre-never-too-old-for-ballet/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [10 Reasons to Visit Australia](https://travel.allwomenstalk.com/reasons-to-visit-australia/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "How to Realize and Embrace Your Self Worth ..."
-description: "Don’t Change for People; Don’t Apologize for Nothing; Don’t under Value Yourself; Be Strong in Your Convictions; Know when to Cut Your Losses"
+title: "How to Realize and Embrace Your Self Worth"
+description: "I have a question for you. How often do you give emotional discounts?"
 url: "https://inspiration.allwomenstalk.com/how-to-realize-and-embrace-your-self-worth/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-01-26"
 ---
 
-# How to Realize and Embrace Your Self Worth ...
+# How to Realize and Embrace Your Self Worth
 
 I have a question for you. How often do you give emotional discounts? What I mean by an emotional discount is times when you have done or said something that knocks your self esteem, dilutes your empowerment or knocks your confidence. You may be placating, be befriending, empowering or supporting someone else but you have to consider your self worth too. Place a high value upon yourself and your self esteem will blossom.
 
@@ -106,18 +106,18 @@ Do you think this is something you need to work on more?
 
 ## Related Posts
 
-- [brain rewiring for health and happiness](https://inspiration.allwomenstalk.com/how-to-rewire-your-brain-to-be-happier/)
-- [bad life hacks](https://lifestyle.allwomenstalk.com/genius-life-hacks-every-human-should-know/)
-- [yoga sangha](https://fitness.allwomenstalk.com/how-to-find-your-yoga-sangha/)
-- [benchwarmers eating sunscreen](https://inspiration.allwomenstalk.com/ways-to-bring-control-to-your-life/)
-- [opening a new chapter](https://inspiration.allwomenstalk.com/how-to-start-a-new-chapter-in-your-life/)
-- [separate yourself from negativity](https://inspiration.allwomenstalk.com/how-to-separate-yourself-from-negativity/)
 - [how to change your lifestyle](https://inspiration.allwomenstalk.com/ways-you-can-change-your-life-in-a-week/)
-- [weirdo love](https://inspiration.allwomenstalk.com/how-to-embrace-and-love-your-inner-weirdo/)
-- [katie holmes upskirt](https://inspiration.allwomenstalk.com/what-you-should-do-differently-in/)
+- [yoga sangha](https://fitness.allwomenstalk.com/how-to-find-your-yoga-sangha/)
 - [waste money gif](https://inspiration.allwomenstalk.com/life-choices-you-can-make-every-morning/)
-- [9 Wonderfully Effective Ways to Boost Your Self-Es...](https://lifestyle.allwomenstalk.com/wonderfully-effective-ways-to-boost-your-self-esteem/)
-- [Ultra Important Ways to Respect Yourself ...](https://inspiration.allwomenstalk.com/ways-to-respect-yourself-and-have-others-do-the-same/)
+- [brain rewiring for health and happiness](https://inspiration.allwomenstalk.com/how-to-rewire-your-brain-to-be-happier/)
+- [separate yourself from negativity](https://inspiration.allwomenstalk.com/how-to-separate-yourself-from-negativity/)
+- [bad life hacks](https://lifestyle.allwomenstalk.com/genius-life-hacks-every-human-should-know/)
+- [weirdo love](https://inspiration.allwomenstalk.com/how-to-embrace-and-love-your-inner-weirdo/)
+- [opening a new chapter](https://inspiration.allwomenstalk.com/how-to-start-a-new-chapter-in-your-life/)
+- [benchwarmers eating sunscreen](https://inspiration.allwomenstalk.com/ways-to-bring-control-to-your-life/)
+- [katie holmes upskirt](https://inspiration.allwomenstalk.com/what-you-should-do-differently-in/)
+- [9 Wonderfully Effective Ways to Boost Your Self-Esteem](https://lifestyle.allwomenstalk.com/wonderfully-effective-ways-to-boost-your-self-esteem/)
+- [Ultra Important Ways to Respect Yourself](https://inspiration.allwomenstalk.com/ways-to-respect-yourself-and-have-others-do-the-same/)
 
 ## Site Information
 

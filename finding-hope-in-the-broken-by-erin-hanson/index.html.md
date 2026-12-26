@@ -1,12 +1,12 @@
 ---
-title: "Finding Hope in the Broken by Erin Hanson ..."
+title: "Finding Hope in the Broken by Erin Hanson"
 description: "Finding Hope in the Broken by Erin Hanson I remember when the world broke in, To rip apart my soul, For years after that one event, I thought myself not…"
 url: "https://inspiration.allwomenstalk.com/finding-hope-in-the-broken-by-erin-hanson/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-03-01"
 ---
 
-# Finding Hope in the Broken by Erin Hanson ...
+# Finding Hope in the Broken by Erin Hanson
 
 **Finding Hope in the Broken by Erin Hanson**
 
@@ -54,8 +54,8 @@ Here's what I get out of **Finding Hope in the Broken by Erin Hanson**. This poe
 - [book reading hacks](https://books.allwomenstalk.com/reading-hacks-all-bookworms-should-know/)
 - [donna tarte](https://books.allwomenstalk.com/must-read-books-in/)
 - [books hard to put down](https://books.allwomenstalk.com/books-youll-find-hard-to-put-down/)
-- [Philosophy “when Hope is Not Enough” Review...](https://allwomenstalk.com/philosophy-when-hope-is-not-enough-review/)
-- [7 Reasons to Have Hope That Your Life Will Change ...](https://inspiration.allwomenstalk.com/reasons-to-have-hope-that-your-life-will-change/)
+- [Philosophy “when Hope is Not Enough” Review](https://allwomenstalk.com/philosophy-when-hope-is-not-enough-review/)
+- [7 Reasons to Have Hope That Your Life Will Change](https://inspiration.allwomenstalk.com/reasons-to-have-hope-that-your-life-will-change/)
 
 ## Site Information
 

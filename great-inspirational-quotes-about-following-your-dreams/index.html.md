@@ -1,12 +1,12 @@
 ---
-title: "7 Great Inspirational Quotes about following Your Dreams ..."
-description: "Hold Fast to Dreams, for if Dreams Die, Life is a Broken Winged Bird That Cannot Fly. - Langston Hughes"
+title: "7 Great Inspirational Quotes about following Your Dreams"
+description: "Whenever I feel like my whole life is crumbling, and that nothing is worth fighting for - my dreams and what I believe in - I stop, pull out my laptop…"
 url: "https://inspiration.allwomenstalk.com/great-inspirational-quotes-about-following-your-dreams/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-03-03"
 ---
 
-# 7 Great Inspirational Quotes about following Your Dreams ...
+# 7 Great Inspirational Quotes about following Your Dreams
 
 Whenever I feel like my whole life is crumbling, and that nothing is worth fighting for - my dreams and what I believe in - I stop, pull out my laptop and look for quotes about following your dreams. Though it might seem silly, it has helped me in situations where I was ready to throw in the towel. Knowing that other people have felt the same, yet continued to go for it, is definitely inspiring and oh-so helpful. So, if you ever feel the way I sometimes do, hopefully these beautiful quotes about following your dreams will help you see why you should keep on truckin’!
 
@@ -44,16 +44,16 @@ I hope these have been a little inspiration for your day! Are there any advice o
 
 - [one's dignity may be assaulted quote](https://inspiration.allwomenstalk.com/inspirational-quotes-from-michael-j-fox-that-you-cant-help-but-love/)
 - [charles manson funny quotes](https://inspiration.allwomenstalk.com/thought-provoking-marilyn-manson-quotes-thatll-make-you-change-the-way-you-think-about-him/)
-- [quote about mermaids](https://inspiration.allwomenstalk.com/intense-and-beautiful-quotes-inspired-by-mermaids/)
-- [sayings related to education](https://inspiration.allwomenstalk.com/inspiring-quotes-that-explain-the-importance-of-education/)
-- [friends tv show quotes short](https://movies.allwomenstalk.com/funny-and-unique-quotes-from-friends-to-remember/)
-- [inspirational quotes for a tough day](https://inspiration.allwomenstalk.com/inspirational-quotes-to-get-you-through-a-tough-day/)
 - [quotes himym](https://inspiration.allwomenstalk.com/inspirational-quotes-from-how-i-met-your-mother/)
 - [mosby ted](https://inspiration.allwomenstalk.com/amazing-pieces-of-advice-from-ted-mosby/)
+- [inspirational quotes for a tough day](https://inspiration.allwomenstalk.com/inspirational-quotes-to-get-you-through-a-tough-day/)
+- [quote about mermaids](https://inspiration.allwomenstalk.com/intense-and-beautiful-quotes-inspired-by-mermaids/)
 - [and in that moment we were infinite](https://books.allwomenstalk.com/meaningful-quotes-from-perks-of-being-a-wallflower/)
 - [ellen degeneres quotes be kind to one another](https://inspiration.allwomenstalk.com/of-the-best-ellen-degeneres-quotes-that-are-totally-inspirational/)
-- [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)
-- [9 Inspiring Quotes to Lift Your Spirits ...](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
+- [sayings related to education](https://inspiration.allwomenstalk.com/inspiring-quotes-that-explain-the-importance-of-education/)
+- [friends tv show quotes short](https://movies.allwomenstalk.com/funny-and-unique-quotes-from-friends-to-remember/)
+- [7 Interesting Quotes](https://allwomenstalk.com/interesting-quotes/)
+- [9 Inspiring Quotes to Lift Your Spirits](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
 
 ## Site Information
 

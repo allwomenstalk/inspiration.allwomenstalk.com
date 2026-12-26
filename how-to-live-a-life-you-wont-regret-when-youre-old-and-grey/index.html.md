@@ -1,12 +1,12 @@
 ---
-title: "How to Live a Life You Won't Regret when You're Old and Grey ..."
-description: "Dare to Be Brave; Say \"Yes\" as Often as You Can; Keep in Contact with Your Loved Ones; Don't Be Held Back by Love; Don't Be Afraid to Relax"
+title: "How to Live a Life You Won't Regret when You're Old and Grey"
+description: "When you're older, you don't want to look back on your life and wish you'd done things differently."
 url: "https://inspiration.allwomenstalk.com/how-to-live-a-life-you-wont-regret-when-youre-old-and-grey/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2015-05-19"
 ---
 
-# How to Live a Life You Won't Regret when You're Old and Grey ...
+# How to Live a Life You Won't Regret when You're Old and Grey
 
 When you're older, you don't want to look back on your life and wish you'd done things differently. You want to be able to smile at your memories and be satisfied with your choices. In order for that to happen, you need to go through life with a certain type of attitude. If you're worried about how your future self will view your present self, here are some tips on living a life you won't regret when you're old and grey:
 
@@ -42,18 +42,18 @@ You deserve to live a life that you're proud of! What's something that you want 
 
 ## Related Posts
 
-- [inspirational articles for college magazine](https://books.allwomenstalk.com/motivational-magazines-thatll-make-you-feel-good/)
-- [feeling like you have no purpose](https://inspiration.allwomenstalk.com/ways-to-start-feeling-like-your-life-has-a-purpose/)
-- [dreamlife risen coffee](https://inspiration.allwomenstalk.com/stepping-stones-to-living-your-dream-life/)
-- [lifestyle hack](https://lifestyle.allwomenstalk.com/lifestyle-hacks-that-will-totally-save-your-life/)
-- [something you should be proud of](https://inspiration.allwomenstalk.com/be-proud-of-yourself-for-accomplishing-these-things-every-single-day/)
 - [to be in touch with your emotions](https://inspiration.allwomenstalk.com/how-to-get-in-touch-with-your-emotions-and-live-a-happier-life/)
+- [free spirit lifestyle](https://inspiration.allwomenstalk.com/live-a-happier-life-with-these-tips-for-turning-into-a-free-spirit/)
+- [something you should be proud of](https://inspiration.allwomenstalk.com/be-proud-of-yourself-for-accomplishing-these-things-every-single-day/)
 - [collector lifestyle](https://lifestyle.allwomenstalk.com/indulge-your-passion-how-to-become-a-collector/)
 - [ive lost control of my life](https://inspiration.allwomenstalk.com/what-you-can-do-to-take-control-of-your-life/)
+- [dreamlife risen coffee](https://inspiration.allwomenstalk.com/stepping-stones-to-living-your-dream-life/)
 - [don't be a quitter](https://inspiration.allwomenstalk.com/dont-be-a-quitter-tips-to-persevere-through-anything-you-do/)
-- [free spirit lifestyle](https://inspiration.allwomenstalk.com/live-a-happier-life-with-these-tips-for-turning-into-a-free-spirit/)
-- [About Life ...](https://allwomenstalk.com/about-life/)
-- [30 Ways to Live Life without Regrets ...](https://lifestyle.allwomenstalk.com/ways-to-live-life-without-regrets/)
+- [feeling like you have no purpose](https://inspiration.allwomenstalk.com/ways-to-start-feeling-like-your-life-has-a-purpose/)
+- [lifestyle hack](https://lifestyle.allwomenstalk.com/lifestyle-hacks-that-will-totally-save-your-life/)
+- [inspirational articles for college magazine](https://books.allwomenstalk.com/motivational-magazines-thatll-make-you-feel-good/)
+- [About Life](https://allwomenstalk.com/about-life/)
+- [30 Ways to Live Life without Regrets](https://lifestyle.allwomenstalk.com/ways-to-live-life-without-regrets/)
 
 ## Site Information
 

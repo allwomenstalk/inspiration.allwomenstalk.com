@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Shake up Your Social Life ..."
-description: "Join a Club; Take up a Sport; Switch off the TV; Try Something New; Learn a Language"
+title: "7 Ways to Shake up Your Social Life"
+description: "The sun is shining here in the UK (and hopefully in other parts of the world too) and it's the perfect time to shake up your social life."
 url: "https://inspiration.allwomenstalk.com/ways-to-shake-up-your-social-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Shake up Your Social Life ...
+# 7 Ways to Shake up Your Social Life
 
 The sun is shining here in the UK (and hopefully in other parts of the world too) and it's the perfect time to shake up your social life. Whether you're happily single, looking for love or coupled up, having an active social life and a circle of friends to support you is vital, so here are my favourite ways to shake up your social life this summer!
 
@@ -42,18 +42,18 @@ These are just a few ideas for adding some oomph to your social life this summer
 
 ## Related Posts
 
+- [7 Ways to Boost Your Emotional Strength for a Happier You](https://inspiration.allwomenstalk.com/ways-to-boost-your-emotional-strength-for-a-happier-you/)
+- [9 Ways to Rejuvenate Your Body and Mind as You Age](https://health.allwomenstalk.com/ways-to-rejuvenate-your-body-and-mind-as-you-age/)
+- [7 Ways to Prevent Your Shortcomings from Holding You Back in Life](https://inspiration.allwomenstalk.com/ways-to-prevent-your-shortcomings-from-holding-you-back-in-life/)
+- [7 Things to Write down Every Day to Increase Happiness](https://inspiration.allwomenstalk.com/things-to-write-down-every-day-to-increase-happiness/)
 - [ways to achieve your dreams](https://inspiration.allwomenstalk.com/ways-to-achieve-your-dreams/)
-- [7 Ways to Boost Your Emotional Strength for a Happ...](https://inspiration.allwomenstalk.com/ways-to-boost-your-emotional-strength-for-a-happier-you/)
-- [9 Ways to Rejuvenate Your Body and Mind as You Age...](https://health.allwomenstalk.com/ways-to-rejuvenate-your-body-and-mind-as-you-age/)
-- [How to Stop Chasing the Dream and Start Living It ...](https://inspiration.allwomenstalk.com/steps-to-acquiring-your-dream-job-house-and-life/)
-- [7 Things to Write down Every Day to Increase Happi...](https://inspiration.allwomenstalk.com/things-to-write-down-every-day-to-increase-happiness/)
 - [paris riche stylo smoky java](https://inspiration.allwomenstalk.com/ways-to-move-forward-in-life/)
-- [Life-Changing Ways to Kick-out Loneliness (and Foc...](https://inspiration.allwomenstalk.com/ways-to-fight-loneliness/)
-- [7 Amazing Ways to Help a Charity for an Instant ⏰ ...](https://lifestyle.allwomenstalk.com/amazing-ways-to-help-a-charity/)
-- [7 Ways to Prevent Your Shortcomings from Holding Y...](https://inspiration.allwomenstalk.com/ways-to-prevent-your-shortcomings-from-holding-you-back-in-life/)
-- [7 Incredible and Easy Ways to Invest in Yourself ....](https://money.allwomenstalk.com/incredible-and-easy-ways-to-invest-in-yourself/)
-- [7 Ways to Enjoy Life More ...](https://allwomenstalk.com/7-ways-to-enjoy-life-more/)
-- [10 Ways to Improve Your Social Life ...](https://allwomenstalk.com/10-ways-to-improve-your-social-life/)
+- [7 Incredible and Easy Ways to Invest in Yourself](https://money.allwomenstalk.com/incredible-and-easy-ways-to-invest-in-yourself/)
+- [How to Stop Chasing the Dream and Start Living It](https://inspiration.allwomenstalk.com/steps-to-acquiring-your-dream-job-house-and-life/)
+- [Life-Changing Ways to Kick-out Loneliness (and Focus on Happiness)](https://inspiration.allwomenstalk.com/ways-to-fight-loneliness/)
+- [7 Amazing Ways to Help a Charity for an Instant ⏰ Feel Good Boost](https://lifestyle.allwomenstalk.com/amazing-ways-to-help-a-charity/)
+- [7 Ways to Enjoy Life More](https://allwomenstalk.com/7-ways-to-enjoy-life-more/)
+- [10 Ways to Improve Your Social Life](https://allwomenstalk.com/10-ways-to-improve-your-social-life/)
 
 ## Site Information
 

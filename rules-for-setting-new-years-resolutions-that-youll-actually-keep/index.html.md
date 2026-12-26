@@ -3,7 +3,7 @@ title: "How to Make New Year’s Resolutions That Actually Stick"
 description: "Research on New Year’s resolutions, with examples of approach goals, simple cues and plans for getting back on track."
 url: "https://inspiration.allwomenstalk.com/rules-for-setting-new-years-resolutions-that-youll-actually-keep/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2019-01-11"
 ---
 
 # How to Make New Year’s Resolutions That Actually Stick
@@ -131,18 +131,18 @@ YouGov’s December 2025 survey found that exercise, happiness, healthier eating
 
 ## Related Posts
 
+- [Websites That Will Help You Keep Your New Year's Resolutions](https://lifestyle.allwomenstalk.com/websites-that-will-help-keep-your-new-years-resolutions/)
+- [The Science of Motivation](https://inspiration.allwomenstalk.com/the-science-of-motivation/)
+- [10 Habits That'll Start Your Year off the Right Way](https://health.allwomenstalk.com/habits-thatll-start-your-year-off-the-right-way/)
+- [Check out These Websites to Boost Brain Power 🤓](https://7fun.net/want-to-be-smarter-check-out-these-websites/)
 - [energy makeover](https://health.allwomenstalk.com/the-total-energy-makeover-thatll-change-your-life/)
-- [Websites That Will Help You Keep Your New Year's R...](https://lifestyle.allwomenstalk.com/websites-that-will-help-keep-your-new-years-resolutions/)
-- [You'll Be Happier if You Say "Yes" to These 17 Thi...](https://inspiration.allwomenstalk.com/youll-be-happier-if-you-say-yes-to-these-things/)
 - [best list maker](https://lifestyle.allwomenstalk.com/become-a-list-maker-and-reap-the-rewards/)
-- [Nix These Things to Be Instantly ⏱ Happier ...](https://inspiration.allwomenstalk.com/nix-these-things-to-be-instantly-happier/)
-- [The Science of Motivation ...](https://inspiration.allwomenstalk.com/the-science-of-motivation/)
-- [Great Ways to Help You Stop Fearing the Future ...](https://inspiration.allwomenstalk.com/how-to-stop-fearing-the-future/)
-- [Check out These Websites to Boost Brain Power 🤓 ....](https://7fun.net/want-to-be-smarter-check-out-these-websites/)
-- [The Best Ways to Develop Mental Strength ...](https://vityle.com/the-best-ways-to-develop-mental-strength/)
-- [10 Habits That'll Start Your Year off the Right Wa...](https://health.allwomenstalk.com/habits-thatll-start-your-year-off-the-right-way/)
-- [9 Classic New Years Resolutions You Should Conside...](https://lifestyle.allwomenstalk.com/classic-new-years-resolutions-you-should-consider/)
-- [5 Steps for Keeping Your New Year's Dating Resolut...](https://allwomenstalk.com/5-steps-for-keeping-your-new-years-dating-resolutions/)
+- [The Best Ways to Develop Mental Strength](https://vityle.com/the-best-ways-to-develop-mental-strength/)
+- [Nix These Things to Be Instantly ⏱ Happier](https://inspiration.allwomenstalk.com/nix-these-things-to-be-instantly-happier/)
+- [Great Ways to Help You Stop Fearing the Future](https://inspiration.allwomenstalk.com/how-to-stop-fearing-the-future/)
+- [You'll Be Happier if You Say "Yes" to These 17 Things in Life](https://inspiration.allwomenstalk.com/youll-be-happier-if-you-say-yes-to-these-things/)
+- [9 Classic New Years Resolutions You Should Consider](https://lifestyle.allwomenstalk.com/classic-new-years-resolutions-you-should-consider/)
+- [5 Steps for Keeping Your New Year's Dating Resolutions](https://allwomenstalk.com/5-steps-for-keeping-your-new-years-dating-resolutions/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Truthful and Meaningful Quotes about Life ..."
-description: "Life Must Be Lived Forwards; Life: a Tragedy or Comedy?; Treading through Snow; Life is an Hourglass; Dwelling on Dreams"
+title: "Truthful and Meaningful Quotes about Life"
+description: "I love searching for quotes about life. So many life quotes are simple, and yet so true, and many others are beautifully thought-provoking."
 url: "https://inspiration.allwomenstalk.com/quotes-about-life-that-are-all-too-true/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Truthful and Meaningful Quotes about Life ...
+# Truthful and Meaningful Quotes about Life
 
 I love searching for quotes about life. So many life quotes are simple, and yet so true, and many others are beautifully thought-provoking. Here are a few quotes about life that I find to be beautiful, creative, and true!
 
@@ -57,17 +57,17 @@ I love all of these quotes about life. I often search for life quotes in my spar
 ## Related Posts
 
 - [yoda quote try or try not](https://inspiration.allwomenstalk.com/powerful-quotes-from-yoda-that-are-lessons-in-life/)
-- [romantic passionate quotes](https://love.allwomenstalk.com/passionate-quotes-about-love/)
-- [sad dr seuss quotes](https://love.allwomenstalk.com/beautiful-quotes-about-lost-love/)
 - [laura ingalls wilder quote](https://inspiration.allwomenstalk.com/heartfelt-quotes-from-laura-ingalls-wilder/)
-- [quote on fall season](https://inspiration.allwomenstalk.com/beautiful-quotes-about-the-fall-season/)
-- [quotes on clever person](https://inspiration.allwomenstalk.com/sayings-about-intelligence-that-will-make-you-feel-better/)
-- [quotes about broken relationship](https://love.allwomenstalk.com/quotes-you-can-relate-to-if-youve-experienced-a-broken-heart/)
-- [amy poehler legs](https://inspiration.allwomenstalk.com/quotes-from-amy-poehler-to-inspire-you/)
-- [keira knightley quotes](https://celebs.allwomenstalk.com/celebrity-quotes-on-feminism-you-need-to-read/)
 - [a poem to make someone feel better](https://inspiration.allwomenstalk.com/poems-to-make-you-feel-stronger/)
-- [About Life ...](https://allwomenstalk.com/about-life/)
-- [12 Inspirational Life Quotes to Get You through An...](https://lifestyle.allwomenstalk.com/inspirational-life-quotes/)
+- [quotes on clever person](https://inspiration.allwomenstalk.com/sayings-about-intelligence-that-will-make-you-feel-better/)
+- [sad dr seuss quotes](https://love.allwomenstalk.com/beautiful-quotes-about-lost-love/)
+- [quote on fall season](https://inspiration.allwomenstalk.com/beautiful-quotes-about-the-fall-season/)
+- [quotes about broken relationship](https://love.allwomenstalk.com/quotes-you-can-relate-to-if-youve-experienced-a-broken-heart/)
+- [romantic passionate quotes](https://love.allwomenstalk.com/passionate-quotes-about-love/)
+- [keira knightley quotes](https://celebs.allwomenstalk.com/celebrity-quotes-on-feminism-you-need-to-read/)
+- [amy poehler legs](https://inspiration.allwomenstalk.com/quotes-from-amy-poehler-to-inspire-you/)
+- [About Life](https://allwomenstalk.com/about-life/)
+- [12 Inspirational Life Quotes to Get You through Anything](https://lifestyle.allwomenstalk.com/inspirational-life-quotes/)
 
 ## Site Information
 

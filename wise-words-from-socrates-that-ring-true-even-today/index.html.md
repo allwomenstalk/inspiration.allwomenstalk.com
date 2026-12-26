@@ -1,12 +1,12 @@
 ---
-title: "7 Wise Words from Socrates That Ring True Even Today ..."
-description: "Wisdom; Rags and Riches; Busy Bee; Curiosity; Be Your Ideal"
+title: "7 Wise Words from Socrates That Ring True Even Today"
+description: "Although he lived from 470 to 399 BCE, the wise words from Socrates are still relevant today."
 url: "https://inspiration.allwomenstalk.com/wise-words-from-socrates-that-ring-true-even-today/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 7 Wise Words from Socrates That Ring True Even Today ...
+# 7 Wise Words from Socrates That Ring True Even Today
 
 Although he lived from 470 to 399 BCE, the wise words from Socrates are still relevant today. Following his death, Socrates became one of the most famous philosophers of the ancient world. He is especially well known for his Socratic method, which is a method of asking probing questions to help people reach logical conclusions. For someone who was so wise, Socrates received very little education, but that didn’t stop him from setting out to challenge Athenian values and teach the young people of Athens. Ultimately, his outspokenness led to his demise. In 399 BCE Socrates was sentenced to death by hemlock poisoning for committing impious acts and corrupting the Athenian youth. Thankfully, the wise words from Socrates survived the censures of the government, and many generations have had the opportunity to benefit from his wisdom.
 
@@ -44,18 +44,18 @@ Despite the fact that he lived thousands of years ago, Socrates' words are still
 
 ## Related Posts
 
-- [it's our choices harry potter quotes](https://books.allwomenstalk.com/uplifting-quotes-from-the-harry-potter-series/)
-- [who is dodinsky](https://teen.allwomenstalk.com/inspiring-quotes-for-high-school-seniors/)
-- [inspirational quotes star wars](https://inspiration.allwomenstalk.com/incredibly-amazing-quotes-from-star-wars-that-are-humbling/)
-- [best of tom haverford](https://funny.allwomenstalk.com/hilarious-tom-haverford-quotes-thatll-keep-you-laughing/)
-- [love quotes from classic literature](https://books.allwomenstalk.com/incredible-quotes-from-classic-novels/)
-- [quotes when things are hard](https://inspiration.allwomenstalk.com/quotes-for-when-times-are-hard/)
-- [quotes about pen and paper](https://inspiration.allwomenstalk.com/best-quotes-about-writing-to-help-you-put-pen-to-paper/)
 - [the fault in our stars book quotes](https://books.allwomenstalk.com/heartfelt-quotes-from-john-greens-books/)
+- [quotes when things are hard](https://inspiration.allwomenstalk.com/quotes-for-when-times-are-hard/)
+- [love quotes from classic literature](https://books.allwomenstalk.com/incredible-quotes-from-classic-novels/)
+- [it's our choices harry potter quotes](https://books.allwomenstalk.com/uplifting-quotes-from-the-harry-potter-series/)
 - [grey's anatomy motivational quotes](https://inspiration.allwomenstalk.com/profoundly-relatable-and-inspiring-quotes-from-greys-anatomy/)
 - [quotes on alaska](https://books.allwomenstalk.com/brilliant-quotes-from-looking-for-alaska/)
-- [9 Principles to Live by for a Better Life ...](https://allwomenstalk.com/9-principles-to-live-by-for-a-better-life/)
-- [7 Things to Ponder about Life ...](https://allwomenstalk.com/things-to-ponder-about-life/)
+- [inspirational quotes star wars](https://inspiration.allwomenstalk.com/incredibly-amazing-quotes-from-star-wars-that-are-humbling/)
+- [best of tom haverford](https://funny.allwomenstalk.com/hilarious-tom-haverford-quotes-thatll-keep-you-laughing/)
+- [who is dodinsky](https://teen.allwomenstalk.com/inspiring-quotes-for-high-school-seniors/)
+- [quotes about pen and paper](https://inspiration.allwomenstalk.com/best-quotes-about-writing-to-help-you-put-pen-to-paper/)
+- [9 Principles to Live by for a Better Life](https://allwomenstalk.com/9-principles-to-live-by-for-a-better-life/)
+- [7 Things to Ponder about Life](https://allwomenstalk.com/things-to-ponder-about-life/)
 
 ## Site Information
 

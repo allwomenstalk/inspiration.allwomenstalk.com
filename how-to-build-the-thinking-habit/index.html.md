@@ -1,12 +1,12 @@
 ---
-title: "How to Build the Thinking Habit ..."
-description: "Be Curious; Be Well Read; Read Regularly; Ideal Journal"
+title: "How to Build the Thinking Habit"
+description: "Want to learn how to build the thinking habit ?"
 url: "https://inspiration.allwomenstalk.com/how-to-build-the-thinking-habit/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-03-19"
 ---
 
-# How to Build the Thinking Habit ...
+# How to Build the Thinking Habit
 
 Want to learn **how to build the thinking habit**? Do you ever feel like you are being too passive in your own life, just letting it pass by without making many proactive contributions? This is a state of mind that is very easy to slop in to, to have everything happen to you by default rather than by design, and whilst this might be fine for some, for others it can start to get disheartening and numbing. If you want to change this side of you, then you need to start practicing what is generally termed as the ‘thinking habit’. This is just a state of general awareness and activeness in your everyday process that will allow you to make more personal and involved decisions and choices. Here's **how to build the thinking habit**.
 
@@ -28,18 +28,18 @@ Get into the habit of keeping a journal in which you can write down all of your 
 
 ## Related Posts
 
-- [Awesome Ways to Keep Your Creative Juices Flowing ...](https://inspiration.allwomenstalk.com/ways-to-keep-your-creative-juices-flowing/)
-- [How to Build Confidence from a Base of Zero 0️⃣ .....](https://inspiration.allwomenstalk.com/how-to-build-confidence-from-a-base-of-zero-0/)
-- [Brilliant Ways to Gain Confidence ...](https://inspiration.allwomenstalk.com/ways-to-gain-confidence/)
-- [5 Effective Habits of Positive People We All Shoul...](https://inspiration.allwomenstalk.com/effective-habits-of-positive-people/)
-- [Things That Will Make You a Better Person ...](https://inspiration.allwomenstalk.com/things-that-will-make-you-a-better-person-2/)
-- [15 Great Ways to Be a Better Person ...](https://inspiration.allwomenstalk.com/ways-to-be-a-better-person/)
-- [Inspiration on How to Fall in Love with Yourself ....](https://inspiration.allwomenstalk.com/how-to-fall-in-love-with-yourself/)
-- [The Importance of Loving Yourself ...](https://inspiration.allwomenstalk.com/the-importance-of-loving-yourself/)
-- [3 Ways to Rocket Boost Your Self Esteem ...](https://inspiration.allwomenstalk.com/ways-to-boost-self-esteem/)
-- [Brilliant Ideas on Causes of Low Self-Esteem and H...](https://inspiration.allwomenstalk.com/causes-of-low-self-esteem/)
-- [7 Habits of Positive People That You Can Implement...](https://inspiration.allwomenstalk.com/habits-of-positive-people-that-you-can-implement-starting-today/)
-- [7 Simple Ways to Harness the Power of Positive Thi...](https://inspiration.allwomenstalk.com/simple-ways-to-harness-the-power-of-positive-thinking/)
+- [How to Build Confidence from a Base of Zero 0️⃣](https://inspiration.allwomenstalk.com/how-to-build-confidence-from-a-base-of-zero-0/)
+- [Awesome Ways to Keep Your Creative Juices Flowing](https://inspiration.allwomenstalk.com/ways-to-keep-your-creative-juices-flowing/)
+- [Brilliant Ideas on Causes of Low Self-Esteem and How to Deal](https://inspiration.allwomenstalk.com/causes-of-low-self-esteem/)
+- [5 Effective Habits of Positive People We All Should Follow](https://inspiration.allwomenstalk.com/effective-habits-of-positive-people/)
+- [Things That Will Make You a Better Person](https://inspiration.allwomenstalk.com/things-that-will-make-you-a-better-person-2/)
+- [3 Ways to Rocket Boost Your Self Esteem](https://inspiration.allwomenstalk.com/ways-to-boost-self-esteem/)
+- [15 Great Ways to Be a Better Person](https://inspiration.allwomenstalk.com/ways-to-be-a-better-person/)
+- [Brilliant Ways to Gain Confidence](https://inspiration.allwomenstalk.com/ways-to-gain-confidence/)
+- [Inspiration on How to Fall in Love with Yourself](https://inspiration.allwomenstalk.com/how-to-fall-in-love-with-yourself/)
+- [The Importance of Loving Yourself](https://inspiration.allwomenstalk.com/the-importance-of-loving-yourself/)
+- [7 Habits of Positive People That You Can Implement Starting Today](https://inspiration.allwomenstalk.com/habits-of-positive-people-that-you-can-implement-starting-today/)
+- [7 Simple Ways to Harness the Power of Positive Thinking](https://inspiration.allwomenstalk.com/simple-ways-to-harness-the-power-of-positive-thinking/)
 
 ## Site Information
 

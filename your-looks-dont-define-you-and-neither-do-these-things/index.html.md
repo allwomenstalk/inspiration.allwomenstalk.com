@@ -1,12 +1,12 @@
 ---
-title: "Your Looks Don't Define You, and Neither do These 7 Things ..."
-description: "Whom Your Parents Are; How High Your Grades Are; How Much You Weigh; How Much Money You Make; Whom You Kiss"
+title: "Your Looks Don't Define You, and Neither do These 7 Things"
+description: "We shouldn't be judged on our clothes, our face, or our style. Human beings are more than pieces of flesh that are able to look fashionable."
 url: "https://inspiration.allwomenstalk.com/your-looks-dont-define-you-and-neither-do-these-things/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2015-05-28"
 ---
 
-# Your Looks Don't Define You, and Neither do These 7 Things ...
+# Your Looks Don't Define You, and Neither do These 7 Things
 
 We shouldn't be judged on our clothes, our face, or our style. Human beings are more than pieces of flesh that are able to look fashionable. Your looks don't define you, and neither do a bunch of other things that you've been taught to value. So stop tearing yourself down, because here are a few other things that don't define you:
 
@@ -42,18 +42,18 @@ It's time to stop worrying about the superficial things in life, because there's
 
 ## Related Posts
 
+- [ways to cover your ears](https://beauty.allwomenstalk.com/hate-your-ears-tricks-thatll-make-your-feel-more-confident/)
+- [showing some skin](https://fashion.allwomenstalk.com/how-to-feel-sexy-without-showing-any-skin-at-all/)
 - [beach clothes men](https://fashion.allwomenstalk.com/look-sexy-with-these-beach-beauty-tips/)
-- [looks isn't everything](https://beauty.allwomenstalk.com/what-good-looks-cant-get-you/)
-- [how can i be more photogenic](https://beauty.allwomenstalk.com/hate-your-selfies-heres-how-to-become-100-more-photogenic/)
 - [big hips dress style](https://fashion.allwomenstalk.com/make-your-hips-look-hot-with-these-style-tips/)
 - [fair skin how to get](https://skincare.allwomenstalk.com/how-to-be-confident-at-the-beach-with-fair-skin/)
-- [showing some skin](https://fashion.allwomenstalk.com/how-to-feel-sexy-without-showing-any-skin-at-all/)
-- [how to look good at the pool without makeup](https://beauty.allwomenstalk.com/beach-beauty-how-to-look-good-when-you-emerge-from-the-ocean/)
-- [ways to cover your ears](https://beauty.allwomenstalk.com/hate-your-ears-tricks-thatll-make-your-feel-more-confident/)
-- [which part of your body are you not happy about](https://beauty.allwomenstalk.com/what-part-of-your-body-do-you-hate-here-is-how-you-change-your-outlook/)
 - [accentuate your features](https://beauty.allwomenstalk.com/how-to-accentuate-your-sexiest-qualities/)
-- [7 Ways to Improve Your Confidence ...](https://allwomenstalk.com/7-ways-to-improve-your-confidence/)
-- [7 Ways to Raise Your Self-Esteem ...](https://allwomenstalk.com/7-ways-to-raise-your-self-esteem/)
+- [how to look good at the pool without makeup](https://beauty.allwomenstalk.com/beach-beauty-how-to-look-good-when-you-emerge-from-the-ocean/)
+- [looks isn't everything](https://beauty.allwomenstalk.com/what-good-looks-cant-get-you/)
+- [how can i be more photogenic](https://beauty.allwomenstalk.com/hate-your-selfies-heres-how-to-become-100-more-photogenic/)
+- [which part of your body are you not happy about](https://beauty.allwomenstalk.com/what-part-of-your-body-do-you-hate-here-is-how-you-change-your-outlook/)
+- [7 Ways to Improve Your Confidence](https://allwomenstalk.com/7-ways-to-improve-your-confidence/)
+- [7 Ways to Raise Your Self-Esteem](https://allwomenstalk.com/7-ways-to-raise-your-self-esteem/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "17 Signs You Are Far from Being a Girly Girl ..."
-description: "Sweatpants Are a Staple … Even outside of the Home; You Really Don't Deal with Crying Well; You Love the No-fuss Haircuts; You're That Girl …"
+title: "17 Signs You Are Far from Being a Girly Girl"
+description: "Being a tomboy is not at all a bad thing. In fact, I was a tomboy when I was a kid."
 url: "https://inspiration.allwomenstalk.com/signs-that-youre-far-from-a-girly-girl/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-01-12"
 ---
 
-# 17 Signs You Are Far from Being a Girly Girl ...
+# 17 Signs You Are Far from Being a Girly Girl
 
 Being a tomboy is not at all a bad thing. In fact, I was a tomboy when I was a kid. Dressing up? Colors? Fashion? I knew none of it! What I did know was dirt, grit and grime. I knew playing in the woods and never dressing up. If you aren't a girly girl, you'll totally relate to this list!
 
@@ -116,16 +116,16 @@ Beer. Good old beer.
 
 - [signs you should not accept job offer](https://money.allwomenstalk.com/signs-you-shouldnt-actually-accept-a-job-offer/)
 - [should i drop a course](https://teen.allwomenstalk.com/signs-you-should-drop-that-class-asap/)
-- [when its time to move](https://love.allwomenstalk.com/signs-its-time-to-move-out/)
 - [lobster romantic meaning](https://love.allwomenstalk.com/this-is-how-you-know-youve-found-your-lobster/)
-- [signs that your hair is damaged](https://hair.allwomenstalk.com/signs-your-hair-is-damaged-and-needs-attention/)
 - [crystal clear signs](https://funny.allwomenstalk.com/crystal-clear-signs-that-youre-an-old-millennial/)
+- [signs you're a rebel](https://lifestyle.allwomenstalk.com/clear-cut-signs-youre-a-risk-taking-rebel/)
+- [when its time to move](https://love.allwomenstalk.com/signs-its-time-to-move-out/)
 - [sign for trouble](https://love.allwomenstalk.com/stop-running-at-the-first-sign-of-trouble/)
 - [signs im bisexual](https://love.allwomenstalk.com/signs-you-are-bisexual-for-girls-who-keep-getting-girl-crushes/)
-- [signs you're a rebel](https://lifestyle.allwomenstalk.com/clear-cut-signs-youre-a-risk-taking-rebel/)
 - [is it time for a new phone](https://lifestyle.allwomenstalk.com/telling-signs-its-time-to-get-a-new-phone/)
-- [8 Signs You Are a Terrible Girlfriend ...](https://allwomenstalk.com/8-signs-you-are-a-terrible-girlfriend/)
-- [7 Times It DOESN'T Pay to Be Girly ...](https://allwomenstalk.com/7-times-it-doesnt-pay-to-be-girly/)
+- [signs that your hair is damaged](https://hair.allwomenstalk.com/signs-your-hair-is-damaged-and-needs-attention/)
+- [8 Signs You Are a Terrible Girlfriend](https://allwomenstalk.com/8-signs-you-are-a-terrible-girlfriend/)
+- [7 Times It DOESN'T Pay to Be Girly](https://allwomenstalk.com/7-times-it-doesnt-pay-to-be-girly/)
 
 ## Site Information
 

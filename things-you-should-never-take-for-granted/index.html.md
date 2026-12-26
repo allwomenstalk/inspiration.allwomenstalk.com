@@ -1,12 +1,12 @@
 ---
-title: "9 Things You Should Never Take for Granted ..."
-description: "Children; Health; A Home; Food; Your Job"
+title: "9 Things You Should Never Take for Granted"
+description: "In life, there are a few things you should never take for granted."
 url: "https://inspiration.allwomenstalk.com/things-you-should-never-take-for-granted/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-05-18"
 ---
 
-# 9 Things You Should Never Take for Granted ...
+# 9 Things You Should Never Take for Granted
 
 In life, there are a few things you should never take for granted. I would like to clarify before getting started that I realize there are many people who may read this post and have had and lost some of the things on this list. There may even be a few who read this post that may have never even had some of the blessings listed here today. To those I would like to offer my condolences. And to the others reading this post, may you ever value and love these things you should never take for granted!
 
@@ -50,18 +50,18 @@ I could go on and on with this list, because we all truly have so many things in
 
 ## Related Posts
 
+- [how to restore your faith in humanity](https://inspiration.allwomenstalk.com/things-that-will-restore-your-faith-in-humanity/)
+- [movies like clueless](https://movies.allwomenstalk.com/lessons-clueless-taught-me/)
+- [creative talents decoupage paper](https://diy.allwomenstalk.com/things-i-learned-from-pinterest/)
+- [should i speak up or let it go](https://inspiration.allwomenstalk.com/times-you-should-speak-up/)
+- [truths for kids](https://parenting.allwomenstalk.com/adult-truths-that-kids-never-believe/)
+- [lessons](https://movies.allwomenstalk.com/lessons-i-learned-from-buffy-the-vampire-slayer/)
 - [don't judge a book by its cover movie cast](https://lifestyle.allwomenstalk.com/disney-life-lessons-we-should-all-learn/)
 - [advantages and disadvantages of being kind](https://inspiration.allwomenstalk.com/advantages-of-being-nice-to-other-people-that-you-must-always-consider/)
-- [lessons](https://movies.allwomenstalk.com/lessons-i-learned-from-buffy-the-vampire-slayer/)
-- [truths for kids](https://parenting.allwomenstalk.com/adult-truths-that-kids-never-believe/)
-- [should i speak up or let it go](https://inspiration.allwomenstalk.com/times-you-should-speak-up/)
-- [creative talents decoupage paper](https://diy.allwomenstalk.com/things-i-learned-from-pinterest/)
-- [movies like clueless](https://movies.allwomenstalk.com/lessons-clueless-taught-me/)
-- [how to restore your faith in humanity](https://inspiration.allwomenstalk.com/things-that-will-restore-your-faith-in-humanity/)
-- [what are the main causes of prejudice](https://inspiration.allwomenstalk.com/important-causes-of-prejudice-you-should-know-about/)
 - [what was the moral of the great gatsby](https://lifestyle.allwomenstalk.com/life-lessons-you-can-learn-from-the-great-gatsby/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
-- [9 Things to do at Least Once before You Die ...](https://allwomenstalk.com/9-things-to-do-at-least-once-before-you-die/)
+- [what are the main causes of prejudice](https://inspiration.allwomenstalk.com/important-causes-of-prejudice-you-should-know-about/)
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [9 Things to do at Least Once before You Die](https://allwomenstalk.com/9-things-to-do-at-least-once-before-you-die/)
 
 ## Site Information
 

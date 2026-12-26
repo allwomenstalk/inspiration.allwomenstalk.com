@@ -1,12 +1,12 @@
 ---
-title: "7 Tips on How to Deal with a Bratty Friend ..."
-description: "Determine the Severity; Can You Live with It?; Confront Them; Set an Example; Talk to Them"
+title: "7 Tips on How to Deal with a Bratty Friend"
+description: "Do you want to learn how to deal with a bratty friend? Well, you’ve come to the right place."
 url: "https://inspiration.allwomenstalk.com/tips-on-how-to-deal-with-a-bratty-friend/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 7 Tips on How to Deal with a Bratty Friend ...
+# 7 Tips on How to Deal with a Bratty Friend
 
 Do you want to learn how to deal with a bratty friend? Well, you’ve come to the right place. Just read on and discover a few tricks that will help you deal with that friend of yours who at first seemed to be nice, but when you got to know them better, you realized that they’re a little bit mean, unpleasant and even bratty. Most of the people who act this way are doing it because they seek attention, but there are a few simple strategies you can use to bring out their positive side instead. Here are a few very helpful tips on how to deal with a bratty friend.:
 
@@ -50,15 +50,15 @@ Dealing with a bratty friend is not that easy, but if you have patience and if y
 - [jocelyn peck](https://lifestyle.allwomenstalk.com/tips-for-when-people-make-fun-of-you-for-not-partying/)
 - [being judged by family](https://lifestyle.allwomenstalk.com/ways-to-cope-with-critical-family-members/)
 - [nurturing friendship](https://inspiration.allwomenstalk.com/ways-to-nurture-friendships-that-you-should-consider/)
-- [stop depending on others](https://inspiration.allwomenstalk.com/ways-to-stop-being-dependent-on-others/)
 - [receive a compliment](https://inspiration.allwomenstalk.com/dos-and-donts-to-remember-when-you-receive-a-compliment/)
 - [quotes memory friendship](https://lifestyle.allwomenstalk.com/critical-things-to-remember-when-you-end-a-friendship/)
-- [how can you tell your boyfriend is cheating on you](https://love.allwomenstalk.com/gentle-ways-to-tell-your-friend-her-boyfriend-is-cheating/)
-- [office rivalry](https://money.allwomenstalk.com/tips-on-how-to-deal-with-office-rivalry/)
-- [why do my parents love my sister more](https://parenting.allwomenstalk.com/ways-to-cope-when-your-parents-prefer-your-sibling/)
 - [when family turns against you](https://teen.allwomenstalk.com/ways-to-cope-if-your-friend-turns-against-you/)
-- [7 Tips on Dealing with Controlling Parents ...](https://allwomenstalk.com/7-tips-on-dealing-with-controlling-parents/)
-- [7 Ways to Cope when You Can't Get along with Someo...](https://allwomenstalk.com/7-ways-to-cope-when-you-cant-get-along-with-someone/)
+- [stop depending on others](https://inspiration.allwomenstalk.com/ways-to-stop-being-dependent-on-others/)
+- [how can you tell your boyfriend is cheating on you](https://love.allwomenstalk.com/gentle-ways-to-tell-your-friend-her-boyfriend-is-cheating/)
+- [why do my parents love my sister more](https://parenting.allwomenstalk.com/ways-to-cope-when-your-parents-prefer-your-sibling/)
+- [office rivalry](https://money.allwomenstalk.com/tips-on-how-to-deal-with-office-rivalry/)
+- [7 Tips on Dealing with Controlling Parents](https://allwomenstalk.com/7-tips-on-dealing-with-controlling-parents/)
+- [7 Ways to Cope when You Can't Get along with Someone](https://allwomenstalk.com/7-ways-to-cope-when-you-cant-get-along-with-someone/)
 
 ## Site Information
 

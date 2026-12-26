@@ -1,12 +1,12 @@
 ---
-title: "7 Powerful Reminders of What Matters in Your Life ..."
-description: "Be Happy Now!; Love Deeply; Make Every Moment Count; Believe in Miracles; Identify Your Values"
+title: "7 Powerful Reminders of What Matters in Your Life"
+description: "Because of all the stress and worries you have to face on a daily basis, you might tend to forget what matters in your life."
 url: "https://inspiration.allwomenstalk.com/powerful-reminders-of-what-matters-in-your-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Powerful Reminders of What Matters in Your Life ...
+# 7 Powerful Reminders of What Matters in Your Life
 
 Because of all the stress and worries you have to face on a daily basis, you might tend to forget what matters in your life. That’s why you might need a little reminder from time to time of what things you should cherish the most. Your happiness shouldn’t depend on how much money you make, on how happy you are in love or how much you love your job. I really really love this very famous quote by Lucius Annaeus Seneca, who said that “Life's like a play: it's not the length, but the excellence of the acting that matters.” As obvious and simple as each of these reminds might appear, they really do emphasize the importance of what matters in your life:
 
@@ -44,18 +44,18 @@ There are a lot of things that really matter in life that we don’t even notice
 
 ## Related Posts
 
-- [beautiful in all aspects](https://inspiration.allwomenstalk.com/beautiful-aspects-about-you-that-make-you-unique/)
-- [things everybody does](https://funny.allwomenstalk.com/funny-things-everyone-does-when-theyre-alone/)
-- [bygones movie](https://movies.allwomenstalk.com/life-lessons-from-ally-mcbeal-you-simply-cant-ignore/)
-- [it's okay to cry quotes](https://lifestyle.allwomenstalk.com/times-when-its-ok-to-cry/)
-- [things parents teach you](https://parenting.allwomenstalk.com/things-your-parents-cant-teach-you-about-life/)
 - [twlight school](https://movies.allwomenstalk.com/lessons-from-twilight-we-should-all-learn/)
-- [glennon doyle ted talk](https://health.allwomenstalk.com/ted-talks-about-mental-health-that-will-change-your-perspective/)
+- [it's okay to cry quotes](https://lifestyle.allwomenstalk.com/times-when-its-ok-to-cry/)
+- [bygones movie](https://movies.allwomenstalk.com/life-lessons-from-ally-mcbeal-you-simply-cant-ignore/)
+- [things everybody does](https://funny.allwomenstalk.com/funny-things-everyone-does-when-theyre-alone/)
+- [beautiful in all aspects](https://inspiration.allwomenstalk.com/beautiful-aspects-about-you-that-make-you-unique/)
 - [things i take for granted](https://inspiration.allwomenstalk.com/things-to-never-take-for-granted/)
-- [impossible vs improbable](https://inspiration.allwomenstalk.com/reasons-why-anything-is-possible-the-difference-between-improbable-and-impossible/)
 - [life skills that can help you save money](https://lifestyle.allwomenstalk.com/valuable-skills-that-could-save-your-life-in-an-emergency/)
-- [7 Tips in Life That Lead to Happiness ...](https://allwomenstalk.com/7-tips-in-life-that-lead-to-happiness/)
-- [7 Things to Ponder about Life ...](https://allwomenstalk.com/things-to-ponder-about-life/)
+- [glennon doyle ted talk](https://health.allwomenstalk.com/ted-talks-about-mental-health-that-will-change-your-perspective/)
+- [things parents teach you](https://parenting.allwomenstalk.com/things-your-parents-cant-teach-you-about-life/)
+- [impossible vs improbable](https://inspiration.allwomenstalk.com/reasons-why-anything-is-possible-the-difference-between-improbable-and-impossible/)
+- [7 Tips in Life That Lead to Happiness](https://allwomenstalk.com/7-tips-in-life-that-lead-to-happiness/)
+- [7 Things to Ponder about Life](https://allwomenstalk.com/things-to-ponder-about-life/)
 
 ## Site Information
 

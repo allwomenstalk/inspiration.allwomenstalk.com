@@ -1,12 +1,12 @@
 ---
-title: "7 Interesting Benefits of Speaking Less and Listening More ..."
-description: "You’ll Get to Know Other People Better; You Will Be Able to Think before You Speak; You Will Have All the Facts before Making a Decision"
+title: "7 Interesting Benefits of Speaking Less and Listening More"
+description: "A lot of studies have shown that apparently there is a link between great leaders and great listeners, so I can definitely say that there are quite a lot…"
 url: "https://inspiration.allwomenstalk.com/interesting-benefits-of-speaking-less-and-listening-more/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Interesting Benefits of Speaking Less and Listening More ...
+# 7 Interesting Benefits of Speaking Less and Listening More
 
 A lot of studies have shown that apparently there is a link between great leaders and great listeners, so I can definitely say that there are quite a lot of benefits of speaking less and listening more that most people don’t usually take into consideration. Mike Myatt, a leadership adviser and one of America’s top CEO coaches, says, “Don’t be fooled into thinking being heard is more important than hearing. The first rule in communication is to seek understanding before seeking to be understood. Communication is not a one-way street,” and he couldn’t be more right. Apparently, the more we talk, the less we are able to understand or even to communicate. So, use your words wisely if you want to send the right message and if you want people to really understand what you are saying. Here are a few interesting benefits of speaking less and listening more that you should always consider in order to improve your communication skills:
 
@@ -47,15 +47,15 @@ I hope I convinced you that there are quite a lot of benefits of speaking less a
 - [important values to have](https://inspiration.allwomenstalk.com/important-values-to-live-by/)
 - [elementary lessons](https://inspiration.allwomenstalk.com/life-lessons-that-you-learned-in-elementary-school/)
 - [instinct examples in humans](https://lifestyle.allwomenstalk.com/base-instincts-you-didnt-know-you-had/)
-- [types of friendships](https://lifestyle.allwomenstalk.com/types-of-friendships-to-value-and-cherish/)
-- [time to make a change](https://inspiration.allwomenstalk.com/things-you-should-never-want-to-change-about-your-life/)
 - [you have enough](https://lifestyle.allwomenstalk.com/things-we-never-seem-to-have-enough-of/)
-- [what are the things that keep you from living up t...](https://inspiration.allwomenstalk.com/things-that-are-stopping-you-from-reaching-your-full-potential/)
-- [things to do with your older sister at home](https://teen.allwomenstalk.com/perks-of-having-an-older-sibling/)
 - [things to keep](https://inspiration.allwomenstalk.com/things-you-should-keep-throughout-your-life/)
 - [跨越难的信心](https://inspiration.allwomenstalk.com/societal-messages-you-shouldnt-let-knock-your-confidence/)
-- [7 Benefits of Siesta Time ...](https://allwomenstalk.com/7-benefits-of-siesta-time/)
-- [8 Reasons to Learn a Foreign Language ...](https://allwomenstalk.com/8-reasons-to-learn-a-foreign-language/)
+- [time to make a change](https://inspiration.allwomenstalk.com/things-you-should-never-want-to-change-about-your-life/)
+- [things to do with your older sister at home](https://teen.allwomenstalk.com/perks-of-having-an-older-sibling/)
+- [what are the things that keep you from living up to your potential](https://inspiration.allwomenstalk.com/things-that-are-stopping-you-from-reaching-your-full-potential/)
+- [types of friendships](https://lifestyle.allwomenstalk.com/types-of-friendships-to-value-and-cherish/)
+- [7 Benefits of Siesta Time](https://allwomenstalk.com/7-benefits-of-siesta-time/)
+- [8 Reasons to Learn a Foreign Language](https://allwomenstalk.com/8-reasons-to-learn-a-foreign-language/)
 
 ## Site Information
 

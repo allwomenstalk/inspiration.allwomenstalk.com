@@ -1,12 +1,12 @@
 ---
-title: "Be the Light : Reasons to Embrace Life Every Day ..."
-description: "I want to share with you why there are powerful reasons to embrace life every day . You're alive. Plain & simple. No sugar-coated BS, just pure, raw reality…"
+title: "Be the Light : Reasons to Embrace Life Every Day"
+description: "I want to share with you why there are powerful reasons to embrace life every day . You're alive."
 url: "https://inspiration.allwomenstalk.com/reasons-to-embrace-life-every-day/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
-# Be the Light : Reasons to Embrace Life Every Day ...
+# Be the Light : Reasons to Embrace Life Every Day
 
 I want to share with you why there are powerful **reasons to embrace life every day**.
 
@@ -22,18 +22,18 @@ Make today that day to inspire, change, create and choose positivity over the gr
 
 ## Related Posts
 
-- [How to Find the Real You within ...](https://inspiration.allwomenstalk.com/how-to-find-the-real-you/)
 - [6 ways to save the environment](https://lifestyle.allwomenstalk.com/easy-ways-to-help-save-the-environment/)
-- [billy madison lipstick guy](https://inspiration.allwomenstalk.com/ways-to-love-yourself-more/)
+- [How to Find the Real You within](https://inspiration.allwomenstalk.com/how-to-find-the-real-you/)
+- [Genius Tips for How to Be More Active](https://fitness.allwomenstalk.com/tips-for-how-to-be-more-active/)
+- [Inspirational Tips on How to Stay Happy in Life](https://inspiration.allwomenstalk.com/how-to-stay-happy/)
 - [how to break a bad habit or addiction](https://inspiration.allwomenstalk.com/how-to-break-a-bad-habit/)
-- [Genius Tips for How to Be More Active ...](https://fitness.allwomenstalk.com/tips-for-how-to-be-more-active/)
 - [same profile for best friend](https://lifestyle.allwomenstalk.com/ways-your-best-friend-improves-your-life/)
-- [Inspirational Tips on How to Stay Happy in Life .....](https://inspiration.allwomenstalk.com/how-to-stay-happy/)
 - [elegant disney bathroom](https://funny.allwomenstalk.com/ways-to-show-your-love-of-disney/)
-- [It's Time to LLYKYM - Live like You Know You Matte...](https://inspiration.allwomenstalk.com/live-like-you-matter/)
-- [Fabulous Ways to Be Re-Inspired when You're Stuck ...](https://inspiration.allwomenstalk.com/ways-to-be-re-inspired-when-youre-stuck/)
-- [Let There Be Light ...](https://allwomenstalk.com/let-there-be-light/)
-- [About Life ...](https://allwomenstalk.com/about-life/)
+- [billy madison lipstick guy](https://inspiration.allwomenstalk.com/ways-to-love-yourself-more/)
+- [Fabulous Ways to Be Re-Inspired when You're Stuck](https://inspiration.allwomenstalk.com/ways-to-be-re-inspired-when-youre-stuck/)
+- [It's Time to LLYKYM - Live like You Know You Matter](https://inspiration.allwomenstalk.com/live-like-you-matter/)
+- [Let There Be Light](https://allwomenstalk.com/let-there-be-light/)
+- [About Life](https://allwomenstalk.com/about-life/)
 
 ## Site Information
 

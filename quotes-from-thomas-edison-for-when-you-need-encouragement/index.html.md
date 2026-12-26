@@ -1,12 +1,12 @@
 ---
-title: "Encouraging Quotes from Thomas Edison for Some Instant Motivation ..."
-description: "No Such Thing as Failure; Hard Work; Don’t Give up; What Causes Failure; Possibilities"
+title: "Encouraging Quotes from Thomas Edison for Some Instant Motivation"
+description: "As a famous inventor, Thomas Edison faced lots bumps in the road, but he kept going, which is why quotes from Thomas Edison are great when you need…"
 url: "https://inspiration.allwomenstalk.com/quotes-from-thomas-edison-for-when-you-need-encouragement/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# Encouraging Quotes from Thomas Edison for Some Instant Motivation ...
+# Encouraging Quotes from Thomas Edison for Some Instant Motivation
 
 As a famous inventor, Thomas Edison faced lots bumps in the road, but he kept going, which is why quotes from Thomas Edison are great when you need encouragement. Thomas Edison lived from 1847 to 1931, and during that time he applied for more than 1,000 patents for his inventions! He was a tenacious man that did not let failure get in his way. As a result he invented electric light bulbs, the phonograph, alkaline batteries, and many other useful things. Because he was so successful and did not let failure get in his way, the quotes from Thomas Edison can be quite encouraging.
 
@@ -58,18 +58,18 @@ Thomas Edison was a famous and successful man, who will forever be known as a gr
 
 ## Related Posts
 
-- [quotes tattoo about life](https://inspiration.allwomenstalk.com/inspiring-quote-tattoos-that-will-make-you-want-to-get-inked/)
-- [famous quotes from comedians](https://funny.allwomenstalk.com/quotes-from-comedians-that-will-give-you-strength-to-be-happy/)
-- [alice sayings](https://inspiration.allwomenstalk.com/inspirational-alice-in-wonderland-quotes-thatll-make-you-think/)
-- [inspirational quotes from robin williams](https://celebs.allwomenstalk.com/memorable-quotes-from-robin-williams-to-celebrate-his-genius/)
-- [fear of amp](https://inspiration.allwomenstalk.com/quotes-about-courage-that-will-amp-up-your-fearlessness/)
-- [aladdin best quotes](https://funny.allwomenstalk.com/silly-but-inspirational-robin-williams-genie-quotes-from-aladdin/)
-- [quotes close friends](https://inspiration.allwomenstalk.com/quotes-about-friendship/)
-- [inspirational quotes about loving yourself](https://inspiration.allwomenstalk.com/inspiring-quotes-about-loving-yourself/)
 - [think deeply quotes](https://inspiration.allwomenstalk.com/thought-provoking-quotes-about-life-to-ponder/)
+- [famous quotes from comedians](https://funny.allwomenstalk.com/quotes-from-comedians-that-will-give-you-strength-to-be-happy/)
 - [quotes from eckhart tolle](https://inspiration.allwomenstalk.com/eckhart-tolle-quotes-to-help-you-put-things-into-perspective/)
-- [11 Most Inspiring Quotes from Albert Einstein to H...](https://inspiration.allwomenstalk.com/most-inspiring-quotes-from-albert-einstein-to-help-you-get-back-on-your-feet/)
-- [10 Motivational Quotes on Success That Will Make Y...](https://inspiration.allwomenstalk.com/motivational-quotes-on-success-that-will-make-your-day/)
+- [inspirational quotes from robin williams](https://celebs.allwomenstalk.com/memorable-quotes-from-robin-williams-to-celebrate-his-genius/)
+- [inspirational quotes about loving yourself](https://inspiration.allwomenstalk.com/inspiring-quotes-about-loving-yourself/)
+- [quotes close friends](https://inspiration.allwomenstalk.com/quotes-about-friendship/)
+- [fear of amp](https://inspiration.allwomenstalk.com/quotes-about-courage-that-will-amp-up-your-fearlessness/)
+- [quotes tattoo about life](https://inspiration.allwomenstalk.com/inspiring-quote-tattoos-that-will-make-you-want-to-get-inked/)
+- [aladdin best quotes](https://funny.allwomenstalk.com/silly-but-inspirational-robin-williams-genie-quotes-from-aladdin/)
+- [alice sayings](https://inspiration.allwomenstalk.com/inspirational-alice-in-wonderland-quotes-thatll-make-you-think/)
+- [11 Most Inspiring Quotes from Albert Einstein to Help You Get Back on Your Feet](https://inspiration.allwomenstalk.com/most-inspiring-quotes-from-albert-einstein-to-help-you-get-back-on-your-feet/)
+- [10 Motivational Quotes on Success That Will Make Your Day](https://inspiration.allwomenstalk.com/motivational-quotes-on-success-that-will-make-your-day/)
 
 ## Site Information
 

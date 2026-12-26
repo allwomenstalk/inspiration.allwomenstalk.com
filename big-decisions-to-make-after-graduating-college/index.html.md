@@ -1,12 +1,12 @@
 ---
-title: "7 Big Decisions to Make after Graduating College ..."
-description: "Graduate School or Job; Job a or Job B; Staying or Moving Part 1; Staying or Moving Part 2; Explore or Invest"
+title: "7 Big Decisions to Make after Graduating College"
+description: "Even if we don’t want to, there are decisions to make after graduating from college. It’s a difficult phase."
 url: "https://inspiration.allwomenstalk.com/big-decisions-to-make-after-graduating-college/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-07-28"
 ---
 
-# 7 Big Decisions to Make after Graduating College ...
+# 7 Big Decisions to Make after Graduating College
 
 Even if we don’t want to, there are decisions to make after graduating from college. It’s a difficult phase. One day, you were just receiving your allowance from your parents and then suddenly, you feel the need to look for a job or a means to earn income to support yourself. There are several decisions to make after graduating from the university and they sure are not easy. I listed the ones that my friends and I encountered as fresh graduates seven years ago and tried to remember how we dealt with them:
 
@@ -42,18 +42,18 @@ Did you also experience the same life-changing decisions? How did you handle the
 
 ## Related Posts
 
-- [goals for after high school](https://teen.allwomenstalk.com/important-goals-for-your-senior-yea/)
 - [cool high school](https://teen.allwomenstalk.com/reasons-why-you-should-be-yourself-at-school/)
-- [first day of sophomore year](https://teen.allwomenstalk.com/ways-to-make-the-most-of-sophomore-year/)
+- [goals for after high school](https://teen.allwomenstalk.com/important-goals-for-your-senior-yea/)
 - [common problems in school](https://parenting.allwomenstalk.com/common-school-problems-that-you-can-immediately-address/)
-- [on campus jobs examples](https://teen.allwomenstalk.com/best-on-campus-jobs-for-college-students/)
-- [how can i be more independent](https://teen.allwomenstalk.com/tips-for-becoming-a-more-independent-teenager/)
-- [get a degree without going to university](https://money.allwomenstalk.com/ways-to-get-a-degree-without-going-broke/)
 - [why is going to college so scary](https://teen.allwomenstalk.com/reasons-why-entering-college-is-scary/)
-- [essentials for high school](https://parenting.allwomenstalk.com/back-to-school-essentials-for-students-starting-junior-high/)
+- [how can i be more independent](https://teen.allwomenstalk.com/tips-for-becoming-a-more-independent-teenager/)
+- [on campus jobs examples](https://teen.allwomenstalk.com/best-on-campus-jobs-for-college-students/)
+- [first day of sophomore year](https://teen.allwomenstalk.com/ways-to-make-the-most-of-sophomore-year/)
 - [how to find time to exercise](https://fitness.allwomenstalk.com/ways-to-find-time-to-exercise-when-you-are-a-busy-college-student/)
-- [8 Reasons to Go to College ...](https://allwomenstalk.com/8-reasons-to-go-to-college/)
-- [9 Questions to Ask Yourself before Making a Major ...](https://inspiration.allwomenstalk.com/questions-to-ask-yourself-before-making-a-major-decision/)
+- [get a degree without going to university](https://money.allwomenstalk.com/ways-to-get-a-degree-without-going-broke/)
+- [essentials for high school](https://parenting.allwomenstalk.com/back-to-school-essentials-for-students-starting-junior-high/)
+- [8 Reasons to Go to College](https://allwomenstalk.com/8-reasons-to-go-to-college/)
+- [9 Questions to Ask Yourself before Making a Major Decision](https://inspiration.allwomenstalk.com/questions-to-ask-yourself-before-making-a-major-decision/)
 
 ## Site Information
 

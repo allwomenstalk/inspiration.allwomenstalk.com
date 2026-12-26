@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Stop Keeping up with the Joneses ..."
-description: "It Isn’t Possible; It Robs You of Joy; It’s Exhausting; It Isn’t Important; It Leaves You Unsatisfied"
+title: "7 Reasons to Stop Keeping up with the Joneses"
+description: "Keeping up with the Joneses is a trap that many people fall into at some point in their life. It can happen easily enough."
 url: "https://inspiration.allwomenstalk.com/reasons-to-stop-keeping-up-with-the-joneses/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons to Stop Keeping up with the Joneses ...
+# 7 Reasons to Stop Keeping up with the Joneses
 
 Keeping up with the Joneses is a trap that many people fall into at some point in their life. It can happen easily enough. You look at the possessions that others in your social circle have and want to have the same items or possibly ones a bit better. But there are some very good reasons to stop your attempts at keeping up with the Joneses.
 
@@ -42,18 +42,18 @@ Have you ever felt tempted to try to keep up with the Joneses? How did you deal 
 
 ## Related Posts
 
-- [what is not airbrushing](https://beauty.allwomenstalk.com/reasons-not-to-be-influenced-by-airbrushed-images/)
-- [why does body want to bring the phone home](https://lifestyle.allwomenstalk.com/reasons-to-leave-your-phone-at-home/)
-- [26 and still single](https://love.allwomenstalk.com/reasons-why-you-are-still-single/)
-- [why is he rude to me for no reason](https://teen.allwomenstalk.com/reasons-why-a-girl-is-mean-to-you/)
-- [signs a friend is pushing you away](https://love.allwomenstalk.com/reasons-to-quit-pushing-your-single-friends-to-date/)
 - [what to do when your man is giving you attitude](https://love.allwomenstalk.com/reasons-why-your-boyfriend-is-being-mean/)
-- [ditch the gym](https://fitness.allwomenstalk.com/reasons-to-ditch-the-gym/)
-- [redhead hair scrunchies](https://hair.allwomenstalk.com/reasons-to-ignore-teasing-about-being-a-redhead/)
+- [26 and still single](https://love.allwomenstalk.com/reasons-why-you-are-still-single/)
+- [why does body want to bring the phone home](https://lifestyle.allwomenstalk.com/reasons-to-leave-your-phone-at-home/)
+- [what is not airbrushing](https://beauty.allwomenstalk.com/reasons-not-to-be-influenced-by-airbrushed-images/)
 - [benefits of being single funny](https://funny.allwomenstalk.com/funny-but-true-reasons-being-single-is-great/)
 - [a good friend should be honest](https://inspiration.allwomenstalk.com/reasons-to-be-an-honest-friend/)
-- [10 Reasons to Move and Start over ...](https://lifestyle.allwomenstalk.com/reasons-to-move-and-start-over/)
-- [8 Reasons to Quit Your Job ...](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
+- [why is he rude to me for no reason](https://teen.allwomenstalk.com/reasons-why-a-girl-is-mean-to-you/)
+- [ditch the gym](https://fitness.allwomenstalk.com/reasons-to-ditch-the-gym/)
+- [redhead hair scrunchies](https://hair.allwomenstalk.com/reasons-to-ignore-teasing-about-being-a-redhead/)
+- [signs a friend is pushing you away](https://love.allwomenstalk.com/reasons-to-quit-pushing-your-single-friends-to-date/)
+- [10 Reasons to Move and Start over](https://lifestyle.allwomenstalk.com/reasons-to-move-and-start-over/)
+- [8 Reasons to Quit Your Job](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
 
 ## Site Information
 

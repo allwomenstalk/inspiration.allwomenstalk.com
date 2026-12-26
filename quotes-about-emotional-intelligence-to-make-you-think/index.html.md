@@ -1,12 +1,12 @@
 ---
-title: "7 Quotes about Emotional Intelligence to Make You Think ..."
-description: "Aristotle; Blaise Pascal; Benjamin Disraeli; Fridtjof Nansen; Epictetus"
+title: "7 Quotes about Emotional Intelligence to Make You Think"
+description: "Emotional intelligence is the ability to understand and manage emotions and there are some enlightening quotes about emotional intelligence that will…"
 url: "https://inspiration.allwomenstalk.com/quotes-about-emotional-intelligence-to-make-you-think/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Quotes about Emotional Intelligence to Make You Think ...
+# 7 Quotes about Emotional Intelligence to Make You Think
 
 Emotional intelligence is the ability to understand and manage emotions and there are some enlightening quotes about emotional intelligence that will make you think. In 1985, Wayne Payne introduced this term in his doctoral dissertation and this concept of emotional intelligence was then developed by psychologists Peter Salovey and John D. Mayer in the 1990s. It centers on the belief that emotionally intelligent people can recognise their feelings and rein in their negative emotions, such as anger, anxiety and aggression. Emotionally intelligent people can also work with others to help them recognize their negative emotions and the impact it is having on their lives. It is this emotional intelligence that helps us to remain at peace with the world and avoid conflict. Here are my favorite quotes about emotional intelligence.
 
@@ -57,17 +57,17 @@ So these are some of my favorite quotes about emotional intelligence. An interes
 ## Related Posts
 
 - [fear is. so are regrets](https://inspiration.allwomenstalk.com/empowering-quotes-from-marilyn-monroe/)
-- [queen of quotes](https://inspiration.allwomenstalk.com/quotes-from-queen-elizabeth-that-will-make-you-think/)
 - [mr feeny quote](https://movies.allwomenstalk.com/of-the-best-boy-meets-world-quotes/)
-- [yoga everywhere quotes](https://fitness.allwomenstalk.com/great-yoga-quotes-that-inspire-your-practice/)
 - [holding a grudge is like drinking poison quote](https://inspiration.allwomenstalk.com/profound-quotes-from-nelson-mandela/)
-- [regret nothing in french](https://inspiration.allwomenstalk.com/cheery-quotes-to-live-by-for-the-new-year/)
 - [everything is copy meaning](https://inspiration.allwomenstalk.com/nora-ephron-quotes-to-inspire-you-as-a-woman-and-a-writer/)
-- [first you get the sugar quote](https://health.allwomenstalk.com/helpful-quotes-to-help-you-get-over-sugar-addiction/)
 - [learn to be patient quotes](https://inspiration.allwomenstalk.com/quotes-about-testing-times-to-give-you-the-power-to-persevere/)
+- [yoga everywhere quotes](https://fitness.allwomenstalk.com/great-yoga-quotes-that-inspire-your-practice/)
+- [queen of quotes](https://inspiration.allwomenstalk.com/quotes-from-queen-elizabeth-that-will-make-you-think/)
 - [love quotes with fire](https://love.allwomenstalk.com/inspiring-quotes-about-relationships-to-spark-the-fire/)
-- [7 Ideas for Emotional Spring Cleaning ...](https://allwomenstalk.com/ideas-for-emotional-spring-cleaning/)
-- [8 Quotes to Boost Your Self Image ...](https://lifestyle.allwomenstalk.com/quotes-to-boost-your-self-image/)
+- [first you get the sugar quote](https://health.allwomenstalk.com/helpful-quotes-to-help-you-get-over-sugar-addiction/)
+- [regret nothing in french](https://inspiration.allwomenstalk.com/cheery-quotes-to-live-by-for-the-new-year/)
+- [7 Ideas for Emotional Spring Cleaning](https://allwomenstalk.com/ideas-for-emotional-spring-cleaning/)
+- [8 Quotes to Boost Your Self Image](https://lifestyle.allwomenstalk.com/quotes-to-boost-your-self-image/)
 
 ## Site Information
 

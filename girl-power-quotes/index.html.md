@@ -1,12 +1,12 @@
 ---
-title: "20 Girl Power Quotes to Remind You That Women Are Bad Asses ..."
-description: "We Run the World; Start Bragging Ladies; So Very Strong; Know Your Power; Be a Legend"
+title: "20 Girl Power Quotes to Remind You That Women Are Bad Asses"
+description: "Need some girl power quotes ? The media often portrays women as being soft, gentle, and sometimes even as weak creatures."
 url: "https://inspiration.allwomenstalk.com/girl-power-quotes/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 20 Girl Power Quotes to Remind You That Women Are Bad Asses ...
+# 20 Girl Power Quotes to Remind You That Women Are Bad Asses
 
 Need some **girl power quotes**? The media often portrays women as being soft, gentle, and sometimes even as weak creatures. We all know that couldn’t be further from the truth. We may be soft, and we certainly can be gentle, but we are anything but weak. Here are some amazing **girl power quotes** that will remind everyone that women are strong, amazing badasses.
 
@@ -95,17 +95,17 @@ We are women, and we are strong. These quotes are just a few examples of how mig
 ## Related Posts
 
 - [site:allwomenstalk.com](https://music.allwomenstalk.com/divas-of-hip-hop/)
-- [genius women](https://inspiration.allwomenstalk.com/genius-women-everyone-should-know-about/)
 - [branches of feminism](https://lifestyle.allwomenstalk.com/the-major-types-of-feminism/)
-- [female immigrants](https://inspiration.allwomenstalk.com/female-immigrants-making-america-great/)
-- [support other women](https://inspiration.allwomenstalk.com/ways-to-support-other-women/)
-- [game of throne heroine](https://movies.allwomenstalk.com/kick-ass-got-heroines/)
-- [joram friedman](https://books.allwomenstalk.com/foundational-female-writers-every-woman-should-know/)
-- [what makes you a strong woman](https://inspiration.allwomenstalk.com/what-makes-a-strong-woman/)
 - [woman superheroes](https://movies.allwomenstalk.com/female-superheroes-who-kick-ass/)
+- [what makes you a strong woman](https://inspiration.allwomenstalk.com/what-makes-a-strong-woman/)
 - [barbie sheroes](https://inspiration.allwomenstalk.com/who-are-the-barbie-sheroes/)
-- [20 Reasons It's Great to Be a Girl ...](https://inspiration.allwomenstalk.com/reasons-its-great-to-be-a-girl/)
-- [9 Interesting Quotes from Celebrities Who Support ...](https://celebs.allwomenstalk.com/quotes-from-celebrities-who-support-feminism/)
+- [female immigrants](https://inspiration.allwomenstalk.com/female-immigrants-making-america-great/)
+- [joram friedman](https://books.allwomenstalk.com/foundational-female-writers-every-woman-should-know/)
+- [support other women](https://inspiration.allwomenstalk.com/ways-to-support-other-women/)
+- [genius women](https://inspiration.allwomenstalk.com/genius-women-everyone-should-know-about/)
+- [game of throne heroine](https://movies.allwomenstalk.com/kick-ass-got-heroines/)
+- [20 Reasons It's Great to Be a Girl](https://inspiration.allwomenstalk.com/reasons-its-great-to-be-a-girl/)
+- [9 Interesting Quotes from Celebrities Who Support Feminism](https://celebs.allwomenstalk.com/quotes-from-celebrities-who-support-feminism/)
 
 ## Site Information
 

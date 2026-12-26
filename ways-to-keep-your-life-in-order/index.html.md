@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Keep Your Life in Order ..."
-description: "Lists; Routine; Reminders; Think Ahead; Calendar"
+title: "7 Ways to Keep Your Life in Order"
+description: "There is always so much to juggle, so it's important to develop habits and ways to keep your life in order."
 url: "https://inspiration.allwomenstalk.com/ways-to-keep-your-life-in-order/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Keep Your Life in Order ...
+# 7 Ways to Keep Your Life in Order
 
 There is always so much to juggle, so it's important to develop habits and ways to keep your life in order. To care for others, you must first care for yourself! Keeping your life running smoothly is typically the first way to care for yourself. It's the perfect timing to commit to order - as we enter the new year! Check out some tried and true tips on ways to keep your life in order.
 
@@ -42,18 +42,18 @@ There are many methods and ways to keep your life in order! Try some of the idea
 
 ## Related Posts
 
-- [8 Ways to Love Your Body Everyday ...](https://inspiration.allwomenstalk.com/ways-to-love-your-body-everyday/)
-- [9 Small Ways to Become a Better Person ...](https://inspiration.allwomenstalk.com/small-ways-to-become-a-better-person/)
-- [7 Simple Ways to Feel Happier in 2014 ...](https://health.allwomenstalk.com/simple-ways-to-feel-happier-in/)
-- [9 Essential Habits for Success That You Should Dev...](https://inspiration.allwomenstalk.com/essential-habits-for-success-that-you-should-develop-too/)
-- [7 Ways to Be an Interesting Person ...](https://inspiration.allwomenstalk.com/ways-to-be-an-interesting-person/)
-- [7 Ways to Become More Interesting That Work ...](https://inspiration.allwomenstalk.com/ways-to-become-more-interesting-that-work/)
-- [7 Ways to Exercise Your Brain and Keep It Young .....](https://health.allwomenstalk.com/ways-to-exercise-your-brain-and-keep-it-young/)
+- [7 Ways to Become More Interesting That Work](https://inspiration.allwomenstalk.com/ways-to-become-more-interesting-that-work/)
+- [9 Small Ways to Become a Better Person](https://inspiration.allwomenstalk.com/small-ways-to-become-a-better-person/)
+- [7 Ways to Be More Active Every Day outside of Exercise](https://fitness.allwomenstalk.com/ways-to-be-more-active-every-day-outside-of-exercise/)
+- [8 Ways to Love Your Body Everyday](https://inspiration.allwomenstalk.com/ways-to-love-your-body-everyday/)
+- [7 Ways to Exercise Your Brain and Keep It Young](https://health.allwomenstalk.com/ways-to-exercise-your-brain-and-keep-it-young/)
+- [7 Simple Ways to Feel Happier in 2014](https://health.allwomenstalk.com/simple-ways-to-feel-happier-in/)
+- [9 Essential Habits for Success That You Should Develop](https://inspiration.allwomenstalk.com/essential-habits-for-success-that-you-should-develop-too/)
+- [9 Detox Lifestyle Principles to Add to Your Life Today](https://health.allwomenstalk.com/detox-lifestyle-principles-to-add-to-your-life-today/)
+- [7 Ways to Be an Interesting Person](https://inspiration.allwomenstalk.com/ways-to-be-an-interesting-person/)
 - [how to strengthen your spirit](https://inspiration.allwomenstalk.com/ways-to-strengthen-your-spirit/)
-- [9 Detox Lifestyle Principles to Add to Your Life T...](https://health.allwomenstalk.com/detox-lifestyle-principles-to-add-to-your-life-today/)
-- [7 Ways to Be More Active Every Day outside of Exer...](https://fitness.allwomenstalk.com/ways-to-be-more-active-every-day-outside-of-exercise/)
-- [7 Ways to Organize ...](https://allwomenstalk.com/7-ways-to-organize/)
-- [7 Tools to Manage Your Life ...](https://allwomenstalk.com/7-tools-to-manage-your-life/)
+- [7 Ways to Organize](https://allwomenstalk.com/7-ways-to-organize/)
+- [7 Tools to Manage Your Life](https://allwomenstalk.com/7-tools-to-manage-your-life/)
 
 ## Site Information
 

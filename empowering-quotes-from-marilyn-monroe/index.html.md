@@ -1,12 +1,12 @@
 ---
-title: "7 Empowering Quotes from Marilyn Monroe ..."
-description: "Money; Hollyweird; Respect; Regrets; Woman"
+title: "7 Empowering Quotes from Marilyn Monroe"
+description: "Quotes from Marilyn Monroe have inspired countless people around the world."
 url: "https://inspiration.allwomenstalk.com/empowering-quotes-from-marilyn-monroe/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Empowering Quotes from Marilyn Monroe ...
+# 7 Empowering Quotes from Marilyn Monroe
 
 Quotes from Marilyn Monroe have inspired countless people around the world. Both her stage presence and her repertoire of empowering words have managed to transcend the entertainment industry. It's no wonder that she was able to win over the hearts of millions despite her troubled life and short-lived career. Her impact is certainly unquestionable, leading to the creation of this list of empowering quotes from Marilyn Monroe.
 
@@ -70,18 +70,18 @@ As an iconic figure, Marilyn Monroe has enthralled a diverse audience. While the
 
 ## Related Posts
 
-- [audrey hepburn kindness quotes](https://inspiration.allwomenstalk.com/classic-audrey-hepburn-quotes-that-will-motivate-you/)
-- [love quotes with fire](https://love.allwomenstalk.com/inspiring-quotes-about-relationships-to-spark-the-fire/)
 - [mr feeny quote](https://movies.allwomenstalk.com/of-the-best-boy-meets-world-quotes/)
 - [holding a grudge is like drinking poison quote](https://inspiration.allwomenstalk.com/profound-quotes-from-nelson-mandela/)
-- [queen of quotes](https://inspiration.allwomenstalk.com/quotes-from-queen-elizabeth-that-will-make-you-think/)
-- [first you get the sugar quote](https://health.allwomenstalk.com/helpful-quotes-to-help-you-get-over-sugar-addiction/)
 - [everything is copy meaning](https://inspiration.allwomenstalk.com/nora-ephron-quotes-to-inspire-you-as-a-woman-and-a-writer/)
 - [learn to be patient quotes](https://inspiration.allwomenstalk.com/quotes-about-testing-times-to-give-you-the-power-to-persevere/)
-- [regret nothing in french](https://inspiration.allwomenstalk.com/cheery-quotes-to-live-by-for-the-new-year/)
 - [yoga everywhere quotes](https://fitness.allwomenstalk.com/great-yoga-quotes-that-inspire-your-practice/)
-- [7 Stargirl Quotes to Inspire You ...](https://allwomenstalk.com/7-stargirl-quotes-to-inspire-you/)
-- [8 Classic Joan Crawford Quotes ...](https://movies.allwomenstalk.com/classic-joan-crawford-quotes/)
+- [queen of quotes](https://inspiration.allwomenstalk.com/quotes-from-queen-elizabeth-that-will-make-you-think/)
+- [love quotes with fire](https://love.allwomenstalk.com/inspiring-quotes-about-relationships-to-spark-the-fire/)
+- [first you get the sugar quote](https://health.allwomenstalk.com/helpful-quotes-to-help-you-get-over-sugar-addiction/)
+- [regret nothing in french](https://inspiration.allwomenstalk.com/cheery-quotes-to-live-by-for-the-new-year/)
+- [audrey hepburn kindness quotes](https://inspiration.allwomenstalk.com/classic-audrey-hepburn-quotes-that-will-motivate-you/)
+- [7 Stargirl Quotes to Inspire You](https://allwomenstalk.com/7-stargirl-quotes-to-inspire-you/)
+- [8 Classic Joan Crawford Quotes](https://movies.allwomenstalk.com/classic-joan-crawford-quotes/)
 
 ## Site Information
 

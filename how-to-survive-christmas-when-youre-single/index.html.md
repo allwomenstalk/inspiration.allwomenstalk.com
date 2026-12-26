@@ -1,12 +1,12 @@
 ---
-title: "How to Survive Christmas when You're Single ..."
-description: "Don’t Wallow; Large Gatherings; Be Busy; Being a Single Pal; Fun Comebacks"
+title: "How to Survive Christmas when You're Single"
+description: "Thanks to all of those Christmas themed rom-coms, and the fact that you have to go back home to see all of your loved up family members each year, the…"
 url: "https://inspiration.allwomenstalk.com/how-to-survive-christmas-when-youre-single/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-14"
 ---
 
-# How to Survive Christmas when You're Single ...
+# How to Survive Christmas when You're Single
 
 Thanks to all of those Christmas themed rom-coms, and the fact that you have to go back home to see all of your loved up family members each year, the prospect of spending the holidays as a single woman can strike fear into the hearts of even the most independent women! Sure, you miss out on a few little cute couply things during this time, but mainly it is the thoughts and opinions of everyone else that can get you down! Here is **how to survive Christmas when you’re single**.
 
@@ -36,18 +36,18 @@ Don’t feel like you need to meet attendance obligations like you are at school
 
 ## Related Posts
 
-- [dating culture in usa](https://love.allwomenstalk.com/differences-of-dating-in-the-uk-vs-the-us/)
-- [Relationship Terminators](https://allwomenstalk.com/relationship-terminators/)
-- [dating in your 30s as a woman](https://love.allwomenstalk.com/the-keys-to-dating-success-in-your-30s-a-guide-for-women/)
-- [std singles](https://allwomenstalk.com/positive-singles-dating/)
-- [how to turn love into friendship](https://love.allwomenstalk.com/the-pros-and-cons-of-turning-a-friendship-into-romantic-love/)
-- [10 things happy couples do](https://love.allwomenstalk.com/things-happy-couples-say-to-each-other-all-the-time/)
-- [am i in love or just infatuated](https://love.allwomenstalk.com/answer-these-questions-to-understand-if-you-are-in-love-or-just-infatuated/)
-- [pros and cons of being single](https://lifestyle.allwomenstalk.com/the-awesome-untold-advantages-of-being-single/)
-- [difference in lust and love](https://love.allwomenstalk.com/ways-to-tell-the-difference-between-lust-and-love/)
 - [modern dating terms](https://love.allwomenstalk.com/modern-dating-terms-you-need-to-know-in/)
-- [7 Ways to Survive the Holiday Stress as a Couple ....](https://love.allwomenstalk.com/ways-to-survive-the-holiday-stress-as-a-couple/)
-- [8 Ways to Deal with Being Newly Single ...](https://love.allwomenstalk.com/ways-to-deal-with-being-newly-single/)
+- [difference in lust and love](https://love.allwomenstalk.com/ways-to-tell-the-difference-between-lust-and-love/)
+- [pros and cons of being single](https://lifestyle.allwomenstalk.com/the-awesome-untold-advantages-of-being-single/)
+- [10 things happy couples do](https://love.allwomenstalk.com/things-happy-couples-say-to-each-other-all-the-time/)
+- [dating in your 30s as a woman](https://love.allwomenstalk.com/the-keys-to-dating-success-in-your-30s-a-guide-for-women/)
+- [dating culture in usa](https://love.allwomenstalk.com/differences-of-dating-in-the-uk-vs-the-us/)
+- [how to turn love into friendship](https://love.allwomenstalk.com/the-pros-and-cons-of-turning-a-friendship-into-romantic-love/)
+- [am i in love or just infatuated](https://love.allwomenstalk.com/answer-these-questions-to-understand-if-you-are-in-love-or-just-infatuated/)
+- [std singles](https://allwomenstalk.com/positive-singles-dating/)
+- [Relationship Terminators](https://allwomenstalk.com/relationship-terminators/)
+- [7 Ways to Survive the Holiday Stress as a Couple](https://love.allwomenstalk.com/ways-to-survive-the-holiday-stress-as-a-couple/)
+- [8 Ways to Deal with Being Newly Single](https://love.allwomenstalk.com/ways-to-deal-with-being-newly-single/)
 
 ## Site Information
 

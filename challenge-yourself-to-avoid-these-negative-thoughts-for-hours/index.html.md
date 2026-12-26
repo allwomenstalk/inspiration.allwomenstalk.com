@@ -1,12 +1,12 @@
 ---
-title: "Challenge Yourself to Avoid These Negative Thoughts for 24 Hours ..."
-description: "You’re Ugly; You’re Stupid; You’re No Fun; No One Loves You; You’re a Failure"
+title: "Challenge Yourself to Avoid These Negative Thoughts for 24 Hours"
+description: "We're all way too hard on ourselves for no good reason. However, it's time to change that by altering the way that we think."
 url: "https://inspiration.allwomenstalk.com/challenge-yourself-to-avoid-these-negative-thoughts-for-hours/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Challenge Yourself to Avoid These Negative Thoughts for 24 Hours ...
+# Challenge Yourself to Avoid These Negative Thoughts for 24 Hours
 
 We're all way too hard on ourselves for no good reason. However, it's time to change that by altering the way that we think. Instead of picking yourself apart every time you look in the mirror or when you're thinking about your life, you should focus on the positive things. In order to start doing that, you should challenge yourself to avoid these negative thoughts for 24 hours:
 
@@ -42,18 +42,18 @@ Challenge yourself to avoid these negative thoughts for 24 hours. Once you accom
 
 ## Related Posts
 
-- [The Best Strategies for Developing Mental Toughnes...](https://inspiration.allwomenstalk.com/the-best-strategies-for-developing-mental-toughness/)
-- [Destructive Habits That Can Cause You to Feel Exha...](https://health.allwomenstalk.com/feeling-exhausted-all-the-time-heres-why/)
-- [Here Are 7 Cheap Ways to Beat Stress ...](https://health.allwomenstalk.com/here-are-cheap-ways-to-beat-stress/)
-- [7 Stretches That'll Slaughter Your Anxiety ...](https://health.allwomenstalk.com/stretches-thatll-slaughter-your-anxiety/)
-- [Quick and Easy Ways to De-Stress on Your Lunch Bre...](https://health.allwomenstalk.com/relaxing-ways-to-de-stress-during-your-lunch-hour/)
-- [What to do when You're Sad, but Don't Know Why ...](https://inspiration.allwomenstalk.com/what-to-do-when-youre-sad-but-dont-know-why/)
-- [Cheer Yourself up with These 7 Rut Ruiners ...](https://inspiration.allwomenstalk.com/cheer-yourself-up-with-these-rut-ruiners/)
-- [How to Calm and Declutter Your Mind in under 30 Mi...](https://inspiration.allwomenstalk.com/how-to-calm-and-declutter-your-mind-in-under-minutes/)
-- [Calming Techniques for Girls Dating Someone Who St...](https://love.allwomenstalk.com/calming-tactics-to-use-when-dating-someone-with-depression/)
-- [7 Ways Stress Actually HELPS You, for the Girl Str...](https://health.allwomenstalk.com/why-stress-can-be-good-for-you/)
-- [9 Ways to Be More Positive ...](https://allwomenstalk.com/ways-to-be-more-positive/)
-- [8 Terrific Tips on Overcoming Negative Thoughts .....](https://health.allwomenstalk.com/terrific-tips-on-overcoming-negative-thoughts/)
+- [Cheer Yourself up with These 7 Rut Ruiners](https://inspiration.allwomenstalk.com/cheer-yourself-up-with-these-rut-ruiners/)
+- [What to do when You're Sad, but Don't Know Why](https://inspiration.allwomenstalk.com/what-to-do-when-youre-sad-but-dont-know-why/)
+- [7 Stretches That'll Slaughter Your Anxiety](https://health.allwomenstalk.com/stretches-thatll-slaughter-your-anxiety/)
+- [Here Are 7 Cheap Ways to Beat Stress](https://health.allwomenstalk.com/here-are-cheap-ways-to-beat-stress/)
+- [The Best Strategies for Developing Mental Toughness](https://inspiration.allwomenstalk.com/the-best-strategies-for-developing-mental-toughness/)
+- [How to Calm and Declutter Your Mind in under 30 Minutes](https://inspiration.allwomenstalk.com/how-to-calm-and-declutter-your-mind-in-under-minutes/)
+- [7 Ways Stress Actually HELPS You, for the Girl Stressed to the Max !](https://health.allwomenstalk.com/why-stress-can-be-good-for-you/)
+- [Destructive Habits That Can Cause You to Feel Exhausted All the Time⏰](https://health.allwomenstalk.com/feeling-exhausted-all-the-time-heres-why/)
+- [Calming Techniques for Girls Dating Someone Who Struggles with Depression](https://love.allwomenstalk.com/calming-tactics-to-use-when-dating-someone-with-depression/)
+- [Quick and Easy Ways to De-Stress on Your Lunch Break](https://health.allwomenstalk.com/relaxing-ways-to-de-stress-during-your-lunch-hour/)
+- [9 Ways to Be More Positive](https://allwomenstalk.com/ways-to-be-more-positive/)
+- [8 Terrific Tips on Overcoming Negative Thoughts](https://health.allwomenstalk.com/terrific-tips-on-overcoming-negative-thoughts/)
 
 ## Site Information
 

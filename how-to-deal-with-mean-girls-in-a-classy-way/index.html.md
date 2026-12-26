@@ -1,12 +1,12 @@
 ---
-title: "How to Deal with Mean Girls and Still Be a Lady ..."
-description: "Clutch Your Pearls; Respond with Wit; Avoid It All Together; Ask Them This Question"
+title: "How to Deal with Mean Girls and Still Be a Lady"
+description: "Are you wondering how to deal with mean girls in a classy way ? Some women can be mean, petty, and catty toward another woman for no reason."
 url: "https://inspiration.allwomenstalk.com/how-to-deal-with-mean-girls-in-a-classy-way/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Deal with Mean Girls and Still Be a Lady ...
+# How to Deal with Mean Girls and Still Be a Lady
 
 Are you wondering **how to deal with mean girls in a classy way**? Some women can be mean, petty, and catty toward another woman for no reason. But it’s nothing new. Woman have been dealing with this for years, I bet if you went up to your mother right now and asked her. She would say the same thing.
 
@@ -33,18 +33,18 @@ How do you deal with this kind of woman?
 
 ## Related Posts
 
-- [how to make him stop cheating](https://love.allwomenstalk.com/ways-to-get-a-cheater-to-stop-cheating/)
-- [what is a bad kisser](https://love.allwomenstalk.com/how-to-deal-with-a-bad-kisser/)
-- [can god remove a person from your life to give the...](https://lifestyle.allwomenstalk.com/ways-to-remove-toxic-people-from-your-life-2/)
-- [how to deal with an argumentative child](https://parenting.allwomenstalk.com/helpful-ways-to-manage-an-argumentative-teen/)
-- [arguments at christmas](https://inspiration.allwomenstalk.com/how-to-avoid-causing-family-arguments-at-christmas/)
-- [cut negativity](https://inspiration.allwomenstalk.com/how-to-cut-negative-people-from-your-life/)
-- [fight fare](https://inspiration.allwomenstalk.com/how-to-fight-fair-and-win/)
-- [stopmom](https://parenting.allwomenstalk.com/ways-to-stop-mom-shaming/)
-- [how to comfort a friend who got rejected](https://teen.allwomenstalk.com/how-to-comfort-a-friend-who-has-received-a-college-rejection-letter/)
 - [what does it mean when someone calls you fat](https://weightloss.allwomenstalk.com/ways-to-respond-when-someone-calls-you-fat/)
-- [Real World Tips for Girls to Help Them Survive Har...](https://inspiration.allwomenstalk.com/tips-on-how-to-deal-with-harsh-criticism/)
-- [Here's How a True Lady Can Remain Classy While Dru...](https://lifestyle.allwomenstalk.com/heres-how-a-true-lady-can-remain-classy-while-drunk/)
+- [can god remove a person from your life to give them back later?](https://lifestyle.allwomenstalk.com/ways-to-remove-toxic-people-from-your-life-2/)
+- [stopmom](https://parenting.allwomenstalk.com/ways-to-stop-mom-shaming/)
+- [arguments at christmas](https://inspiration.allwomenstalk.com/how-to-avoid-causing-family-arguments-at-christmas/)
+- [how to make him stop cheating](https://love.allwomenstalk.com/ways-to-get-a-cheater-to-stop-cheating/)
+- [how to deal with an argumentative child](https://parenting.allwomenstalk.com/helpful-ways-to-manage-an-argumentative-teen/)
+- [how to comfort a friend who got rejected](https://teen.allwomenstalk.com/how-to-comfort-a-friend-who-has-received-a-college-rejection-letter/)
+- [fight fare](https://inspiration.allwomenstalk.com/how-to-fight-fair-and-win/)
+- [cut negativity](https://inspiration.allwomenstalk.com/how-to-cut-negative-people-from-your-life/)
+- [what is a bad kisser](https://love.allwomenstalk.com/how-to-deal-with-a-bad-kisser/)
+- [Real World Tips for Girls to Help Them Survive Harsh Criticism](https://inspiration.allwomenstalk.com/tips-on-how-to-deal-with-harsh-criticism/)
+- [Here's How a True Lady Can Remain Classy While Drunk](https://lifestyle.allwomenstalk.com/heres-how-a-true-lady-can-remain-classy-while-drunk/)
 
 ## Site Information
 

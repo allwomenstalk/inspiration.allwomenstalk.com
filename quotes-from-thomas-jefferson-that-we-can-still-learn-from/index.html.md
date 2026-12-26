@@ -1,12 +1,12 @@
 ---
-title: "7 Quotes from Thomas Jefferson That We Can Still Learn from ..."
-description: "Honesty; Action; Happiness; Positive Attitude; Friendship"
+title: "7 Quotes from Thomas Jefferson That We Can Still Learn from"
+description: "The quotes from Thomas Jefferson are eloquent and full of wisdom, which makes sense considering he is one of the most famous authors in America’s…"
 url: "https://inspiration.allwomenstalk.com/quotes-from-thomas-jefferson-that-we-can-still-learn-from/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Quotes from Thomas Jefferson That We Can Still Learn from ...
+# 7 Quotes from Thomas Jefferson That We Can Still Learn from
 
 The quotes from Thomas Jefferson are eloquent and full of wisdom, which makes sense considering he is one of the most famous authors in America’s political history. Thomas Jefferson wrote the draft for the Declaration of Independence in 1776, which John Adams thought was entirely appropriate because he considered Jefferson to have a “happy talent for composition and singular felicity of expression.” Certainly, the Declaration of Independence is not only a strong political statement but also beautifully written. Jefferson’s accomplishments did not end with writing the Declaration of Independence. He went on to serve as George Washington’s Secretary of State, was the vice president during John Adams' presidency, and finally became the third president of the United States. As president, Jefferson acquired the Louisiana Territory through the famous Louisiana Purchase, which doubled the size of the United States. It was probably one of the most memorable achievements in his presidency. Obviously, Thomas Jefferson was a very accomplished man, and there are many things to learn from the quotes from Thomas Jefferson.
 
@@ -58,18 +58,18 @@ As you can see, John Adams was correct that Jefferson had a “happy talent for 
 
 ## Related Posts
 
-- [inspirational quotes star wars](https://inspiration.allwomenstalk.com/incredibly-amazing-quotes-from-star-wars-that-are-humbling/)
 - [zelda love quotes](https://books.allwomenstalk.com/beautiful-quotes-from-zelda-fitzgeralds-writings/)
 - [socrates quotes on youth](https://inspiration.allwomenstalk.com/wise-words-from-socrates-that-ring-true-even-today/)
-- [best of tom haverford](https://funny.allwomenstalk.com/hilarious-tom-haverford-quotes-thatll-keep-you-laughing/)
-- [grey's anatomy motivational quotes](https://inspiration.allwomenstalk.com/profoundly-relatable-and-inspiring-quotes-from-greys-anatomy/)
 - [the fault in our stars book quotes](https://books.allwomenstalk.com/heartfelt-quotes-from-john-greens-books/)
-- [it's our choices harry potter quotes](https://books.allwomenstalk.com/uplifting-quotes-from-the-harry-potter-series/)
-- [love quotes from classic literature](https://books.allwomenstalk.com/incredible-quotes-from-classic-novels/)
 - [quotes when things are hard](https://inspiration.allwomenstalk.com/quotes-for-when-times-are-hard/)
+- [love quotes from classic literature](https://books.allwomenstalk.com/incredible-quotes-from-classic-novels/)
+- [it's our choices harry potter quotes](https://books.allwomenstalk.com/uplifting-quotes-from-the-harry-potter-series/)
+- [grey's anatomy motivational quotes](https://inspiration.allwomenstalk.com/profoundly-relatable-and-inspiring-quotes-from-greys-anatomy/)
 - [quotes on alaska](https://books.allwomenstalk.com/brilliant-quotes-from-looking-for-alaska/)
-- [7 Celebrity Quotes We Should Actually Live by ...](https://celebs.allwomenstalk.com/celebrity-quotes-we-should-actually-live-by/)
-- [11 Quotes to Live by ...](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
+- [inspirational quotes star wars](https://inspiration.allwomenstalk.com/incredibly-amazing-quotes-from-star-wars-that-are-humbling/)
+- [best of tom haverford](https://funny.allwomenstalk.com/hilarious-tom-haverford-quotes-thatll-keep-you-laughing/)
+- [7 Celebrity Quotes We Should Actually Live by](https://celebs.allwomenstalk.com/celebrity-quotes-we-should-actually-live-by/)
+- [11 Quotes to Live by](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
 
 ## Site Information
 

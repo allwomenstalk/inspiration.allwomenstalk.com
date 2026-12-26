@@ -1,12 +1,12 @@
 ---
-title: "9 Badass Quotes That Fit Life All Too Well ..."
-description: "MArk Twain; Louis Bloom from NightCrawler; ANON; ANON; LR Knost"
+title: "9 Badass Quotes That Fit Life All Too Well"
+description: "Sometimes a day just calls for badass quotes . Life is hard."
 url: "https://inspiration.allwomenstalk.com/badass-quotes/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Badass Quotes That Fit Life All Too Well ...
+# 9 Badass Quotes That Fit Life All Too Well
 
 Sometimes a day just calls for **badass quotes**.
 
@@ -56,18 +56,18 @@ Check out these ten **badass quotes** to refer to:
 
 ## Related Posts
 
-- [Inspiring Words on What We Can Learn 🤓 about Life...](https://inspiration.allwomenstalk.com/what-the-rose-teaches-us-about-life/)
-- [Inspirational Quotes on Being Yourself ...](https://inspiration.allwomenstalk.com/inspirational-quotes-on-being-yourself/)
-- [Always Have a Dream by Bari Du Bois ...](https://inspiration.allwomenstalk.com/always-have-a-dream-by-bari-du-bois/)
-- [Invictus by William Ernest Henley is How We All Sh...](https://books.allwomenstalk.com/invictus-by-william-ernest-henley/)
-- [Inspirational Sayings to Buck You up when You're i...](https://inspiration.allwomenstalk.com/inspirational-sayings-to-buck-you-up/)
-- [Enlightening Inspiration to Take a Risk in Life .....](https://inspiration.allwomenstalk.com/reasons-to-take-a-risk/)
-- [Exceptional Inspiration to Show Being Complacent W...](https://inspiration.allwomenstalk.com/why-being-complacent-will-not-move-you-forward/)
-- [A Poem by Hayley Turner ...](https://inspiration.allwomenstalk.com/a-poem-by-hayley-turner/)
-- [Awesome Inspiration to Conquer Fear and Move Forwa...](https://inspiration.allwomenstalk.com/ways-to-conquer-fear-to-move-forward/)
-- [A Poem about Life ...](https://inspiration.allwomenstalk.com/a-poem-about-life/)
-- [9 Amazing Quotes from Movies That I Can Relate to ...](https://movies.allwomenstalk.com/amazing-quotes-from-movies-that-i-can-relate-to/)
-- [10 Favorite Quotes ...](https://allwomenstalk.com/10-favorite-quotes/)
+- [Enlightening Inspiration to Take a Risk in Life](https://inspiration.allwomenstalk.com/reasons-to-take-a-risk/)
+- [Invictus by William Ernest Henley is How We All Should Live](https://books.allwomenstalk.com/invictus-by-william-ernest-henley/)
+- [Inspirational Sayings to Buck You up when You're in a Funk](https://inspiration.allwomenstalk.com/inspirational-sayings-to-buck-you-up/)
+- [Inspiring Words on What We Can Learn 🤓 about Life from the Rose](https://inspiration.allwomenstalk.com/what-the-rose-teaches-us-about-life/)
+- [Always Have a Dream by Bari Du Bois](https://inspiration.allwomenstalk.com/always-have-a-dream-by-bari-du-bois/)
+- [Exceptional Inspiration to Show Being Complacent Will Not Move You Forward ⏩ in Life](https://inspiration.allwomenstalk.com/why-being-complacent-will-not-move-you-forward/)
+- [Inspirational Quotes on Being Yourself](https://inspiration.allwomenstalk.com/inspirational-quotes-on-being-yourself/)
+- [A Poem about Life](https://inspiration.allwomenstalk.com/a-poem-about-life/)
+- [A Poem by Hayley Turner](https://inspiration.allwomenstalk.com/a-poem-by-hayley-turner/)
+- [Awesome Inspiration to Conquer Fear and Move Forward](https://inspiration.allwomenstalk.com/ways-to-conquer-fear-to-move-forward/)
+- [9 Amazing Quotes from Movies That I Can Relate to](https://movies.allwomenstalk.com/amazing-quotes-from-movies-that-i-can-relate-to/)
+- [10 Favorite Quotes](https://allwomenstalk.com/10-favorite-quotes/)
 
 ## Site Information
 

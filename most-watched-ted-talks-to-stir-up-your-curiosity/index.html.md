@@ -1,12 +1,12 @@
 ---
-title: "7 Most Watched Ted Talks to Stir up Your Curiosity ..."
-description: "How Schools Kill Creativity; Your Body Language Shapes Who You Are; How Great Leaders Inspire Action; My Stroke of Insight; The Power of Vulnerability"
+title: "7 Most Watched Ted Talks to Stir up Your Curiosity"
+description: "You’ve probably already heard about this global set of conferences allowed for anyone to view through some of the most watched Ted Talks."
 url: "https://inspiration.allwomenstalk.com/most-watched-ted-talks-to-stir-up-your-curiosity/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Most Watched Ted Talks to Stir up Your Curiosity ...
+# 7 Most Watched Ted Talks to Stir up Your Curiosity
 
 You’ve probably already heard about this global set of conferences allowed for anyone to view through some of the most watched Ted Talks. Aside from the entertaining drama television shows and social media, sometimes you want to enrich your mind with quality content that will inspire you and push you to think deeper. Sometimes you want to explore different ideas and look for explanations to the simplest phenomena. Well if that is the case, you are in luck because that is what Ted Talks are all about! Here is a list of most watched Ted Talks filled with ideas worth spreading!
 
@@ -42,18 +42,18 @@ You can find a variety of Ted Talks on different subjects that most interest you
 
 ## Related Posts
 
-- [popular podcasts radiolab](https://movies.allwomenstalk.com/radiolab-podcasts-you-must-listen-to/)
-- [paintbrush lollipops 90s](https://food.allwomenstalk.com/lollipops-that-90s-kids-grew-up-on/)
-- [jonah hill jimmy kimmel](https://funny.allwomenstalk.com/hilarious-jonah-hill-interviews-thatll-keep-you-laughing/)
 - [all that spin offs](https://movies.allwomenstalk.com/spin-off-shows-that-are-pretty-amazing/)
+- [paintbrush lollipops 90s](https://food.allwomenstalk.com/lollipops-that-90s-kids-grew-up-on/)
+- [popular podcasts radiolab](https://movies.allwomenstalk.com/radiolab-podcasts-you-must-listen-to/)
 - [tv shows like impractical jokers](https://funny.allwomenstalk.com/comical-tv-shows-to-watch-if-youre-looking-for-a-laugh/)
-- [wags world cup](https://celebs.allwomenstalk.com/gorgeous-wags-at-the-world-cup/)
 - [welcome to nightvale tweets](https://funny.allwomenstalk.com/fun-and-thought-provoking-tweets-from-welcome-to-nightvale/)
-- [fictional businesses](https://money.allwomenstalk.com/fictional-companies-we-wish-were-real/)
+- [wags world cup](https://celebs.allwomenstalk.com/gorgeous-wags-at-the-world-cup/)
 - [renfaire characters](https://funny.allwomenstalk.com/interesting-people-youll-see-at-a-renaissance-fair/)
+- [jonah hill jimmy kimmel](https://funny.allwomenstalk.com/hilarious-jonah-hill-interviews-thatll-keep-you-laughing/)
 - [disney voice over](https://movies.allwomenstalk.com/best-disney-voice-over-performances/)
-- [7 Interesting YouTube Channels ...](https://7fun.net/interesting-youtube-channels/)
-- [8 Documentaries You Must See ...](https://allwomenstalk.com/8-documentaries-you-must-see/)
+- [fictional businesses](https://money.allwomenstalk.com/fictional-companies-we-wish-were-real/)
+- [7 Interesting YouTube Channels](https://7fun.net/interesting-youtube-channels/)
+- [8 Documentaries You Must See](https://allwomenstalk.com/8-documentaries-you-must-see/)
 
 ## Site Information
 

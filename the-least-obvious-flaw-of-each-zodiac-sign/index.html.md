@@ -1,12 +1,12 @@
 ---
-title: "The Least Obvious Flaw of Each Zodiac Sign ..."
-description: "Aries; Taurus; Gemini; Cancer; Leo"
+title: "The Least Obvious Flaw of Each Zodiac Sign"
+description: "When you think about it, it is very easy to pinpoint and recognise the worst flaws in both yourself and in other people."
 url: "https://inspiration.allwomenstalk.com/the-least-obvious-flaw-of-each-zodiac-sign/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2019-03-13"
 ---
 
-# The Least Obvious Flaw of Each Zodiac Sign ...
+# The Least Obvious Flaw of Each Zodiac Sign
 
 When you think about it, it is very easy to pinpoint and recognise the worst flaws in both yourself and in other people. Glaring, worst qualities are simple to spot, but what about the ones that a little more under the surface and less obvious? Here is **the least obvious flaw of each zodiac sign**.
 
@@ -60,18 +60,18 @@ You have a tendency to be a little bit too shy, and as a result, you get lost in
 
 ## Related Posts
 
-- [How to Make Him Orgasm Hard According to His Zodia...](https://love.allwomenstalk.com/how-to-make-him-orgasm-hard-according-to-his-zodiac-sign/)
-- [zodiac ice cream flavors](https://food.allwomenstalk.com/the-ice-cream-flavour-best-suited-to-your-zodiac-sign/)
+- [How to Make Him Orgasm Hard According to His Zodiac Sign](https://love.allwomenstalk.com/how-to-make-him-orgasm-hard-according-to-his-zodiac-sign/)
 - [dirty horoscopes funny](https://love.allwomenstalk.com/how-to-talk-dirty-to-him-based-on-his-zodiac-sign/)
-- [craziest zodiac signs in relationships](https://love.allwomenstalk.com/what-makes-you-a-crazy-girlfriend-according-to-your-zodiac-sign/)
-- [leo turn offs](https://love.allwomenstalk.com/the-biggest-turn-off-for-your-zodiac-sign/)
-- [evil zodiac signs](https://inspiration.allwomenstalk.com/the-evil-side-of-your-zodiac-sign/)
-- [virgo makeup look](https://makeup.allwomenstalk.com/the-eye-makeup-style-best-suited-to-your-zodiac-sign/)
 - [kristen bell zodiac](https://movies.allwomenstalk.com/the-rom-com-that-best-suits-your-zodiac-sign/)
+- [craziest zodiac signs in relationships](https://love.allwomenstalk.com/what-makes-you-a-crazy-girlfriend-according-to-your-zodiac-sign/)
+- [evil zodiac signs](https://inspiration.allwomenstalk.com/the-evil-side-of-your-zodiac-sign/)
+- [zodiac ice cream flavors](https://food.allwomenstalk.com/the-ice-cream-flavour-best-suited-to-your-zodiac-sign/)
+- [virgo makeup look](https://makeup.allwomenstalk.com/the-eye-makeup-style-best-suited-to-your-zodiac-sign/)
+- [leo turn offs](https://love.allwomenstalk.com/the-biggest-turn-off-for-your-zodiac-sign/)
 - [hrh zodiac sign](https://lifestyle.allwomenstalk.com/the-kind-of-bitch-you-are-according-to-your-zodiac-sign/)
 - [سك](https://love.allwomenstalk.com/why-you-suck-at-relationships-according-to-your-zodiac-sign/)
-- [The Most Common Relationship Mistakes Your Zodiac ...](https://love.allwomenstalk.com/the-most-common-relationship-mistakes-your-zodiac-makes/)
-- [What Are the Most Common Intimacy Issues for Each ...](https://love.allwomenstalk.com/what-are-the-most-common-intimacy-issues-for-each-zodiac-sign/)
+- [The Most Common Relationship Mistakes Your Zodiac Makes](https://love.allwomenstalk.com/the-most-common-relationship-mistakes-your-zodiac-makes/)
+- [What Are the Most Common Intimacy Issues for Each Zodiac Sign?](https://love.allwomenstalk.com/what-are-the-most-common-intimacy-issues-for-each-zodiac-sign/)
 
 ## Site Information
 

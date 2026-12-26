@@ -1,12 +1,12 @@
 ---
-title: "Revelations on What Really Matters in Life ..."
-description: "Want to know the things that really matter in life ? I have had writer’s block for some time now. I always take that as a sign that I do not wish to discover…"
+title: "Revelations on What Really Matters in Life"
+description: "Want to know the things that really matter in life ? I have had writer’s block for some time now."
 url: "https://inspiration.allwomenstalk.com/things-that-really-matter-in-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
-# Revelations on What Really Matters in Life ...
+# Revelations on What Really Matters in Life
 
 Want to know the **things that really matter in life**? I have had writer’s block for some time now. I always take that as a sign that I do not wish to discover my innermost thoughts because what I might find will possibly shock my being. There is nothing to complain about and nothing to be happy about all at the same time. I feel I have discovered my ability to just be. To adapt and accept. To acknowledge my flaws and weaknesses and accept all that I can. The past year has been a selfish one and has allowed me to know that it’s okay. I have learned that I come first.
 
@@ -36,18 +36,18 @@ As I wrap up my overview, I can’t help but want to keep typing until my whole 
 
 ## Related Posts
 
-- [what defines who you are](https://inspiration.allwomenstalk.com/what-you-do-defines-you/)
-- [not everyone will like you quotes](https://inspiration.allwomenstalk.com/reasons-to-accept-that-not-everyone-will-like-you/)
-- [characteristics of resilient people'' by set to go...](https://inspiration.allwomenstalk.com/characteristics-of-resilient-people/)
-- [is dream lgbtq](https://love.allwomenstalk.com/what-it-means-if-youre-straight-and-have-a-gay-dream/)
-- [take-it-or-leave-it](https://inspiration.allwomenstalk.com/benefits-of-a-take-or-leave-it-attitude/)
-- [riche le stylo smoky eye spark](https://lifestyle.allwomenstalk.com/why-everyone-needs-a-good-friend/)
-- [pain won't last](https://inspiration.allwomenstalk.com/pain-doesnt-last-forever/)
-- [not by erin hanson poem](https://inspiration.allwomenstalk.com/dont-just-exist-by-erin-hanson/)
-- [dust if you must](https://inspiration.allwomenstalk.com/dust-if-you-must-is-a-poem-to-make-you-stop-and-think/)
 - [what makes someone sophisticated](https://inspiration.allwomenstalk.com/ways-to-be-a-sophisticated-millennial/)
-- [What Really Matters ...](https://allwomenstalk.com/what-really-matters/)
-- [About Life ...](https://allwomenstalk.com/about-life/)
+- [is dream lgbtq](https://love.allwomenstalk.com/what-it-means-if-youre-straight-and-have-a-gay-dream/)
+- [dust if you must](https://inspiration.allwomenstalk.com/dust-if-you-must-is-a-poem-to-make-you-stop-and-think/)
+- [not everyone will like you quotes](https://inspiration.allwomenstalk.com/reasons-to-accept-that-not-everyone-will-like-you/)
+- [what defines who you are](https://inspiration.allwomenstalk.com/what-you-do-defines-you/)
+- [take-it-or-leave-it](https://inspiration.allwomenstalk.com/benefits-of-a-take-or-leave-it-attitude/)
+- [pain won't last](https://inspiration.allwomenstalk.com/pain-doesnt-last-forever/)
+- [characteristics of resilient people'' by set to go answers](https://inspiration.allwomenstalk.com/characteristics-of-resilient-people/)
+- [riche le stylo smoky eye spark](https://lifestyle.allwomenstalk.com/why-everyone-needs-a-good-friend/)
+- [not by erin hanson poem](https://inspiration.allwomenstalk.com/dont-just-exist-by-erin-hanson/)
+- [What Really Matters](https://allwomenstalk.com/what-really-matters/)
+- [About Life](https://allwomenstalk.com/about-life/)
 
 ## Site Information
 

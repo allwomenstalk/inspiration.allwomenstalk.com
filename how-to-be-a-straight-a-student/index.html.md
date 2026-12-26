@@ -1,12 +1,12 @@
 ---
-title: "7 Essentials to Become Straight a Student ..."
-description: "Practice, Practice, Practice; Commitment; Always Pay Attention and Take Notes; Do Not Wait until the Last Minute; Study Less but, Study Better"
+title: "7 Essentials to Become Straight a Student"
+description: "Wondering how to be A straight a student ? Have you ever said, “ I won’t ever be among the top 10 in my class."
 url: "https://inspiration.allwomenstalk.com/how-to-be-a-straight-a-student/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Essentials to Become Straight a Student ...
+# 7 Essentials to Become Straight a Student
 
 Wondering **how to be A straight a student**? Have you ever said, “ I won’t ever be among the top 10 in my class. It’s just not meant for me.” Well, I’m about to contradict you. I am certainly not predicting your grades but if you follow these rules, there’s gonna be a real change. Here's **how to be a straight A student**.
 
@@ -42,18 +42,18 @@ Well darlings, I hope that you will take into consideration these useful tips. I
 
 ## Related Posts
 
-- [how to stay organized during the school year](https://teen.allwomenstalk.com/pro-tips-to-stay-organized-during-the-school-year/)
-- [how to respond to how's it going](https://teen.allwomenstalk.com/how-to-respond-to-the-hows-college-question-when-you-hate-college/)
-- [how to deal with college rejection](https://teen.allwomenstalk.com/essential-tips-for-how-to-deal-with-college-rejection/)
-- [things to look for in college](https://teen.allwomenstalk.com/awesome-things-to-look-forward-to-in-college/)
-- [things to consider when buying a laptop for colleg...](https://lifestyle.allwomenstalk.com/key-considerations-when-buying-a-student-laptop/)
-- [preparing for university](https://teen.allwomenstalk.com/how-to-prepare-yourself-for-university/)
 - [revision hacks](https://teen.allwomenstalk.com/revision-hacks/)
-- [steps in making time plan](https://lifestyle.allwomenstalk.com/a-three-step-plan-for-student-time-management/)
-- [bene dorm](https://lifestyle.allwomenstalk.com/benefits-of-living-in-a-dorm-at-college/)
+- [how to deal with college rejection](https://teen.allwomenstalk.com/essential-tips-for-how-to-deal-with-college-rejection/)
+- [how to respond to how's it going](https://teen.allwomenstalk.com/how-to-respond-to-the-hows-college-question-when-you-hate-college/)
+- [preparing for university](https://teen.allwomenstalk.com/how-to-prepare-yourself-for-university/)
+- [how to stay organized during the school year](https://teen.allwomenstalk.com/pro-tips-to-stay-organized-during-the-school-year/)
 - [poses for 5 friends](https://teen.allwomenstalk.com/how-to-make-college-the-best-years-of-your-life/)
-- [7 Ways to Prep for College ...](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
-- [7 Supplies That Make Studying Easier ...](https://allwomenstalk.com/7-supplies-that-make-studying-easier/)
+- [things to consider when buying a laptop for college](https://lifestyle.allwomenstalk.com/key-considerations-when-buying-a-student-laptop/)
+- [things to look for in college](https://teen.allwomenstalk.com/awesome-things-to-look-forward-to-in-college/)
+- [bene dorm](https://lifestyle.allwomenstalk.com/benefits-of-living-in-a-dorm-at-college/)
+- [steps in making time plan](https://lifestyle.allwomenstalk.com/a-three-step-plan-for-student-time-management/)
+- [7 Ways to Prep for College](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
+- [7 Supplies That Make Studying Easier](https://allwomenstalk.com/7-supplies-that-make-studying-easier/)
 
 ## Site Information
 

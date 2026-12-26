@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Stop Telling Yourself if You Want to Be Successful ..."
-description: "“I’m Not Good Enough”; “I Don’t Have Enough Money”; “I Might Fail”; “People Will DISAPPROVE”; “It Will Happen One Day”"
+title: "7 Things to Stop Telling Yourself if You Want to Be Successful"
+description: "There are plenty of negative things to stop telling yourself if you want to be successful. Success isn’t some idea in a far away dreamland."
 url: "https://inspiration.allwomenstalk.com/things-to-stop-telling-yourself-if-you-want-to-be-successful/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2019-02-27"
 ---
 
-# 7 Things to Stop Telling Yourself if You Want to Be Successful ...
+# 7 Things to Stop Telling Yourself if You Want to Be Successful
 
 There are plenty of **negative things to stop telling yourself** if you want to be successful. Success isn’t some idea in a far away dreamland. It’s a real, easy to achieve level each of us can obtain when we set our minds to it. The key is you’ve got to set your mind to it. Before you can be successful you need to know exactly what success means to you. What is it you want to do in life? Write it down! And most certainly include these things to stop telling yourself. They prevent your success from happening.
 
@@ -42,18 +42,18 @@ Now I want to hear from you! Do you tell yourself any of these bad beliefs about
 
 ## Related Posts
 
-- [happy things to think about](https://inspiration.allwomenstalk.com/things-you-think-will-make-you-happy-but-wont/)
 - [money is the only thing that matters](https://money.allwomenstalk.com/things-that-matter-more-than-money/)
-- [kohlbergs stages of moral development](https://lifestyle.allwomenstalk.com/things-you-need-to-know-about-kohlbergs-stages-of-moral-development/)
-- [qualities to become a model](https://teen.allwomenstalk.com/characteristics-to-look-for-in-a-role-model/)
-- [the final stage of grief is typically remorse](https://lifestyle.allwomenstalk.com/typical-stages-of-grieving-for-you-to-know-about/)
-- [things that you can't control](https://lifestyle.allwomenstalk.com/things-that-control-our-lives-on-a-daily-basis/)
-- [what you think is what you say what you say is wha...](https://inspiration.allwomenstalk.com/tips-for-how-to-stop-saying-everything-you-think/)
 - [navigating your 20s](https://lifestyle.allwomenstalk.com/things-to-know-about-your-20s/)
-- [how do you know if you have a true friend](https://teen.allwomenstalk.com/situations-that-reveal-who-your-true-friends-are/)
+- [kohlbergs stages of moral development](https://lifestyle.allwomenstalk.com/things-you-need-to-know-about-kohlbergs-stages-of-moral-development/)
+- [what you think is what you say what you say is what you do](https://inspiration.allwomenstalk.com/tips-for-how-to-stop-saying-everything-you-think/)
 - [what kind of lesson can we learn from mother earth](https://inspiration.allwomenstalk.com/things-mother-nature-can-teach-us/)
-- [10 Things You Need to Stop Doing in Your Everyday ...](https://allwomenstalk.com/10-things-you-need-to-stop-doing-in-your-everyday-life/)
-- [8 Things You Should Stop Doing to Yourself ...](https://lifestyle.allwomenstalk.com/things-you-should-stop-doing-to-yourself/)
+- [qualities to become a model](https://teen.allwomenstalk.com/characteristics-to-look-for-in-a-role-model/)
+- [happy things to think about](https://inspiration.allwomenstalk.com/things-you-think-will-make-you-happy-but-wont/)
+- [things that you can't control](https://lifestyle.allwomenstalk.com/things-that-control-our-lives-on-a-daily-basis/)
+- [how do you know if you have a true friend](https://teen.allwomenstalk.com/situations-that-reveal-who-your-true-friends-are/)
+- [the final stage of grief is typically remorse](https://lifestyle.allwomenstalk.com/typical-stages-of-grieving-for-you-to-know-about/)
+- [10 Things You Need to Stop Doing in Your Everyday Life](https://allwomenstalk.com/10-things-you-need-to-stop-doing-in-your-everyday-life/)
+- [8 Things You Should Stop Doing to Yourself](https://lifestyle.allwomenstalk.com/things-you-should-stop-doing-to-yourself/)
 
 ## Site Information
 

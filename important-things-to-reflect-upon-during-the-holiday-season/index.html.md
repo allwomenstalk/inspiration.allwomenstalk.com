@@ -1,12 +1,12 @@
 ---
-title: "7 Important Things to Reflect upon during the Holiday Season ..."
-description: "Happiness; Gratitude; Service; Friendship; Letting Go"
+title: "7 Important Things to Reflect upon during the Holiday Season"
+description: "What do you consider as things to reflect upon during the holiday season?"
 url: "https://inspiration.allwomenstalk.com/important-things-to-reflect-upon-during-the-holiday-season/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Important Things to Reflect upon during the Holiday Season ...
+# 7 Important Things to Reflect upon during the Holiday Season
 
 What do you consider as things to reflect upon during the holiday season? It's important to think about those all year round, but since 2014 is coming to and end, a list serves as a check to wrap up your year. That being said, I would like to share my list of things to reflect upon during the holiday season:
 
@@ -43,17 +43,17 @@ These are my important things to reflect upon the holiday season that I treasure
 ## Related Posts
 
 - [just hanging out at home](https://lifestyle.allwomenstalk.com/ways-to-hang-out-by-yourself/)
-- [best friend comparison](https://funny.allwomenstalk.com/differences-between-friends-and-bffs/)
 - [how to use enemies](https://inspiration.allwomenstalk.com/great-lessons-to-learn-from-your-enemies/)
-- [candid naturists](https://health.allwomenstalk.com/things-we-can-learn-from-naturists/)
-- [you're not a bad person it's just a bad world](https://inspiration.allwomenstalk.com/bad-things-that-dont-make-you-a-bad-person/)
-- [misconceptions of extroverts](https://inspiration.allwomenstalk.com/common-misconceptions-about-extroverts/)
-- [jamila lyiscott ted talk](https://teen.allwomenstalk.com/ted-talks-every-teen-should-watch/)
-- [it won't matter](https://inspiration.allwomenstalk.com/things-stressing-you-out-now-that-wont-matter-a-year-from-now/)
 - [signs of a materialistic woman](https://money.allwomenstalk.com/costly-consequences-of-a-materialistic-mindset/)
+- [you're not a bad person it's just a bad world](https://inspiration.allwomenstalk.com/bad-things-that-dont-make-you-a-bad-person/)
+- [candid naturists](https://health.allwomenstalk.com/things-we-can-learn-from-naturists/)
+- [jamila lyiscott ted talk](https://teen.allwomenstalk.com/ted-talks-every-teen-should-watch/)
+- [best friend comparison](https://funny.allwomenstalk.com/differences-between-friends-and-bffs/)
 - [interesting theories](https://lifestyle.allwomenstalk.com/obscure-theories-that-will-change-your-vision-of-the-world/)
-- [7 Ways to Survive the Holiday Stress as a Couple ....](https://love.allwomenstalk.com/ways-to-survive-the-holiday-stress-as-a-couple/)
-- [10 Simple Ideas for Stress Free Holidays ...](https://allwomenstalk.com/10-simple-ideas-for-stress-free-holidays/)
+- [misconceptions of extroverts](https://inspiration.allwomenstalk.com/common-misconceptions-about-extroverts/)
+- [it won't matter](https://inspiration.allwomenstalk.com/things-stressing-you-out-now-that-wont-matter-a-year-from-now/)
+- [7 Ways to Survive the Holiday Stress as a Couple](https://love.allwomenstalk.com/ways-to-survive-the-holiday-stress-as-a-couple/)
+- [10 Simple Ideas for Stress Free Holidays](https://allwomenstalk.com/10-simple-ideas-for-stress-free-holidays/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Good Things to Know about Making Important Life Decisions ..."
-description: "Weigh Your Options; Write It down; Consider All Sacrifices; Consider the Outcomes; Look at the Net Gain"
+title: "7 Good Things to Know about Making Important Life Decisions"
+description: "Making important life decisions is one of the hardest things about life you’ll ever do, and I’ve got news for you: it’s a never ending process!"
 url: "https://inspiration.allwomenstalk.com/good-things-to-know-about-making-important-life-decisions/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Good Things to Know about Making Important Life Decisions ...
+# 7 Good Things to Know about Making Important Life Decisions
 
 Making important life decisions is one of the hardest things about life you’ll ever do, and I’ve got news for you: it’s a never ending process! Don’t get glum on me just yet though. If you know how to make important life decisions correctly, it can ease the painful process and ease stress from confusing decisions. There are many life decisions I’ve had to make and many I have’t even made yet. While I’m certainly not an expert on life, I have had several mentors and experiences that have taught me a few things about making important life decisions that I’d like to share with you.
 
@@ -42,18 +42,18 @@ Making decisions is not easy, but it can be a little less painful when you make 
 
 ## Related Posts
 
-- [7 Things You Should Worry Less about ...](https://lifestyle.allwomenstalk.com/things-you-should-worry-less-about/)
-- [7 Things You Should Forgive Yourself for No Matter...](https://lifestyle.allwomenstalk.com/things-you-should-forgive-yourself-for-no-matter-how-difficult/)
-- [9 Popular Myths about Mental Illness That Aren't T...](https://health.allwomenstalk.com/popular-myths-about-mental-illness-that-arent-true/)
-- [7 Things to Be Grateful for Every Day ...](https://inspiration.allwomenstalk.com/things-to-be-grateful-for-every-day/)
-- [7 Negative Thoughts That Can Hamper Your Happiness...](https://inspiration.allwomenstalk.com/negative-thoughts-that-can-hamper-your-happiness/)
-- [9 Things I Learned about Myself during a Quarter L...](https://inspiration.allwomenstalk.com/things-i-learned-about-myself-during-a-quarter-life-crisis/)
-- [7 Fascinating Functions of Dreams and What They Ca...](https://paranormal.allwomenstalk.com/fascinating-functions-of-dreams-and-what-they-can-tell-you/)
-- [7 Little, Wonderful Things to Love about Living .....](https://inspiration.allwomenstalk.com/little-wonderful-things-to-love-about-living/)
-- [7 Important Lessons Schools Should Teach, but Don'...](https://lifestyle.allwomenstalk.com/important-lessons-schools-should-teach-but-dont/)
-- [9 Inspirational 20-somethings to Pay Attention to ...](https://inspiration.allwomenstalk.com/inspirational-somethings-to-pay-attention-to/)
-- [5 Important Life Lessons to Think about...](https://allwomenstalk.com/5-important-life-lessons-to-think-about/)
-- [7 Things to Be Serious about ...](https://7fun.net/7-things-to-be-serious-about/)
+- [9 Popular Myths about Mental Illness That Aren't True](https://health.allwomenstalk.com/popular-myths-about-mental-illness-that-arent-true/)
+- [7 Little, Wonderful Things to Love about Living](https://inspiration.allwomenstalk.com/little-wonderful-things-to-love-about-living/)
+- [7 Important Lessons Schools Should Teach, but Don't](https://lifestyle.allwomenstalk.com/important-lessons-schools-should-teach-but-dont/)
+- [7 Things You Should Forgive Yourself for No Matter How Difficult](https://lifestyle.allwomenstalk.com/things-you-should-forgive-yourself-for-no-matter-how-difficult/)
+- [9 Inspirational 20-somethings to Pay Attention to](https://inspiration.allwomenstalk.com/inspirational-somethings-to-pay-attention-to/)
+- [7 Things to Be Grateful for Every Day](https://inspiration.allwomenstalk.com/things-to-be-grateful-for-every-day/)
+- [7 Negative Thoughts That Can Hamper Your Happiness](https://inspiration.allwomenstalk.com/negative-thoughts-that-can-hamper-your-happiness/)
+- [7 Fascinating Functions of Dreams and What They Can Tell You](https://paranormal.allwomenstalk.com/fascinating-functions-of-dreams-and-what-they-can-tell-you/)
+- [9 Things I Learned about Myself during a Quarter Life Crisis](https://inspiration.allwomenstalk.com/things-i-learned-about-myself-during-a-quarter-life-crisis/)
+- [7 Things You Should Worry Less about](https://lifestyle.allwomenstalk.com/things-you-should-worry-less-about/)
+- [5 Important Life Lessons to Think about](https://allwomenstalk.com/5-important-life-lessons-to-think-about/)
+- [7 Things to Be Serious about](https://7fun.net/7-things-to-be-serious-about/)
 
 ## Site Information
 

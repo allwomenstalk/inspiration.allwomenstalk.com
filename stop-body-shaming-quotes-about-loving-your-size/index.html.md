@@ -1,12 +1,12 @@
 ---
-title: "Stop Body Shaming! Quotes about Loving Your Size ..."
-description: "All Girls Are Gorgeous; Say You're Sexy; Unconditional Love; Stop Trying to Satisfy; Allowed to Love"
+title: "Stop Body Shaming! Quotes about Loving Your Size"
+description: "The number on the scale doesn't have anything to do with how beautiful or valuable you are."
 url: "https://inspiration.allwomenstalk.com/stop-body-shaming-quotes-about-loving-your-size/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Stop Body Shaming! Quotes about Loving Your Size ...
+# Stop Body Shaming! Quotes about Loving Your Size
 
 The number on the scale doesn't have anything to do with how beautiful or valuable you are. You need to stop obsessing over how much you hate your body and start learning how to love it. It's the only body you'll ever have, after all, so you might as well appreciate all it does for you. No matter how thick or thin you are, here are a few inspiring quotes about loving your size:
 
@@ -56,16 +56,16 @@ No matter how big or small you are, you're a beauty who deserves to be happy wit
 
 ## Related Posts
 
+- [jennifer lawrence quotes](https://celebs.allwomenstalk.com/inspirational-quotes-about-body-image-from-your-favorite-celebrities/)
+- [quotes on miracles](https://inspiration.allwomenstalk.com/comforting-quotes-about-miracles-to-help-you-become-a-more-positive-person/)
+- [positive dont worry quotes](https://inspiration.allwomenstalk.com/dont-worry-be-happy-best-quotes-in-the-world-thatll-help-you-stop-worrying/)
+- [soulmates that can't be together quotes](https://love.allwomenstalk.com/the-sweetest-quotes-about-soulmates/)
+- [Carpe Vinum! These Quotes about Wine Will Make You Laugh](https://funny.allwomenstalk.com/carpe-vinum-these-quotes-about-wine-will-make-you-laugh/)
+- [nutritional quotes](https://fitness.allwomenstalk.com/these-quotes-about-fitness-nutrition-will-keep-you-motivated/)
 - [becoming a better woman quotes](https://inspiration.allwomenstalk.com/quotes-thatll-motivate-you-to-become-a-better-woman/)
-- [famous j.k. rowling quotes](https://inspiration.allwomenstalk.com/inspirational-j-k-rowling-quotes-to-help-you-reach-your-potential/)
 - [latin for life is short](https://inspiration.allwomenstalk.com/latin-phrases-about-finding-strength-within-yourself/)
 - [stargazing truck bed date](https://inspiration.allwomenstalk.com/heres-a-little-stargazing-inspo-to-make-your-day-or-night/)
-- [nutritional quotes](https://fitness.allwomenstalk.com/these-quotes-about-fitness-nutrition-will-keep-you-motivated/)
-- [Carpe Vinum! These Quotes about Wine Will Make You...](https://funny.allwomenstalk.com/carpe-vinum-these-quotes-about-wine-will-make-you-laugh/)
-- [soulmates that can't be together quotes](https://love.allwomenstalk.com/the-sweetest-quotes-about-soulmates/)
-- [positive dont worry quotes](https://inspiration.allwomenstalk.com/dont-worry-be-happy-best-quotes-in-the-world-thatll-help-you-stop-worrying/)
-- [quotes on miracles](https://inspiration.allwomenstalk.com/comforting-quotes-about-miracles-to-help-you-become-a-more-positive-person/)
-- [jennifer lawrence quotes](https://celebs.allwomenstalk.com/inspirational-quotes-about-body-image-from-your-favorite-celebrities/)
+- [famous j.k. rowling quotes](https://inspiration.allwomenstalk.com/inspirational-j-k-rowling-quotes-to-help-you-reach-your-potential/)
 - [Size Does Not Always Matter](https://allwomenstalk.com/size-does-not-always-matter/)
 - [Size Matters](https://allwomenstalk.com/size-matters/)
 

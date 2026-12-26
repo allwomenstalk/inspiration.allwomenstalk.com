@@ -1,12 +1,12 @@
 ---
-title: "A Self-conscious Girl's Guide to Caring Less ..."
-description: "Realize Most People Aren't Thinking about You; Realize Your Critics Have the Problem, Not You; Everybody Has Insecure Moments"
+title: "A Self-conscious Girl's Guide to Caring Less"
+description: "Feeling self-conscious isn't anything to be ashamed about. Most people have felt this way at some point in their life."
 url: "https://inspiration.allwomenstalk.com/a-self-conscious-girls-guide-to-caring-less/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# A Self\-conscious Girl's Guide to Caring Less ...
+# A Self\-conscious Girl's Guide to Caring Less
 
 Feeling self-conscious isn't anything to be ashamed about. Most people have felt this way at some point in their life. However, this feeling doesn't have to consume your every waking thought. If you're always feeling self-conscious, here are seven tips to stop caring about the opinions of others.
 
@@ -44,18 +44,18 @@ What are other ways to become more self-confident and stop worrying about the op
 
 ## Related Posts
 
-- [what should a woman carry in her purse](https://bags.allwomenstalk.com/important-things-successful-women-have-in-their-purse/)
-- [Here Are the Things Successful Women Never Say ...](https://inspiration.allwomenstalk.com/here-are-the-things-successful-women-never-say/)
-- [Practical Tips for Super Busy Girls to Balance Car...](https://love.allwomenstalk.com/heres-how-to-balance-your-career-and-love-life/)
-- [Proven Tips for Girls Who Want to Forgive and Forg...](https://inspiration.allwomenstalk.com/tips-for-forgiving-and-forgetting/)
+- [Healthy Habits All Generation Y Women Need to Know](https://lifestyle.allwomenstalk.com/the-healthy-habits-every-y-generation-girl-should-have/)
 - [what to do when you dont have a tampon](https://health.allwomenstalk.com/what-to-do-on-your-period-when-you-forget-your-tampons/)
-- [7 Helpful Tips for Strong Women Who Feel Judged by...](https://inspiration.allwomenstalk.com/readerknows-helpful-tips-for-strong-women-who-feel-judged-by-other-women/)
-- [a very curious girl](https://love.allwomenstalk.com/what-every-girl-should-know-about-her-sexuality/)
-- [What Every Woman Should Be Able to Say with Confid...](https://inspiration.allwomenstalk.com/what-every-woman-should-be-able-to-say-with-confidence/)
+- [7 Helpful Tips for Strong Women Who Feel Judged by Other Women](https://inspiration.allwomenstalk.com/readerknows-helpful-tips-for-strong-women-who-feel-judged-by-other-women/)
+- [What Every Woman Should Be Able to Say with Confidence](https://inspiration.allwomenstalk.com/what-every-woman-should-be-able-to-say-with-confidence/)
 - [funny period bag](https://health.allwomenstalk.com/period-must-haves-every-girl-needs-in-her-bag/)
-- [Healthy Habits All Generation Y Women Need to Know...](https://lifestyle.allwomenstalk.com/the-healthy-habits-every-y-generation-girl-should-have/)
-- [Real World Tips for Girls to Help Them Survive Har...](https://inspiration.allwomenstalk.com/tips-on-how-to-deal-with-harsh-criticism/)
-- [Life Changing Tips to Finding Inner Peace for Girl...](https://inspiration.allwomenstalk.com/steps-to-healing-your-hidden-hurts/)
+- [what should a woman carry in her purse](https://bags.allwomenstalk.com/important-things-successful-women-have-in-their-purse/)
+- [Practical Tips for Super Busy Girls to Balance Career and Love Life](https://love.allwomenstalk.com/heres-how-to-balance-your-career-and-love-life/)
+- [Here Are the Things Successful Women Never Say](https://inspiration.allwomenstalk.com/here-are-the-things-successful-women-never-say/)
+- [a very curious girl](https://love.allwomenstalk.com/what-every-girl-should-know-about-her-sexuality/)
+- [Proven Tips for Girls Who Want to Forgive and Forget](https://inspiration.allwomenstalk.com/tips-for-forgiving-and-forgetting/)
+- [Real World Tips for Girls to Help Them Survive Harsh Criticism](https://inspiration.allwomenstalk.com/tips-on-how-to-deal-with-harsh-criticism/)
+- [Life Changing Tips to Finding Inner Peace for Girls Who Hide Their Hurt](https://inspiration.allwomenstalk.com/steps-to-healing-your-hidden-hurts/)
 
 ## Site Information
 

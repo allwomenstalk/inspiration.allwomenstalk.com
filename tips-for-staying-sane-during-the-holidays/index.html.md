@@ -1,12 +1,12 @@
 ---
-title: "9 Survival Tips for Staying Sane over the Holiday Season ..."
-description: "Plan for the Expense; Take Time off Work; Embrace It; Decorate; Visit Friends"
+title: "9 Survival Tips for Staying Sane over the Holiday Season"
+description: "I'm here to share some tips for staying sane during the holidays . The holiday period can be stressful - between money, family, and work."
 url: "https://inspiration.allwomenstalk.com/tips-for-staying-sane-during-the-holidays/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Survival Tips for Staying Sane over the Holiday Season ...
+# 9 Survival Tips for Staying Sane over the Holiday Season
 
 I'm here to share some **tips for staying sane during the holidays**. The holiday period can be stressful - between money, family, and work. All that shopping, wrapping and baking can really put you in the wrong frame of mind for what's supposed to be the most wonderful time of year. So, here are some helpful **tips for staying sane during the holidays**.
 
@@ -50,18 +50,18 @@ These are some easy tips to survive the holidays. Remember, throw guilt out of t
 
 ## Related Posts
 
-- [Exceptional Ways to Avoid Stress to Stick to Your ...](https://inspiration.allwomenstalk.com/ways-to-avoid-stress-so-you-can-stick-to-your-goals/)
-- [Enjoyable Self-care Tips for Stressful Times in Li...](https://health.allwomenstalk.com/tips-for-self-care-when-youre-stressed/)
-- [Inspirational Reasons How Meditation Keeps Me Sane...](https://health.allwomenstalk.com/how-meditation-keeps-me-sane/)
-- [Inspirational Ways to Take Stress off Your Mind fo...](https://health.allwomenstalk.com/ways-to-take-your-mind-off-stress/)
-- [Genius Ways to Improve Your Concentration for Bett...](https://inspiration.allwomenstalk.com/ways-to-improve-your-concentration/)
+- [Exceptional Ways to Avoid Stress to Stick to Your Goals in the New Year](https://inspiration.allwomenstalk.com/ways-to-avoid-stress-so-you-can-stick-to-your-goals/)
+- [Inspirational Ways to Take Stress off Your Mind for a More Peaceful Existence](https://health.allwomenstalk.com/ways-to-take-your-mind-off-stress/)
 - [sunday night blues](https://lifestyle.allwomenstalk.com/ways-to-nix-the-sunday-night-blues/)
+- [Little Ways to Improve Your Mood when You're Not Feeling so Hot](https://inspiration.allwomenstalk.com/little-ways-to-improve-your-mood/)
+- [Just Stop and Breathe](https://inspiration.allwomenstalk.com/just-stop-and-breathe/)
+- [Enjoyable Self-care Tips for Stressful Times in Life](https://health.allwomenstalk.com/tips-for-self-care-when-youre-stressed/)
+- [Genius Ways to Improve Your Concentration for Better Focus](https://inspiration.allwomenstalk.com/ways-to-improve-your-concentration/)
 - [down in the dumps quotes](https://inspiration.allwomenstalk.com/ways-to-clear-your-mind-when-you-re-down-in-the-dumps/)
+- [Inspirational Reasons How Meditation Keeps Me Sane](https://health.allwomenstalk.com/how-meditation-keeps-me-sane/)
 - [coffee and stress](https://health.allwomenstalk.com/the-relationship-between-coffee-and-stress/)
-- [Little Ways to Improve Your Mood when You're Not F...](https://inspiration.allwomenstalk.com/little-ways-to-improve-your-mood/)
-- [Just Stop and Breathe ...](https://inspiration.allwomenstalk.com/just-stop-and-breathe/)
-- [7 Ways to Handle Holiday Stress ...](https://health.allwomenstalk.com/ways-to-handle-holiday-stress/)
-- [7 Extremely Useful Tips on How to Get into the Chr...](https://lifestyle.allwomenstalk.com/extremely-useful-tips-on-how-to-get-into-the-christmas-spirit/)
+- [7 Ways to Handle Holiday Stress](https://health.allwomenstalk.com/ways-to-handle-holiday-stress/)
+- [7 Extremely Useful Tips on How to Get into the Christmas Spirit](https://lifestyle.allwomenstalk.com/extremely-useful-tips-on-how-to-get-into-the-christmas-spirit/)
 
 ## Site Information
 

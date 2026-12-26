@@ -1,12 +1,12 @@
 ---
-title: "7 Brilliant Controversial Adverts That Everyone Should See ..."
-description: "We Can do It!; You Don’t Have to Be Jewish; Pregnant Man; Dumb Animals; Real Beauty"
+title: "7 Brilliant Controversial Adverts That Everyone Should See"
+description: "“The cleverest thing that an advertiser can do is the opposite of what everyone else is doing”."
 url: "https://inspiration.allwomenstalk.com/brilliant-controversial-adverts-that-everyone-should-see/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Brilliant Controversial Adverts That Everyone Should See ...
+# 7 Brilliant Controversial Adverts That Everyone Should See
 
 “The cleverest thing that an advertiser can do is the opposite of what everyone else is doing”. It makes sense, but it’s also likely to lead to the type of controversial advert that everybody loves to hate. So why would you risk standing out from the crowd for all the wrong reasons? Well, advertising is designed to get attention. It needs to catch your eye, and convince you to spend your money on a specific brand or product. And if it’s controversial, it might even get featured on the news or talked about in social circles, which means double the amount of people will see it – ker-ching! Is controversial advertising the right decision, though? Here are some of the most controversial ads, so you can decide for yourself.
 
@@ -56,18 +56,18 @@ Widely touted as the most controversial adverts of recent times, these are a gre
 
 ## Related Posts
 
-- [state laws that should exist](https://funny.allwomenstalk.com/us-laws-that-dont-make-sense/)
-- [cards against humanity woke](https://funny.allwomenstalk.com/times-cards-against-humanity-was-truly-horrible/)
-- [prodijig got to dance](https://music.allwomenstalk.com/judges-thought-they-were-a-joke-but-when-they-dance/)
+- [terence tao vs albert einstein](https://lifestyle.allwomenstalk.com/most-remarkable-intelligent-people-who-ever-lived/)
 - [thetis sea nymph](https://lifestyle.allwomenstalk.com/gorgeous-illustrations-of-greek-myths/)
 - [old natural disasters](https://lifestyle.allwomenstalk.com/natural-disasters-that-shook-the-ancient-world/)
-- [tragic love stories in history](https://love.allwomenstalk.com/amazing-love-stories-throughout-folklore-and-history/)
 - [now-fallen](https://celebs.allwomenstalk.com/sports-cheats-once-heroes-now-fallen-idols/)
-- [terence tao vs albert einstein](https://lifestyle.allwomenstalk.com/most-remarkable-intelligent-people-who-ever-lived/)
-- [smile cartoons](https://lifestyle.allwomenstalk.com/these-imaginative-cartoons-will-make-you-smile/)
+- [prodijig got to dance](https://music.allwomenstalk.com/judges-thought-they-were-a-joke-but-when-they-dance/)
+- [tragic love stories in history](https://love.allwomenstalk.com/amazing-love-stories-throughout-folklore-and-history/)
+- [cards against humanity woke](https://funny.allwomenstalk.com/times-cards-against-humanity-was-truly-horrible/)
+- [state laws that should exist](https://funny.allwomenstalk.com/us-laws-that-dont-make-sense/)
 - [the flayed old lady](https://books.allwomenstalk.com/disturbing-fairytales-you-grew-up-loving-but-should-probably-spare-your-kids-from/)
-- [7 Reasons to Watch Commercials ...](https://movies.allwomenstalk.com/7-reasons-to-watch-commercials/)
-- [7 Amazing Satirists ...](https://allwomenstalk.com/7-amazing-satirists/)
+- [smile cartoons](https://lifestyle.allwomenstalk.com/these-imaginative-cartoons-will-make-you-smile/)
+- [7 Reasons to Watch Commercials](https://movies.allwomenstalk.com/7-reasons-to-watch-commercials/)
+- [7 Amazing Satirists](https://allwomenstalk.com/7-amazing-satirists/)
 
 ## Site Information
 

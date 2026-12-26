@@ -1,12 +1,12 @@
 ---
-title: "5 Things You Should Never Say to a College Student ..."
-description: "Just Wait until You Enter the Real World!; Oh, That’s Nice; What Are Your Plans after Graduation?; Why do We Need the Humanities?; Why Are You a Feminist?"
+title: "5 Things You Should Never Say to a College Student"
+description: "There are definitely some things you should never say to a college student . Have you ever walked away from a snide comment that you weren't prepared for?"
 url: "https://inspiration.allwomenstalk.com/things-you-should-never-say-to-a-college-student/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-05-22"
 ---
 
-# 5 Things You Should Never Say to a College Student ...
+# 5 Things You Should Never Say to a College Student
 
 There are definitely some **things you should never say to a college student**. Have you ever walked away from a snide comment that you weren't prepared for? Were you a college student at the time? Well, even if you've never been a college student before, or have yet to become one, it's time to buckle up and enjoy these five **things you should never say to a college student**.
 
@@ -34,18 +34,18 @@ What other comments have people made to you because you’re a college student?
 
 ## Related Posts
 
-- [Things You Should Never Put on Your Resume ...](https://money.allwomenstalk.com/things-you-should-never-put-on-your-resume/)
-- [12 Things You Should Never Say to Your Partner ...](https://love.allwomenstalk.com/things-you-should-never-say-to-your-partner/)
-- [50 Words That Can Ruin Your Resume ...](https://money.allwomenstalk.com/words-that-can-ruin-your-resume/)
+- [5 Things You Shouldn't do when Cramming 🤓 for Finals](https://teen.allwomenstalk.com/things-you-shouldnt-do-when-cramming-for-finals/)
+- [9 Topics of Conversation You Should Avoid during Your First Date](https://love.allwomenstalk.com/topics-of-conversation-you-should-avoid-during-your-first-date/)
+- [Nix These Things if You Want to Be Successful](https://inspiration.allwomenstalk.com/nix-these-things-if-you-want-to-be-successful/)
+- [What NOT to Put on a Resume](https://money.allwomenstalk.com/what-not-to-put-on-a-resume/)
 - [things to put on face](https://skincare.allwomenstalk.com/things-you-should-never-put-on-your-face-2/)
-- [9 Topics of Conversation You Should Avoid during Y...](https://love.allwomenstalk.com/topics-of-conversation-you-should-avoid-during-your-first-date/)
-- [5 Things You Shouldn't do when Cramming 🤓 for Fin...](https://teen.allwomenstalk.com/things-you-shouldnt-do-when-cramming-for-finals/)
+- [12 Things You Should Never Say to Your Partner](https://love.allwomenstalk.com/things-you-should-never-say-to-your-partner/)
+- [Things You Should Never Put on Your Resume](https://money.allwomenstalk.com/things-you-should-never-put-on-your-resume/)
+- [50 Words That Can Ruin Your Resume](https://money.allwomenstalk.com/words-that-can-ruin-your-resume/)
 - [what gifts should you never give](https://lifestyle.allwomenstalk.com/presents-you-should-never-give/)
-- [Don't Let Your Holiday Season Turn into a Class Re...](https://inspiration.allwomenstalk.com/dont-let-your-holiday-season-turn-into-a-class-reunion/)
-- [Nix These Things if You Want to Be Successful ...](https://inspiration.allwomenstalk.com/nix-these-things-if-you-want-to-be-successful/)
-- [What NOT to Put on a Resume ...](https://money.allwomenstalk.com/what-not-to-put-on-a-resume/)
-- [9 Things Not to Say via Text Message ...](https://lifestyle.allwomenstalk.com/things-not-to-say-via-text-message/)
-- [8 Questions You Should Never Ask ...](https://allwomenstalk.com/8-questions-you-should-never-ask/)
+- [Don't Let Your Holiday Season Turn into a Class Reunion](https://inspiration.allwomenstalk.com/dont-let-your-holiday-season-turn-into-a-class-reunion/)
+- [9 Things Not to Say via Text Message](https://lifestyle.allwomenstalk.com/things-not-to-say-via-text-message/)
+- [8 Questions You Should Never Ask](https://allwomenstalk.com/8-questions-you-should-never-ask/)
 
 ## Site Information
 

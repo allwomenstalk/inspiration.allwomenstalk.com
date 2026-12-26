@@ -1,12 +1,12 @@
 ---
-title: "9 Quotes to Help You Get through the Day ..."
-description: "“You Don't Develop Courage by Being Happy in Your Relationships Everyday. You Develop It by Surviving Difficult Times and Challenging Adversity.” -Epicurus"
+title: "9 Quotes to Help You Get through the Day"
+description: "Everyday isn’t always as easy as the last, so it’s important to have wise words or quotes to help you get through the day."
 url: "https://inspiration.allwomenstalk.com/quotes-to-help-you-get-through-the-day/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-06-08"
 ---
 
-# 9 Quotes to Help You Get through the Day ...
+# 9 Quotes to Help You Get through the Day
 
 Everyday isn’t always as easy as the last, so it’s important to have wise words or quotes to help you get through the day. If we didn’t have wise historical figures say things that many people need to hear, I think life would be a lot harder than it is today. Thankfully, wonderful role models have left their marks, and shared their inspirational words. Keep reading for a few quotes to help you get through the day.
 
@@ -50,18 +50,18 @@ Keep these quotes in mind, and I’m sure your day will be a lot easier to get t
 
 ## Related Posts
 
-- [7 of the Best Jennifer Lawrence Quotes to Make Us ...](https://celebs.allwomenstalk.com/of-the-best-jennifer-lawrence-quotes-to-make-us-love-her-even-more/)
-- [21 Quotes on Love That Will Give You Hope ...](https://love.allwomenstalk.com/quotes-on-love-that-will-give-you-hope/)
-- [nothing worth having was ever achieved without eff...](https://inspiration.allwomenstalk.com/wonderful-quotes-about-success-to-motivate-you-every-day/)
-- [7 Inspirational Quotes for the School Year to Help...](https://inspiration.allwomenstalk.com/inspirational-quotes-for-the-school-year-to-help-you-get-through/)
-- [7 Great Quotes about Self-Esteem for when You're i...](https://inspiration.allwomenstalk.com/great-quotes-about-self-esteem-for-when-youre-in-need-of-a-boost/)
-- [21 Inspirational Celebrity Quotes That Will Change...](https://inspiration.allwomenstalk.com/inspirational-celebrity-quotes/)
+- [20 Quotes to Keep You Living Happy and Healthy](https://inspiration.allwomenstalk.com/quotes-to-keep-you-living-happy-and-healthy/)
+- [21 Inspirational Celebrity Quotes That Will Change Your Life](https://inspiration.allwomenstalk.com/inspirational-celebrity-quotes/)
+- [nothing worth having was ever achieved without effort meaning](https://inspiration.allwomenstalk.com/wonderful-quotes-about-success-to-motivate-you-every-day/)
+- [21 Quotes on Love That Will Give You Hope](https://love.allwomenstalk.com/quotes-on-love-that-will-give-you-hope/)
 - [perfect your craft quotes](https://books.allwomenstalk.com/inspirational-quotes-about-writing-by-authors/)
-- [20 Quotes to Keep You Living Happy and Healthy ...](https://inspiration.allwomenstalk.com/quotes-to-keep-you-living-happy-and-healthy/)
-- [7 Very Inspiring Motivational Beliefs That You Sho...](https://inspiration.allwomenstalk.com/very-inspiring-motivational-beliefs-that-you-should-live-by/)
-- [7 Beautiful Ways Your Life is Bliss ...](https://inspiration.allwomenstalk.com/beautiful-ways-your-life-is-bliss/)
-- [11 Quotes to Live by ...](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
-- [9 Inspiring Quotes to Lift Your Spirits ...](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
+- [7 Inspirational Quotes for the School Year to Help You Get through](https://inspiration.allwomenstalk.com/inspirational-quotes-for-the-school-year-to-help-you-get-through/)
+- [7 Great Quotes about Self-Esteem for when You're in Need of a Boost](https://inspiration.allwomenstalk.com/great-quotes-about-self-esteem-for-when-youre-in-need-of-a-boost/)
+- [7 of the Best Jennifer Lawrence Quotes to Make Us Love Her Even More](https://celebs.allwomenstalk.com/of-the-best-jennifer-lawrence-quotes-to-make-us-love-her-even-more/)
+- [7 Beautiful Ways Your Life is Bliss](https://inspiration.allwomenstalk.com/beautiful-ways-your-life-is-bliss/)
+- [7 Very Inspiring Motivational Beliefs That You Should Live by](https://inspiration.allwomenstalk.com/very-inspiring-motivational-beliefs-that-you-should-live-by/)
+- [11 Quotes to Live by](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
+- [9 Inspiring Quotes to Lift Your Spirits](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
 
 ## Site Information
 

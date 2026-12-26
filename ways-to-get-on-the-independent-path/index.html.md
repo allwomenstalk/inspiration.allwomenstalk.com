@@ -1,12 +1,12 @@
 ---
-title: "7 Lovely Ways to Get on the Independent Path ..."
-description: "Believe in Yourself; Start Relying on You; Having Alone Time; Instead of Stressing, Appreciate; Stop with the Fear"
+title: "7 Lovely Ways to Get on the Independent Path"
+description: "What’s with guys always needing to be with their \"bros\" or girls always going to the bathroom with their whole posse?"
 url: "https://inspiration.allwomenstalk.com/ways-to-get-on-the-independent-path/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Lovely Ways to Get on the Independent Path ...
+# 7 Lovely Ways to Get on the Independent Path
 
 What’s with guys always needing to be with their "bros" or girls always going to the bathroom with their whole posse? Stop depending and get on the independent path. A perfect example of an independent "individual," The Statue of Liberty - she stands alone, stands strong, stands independently. Life is too short to depend on others. Making decisions, as in what is worth giving up, in order to achieve something else, will optimize independence. Whether it be making the smallest choice, such as choosing between a Hershey bar or a fruit salad, or the biggest decision, such as moving to a new country or switching career paths, will get you on the that independent path.
 
@@ -42,18 +42,18 @@ I know, I know, it’s way easier said than done to be fully independent. Of cou
 
 ## Related Posts
 
-- [7 Tips to Get You through a Quarter Life Crisis .....](https://inspiration.allwomenstalk.com/tips-to-get-you-through-a-quarter-life-crisis/)
-- [7 Ways to Stop Procrastinating Habits and Start Do...](https://lifestyle.allwomenstalk.com/ways-to-stop-procrastinating-habits-and-start-doing-things-now/)
-- [9 Tips on How to Be More Assertive in Everyday Lif...](https://inspiration.allwomenstalk.com/tips-on-how-to-be-more-assertive-in-everyday-life/)
-- [7 Ways to Overcome Your Fears for Success and Happ...](https://inspiration.allwomenstalk.com/ways-to-overcome-your-fears-for-success-and-happiness/)
-- [7 Healthy Habits That You Should Adopt for a Bette...](https://health.allwomenstalk.com/healthy-habits-that-you-should-adopt-for-a-better-life/)
-- [7 Karma Boosting Tips to Brighten Every Day ...](https://lifestyle.allwomenstalk.com/karma-boosting-tips-to-brighten-every-day/)
-- [9 Mentally Tough Ways to Achieve Your Goals ...](https://inspiration.allwomenstalk.com/mentally-tough-ways-to-achieve-your-goals/)
+- [7 Ways to Stop Sabotaging Your Sanity and Start Living](https://lifestyle.allwomenstalk.com/ways-to-stop-sabotaging-your-sanity/)
+- [9 Ways to Take Care of Your Heart for a Healthy Life](https://health.allwomenstalk.com/ways-to-take-care-of-your-heart-for-a-healthy-life/)
+- [9 Mentally Tough Ways to Achieve Your Goals](https://inspiration.allwomenstalk.com/mentally-tough-ways-to-achieve-your-goals/)
+- [7 Karma Boosting Tips to Brighten Every Day](https://lifestyle.allwomenstalk.com/karma-boosting-tips-to-brighten-every-day/)
+- [7 Ways to Overcome Your Fears for Success and Happiness](https://inspiration.allwomenstalk.com/ways-to-overcome-your-fears-for-success-and-happiness/)
+- [7 Ways to Stop Procrastinating Habits and Start Doing Things Now](https://lifestyle.allwomenstalk.com/ways-to-stop-procrastinating-habits-and-start-doing-things-now/)
+- [7 Tips to Get You through a Quarter Life Crisis](https://inspiration.allwomenstalk.com/tips-to-get-you-through-a-quarter-life-crisis/)
 - [how to make life more enjoyable](https://inspiration.allwomenstalk.com/tips-to-make-life-more-enjoyable-that-i-learned-from-therapy/)
-- [9 Ways to Take Care of Your Heart for a Healthy Li...](https://health.allwomenstalk.com/ways-to-take-care-of-your-heart-for-a-healthy-life/)
-- [7 Ways to Stop Sabotaging Your Sanity and Start Li...](https://lifestyle.allwomenstalk.com/ways-to-stop-sabotaging-your-sanity/)
-- [10 Things You Can do to Be Independent ...](https://allwomenstalk.com/10-things-you-can-do-to-be-independent/)
-- [7 Things to do Solo ...](https://allwomenstalk.com/7-things-to-do-solo/)
+- [7 Healthy Habits That You Should Adopt for a Better Life](https://health.allwomenstalk.com/healthy-habits-that-you-should-adopt-for-a-better-life/)
+- [9 Tips on How to Be More Assertive in Everyday Life](https://inspiration.allwomenstalk.com/tips-on-how-to-be-more-assertive-in-everyday-life/)
+- [10 Things You Can do to Be Independent](https://allwomenstalk.com/10-things-you-can-do-to-be-independent/)
+- [7 Things to do Solo](https://allwomenstalk.com/7-things-to-do-solo/)
 
 ## Site Information
 

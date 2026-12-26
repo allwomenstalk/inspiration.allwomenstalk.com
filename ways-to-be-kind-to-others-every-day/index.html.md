@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Be Kind to Others Every Day ..."
-description: "Smile; Say Hello; Say I Love You; Compliment Someone; Be Courteous"
+title: "7 Ways to Be Kind to Others Every Day"
+description: "Finding ways to be kind to others may not always be at the top of our priority list."
 url: "https://inspiration.allwomenstalk.com/ways-to-be-kind-to-others-every-day/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Be Kind to Others Every Day ...
+# 7 Ways to Be Kind to Others Every Day
 
 Finding ways to be kind to others may not always be at the top of our priority list. It is easy to forget that being kind to others is not only good for them, but for us as well. Kindness not only makes other people feel good, it makes you feel good too. Here are some simple ways to be kind to others, every single day.
 
@@ -43,17 +43,17 @@ It may be hard to do all of these acts of kindness daily. There may be days when
 ## Related Posts
 
 - [how to dedicate](https://inspiration.allwomenstalk.com/inspiring-things-to-dedicate-your-life-to/)
-- [how to stay persistent](https://inspiration.allwomenstalk.com/very-effective-ways-to-be-persistent-that-can-help-you-reach-your-goals/)
-- [compliments to give yourself](https://inspiration.allwomenstalk.com/compliments-to-give-yourself-every-morning/)
-- [increase my horizon](https://lifestyle.allwomenstalk.com/amazing-ways-to-broaden-your-horizons/)
-- [cut negativity out of your life](https://inspiration.allwomenstalk.com/ways-to-get-rid-of-negativity-from-your-life/)
-- [what can you do now to make dreams come true](https://inspiration.allwomenstalk.com/things-to-do-now-to-make-your-dreams-come-true/)
 - [letting go of negativity](https://inspiration.allwomenstalk.com/steps-to-let-go-of-negativity-in-your-life/)
 - [have hope in life even if life is hard](https://inspiration.allwomenstalk.com/reasons-to-have-hope-that-your-life-will-change/)
-- [advice like youth probably just wasted on the youn...](https://inspiration.allwomenstalk.com/ways-to-avoid-wasting-your-youth-and-make-it-worth-it/)
+- [compliments to give yourself](https://inspiration.allwomenstalk.com/compliments-to-give-yourself-every-morning/)
+- [advice like youth probably just wasted on the young](https://inspiration.allwomenstalk.com/ways-to-avoid-wasting-your-youth-and-make-it-worth-it/)
+- [how to stay persistent](https://inspiration.allwomenstalk.com/very-effective-ways-to-be-persistent-that-can-help-you-reach-your-goals/)
 - [looking forward for monday](https://inspiration.allwomenstalk.com/ways-to-look-forward-to-monday-morning/)
-- [7 Ways to Make a Difference in Someone's Life ...](https://allwomenstalk.com/7-ways-to-make-a-difference-in-someones-life/)
-- [7 Tips on Having a Good Day ...](https://allwomenstalk.com/7-tips-on-having-a-good-day/)
+- [what can you do now to make dreams come true](https://inspiration.allwomenstalk.com/things-to-do-now-to-make-your-dreams-come-true/)
+- [cut negativity out of your life](https://inspiration.allwomenstalk.com/ways-to-get-rid-of-negativity-from-your-life/)
+- [increase my horizon](https://lifestyle.allwomenstalk.com/amazing-ways-to-broaden-your-horizons/)
+- [7 Ways to Make a Difference in Someone's Life](https://allwomenstalk.com/7-ways-to-make-a-difference-in-someones-life/)
+- [7 Tips on Having a Good Day](https://allwomenstalk.com/7-tips-on-having-a-good-day/)
 
 ## Site Information
 

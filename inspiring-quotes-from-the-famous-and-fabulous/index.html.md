@@ -1,12 +1,12 @@
 ---
-title: "7 Inspiring Quotes from the Famous and Fabulous ..."
-description: "“I'm Selfish, Impatient and a Little Insecure. I Make Mistakes, I Am out of Control and at Times Hard to Handle. but if You Can't Handle Me at My Worst, then…"
+title: "7 Inspiring Quotes from the Famous and Fabulous"
+description: "I have always been fascinated by screen icons of the past and present, and there are some inspiring quotes from the famous and fabulous which I would…"
 url: "https://inspiration.allwomenstalk.com/inspiring-quotes-from-the-famous-and-fabulous/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Inspiring Quotes from the Famous and Fabulous ...
+# 7 Inspiring Quotes from the Famous and Fabulous
 
 I have always been fascinated by screen icons of the past and present, and there are some inspiring quotes from the famous and fabulous which I would like to share with you. Their words of wisdom can often inspire and encourage in times of need, so here are some inspiring quotes from the famous to help you get through the week.
 
@@ -56,18 +56,18 @@ Marlene Dietrich said that the reasons she loved quotations, was because "it is 
 
 ## Related Posts
 
-- [meaningful sherlock quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-from-bbcs-sherlock/)
-- [lost life quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-from-lost-that-you-will-love/)
-- [best quotes from new girl](https://inspiration.allwomenstalk.com/inspiring-quotes-from-new-girl-about-life/)
-- [you can be the best you can be](https://inspiration.allwomenstalk.com/inspirational-quotes-to-be-the-best-you-can-be/)
 - [single inspirational quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-to-put-up-in-your-home-to-motivate-you-every-single-day/)
+- [best quotes from new girl](https://inspiration.allwomenstalk.com/inspiring-quotes-from-new-girl-about-life/)
+- [lost life quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-from-lost-that-you-will-love/)
 - [lines from disney movies](https://inspiration.allwomenstalk.com/memorable-quotes-from-disney-movies-that-we-love/)
 - [don't be shy quotes](https://lifestyle.allwomenstalk.com/inspirational-quotes-for-shy-people-to-help-overcome-anxieties/)
-- [knowledgeable quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-about-education-to-learn-from/)
-- [gandhi simplicity quotes](https://inspiration.allwomenstalk.com/quotes-by-gandhi-the-world-would-do-well-to-remember/)
+- [meaningful sherlock quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-from-bbcs-sherlock/)
 - [i hope you live](https://inspiration.allwomenstalk.com/uplifting-quotes-to-make-you-feel-better/)
-- [The 7 Most Inspiring Women Celebrities ...](https://allwomenstalk.com/the-7-most-inspiring-women-celebrities/)
-- [20 Most Amazing Quotes for Inspiration ...](https://lifestyle.allwomenstalk.com/most-amazing-quotes-for-inspiration/)
+- [knowledgeable quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-about-education-to-learn-from/)
+- [you can be the best you can be](https://inspiration.allwomenstalk.com/inspirational-quotes-to-be-the-best-you-can-be/)
+- [gandhi simplicity quotes](https://inspiration.allwomenstalk.com/quotes-by-gandhi-the-world-would-do-well-to-remember/)
+- [The 7 Most Inspiring Women Celebrities](https://allwomenstalk.com/the-7-most-inspiring-women-celebrities/)
+- [20 Most Amazing Quotes for Inspiration](https://lifestyle.allwomenstalk.com/most-amazing-quotes-for-inspiration/)
 
 ## Site Information
 

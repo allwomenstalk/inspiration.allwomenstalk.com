@@ -1,12 +1,12 @@
 ---
-title: "9 of the Best Fictional Heroines ..."
-description: "Hermione Granger; Jane Eyre; Anne Shirley; Elizabeth Bennet; George Kirrin"
+title: "9 of the Best Fictional Heroines"
+description: "I'm an avid reader and a lot of my heroines tend to be fictional heroines."
 url: "https://inspiration.allwomenstalk.com/of-the-best-fictional-heroines/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 of the Best Fictional Heroines ...
+# 9 of the Best Fictional Heroines
 
 I'm an avid reader and a lot of my heroines tend to be fictional heroines. They may not be real, but they're still wonderful, complicated, flawed and strong women. Because that's what makes a strongly written female character - not their super-strength or their ability to snag the leading man, but the things that make them seem human, those are the things that make them come alive to us. So, these represent a small selection of my fictional heroines.
 
@@ -68,18 +68,18 @@ There’s something wonderful about finding a fictional character you can truly 
 
 ## Related Posts
 
-- [inspirational movies for women](https://movies.allwomenstalk.com/biolographical-movies-about-inspiring-women/)
-- [best anime for teen girls](https://movies.allwomenstalk.com/amazing-anime-shows-teenage-girls-will-love/)
-- [funniest girl in the world](https://movies.allwomenstalk.com/funniest-women-on-tv-who-never-get-old/)
-- [protective animal mothers](https://parenting.allwomenstalk.com/truly-admirable-mothers-in-the-animal-kingdom/)
-- [actresses american](https://movies.allwomenstalk.com/actresses-who-inspire-us-to-be-different/)
 - [female serial killers in the 1800s](https://lifestyle.allwomenstalk.com/freakiest-female-serial-killers/)
 - [saturday night live armpits](https://celebs.allwomenstalk.com/hilarious-ladies-from-saturday-night-live/)
-- [iconic pin up girl](https://celebs.allwomenstalk.com/classic-hollywood-pin-up-girls-that-we-adore/)
 - [female 80s rock stars](https://music.allwomenstalk.com/amazing-rocker-chicks-from-the-80s/)
+- [protective animal mothers](https://parenting.allwomenstalk.com/truly-admirable-mothers-in-the-animal-kingdom/)
+- [best anime for teen girls](https://movies.allwomenstalk.com/amazing-anime-shows-teenage-girls-will-love/)
 - [movie character names female](https://movies.allwomenstalk.com/most-amazing-female-movie-characters/)
-- [9 Most Iconic Super Heroes ...](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [actresses american](https://movies.allwomenstalk.com/actresses-who-inspire-us-to-be-different/)
+- [iconic pin up girl](https://celebs.allwomenstalk.com/classic-hollywood-pin-up-girls-that-we-adore/)
+- [inspirational movies for women](https://movies.allwomenstalk.com/biolographical-movies-about-inspiring-women/)
+- [funniest girl in the world](https://movies.allwomenstalk.com/funniest-women-on-tv-who-never-get-old/)
+- [9 Most Iconic Super Heroes](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
 
 ## Site Information
 

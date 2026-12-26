@@ -1,12 +1,12 @@
 ---
-title: "7 Deepak Chopra Quotes to Make You Feel More Centered ..."
-description: "Be Happy; Let Go; The Power of Solitude; Love Yourself; Down with the Negative"
+title: "7 Deepak Chopra Quotes to Make You Feel More Centered"
+description: "When you think of spiritual teachers, you probably think of the Dalai Lama but the other name which has become synonymous with the modern day quest for…"
 url: "https://inspiration.allwomenstalk.com/deepak-chopra-quotes-to-make-you-feel-more-centered/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-02-22"
 ---
 
-# 7 Deepak Chopra Quotes to Make You Feel More Centered ...
+# 7 Deepak Chopra Quotes to Make You Feel More Centered
 
 When you think of spiritual teachers, you probably think of the Dalai Lama but the other name which has become synonymous with the modern day quest for spiritual enlightenment, is Deepak Chopra and there are some fabulous Deepak Chopra quotes to make you feel more centred. Deepak Chopra has written some great books such as "The Seven Spiritual Laws of Success", which I keep by my bedside and re-read when I need reminding about what is important in life. Here are some great Deepak Chopra quotes, which will make you feel uplifted and ready to tackle the day.
 
@@ -58,16 +58,16 @@ These are some of my favorite Deepak Chopra quotes and there are no many more. W
 
 - [a little help goes a long way](https://books.allwomenstalk.com/magnificent-quotes-from-charles-dickens/)
 - [stand firm quotes](https://inspiration.allwomenstalk.com/leadership-quotes-from-abraham-lincoln/)
-- [change is for the better quotes](https://inspiration.allwomenstalk.com/best-quotes-about-change/)
 - [robin williams.quotes](https://inspiration.allwomenstalk.com/epic-robin-williams-quotes-to-remember-him-by/)
+- [quotes about family and death](https://inspiration.allwomenstalk.com/calming-quotes-to-help-you-deal-with-the-death-of-a-loved-one/)
 - [maya angelou women quote](https://inspiration.allwomenstalk.com/uplifting-quotes-by-maya-angelou-for-women/)
 - [lifehack quotes](https://celebs.allwomenstalk.com/fabulous-quotes-from-lauren-bacall/)
-- [celebrity quotes short](https://beauty.allwomenstalk.com/inspiring-celebrity-quotes-about-beauty/)
-- [quotes about family and death](https://inspiration.allwomenstalk.com/calming-quotes-to-help-you-deal-with-the-death-of-a-loved-one/)
-- [quotes of khalil gibran](https://inspiration.allwomenstalk.com/poetic-khalil-gibran-quotes-about-life/)
 - [complacent relationship quotes](https://inspiration.allwomenstalk.com/best-quotes-to-help-you-cope-with-rejection/)
-- [8 Benefits of Meditation ...](https://allwomenstalk.com/8-benefits-of-meditation/)
-- [8 Ideas to Help You Meditate ...](https://health.allwomenstalk.com/ideas-to-help-you-meditate/)
+- [change is for the better quotes](https://inspiration.allwomenstalk.com/best-quotes-about-change/)
+- [celebrity quotes short](https://beauty.allwomenstalk.com/inspiring-celebrity-quotes-about-beauty/)
+- [quotes of khalil gibran](https://inspiration.allwomenstalk.com/poetic-khalil-gibran-quotes-about-life/)
+- [8 Benefits of Meditation](https://allwomenstalk.com/8-benefits-of-meditation/)
+- [8 Ideas to Help You Meditate](https://health.allwomenstalk.com/ideas-to-help-you-meditate/)
 
 ## Site Information
 

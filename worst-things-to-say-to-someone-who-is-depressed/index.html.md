@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Things to Say to Someone Who is Depressed ..."
-description: "“There Are so Many Things You Should Be Happy about”; “There Are People Who Feel Even Worse then You do”; “It’s All in Your Head!”"
+title: "7 Worst Things to Say to Someone Who is Depressed"
+description: "Since depression is one the most common affective disorders now days, you should consider the worst things to say to someone who is depressed."
 url: "https://inspiration.allwomenstalk.com/worst-things-to-say-to-someone-who-is-depressed/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Worst Things to Say to Someone Who is Depressed ...
+# 7 Worst Things to Say to Someone Who is Depressed
 
 Since depression is one the most common affective disorders now days, you should consider the worst things to say to someone who is depressed. You don’t want to hurt their feelings or make them feel even more miserable. Even though you think you are only trying to help (and I admire you for that), you should still pay attention to what you are saying. Despite your good intentions, you might still say a few inappropriate things that may offend the person you are trying to help. Here are some of the worst things to say to someone who is depressed.
 
@@ -46,18 +46,18 @@ _psychcentral.com_
 
 ## Related Posts
 
-- [my boyfriend reminds me of my brother](https://love.allwomenstalk.com/things-guys-hate-to-hear-from-their-girlfriends/)
-- [bad things to do to others](https://lifestyle.allwomenstalk.com/worst-things-people-do-when-trying-to-help-others/)
-- [kissing mistakes](https://love.allwomenstalk.com/mistakes-people-can-make-while-kissing/)
-- [piercing vocabulary](https://lifestyle.allwomenstalk.com/words-you-should-erase-from-your-vocabulary/)
-- [movies about flirting](https://love.allwomenstalk.com/worst-flirting-moves-that-just-dont-work-in-real-life/)
-- [what not to do at school](https://teen.allwomenstalk.com/things-to-avoid-doing-in-high-school-under-all-circumstances/)
-- [9 Things That Piss off Your Photographer ...](https://lifestyle.allwomenstalk.com/things-that-piss-off-your-photographer/)
-- [happiness is not something far away and unattainab...](https://inspiration.allwomenstalk.com/common-beliefs-of-unhappy-people-that-you-should-stay-far-away-from/)
 - [worst black friday](https://money.allwomenstalk.com/worst-things-to-buy-on-black-friday/)
+- [piercing vocabulary](https://lifestyle.allwomenstalk.com/words-you-should-erase-from-your-vocabulary/)
+- [bad things to do to others](https://lifestyle.allwomenstalk.com/worst-things-people-do-when-trying-to-help-others/)
+- [my boyfriend reminds me of my brother](https://love.allwomenstalk.com/things-guys-hate-to-hear-from-their-girlfriends/)
 - [results oriented resume](https://lifestyle.allwomenstalk.com/words-to-eliminate-from-your-resume/)
-- [12 Things You Can Say to Someone Suicidal or Depre...](https://health.allwomenstalk.com/12-things-you-can-say-to-someone-suicidal-or-depressed/)
-- [7 Inspirational Things from Me to Those Feeling Su...](https://allwomenstalk.com/7-inspirational-things-from-me-to-those-feeling-suicidal/)
+- [kissing mistakes](https://love.allwomenstalk.com/mistakes-people-can-make-while-kissing/)
+- [9 Things That Piss off Your Photographer](https://lifestyle.allwomenstalk.com/things-that-piss-off-your-photographer/)
+- [what not to do at school](https://teen.allwomenstalk.com/things-to-avoid-doing-in-high-school-under-all-circumstances/)
+- [happiness is not something far away and unattainable](https://inspiration.allwomenstalk.com/common-beliefs-of-unhappy-people-that-you-should-stay-far-away-from/)
+- [movies about flirting](https://love.allwomenstalk.com/worst-flirting-moves-that-just-dont-work-in-real-life/)
+- [12 Things You Can Say to Someone Suicidal or Depressed](https://health.allwomenstalk.com/12-things-you-can-say-to-someone-suicidal-or-depressed/)
+- [7 Inspirational Things from Me to Those Feeling Suicidal](https://allwomenstalk.com/7-inspirational-things-from-me-to-those-feeling-suicidal/)
 
 ## Site Information
 

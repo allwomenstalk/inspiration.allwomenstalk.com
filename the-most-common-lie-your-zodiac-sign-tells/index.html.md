@@ -1,12 +1,12 @@
 ---
-title: "The Most Common Lie Your Zodiac Sign Tells ..."
-description: "Aries; Taurus; Gemini; Cancer; Leo"
+title: "The Most Common Lie Your Zodiac Sign Tells"
+description: "Listen, we all tell a few lies sometimes."
 url: "https://inspiration.allwomenstalk.com/the-most-common-lie-your-zodiac-sign-tells/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-10-03"
 ---
 
-# The Most Common Lie Your Zodiac Sign Tells ...
+# The Most Common Lie Your Zodiac Sign Tells
 
 Listen, we all tell a few lies sometimes. I don’t mean big fat red ones, those are never recommended, but thin little white ones, the kinds of white lies that can just help you to live an easier and smoother life day to day ... those are totally fine! If you ever meet a person who tells you that they never lie, then you can be sure right then and there that they are lying to your face to begin with! In my opinion, as long as the fib isn’t ruining someone else’s life, then you’re fine! Here is **the most common lie your zodiac sign tells. **
 
@@ -86,7 +86,6 @@ This is you trying to be as diplomatic as possible when in reality you would do 
 
 - [best celebrity perfumes](https://perfumes.allwomenstalk.com/the-best-celebrity-perfume-for-your-zodiac-sign/)
 - [what should scorpio be for halloween](https://lifestyle.allwomenstalk.com/which-halloween-costume-you-should-wear-according-to-your-zodiac-sign/)
-- [zodiac signs comfort food](https://food.allwomenstalk.com/the-best-healthy-breakfast-for-your-zodiac-sign/)
 - [zodiac signs with deep voice](https://inspiration.allwomenstalk.com/how-you-sabotage-your-own-life-according-to-your-zodiac-sign/)
 - [zodiac signs as candy](https://food.allwomenstalk.com/the-best-halloween-candy-for-your-zodiac-sign/)
 - [melly zodiac sign](https://inspiration.allwomenstalk.com/the-meaning-of-life-according-to-your-zodiac-sign/)
@@ -94,8 +93,9 @@ This is you trying to be as diplomatic as possible when in reality you would do 
 - [is shopping a guilty pleasure](https://money.allwomenstalk.com/the-shopping-guilty-pleasure-of-your-zodiac-sign/)
 - [zodiac signs lips](https://lifestyle.allwomenstalk.com/the-kind-of-roommate-you-are-according-to-your-zodiac-sign/)
 - [how do leos flirt](https://love.allwomenstalk.com/signs-he-is-only-flirting-with-you-according-to-his-zodiac-sign/)
-- [The Most Common Relationship Mistakes Your Zodiac ...](https://love.allwomenstalk.com/the-most-common-relationship-mistakes-your-zodiac-makes/)
-- [How Your Zodiac Sign Knows You've Found 'the One' ...](https://love.allwomenstalk.com/how-your-zodiac-sign-knows-youve-found-the-one/)
+- [zodiac signs comfort food](https://food.allwomenstalk.com/the-best-healthy-breakfast-for-your-zodiac-sign/)
+- [The Most Common Relationship Mistakes Your Zodiac Makes](https://love.allwomenstalk.com/the-most-common-relationship-mistakes-your-zodiac-makes/)
+- [How Your Zodiac Sign Knows You've Found 'the One'](https://love.allwomenstalk.com/how-your-zodiac-sign-knows-youve-found-the-one/)
 
 ## Site Information
 

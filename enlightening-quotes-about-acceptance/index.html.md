@@ -1,12 +1,12 @@
 ---
-title: "Enlightening Quotes about Acceptance ..."
-description: "Misfortune; Happiness; Resignation; Joy; Peace and Consciousness"
+title: "Enlightening Quotes about Acceptance"
+description: "There are quotes about acceptance that can very helpful when you need to accept a difficult situation."
 url: "https://inspiration.allwomenstalk.com/enlightening-quotes-about-acceptance/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# Enlightening Quotes about Acceptance ...
+# Enlightening Quotes about Acceptance
 
 There are quotes about acceptance that can very helpful when you need to accept a difficult situation. It can be very tempting to try and change or improve something; however, sometimes change isn’t possible. Several years ago I faced a very debilitating injury, which changed my life greatly. While I am better, I have had to accept that I can no longer do ballet, and I can’t change that. I found that when I finally accepted that my body won’t let me do ballet anymore, a great weight was lifted. As challenging as acceptance can be, it can be quite liberating. Reading these quotes about acceptance might help you reconcile something you can’t change with a little more ease.
 
@@ -50,14 +50,14 @@ Acceptance is something that is challenging to face. Yet, if you face the challe
 - [jane austen quote](https://books.allwomenstalk.com/expressive-quotes-from-jane-austen/)
 - [divergent tris quotes](https://inspiration.allwomenstalk.com/moving-quotes-from-divergent/)
 - [see you in the future quotes](https://inspiration.allwomenstalk.com/quotes-about-the-future-to-help-you-stop-dwelling-on-the-past/)
-- [anger buddha](https://inspiration.allwomenstalk.com/enlightening-words-of-wisdom-from-buddha/)
 - [quotes body confidence](https://teen.allwomenstalk.com/quotes-on-body-image-every-teen-should-know/)
 - [celebrities last words](https://celebs.allwomenstalk.com/last-words-from-famous-people/)
 - [great life lessons quotes](https://celebs.allwomenstalk.com/quotes-by-hilary-duff-that-teach-great-life-lessons/)
 - [when you feel humiliated](https://inspiration.allwomenstalk.com/fantastic-quotes-from-diane-von-furstenberg/)
 - [ayn rand atlas shrugged quotes](https://inspiration.allwomenstalk.com/ayn-rand-quotes-to-inspire-your-inner-objectivist/)
-- [9 Inspirational Quotes to Help Build Your Self-Est...](https://inspiration.allwomenstalk.com/inspirational-quotes-to-help-build-your-self-esteem/)
-- [11 Uplifting Quotes to Make You Feel Better ...](https://inspiration.allwomenstalk.com/uplifting-quotes-to-make-you-feel-better/)
+- [anger buddha](https://inspiration.allwomenstalk.com/enlightening-words-of-wisdom-from-buddha/)
+- [9 Inspirational Quotes to Help Build Your Self-Esteem](https://inspiration.allwomenstalk.com/inspirational-quotes-to-help-build-your-self-esteem/)
+- [11 Uplifting Quotes to Make You Feel Better](https://inspiration.allwomenstalk.com/uplifting-quotes-to-make-you-feel-better/)
 
 ## Site Information
 

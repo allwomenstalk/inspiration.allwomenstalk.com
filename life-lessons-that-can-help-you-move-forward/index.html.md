@@ -1,12 +1,12 @@
 ---
-title: "7 Life Lessons That Can Help You Move Forward ..."
-description: "Invest in Yourself; You Are Your Biggest Competition; Networking/Meeting New People Can Be Energizing; Fail is Not a Four Letter Word; One Day at a Time"
+title: "7 Life Lessons That Can Help You Move Forward"
+description: "If you are feeling down and can't find the strength to carry on, perhaps these life lessons by guest contributor Anndi McAfee can help!"
 url: "https://inspiration.allwomenstalk.com/life-lessons-that-can-help-you-move-forward/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Life Lessons That Can Help You Move Forward ...
+# 7 Life Lessons That Can Help You Move Forward
 
 If you are feeling down and can't find the strength to carry on, perhaps these life lessons by guest contributor Anndi McAfee can help!
 
@@ -48,18 +48,18 @@ So there you have it! My most difficult lessons learned so far. Life is a journe
 
 ## Related Posts
 
-- [how to keep your life private on social media](https://lifestyle.allwomenstalk.com/parts-of-your-life-to-keep-private-and-off-social-media/)
-- [what does it mean when it feels like you've known ...](https://lifestyle.allwomenstalk.com/things-that-happen-when-youve-known-someone-forever/)
-- [websites to learn new skills](https://lifestyle.allwomenstalk.com/websites-that-will-teach-you-valuable-life-skills/)
-- [how achieve your dreams](https://inspiration.allwomenstalk.com/things-standing-in-the-way-of-achieving-your-dreams/)
-- [habits people have](https://lifestyle.allwomenstalk.com/habits-that-most-people-have/)
-- [what's art therapy](https://health.allwomenstalk.com/interesting-things-to-know-about-art-therapy/)
-- [gordon ramsay meal kits](https://food.allwomenstalk.com/things-to-learn-from-gordon-ramsay/)
 - [anger management lessons](https://inspiration.allwomenstalk.com/extremely-important-anger-management-lessons-no-one-should-miss/)
+- [websites to learn new skills](https://lifestyle.allwomenstalk.com/websites-that-will-teach-you-valuable-life-skills/)
+- [how to keep your life private on social media](https://lifestyle.allwomenstalk.com/parts-of-your-life-to-keep-private-and-off-social-media/)
+- [what's art therapy](https://health.allwomenstalk.com/interesting-things-to-know-about-art-therapy/)
+- [• was the first known greek scientist • believed all matter came from water • believed the earth floated on water • believed earthquakes were caused when from waves in the ocean • formed mathematical theories that became the basis of theorems in geometry • predicted a solar eclipse in 585 bc • recognized the value of using the constellation ursa minor instead of ursa major to navigate which of the following ancient greek philosophers is described in the box above?](https://lifestyle.allwomenstalk.com/philosophers-from-ancient-history-that-we-still-talk-about-today/)
+- [what does it mean when it feels like you've known someone forever](https://lifestyle.allwomenstalk.com/things-that-happen-when-youve-known-someone-forever/)
+- [how achieve your dreams](https://inspiration.allwomenstalk.com/things-standing-in-the-way-of-achieving-your-dreams/)
 - [cristina yang aesthetic](https://movies.allwomenstalk.com/important-life-lessons-from-cristina-yang/)
-- [• was the first known greek scientist • believed a...](https://lifestyle.allwomenstalk.com/philosophers-from-ancient-history-that-we-still-talk-about-today/)
-- [7 Tips to Help You Reach Your Goals ...](https://lifestyle.allwomenstalk.com/tips-to-help-you-reach-your-goals/)
-- [7 Little Ways to Start Changing Your Life ...](https://inspiration.allwomenstalk.com/little-ways-to-start-changing-your-life/)
+- [gordon ramsay meal kits](https://food.allwomenstalk.com/things-to-learn-from-gordon-ramsay/)
+- [habits people have](https://lifestyle.allwomenstalk.com/habits-that-most-people-have/)
+- [7 Tips to Help You Reach Your Goals](https://lifestyle.allwomenstalk.com/tips-to-help-you-reach-your-goals/)
+- [7 Little Ways to Start Changing Your Life](https://inspiration.allwomenstalk.com/little-ways-to-start-changing-your-life/)
 
 ## Site Information
 

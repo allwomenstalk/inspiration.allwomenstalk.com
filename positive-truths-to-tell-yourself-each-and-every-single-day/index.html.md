@@ -1,12 +1,12 @@
 ---
-title: "7 Positive Truths to Tell Yourself Each and Every Single Day ..."
-description: "You Are Worthy of Love; You Are Worth Fighting for; You’re Not Supposed to Be Perfect; You Deserve to Be Happy; You Can’t Hide from the Truth"
+title: "7 Positive Truths to Tell Yourself Each and Every Single Day"
+description: "Certain truths to tell yourself at the beginning and end of each day can keep you honest, motivated and at peace more than anyone else's perception of…"
 url: "https://inspiration.allwomenstalk.com/positive-truths-to-tell-yourself-each-and-every-single-day/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-11-21"
 ---
 
-# 7 Positive Truths to Tell Yourself Each and Every Single Day ...
+# 7 Positive Truths to Tell Yourself Each and Every Single Day
 
 Certain truths to tell yourself at the beginning and end of each day can keep you honest, motivated and at peace more than anyone else's perception of you ever will. I used to live under the imprisonment of living in perfection for others. I couldn't find my own truth, but once I freed myself from the pain of living to please everyone but myself, I found more happiness than I've ever known, and have better relationships with other people. No one can change your life but you, and no one can change the way you perceive yourself, except you. Other people may affect how we look at ourselves, and what we tell ourselves about life and our worth, but we shouldn’t let those voices overshadow our own. Be sure before you let anyone change how you feel about yourself, that you take a look at these simple truths to tell yourself each day that can keep you content far beyond what anyone else deems you are worth.
 
@@ -42,18 +42,18 @@ Being honest with yourself is important, but there are other truths to tell your
 
 ## Related Posts
 
+- [techniques to improve emotional intelligence](https://inspiration.allwomenstalk.com/extremely-efficient-tips-to-improve-your-emotional-intelligence/)
 - [dulce candy 87](https://lifestyle.allwomenstalk.com/tips-for-taking-notes-thatll-change-your-life/)
-- [leave yesterday behind](https://lifestyle.allwomenstalk.com/ways-to-jumpstart-your-day-and-leave-yesterday-behind/)
 - [principles and practice of yoga](https://fitness.allwomenstalk.com/principles-of-yoga-that-can-make-you-a-better-person/)
 - [how to make yourself more productive](https://inspiration.allwomenstalk.com/useful-ways-to-make-yourself-more-productive/)
-- [how to be quick in everything](https://lifestyle.allwomenstalk.com/easy-ways-to-be-better-at-everything/)
 - [how to improve as a person](https://inspiration.allwomenstalk.com/best-ways-to-improve-yourself-as-a-person/)
-- [weight loss vision board ideas](https://lifestyle.allwomenstalk.com/steps-to-creating-your-perfect-vision-board/)
-- [techniques to improve emotional intelligence](https://inspiration.allwomenstalk.com/extremely-efficient-tips-to-improve-your-emotional-intelligence/)
 - [keep the memories alive](https://lifestyle.allwomenstalk.com/effective-ways-to-keep-your-memories-alive/)
 - [how to start your day off right](https://inspiration.allwomenstalk.com/ways-to-start-your-day-off-right/)
-- [10 Things You Should do Every Day ...](https://allwomenstalk.com/10-things-you-should-do-every-day/)
-- [8 Things You Should Say to Yourself Each Morning ....](https://lifestyle.allwomenstalk.com/things-you-should-say-to-yourself-each-morning/)
+- [leave yesterday behind](https://lifestyle.allwomenstalk.com/ways-to-jumpstart-your-day-and-leave-yesterday-behind/)
+- [weight loss vision board ideas](https://lifestyle.allwomenstalk.com/steps-to-creating-your-perfect-vision-board/)
+- [how to be quick in everything](https://lifestyle.allwomenstalk.com/easy-ways-to-be-better-at-everything/)
+- [10 Things You Should do Every Day](https://allwomenstalk.com/10-things-you-should-do-every-day/)
+- [8 Things You Should Say to Yourself Each Morning](https://lifestyle.allwomenstalk.com/things-you-should-say-to-yourself-each-morning/)
 
 ## Site Information
 

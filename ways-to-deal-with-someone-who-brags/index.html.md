@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Deal with Someone Who Brags ..."
-description: "Back Away; Vent to Others; Say Something Non-committal; Change the Subject; Give Them a Reality Check"
+title: "7 Ways to Deal with Someone Who Brags"
+description: "If you are looking for ways to deal with someone who brags, this article can offer you some ideas."
 url: "https://inspiration.allwomenstalk.com/ways-to-deal-with-someone-who-brags/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 7 Ways to Deal with Someone Who Brags ...
+# 7 Ways to Deal with Someone Who Brags
 
 If you are looking for ways to deal with someone who brags, this article can offer you some ideas. It can be very frustrating when you are in a situation where you have to deal with a person like that. These are some strategies that can assist you. You can use one or all of these ways to deal with someone who brags.
 
@@ -42,18 +42,18 @@ Dealing with someone who brags can be difficult. What are your tips for this sit
 
 ## Related Posts
 
-- [how to tell a lender no](https://money.allwomenstalk.com/ways-to-politely-turn-down-requests-for-money/)
 - [how to deal with a backstabbing friend](https://inspiration.allwomenstalk.com/tips-on-how-to-deal-with-a-backstabbing-friend/)
-- [receive a compliment](https://inspiration.allwomenstalk.com/dos-and-donts-to-remember-when-you-receive-a-compliment/)
-- [how to tame a brat over text](https://inspiration.allwomenstalk.com/tips-on-how-to-deal-with-a-bratty-friend/)
-- [when family turns against you](https://teen.allwomenstalk.com/ways-to-cope-if-your-friend-turns-against-you/)
-- [quotes memory friendship](https://lifestyle.allwomenstalk.com/critical-things-to-remember-when-you-end-a-friendship/)
-- [being judged by family](https://lifestyle.allwomenstalk.com/ways-to-cope-with-critical-family-members/)
-- [jocelyn peck](https://lifestyle.allwomenstalk.com/tips-for-when-people-make-fun-of-you-for-not-partying/)
-- [nurturing friendship](https://inspiration.allwomenstalk.com/ways-to-nurture-friendships-that-you-should-consider/)
 - [socially awkward situations](https://lifestyle.allwomenstalk.com/socially-awkward-situations-everyone-goes-through-and-how-to-handle-them/)
-- [7 Ways to Handle an Insult ...](https://lifestyle.allwomenstalk.com/ways-to-handle-an-insult/)
-- [7 Ways to Deal with Snobby People ...](https://allwomenstalk.com/7-ways-to-deal-with-snobby-people/)
+- [how to tell a lender no](https://money.allwomenstalk.com/ways-to-politely-turn-down-requests-for-money/)
+- [how to tame a brat over text](https://inspiration.allwomenstalk.com/tips-on-how-to-deal-with-a-bratty-friend/)
+- [jocelyn peck](https://lifestyle.allwomenstalk.com/tips-for-when-people-make-fun-of-you-for-not-partying/)
+- [being judged by family](https://lifestyle.allwomenstalk.com/ways-to-cope-with-critical-family-members/)
+- [nurturing friendship](https://inspiration.allwomenstalk.com/ways-to-nurture-friendships-that-you-should-consider/)
+- [receive a compliment](https://inspiration.allwomenstalk.com/dos-and-donts-to-remember-when-you-receive-a-compliment/)
+- [quotes memory friendship](https://lifestyle.allwomenstalk.com/critical-things-to-remember-when-you-end-a-friendship/)
+- [when family turns against you](https://teen.allwomenstalk.com/ways-to-cope-if-your-friend-turns-against-you/)
+- [7 Ways to Handle an Insult](https://lifestyle.allwomenstalk.com/ways-to-handle-an-insult/)
+- [7 Ways to Deal with Snobby People](https://allwomenstalk.com/7-ways-to-deal-with-snobby-people/)
 
 ## Site Information
 

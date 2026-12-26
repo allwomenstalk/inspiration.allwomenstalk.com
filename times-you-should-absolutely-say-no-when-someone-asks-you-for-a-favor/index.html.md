@@ -1,12 +1,12 @@
 ---
-title: "5 Times You Should Absolutely Say No when Someone Asks You for a Favor ..."
-description: "Change of Plans; Short Notice; Uncomfortable; Overwhelmed; Resentment"
+title: "5 Times You Should Absolutely Say No when Someone Asks You for a Favor"
+description: "If you are anything like me, then you are always the first person to offer help to someone in need."
 url: "https://inspiration.allwomenstalk.com/times-you-should-absolutely-say-no-when-someone-asks-you-for-a-favor/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2019-02-24"
 ---
 
-# 5 Times You Should Absolutely Say No when Someone Asks You for a Favor ...
+# 5 Times You Should Absolutely Say No when Someone Asks You for a Favor
 
 If you are anything like me, then you are always the first person to offer help to someone in need. The thing is, though, there is a big difference between offering your support on your own and feeling like you need to say yes to someone that you don’t actually feel good about. Doing a favor is one of the most rewarding and natural things in the world, but only when it feels right. Here are five **times when you should say no when someone asks you for a favor**.
 
@@ -32,18 +32,18 @@ If doing this favor for one friend is going to lead to some sort of problem or r
 
 ## Related Posts
 
-- [10+ Critical Don'ts to Avoid when Arguing ...](https://allwomenstalk.com/10-critical-donts-to-avoid-when-arguing/)
-- [ts seductive](https://allwomenstalk.com/5-donts-when-girl-talking/)
-- [Don't Say It! Top Ten Lines a Woman Should Never H...](https://allwomenstalk.com/top-ten-lines-a-woman-should-never-hear-from-you/)
-- [What Not to Party: Don't Pretend to like Something](https://allwomenstalk.com/what-not-to-party-dont-pretend-to-like-something/)
-- [not late party](https://allwomenstalk.com/what-not-to-party-dont-come-too-late/)
-- [What Not to Party: Showing up Early](https://allwomenstalk.com/what-not-to-party-showing-up-early/)
-- [10 Foods to Never Put in Your Mouth ...](https://allwomenstalk.com/10-foods-to-never-put-in-your-mouth/)
-- [12 Bad Habits You Should Break Right Now ...](https://allwomenstalk.com/12-bad-habits-you-should-break-right-now/)
 - [to take advice](https://inspiration.allwomenstalk.com/types-of-people-you-shouldnt-take-advice-from/)
-- [Zip It! Top 10 Things That You Shouldn’t Say to Hi...](https://allwomenstalk.com/zip-it-top-10-things-that-you-shouldnt-say-to-him/)
-- [5 Ways to Stop Talking about Yourself ...](https://lifestyle.allwomenstalk.com/ways-to-stop-talking-about-yourself/)
-- [10 Things You Should Never Admit to Anyone ...](https://allwomenstalk.com/10-things-you-should-never-admit-to-anyone/)
+- [What Not to Party: Showing up Early](https://allwomenstalk.com/what-not-to-party-showing-up-early/)
+- [not late party](https://allwomenstalk.com/what-not-to-party-dont-come-too-late/)
+- [What Not to Party: Don't Pretend to like Something](https://allwomenstalk.com/what-not-to-party-dont-pretend-to-like-something/)
+- [Don't Say It! Top Ten Lines a Woman Should Never Hear from You](https://allwomenstalk.com/top-ten-lines-a-woman-should-never-hear-from-you/)
+- [Zip It! Top 10 Things That You Shouldn’t Say to Him](https://allwomenstalk.com/zip-it-top-10-things-that-you-shouldnt-say-to-him/)
+- [10+ Critical Don'ts to Avoid when Arguing](https://allwomenstalk.com/10-critical-donts-to-avoid-when-arguing/)
+- [ts seductive](https://allwomenstalk.com/5-donts-when-girl-talking/)
+- [12 Bad Habits You Should Break Right Now](https://allwomenstalk.com/12-bad-habits-you-should-break-right-now/)
+- [10 Foods to Never Put in Your Mouth](https://allwomenstalk.com/10-foods-to-never-put-in-your-mouth/)
+- [5 Ways to Stop Talking about Yourself](https://lifestyle.allwomenstalk.com/ways-to-stop-talking-about-yourself/)
+- [10 Things You Should Never Admit to Anyone](https://allwomenstalk.com/10-things-you-should-never-admit-to-anyone/)
 
 ## Site Information
 

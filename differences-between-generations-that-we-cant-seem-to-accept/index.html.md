@@ -1,12 +1,12 @@
 ---
-title: "7 Differences between Generations That We Can't Seem to Accept ..."
-description: "Social Media; Self-expression; Trends; Rights; Our Parents Are People Too"
+title: "7 Differences between Generations That We Can't Seem to Accept"
+description: "Our society faces differences between generations that are a part of life that no one seems to accept or acknowledge."
 url: "https://inspiration.allwomenstalk.com/differences-between-generations-that-we-cant-seem-to-accept/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Differences between Generations That We Can't Seem to Accept ...
+# 7 Differences between Generations That We Can't Seem to Accept
 
 Our society faces differences between generations that are a part of life that no one seems to accept or acknowledge. I work a lot with children under 4 years old and I can see how the world they are growing into is different from the one I experienced at their same age. What's more, I find that while talking with older generations can provide insight and realization, it also highlights differences between generations that I can't ignore. These are a few of the things I have observed over the years.
 
@@ -44,16 +44,16 @@ Although there are many differences between generations, there are similarities 
 
 - [not a teen anymore](https://teen.allwomenstalk.com/things-not-to-stress-about-anymore/)
 - [how to stop telling yourself negative things](https://inspiration.allwomenstalk.com/things-to-stop-telling-yourself-if-you-want-to-be-successful/)
+- [money is the only thing that matters](https://money.allwomenstalk.com/things-that-matter-more-than-money/)
+- [navigating your 20s](https://lifestyle.allwomenstalk.com/things-to-know-about-your-20s/)
+- [kohlbergs stages of moral development](https://lifestyle.allwomenstalk.com/things-you-need-to-know-about-kohlbergs-stages-of-moral-development/)
+- [what you think is what you say what you say is what you do](https://inspiration.allwomenstalk.com/tips-for-how-to-stop-saying-everything-you-think/)
+- [what kind of lesson can we learn from mother earth](https://inspiration.allwomenstalk.com/things-mother-nature-can-teach-us/)
+- [qualities to become a model](https://teen.allwomenstalk.com/characteristics-to-look-for-in-a-role-model/)
 - [happy things to think about](https://inspiration.allwomenstalk.com/things-you-think-will-make-you-happy-but-wont/)
 - [things that you can't control](https://lifestyle.allwomenstalk.com/things-that-control-our-lives-on-a-daily-basis/)
-- [money is the only thing that matters](https://money.allwomenstalk.com/things-that-matter-more-than-money/)
-- [qualities to become a model](https://teen.allwomenstalk.com/characteristics-to-look-for-in-a-role-model/)
-- [what kind of lesson can we learn from mother earth](https://inspiration.allwomenstalk.com/things-mother-nature-can-teach-us/)
-- [kohlbergs stages of moral development](https://lifestyle.allwomenstalk.com/things-you-need-to-know-about-kohlbergs-stages-of-moral-development/)
-- [navigating your 20s](https://lifestyle.allwomenstalk.com/things-to-know-about-your-20s/)
-- [what you think is what you say what you say is wha...](https://inspiration.allwomenstalk.com/tips-for-how-to-stop-saying-everything-you-think/)
-- [7 Predictions That Might Come True ...](https://lifestyle.allwomenstalk.com/predictions-that-might-come-true/)
-- [7 Non-Cultural Stereotypes ...](https://allwomenstalk.com/7-non-cultural-stereotypes/)
+- [7 Predictions That Might Come True](https://lifestyle.allwomenstalk.com/predictions-that-might-come-true/)
+- [7 Non-Cultural Stereotypes](https://allwomenstalk.com/7-non-cultural-stereotypes/)
 
 ## Site Information
 

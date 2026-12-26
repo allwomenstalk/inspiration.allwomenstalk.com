@@ -1,12 +1,12 @@
 ---
-title: "11 Literary Quotes to Inspire Your New Year ..."
-description: "Fear Doesn’t Shut You down; Never Give up Longing; Life Doesn’t Stop; Can’t Go Back; Tomorrow is Fresh"
+title: "11 Literary Quotes to Inspire Your New Year"
+description: "The New Year is here, curlfriends! What better way to help kick-start the positive days ahead than by reading a few lovely quotes from literature?"
 url: "https://inspiration.allwomenstalk.com/literary-quotes-to-inspire-your-new-year/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 11 Literary Quotes to Inspire Your New Year ...
+# 11 Literary Quotes to Inspire Your New Year
 
 The New Year is here, curlfriends! What better way to help kick-start the positive days ahead than by reading a few lovely quotes from literature? We love positive, inspirational messages; they bring happiness when we need it and help re-frame our outlook when we need that, too. Life is beautiful and you are work of art. Here’s to making this New Year great!
 
@@ -81,18 +81,18 @@ These are just a few quotes from some famous works we love. Hopefully, you found
 
 ## Related Posts
 
-- [life lessons speech](https://inspiration.allwomenstalk.com/great-speeches-that-will-teach-you-valuable-life-lessons/)
-- [classy or trashy](https://inspiration.allwomenstalk.com/quotes-to-keep-you-classy-sassy-but-never-trashy/)
-- [universe positive quotes](https://inspiration.allwomenstalk.com/inspiring-quotes-about-the-universe/)
-- [words to describe a confident person](https://inspiration.allwomenstalk.com/powerful-words-that-confident-people-always-use/)
-- [reciprocated love](https://love.allwomenstalk.com/beautiful-quotes-to-help-you-deal-with-unrequited-love/)
-- [a man need a woman quotes](https://inspiration.allwomenstalk.com/quotes-about-being-a-successful-woman-in-a-mans-world/)
 - [fashion best quotes](https://fashion.allwomenstalk.com/fashion-quotes-to-inspire-your-personal-style/)
+- [words to describe a confident person](https://inspiration.allwomenstalk.com/powerful-words-that-confident-people-always-use/)
+- [classy or trashy](https://inspiration.allwomenstalk.com/quotes-to-keep-you-classy-sassy-but-never-trashy/)
+- [life lessons speech](https://inspiration.allwomenstalk.com/great-speeches-that-will-teach-you-valuable-life-lessons/)
 - [famous quotes by chinese philosopher](https://inspiration.allwomenstalk.com/chinese-philosophical-quotes-to-help-celebrate-the-chinese-new-year/)
+- [nothing tastes as good as skinny feels original quote](https://weightloss.allwomenstalk.com/quotes-to-keep-you-inspired-on-your-weight-loss-journey/)
+- [a man need a woman quotes](https://inspiration.allwomenstalk.com/quotes-about-being-a-successful-woman-in-a-mans-world/)
+- [universe positive quotes](https://inspiration.allwomenstalk.com/inspiring-quotes-about-the-universe/)
 - [dream goals in life quotes](https://funny.allwomenstalk.com/silly-but-still-motivational-quotes-about-following-your-dreams/)
-- [nothing tastes as good as skinny feels original qu...](https://weightloss.allwomenstalk.com/quotes-to-keep-you-inspired-on-your-weight-loss-journey/)
-- [20 Most Amazing Quotes for Inspiration ...](https://lifestyle.allwomenstalk.com/most-amazing-quotes-for-inspiration/)
-- [11 Quotes to Live by ...](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
+- [reciprocated love](https://love.allwomenstalk.com/beautiful-quotes-to-help-you-deal-with-unrequited-love/)
+- [20 Most Amazing Quotes for Inspiration](https://lifestyle.allwomenstalk.com/most-amazing-quotes-for-inspiration/)
+- [11 Quotes to Live by](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Never Say These 17 Things to Women with a Full Figure ..."
-description: "“I'm Just Trying to Help You.”; “You're Just Curvy.”; “Why Can't You Be More like …”; “You're a Big Girl.”; “I Don't Have a Huge Problem with Big Girls.”"
+title: "Never Say These 17 Things to Women with a Full Figure"
+description: "I'm fat. It's not a big deal – to me."
 url: "https://inspiration.allwomenstalk.com/never-say-these-things-to-full-figured-women/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-03-14"
 ---
 
-# Never Say These 17 Things to Women with a Full Figure ...
+# Never Say These 17 Things to Women with a Full Figure
 
 I'm fat. It's not a big deal – to me. Big girls get a lot of flak, though. So do thin girls, I know that, but go check out Bye Felipe on Insta. Don't worry. I'll wait. See a pattern? A guy gets angry at a girl for rejecting him or ignoring him or taking too long to respond, and his immediate response is to call her fat and let her know she's not attractive anyway. It's still the go-to insult for women no matter what their size. People call fat girls fat as if we didn't know that when we left the house. So on behalf of all my thick sisters, please, I beg of you – can you stop saying these things to full-figured women?
 
@@ -116,18 +116,18 @@ Full-figured women are beautiful – all women are beautiful, regardless of size
 
 ## Related Posts
 
-- [zip mouth gif](https://love.allwomenstalk.com/things-to-keep-to-yourself-when-talking-to-a-bisexual-girl/)
-- [17 Things You Should Never Say during Sex ...](https://love.allwomenstalk.com/things-you-should-never-say-during-sex/)
+- [17 Things You Should Never Say during Sex](https://love.allwomenstalk.com/things-you-should-never-say-during-sex/)
 - [things that happened in the 90s](https://lifestyle.allwomenstalk.com/things-that-were-acceptable-in-the-90s-but-arent-okay-today/)
+- [do guys like virgins?](https://love.allwomenstalk.com/things-guys-shouldnt-say-to-girls-who-are-virgins/)
+- [turn off the bedroom](https://love.allwomenstalk.com/totally-turn-off-things-that-guys-should-never-see-in-your-bedroom-seriously/)
+- [things to do to annoy someone](https://lifestyle.allwomenstalk.com/things-you-do-that-utterly-and-completely-annoy-people-around-you/)
 - [i dont owe you an explanation](https://inspiration.allwomenstalk.com/heres-the-1-5-things-you-dont-owe-anyone-ever/)
 - [did i turn him off](https://love.allwomenstalk.com/small-things-youre-saying-that-are-turning-him-off/)
-- [turn off the bedroom](https://love.allwomenstalk.com/totally-turn-off-things-that-guys-should-never-see-in-your-bedroom-seriously/)
-- [things to say to annoy your boyfriend](https://love.allwomenstalk.com/things-you-say-that-annoy-your-boyfriend/)
-- [things to do to annoy someone](https://lifestyle.allwomenstalk.com/things-you-do-that-utterly-and-completely-annoy-people-around-you/)
+- [zip mouth gif](https://love.allwomenstalk.com/things-to-keep-to-yourself-when-talking-to-a-bisexual-girl/)
 - [things that kill a relationship](https://love.allwomenstalk.com/things-that-kill-romance/)
-- [do guys like virgins?](https://love.allwomenstalk.com/things-guys-shouldnt-say-to-girls-who-are-virgins/)
-- [Top 7 Things to Never Say to Women ...](https://allwomenstalk.com/top-7-things-to-never-say-to-women/)
-- [15 Lies Women Tell Themselves ...](https://lifestyle.allwomenstalk.com/lies-women-tell-themselves/)
+- [things to say to annoy your boyfriend](https://love.allwomenstalk.com/things-you-say-that-annoy-your-boyfriend/)
+- [Top 7 Things to Never Say to Women](https://allwomenstalk.com/top-7-things-to-never-say-to-women/)
+- [15 Lies Women Tell Themselves](https://lifestyle.allwomenstalk.com/lies-women-tell-themselves/)
 
 ## Site Information
 

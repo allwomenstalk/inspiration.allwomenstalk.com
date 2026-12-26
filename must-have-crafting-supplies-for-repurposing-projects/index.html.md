@@ -1,12 +1,12 @@
 ---
-title: "7 Must-Have Crafting Supplies for Repurposing Projects ..."
-description: "Mod Podge; The X-Acto Knife; A Crafting Brush Set; A Hot Glue Gun; Acrylic Sealer"
+title: "7 Must-Have Crafting Supplies for Repurposing Projects"
+description: "If you’re a new crafter, inspired by DIY magazine articles and the infinite possibilities of Pinterest, then you need to know all about the must-have…"
 url: "https://inspiration.allwomenstalk.com/must-have-crafting-supplies-for-repurposing-projects/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 7 Must\-Have Crafting Supplies for Repurposing Projects ...
+# 7 Must\-Have Crafting Supplies for Repurposing Projects
 
 If you’re a new crafter, inspired by DIY magazine articles and the infinite possibilities of Pinterest, then you need to know all about the must-have crafting supplies to get you started. While the tools and materials may vary from project to project, these are the very basics that all crafters should keep readily available. So if you’re pumped to start a repurposing project that’s caught your eye, these must-have crafting supplies should be on your shopping list.
 
@@ -54,18 +54,18 @@ Successfully completing any project means preparation. If you have the tools and
 
 ## Related Posts
 
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [7 Trendy Crafts to Try ...](https://allwomenstalk.com/7-trendy-crafts-to-try/)
-- [5 Fantastic Crafty Ideas ...](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
-- [8 Gorgeous Arts and Crafts Supplies ...](https://allwomenstalk.com/8-gorgeous-arts-and-crafts-supplies/)
-- [7 DIY Home Decor Projects ...](https://allwomenstalk.com/7-diy-home-decor-projects/)
-- [7 Essential Scrapbooking Tools ...](https://allwomenstalk.com/essential-scrapbooking-tools/)
-- [7 DIY Projects for Mommies ...](https://diy.allwomenstalk.com/diy-projects-for-mommies/)
-- [7 Recycled Craft Ideas ...](https://diy.allwomenstalk.com/recycled-craft-ideas/)
-- [7 Fashion Crafts for Teens ...](https://diy.allwomenstalk.com/fashion-crafts-for-teens/)
-- [7 Simple DIY Projects for Beginners ...](https://diy.allwomenstalk.com/simple-diy-projects-for-beginners/)
-- [7 Wonderfully Easy Craft Projects Anyone Could Try...](https://lifestyle.allwomenstalk.com/easy-craft-projects/)
-- [7 Delightful Dollar Store Crafts to Try Now ...](https://diy.allwomenstalk.com/dollar-store-crafts/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [7 Trendy Crafts to Try](https://allwomenstalk.com/7-trendy-crafts-to-try/)
+- [5 Fantastic Crafty Ideas](https://allwomenstalk.com/5-fantastic-crafty-ideas/)
+- [8 Gorgeous Arts and Crafts Supplies](https://allwomenstalk.com/8-gorgeous-arts-and-crafts-supplies/)
+- [7 DIY Home Decor Projects](https://allwomenstalk.com/7-diy-home-decor-projects/)
+- [7 Essential Scrapbooking Tools](https://allwomenstalk.com/essential-scrapbooking-tools/)
+- [7 DIY Projects for Mommies](https://diy.allwomenstalk.com/diy-projects-for-mommies/)
+- [7 Recycled Craft Ideas](https://diy.allwomenstalk.com/recycled-craft-ideas/)
+- [7 Fashion Crafts for Teens](https://diy.allwomenstalk.com/fashion-crafts-for-teens/)
+- [7 Simple DIY Projects for Beginners](https://diy.allwomenstalk.com/simple-diy-projects-for-beginners/)
+- [7 Wonderfully Easy Craft Projects Anyone Could Try](https://lifestyle.allwomenstalk.com/easy-craft-projects/)
+- [7 Delightful Dollar Store Crafts to Try Now](https://diy.allwomenstalk.com/dollar-store-crafts/)
 
 ## Site Information
 

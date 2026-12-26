@@ -1,12 +1,12 @@
 ---
-title: "10 Little Things in Life to Appreciate ..."
-description: "Laughter; Hugs and Kisses; Sunshine; Eating Dessert; Holding a Baby"
+title: "10 Little Things in Life to Appreciate"
+description: "I wanted to share a few little things in life to appreciate."
 url: "https://inspiration.allwomenstalk.com/little-things-in-life-to-appreciate/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-06-06"
 ---
 
-# 10 Little Things in Life to Appreciate ...
+# 10 Little Things in Life to Appreciate
 
 I wanted to share a few little things in life to appreciate. So often we get too caught up in the hustle and bustle of everyday life, and forget to take time to appreciate the little things. Here is a reminder for a few small things in life to appreciate!
 
@@ -54,18 +54,18 @@ The little things in life can be easy to take for granted, but I hope this list 
 
 ## Related Posts
 
-- [someone who is always right](https://parenting.allwomenstalk.com/things-my-dad-is-always-right-about/)
+- [geeky glasses meaning](https://lifestyle.allwomenstalk.com/perks-of-being-a-nerd/)
 - [question about decision making](https://inspiration.allwomenstalk.com/questions-to-ask-yourself-before-making-a-major-decision/)
+- [someone who is always right](https://parenting.allwomenstalk.com/things-my-dad-is-always-right-about/)
+- [never take for granted quotes](https://inspiration.allwomenstalk.com/things-you-should-never-take-for-granted/)
+- [how to restore your faith in humanity](https://inspiration.allwomenstalk.com/things-that-will-restore-your-faith-in-humanity/)
 - [movies like clueless](https://movies.allwomenstalk.com/lessons-clueless-taught-me/)
 - [creative talents decoupage paper](https://diy.allwomenstalk.com/things-i-learned-from-pinterest/)
-- [how to restore your faith in humanity](https://inspiration.allwomenstalk.com/things-that-will-restore-your-faith-in-humanity/)
-- [never take for granted quotes](https://inspiration.allwomenstalk.com/things-you-should-never-take-for-granted/)
 - [should i speak up or let it go](https://inspiration.allwomenstalk.com/times-you-should-speak-up/)
-- [lessons](https://movies.allwomenstalk.com/lessons-i-learned-from-buffy-the-vampire-slayer/)
-- [geeky glasses meaning](https://lifestyle.allwomenstalk.com/perks-of-being-a-nerd/)
 - [truths for kids](https://parenting.allwomenstalk.com/adult-truths-that-kids-never-believe/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
-- [10 Things That Will Make You Happy ...](https://allwomenstalk.com/10-things-that-will-make-you-happy/)
+- [lessons](https://movies.allwomenstalk.com/lessons-i-learned-from-buffy-the-vampire-slayer/)
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [10 Things That Will Make You Happy](https://allwomenstalk.com/10-things-that-will-make-you-happy/)
 
 ## Site Information
 

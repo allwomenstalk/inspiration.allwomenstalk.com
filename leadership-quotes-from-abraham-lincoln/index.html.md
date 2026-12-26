@@ -1,12 +1,12 @@
 ---
-title: "Inspiring Quotes about Leadership from Abraham Lincoln ..."
-description: "Responsibility; Commitment; Whatever You Are; Stand Firm; Sharpening the Axe"
+title: "Inspiring Quotes about Leadership from Abraham Lincoln"
+description: "The seven leadership quotes from Abraham Lincoln that you will read in this list are not even one percent of his collected nuggets of wisdom that leaders…"
 url: "https://inspiration.allwomenstalk.com/leadership-quotes-from-abraham-lincoln/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# Inspiring Quotes about Leadership from Abraham Lincoln ...
+# Inspiring Quotes about Leadership from Abraham Lincoln
 
 The seven leadership quotes from Abraham Lincoln that you will read in this list are not even one percent of his collected nuggets of wisdom that leaders should be reading and drawing inspiration from. But I chose these quotes from Abraham Lincoln because at some points in my life, they provided me with the perspective and motivation as I worked on being a leader in my professional endeavors and in my own home. Here are seven quotes from America’s 16th President:
 
@@ -56,18 +56,18 @@ What’s your favorite line from Abraham Lincoln? Go ahead and share it!
 
 ## Related Posts
 
-- [complacent relationship quotes](https://inspiration.allwomenstalk.com/best-quotes-to-help-you-cope-with-rejection/)
+- [robin williams.quotes](https://inspiration.allwomenstalk.com/epic-robin-williams-quotes-to-remember-him-by/)
 - [quotes about family and death](https://inspiration.allwomenstalk.com/calming-quotes-to-help-you-deal-with-the-death-of-a-loved-one/)
+- [maya angelou women quote](https://inspiration.allwomenstalk.com/uplifting-quotes-by-maya-angelou-for-women/)
+- [lifehack quotes](https://celebs.allwomenstalk.com/fabulous-quotes-from-lauren-bacall/)
+- [complacent relationship quotes](https://inspiration.allwomenstalk.com/best-quotes-to-help-you-cope-with-rejection/)
+- [change is for the better quotes](https://inspiration.allwomenstalk.com/best-quotes-about-change/)
+- [celebrity quotes short](https://beauty.allwomenstalk.com/inspiring-celebrity-quotes-about-beauty/)
 - [quotes of khalil gibran](https://inspiration.allwomenstalk.com/poetic-khalil-gibran-quotes-about-life/)
 - [geraldine ferraro quotes](https://inspiration.allwomenstalk.com/wonderful-and-strong-quotes-about-feminism/)
 - [life is but a journey quote](https://inspiration.allwomenstalk.com/quotes-to-remind-you-that-life-is-a-journey/)
-- [robin williams.quotes](https://inspiration.allwomenstalk.com/epic-robin-williams-quotes-to-remember-him-by/)
-- [celebrity quotes short](https://beauty.allwomenstalk.com/inspiring-celebrity-quotes-about-beauty/)
-- [lifehack quotes](https://celebs.allwomenstalk.com/fabulous-quotes-from-lauren-bacall/)
-- [maya angelou women quote](https://inspiration.allwomenstalk.com/uplifting-quotes-by-maya-angelou-for-women/)
-- [change is for the better quotes](https://inspiration.allwomenstalk.com/best-quotes-about-change/)
-- [The Kaiser of Quotable Quotes ...](https://allwomenstalk.com/the-kaiser-of-quotable-quotes/)
-- [8 Tips for Becoming a True Leader ...](https://allwomenstalk.com/8-tips-for-becoming-a-true-leader/)
+- [The Kaiser of Quotable Quotes](https://allwomenstalk.com/the-kaiser-of-quotable-quotes/)
+- [8 Tips for Becoming a True Leader](https://allwomenstalk.com/8-tips-for-becoming-a-true-leader/)
 
 ## Site Information
 

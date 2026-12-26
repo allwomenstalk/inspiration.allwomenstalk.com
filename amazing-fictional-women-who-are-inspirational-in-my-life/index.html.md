@@ -1,12 +1,12 @@
 ---
-title: "9 Amazing Fictional Women Who Are Inspirational in My Life ..."
-description: "River Song - \"Doctor Who\"; Ethel Mertz - “I Love Lucy”; Lucy Ricardo - “I Love Lucy”; Peggy Olson - “Mad Men”; Doctor 'Bones' Brennan - \"Bones\""
+title: "9 Amazing Fictional Women Who Are Inspirational in My Life"
+description: "The representation of women in the media has been changing slowly but surely, leading to the creation of fictional women who are inspirational."
 url: "https://inspiration.allwomenstalk.com/amazing-fictional-women-who-are-inspirational-in-my-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Amazing Fictional Women Who Are Inspirational in My Life ...
+# 9 Amazing Fictional Women Who Are Inspirational in My Life
 
 The representation of women in the media has been changing slowly but surely, leading to the creation of fictional women who are inspirational. Thus far, the world of television has been heading in the right direction. Shows are being less objectifying in regard to how they portray female characters. Although TV networks have a long way to go before they successfully portray gender equality in a completely positive and non-degrading manner, these fictional women who are inspirational prove that the time is fast approaching.
 
@@ -68,18 +68,18 @@ The biggest pet peeve that I have is that some shows seem to cast female charact
 
 ## Related Posts
 
-- [bridezillas purple and zebra](https://wedding.allwomenstalk.com/well-known-bridezillas-and-their-superpowers/)
-- [top 10 disney princesses](https://movies.allwomenstalk.com/inspirational-and-heroic-disney-princesses-that-i-admire/)
-- [black female singers of the 60s](https://music.allwomenstalk.com/lovely-female-blues-singers-you-should-know/)
-- [disney princesses historically accurate](https://lifestyle.allwomenstalk.com/amazing-drawings-of-historically-accurate-disney-princesses/)
-- [most famous female poets](https://books.allwomenstalk.com/amazing-female-poets-i-love-to-read-again-and-again/)
-- [soroptimist clubs](https://travel.allwomenstalk.com/of-the-worlds-most-feminist-countries/)
 - [wear it to flaunt it.](https://fashion.allwomenstalk.com/women-who-wear-what-they-want-and-flaunt-it/)
+- [black female singers of the 60s](https://music.allwomenstalk.com/lovely-female-blues-singers-you-should-know/)
 - [women fashion icons](https://fashion.allwomenstalk.com/fabulous-female-style-icons-that-the-world-loves/)
-- [funny lady actors](https://celebs.allwomenstalk.com/hilarious-female-celebrities-who-should-be-comedians/)
+- [bridezillas purple and zebra](https://wedding.allwomenstalk.com/well-known-bridezillas-and-their-superpowers/)
+- [most famous female poets](https://books.allwomenstalk.com/amazing-female-poets-i-love-to-read-again-and-again/)
 - [old school girl games](https://lifestyle.allwomenstalk.com/old-school-video-games-that-will-inspire-your-inner-gamer-girl/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
-- [10 Influential Women Throughout History ...](https://lifestyle.allwomenstalk.com/influential-women-throughout-history/)
+- [funny lady actors](https://celebs.allwomenstalk.com/hilarious-female-celebrities-who-should-be-comedians/)
+- [soroptimist clubs](https://travel.allwomenstalk.com/of-the-worlds-most-feminist-countries/)
+- [disney princesses historically accurate](https://lifestyle.allwomenstalk.com/amazing-drawings-of-historically-accurate-disney-princesses/)
+- [top 10 disney princesses](https://movies.allwomenstalk.com/inspirational-and-heroic-disney-princesses-that-i-admire/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [10 Influential Women Throughout History](https://lifestyle.allwomenstalk.com/influential-women-throughout-history/)
 
 ## Site Information
 

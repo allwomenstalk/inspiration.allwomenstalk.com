@@ -1,12 +1,12 @@
 ---
-title: "7 Inspirational Quotes to Get You through a Tough Day ..."
-description: "Strive Not to Be a Success, but Rather to Be of Value. – Albert Einstein; You Miss 100% of the Shots You Don’t Take. – Wayne Gretzky"
+title: "7 Inspirational Quotes to Get You through a Tough Day"
+description: "Inspirational quotes can really get anyone through any situation. The key is finding the right one for your situation."
 url: "https://inspiration.allwomenstalk.com/inspirational-quotes-to-get-you-through-a-tough-day/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-09-13"
 ---
 
-# 7 Inspirational Quotes to Get You through a Tough Day ...
+# 7 Inspirational Quotes to Get You through a Tough Day
 
 Inspirational quotes can really get anyone through any situation. The key is finding the right one for your situation. The right words can give you the strength you need keep going through your day with your head held high. The inspirational quotes below are sure to keep you pushing through any situation.
 
@@ -42,18 +42,18 @@ Tough days are something we all go through. The key to surviving them is your mi
 
 ## Related Posts
 
-- [proverbs of life](https://inspiration.allwomenstalk.com/meaningful-and-beautiful-proverbs-to-live-by/)
-- [sayings related to education](https://inspiration.allwomenstalk.com/inspiring-quotes-that-explain-the-importance-of-education/)
-- [and in that moment we were infinite](https://books.allwomenstalk.com/meaningful-quotes-from-perks-of-being-a-wallflower/)
-- [friends tv show quotes short](https://movies.allwomenstalk.com/funny-and-unique-quotes-from-friends-to-remember/)
-- [single inspirational quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-to-put-up-in-your-home-to-motivate-you-every-single-day/)
 - [quote about mermaids](https://inspiration.allwomenstalk.com/intense-and-beautiful-quotes-inspired-by-mermaids/)
+- [and in that moment we were infinite](https://books.allwomenstalk.com/meaningful-quotes-from-perks-of-being-a-wallflower/)
 - [ellen degeneres quotes be kind to one another](https://inspiration.allwomenstalk.com/of-the-best-ellen-degeneres-quotes-that-are-totally-inspirational/)
-- [lost life quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-from-lost-that-you-will-love/)
+- [sayings related to education](https://inspiration.allwomenstalk.com/inspiring-quotes-that-explain-the-importance-of-education/)
+- [friends tv show quotes short](https://movies.allwomenstalk.com/funny-and-unique-quotes-from-friends-to-remember/)
+- [proverbs of life](https://inspiration.allwomenstalk.com/meaningful-and-beautiful-proverbs-to-live-by/)
 - [fabulous phrases](https://inspiration.allwomenstalk.com/inspiring-quotes-from-the-famous-and-fabulous/)
+- [single inspirational quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-to-put-up-in-your-home-to-motivate-you-every-single-day/)
 - [best quotes from new girl](https://inspiration.allwomenstalk.com/inspiring-quotes-from-new-girl-about-life/)
-- [9 Inspiring Quotes to Lift Your Spirits ...](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
-- [7 Techniques to Help You Get through a Difficult D...](https://lifestyle.allwomenstalk.com/techniques-to-help-you-get-through-a-difficult-day/)
+- [lost life quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-from-lost-that-you-will-love/)
+- [9 Inspiring Quotes to Lift Your Spirits](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
+- [7 Techniques to Help You Get through a Difficult Day](https://lifestyle.allwomenstalk.com/techniques-to-help-you-get-through-a-difficult-day/)
 
 ## Site Information
 

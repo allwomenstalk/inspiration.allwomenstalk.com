@@ -1,12 +1,12 @@
 ---
-title: "10 Quotes to Live by when You're Feeling down ..."
-description: "Be Kind, for Everyone You Meet is Fighting a Hard Battle; If You Want to Be Happy, Be"
+title: "10 Quotes to Live by when You're Feeling down"
+description: "We need quotes to give us a boost when no one else does, you have to be your own cheerleader at times when you don't have a team."
 url: "https://inspiration.allwomenstalk.com/quotes-to-live-by-when-youre-feeling-down/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-07-12"
 ---
 
-# 10 Quotes to Live by when You're Feeling down ...
+# 10 Quotes to Live by when You're Feeling down
 
 We need quotes to give us a boost when no one else does, you have to be your own cheerleader at times when you don't have a team. You have to lift yourself up and keep going just like everybody in this world who is still breathing.
 
@@ -42,18 +42,18 @@ You have to keep fighting for yourself especially at times when the people you c
 
 ## Related Posts
 
-- [things that are inspiring](https://allwomenstalk.com/8-things-that-really-inspire-me/)
-- [7 Places to Find Writing Inspiration ...](https://allwomenstalk.com/7-places-to-find-writing-inspiration/)
-- [8 Poems I Love ...](https://allwomenstalk.com/8-poems-i-love/)
+- [ponder vs wonder](https://inspiration.allwomenstalk.com/words-of-wonder-to-ponder/)
+- [Unleash Your Inner Warrior: Inspiring Nordic Tattoo Ideas](https://bodyart.allwomenstalk.com/nordic-tattoo-ideas/)
 - [kaiser quotes](https://allwomenstalk.com/the-kaiser-of-quotable-quotes/)
 - [erykah badu cakes](https://allwomenstalk.com/in-the-wise-words-of-erykah-badu-what-a-day-what-a-day/)
-- [5 Gray to Lift up Your Day...](https://allwomenstalk.com/5-gray-to-lift-up-your-day/)
-- [Unleash Your Inner Warrior: Inspiring Nordic Tatto...](https://bodyart.allwomenstalk.com/nordic-tattoo-ideas/)
-- [8 Inspirational Sayings ...](https://allwomenstalk.com/8-inspirational-sayings/)
-- [ponder vs wonder](https://inspiration.allwomenstalk.com/words-of-wonder-to-ponder/)
-- [8 of My Favorite Quotes ...](https://allwomenstalk.com/8-of-my-favorite-quotes/)
-- [30 Motivational Quotes for when You're Feeling dow...](https://health.allwomenstalk.com/motivational-quotes-for-when-youre-feeling-down/)
-- [11 Quotes to Live by ...](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
+- [8 Inspirational Sayings](https://allwomenstalk.com/8-inspirational-sayings/)
+- [5 Gray to Lift up Your Day](https://allwomenstalk.com/5-gray-to-lift-up-your-day/)
+- [8 of My Favorite Quotes](https://allwomenstalk.com/8-of-my-favorite-quotes/)
+- [things that are inspiring](https://allwomenstalk.com/8-things-that-really-inspire-me/)
+- [7 Places to Find Writing Inspiration](https://allwomenstalk.com/7-places-to-find-writing-inspiration/)
+- [8 Poems I Love](https://allwomenstalk.com/8-poems-i-love/)
+- [30 Motivational Quotes for when You're Feeling down](https://health.allwomenstalk.com/motivational-quotes-for-when-youre-feeling-down/)
+- [11 Quotes to Live by](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
 
 ## Site Information
 

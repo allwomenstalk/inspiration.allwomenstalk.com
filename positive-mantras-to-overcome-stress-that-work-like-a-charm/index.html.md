@@ -1,12 +1,12 @@
 ---
-title: "7 Positive Mantras to Overcome Stress That Work like a Charm ..."
-description: "For Times of Worry; For Times of Fear; In Times of Weariness; In Times of Temptation; In Times of Hurt"
+title: "7 Positive Mantras to Overcome Stress That Work like a Charm"
+description: "I know all of us have suffered anxiety at some point in our lives, whether chronically or on occasion, and I find it always helps to have a list of…"
 url: "https://inspiration.allwomenstalk.com/positive-mantras-to-overcome-stress-that-work-like-a-charm/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-07-05"
 ---
 
-# 7 Positive Mantras to Overcome Stress That Work like a Charm ...
+# 7 Positive Mantras to Overcome Stress That Work like a Charm
 
 I know all of us have suffered anxiety at some point in our lives, whether chronically or on occasion, and I find it always helps to have a list of positive mantras to overcome stress in your back pocket for these nerve-stricken times. If you think mantras are hokey, then you simply haven’t found a powerful one that works for you yet. Trust me, there have been times when a mantra, or positive motivating sentence, was the one thing that pushed me through my struggles. Here are my favorite 7 specific mantras to overcome stress for certain situations. Come up with your own or feel free to borrow one of mine. I don’t mind sharing a bit!
 
@@ -42,18 +42,18 @@ I love learning new quotes that remind us we are stronger than our circumstances
 
 ## Related Posts
 
-- [stress free living](https://lifestyle.allwomenstalk.com/incredible-ways-to-live-stress-free-in-the-city/)
-- [post honeymoon blues](https://wedding.allwomenstalk.com/easy-ways-to-beat-the-post-honeymoon-blues/)
-- [work stress tips](https://money.allwomenstalk.com/useful-tips-on-how-manage-work-stress/)
-- [zazen meditation benefits](https://health.allwomenstalk.com/essential-benefits-of-adopting-the-practice-of-zen-meditation/)
-- [peaceful concerted activities](https://lifestyle.allwomenstalk.com/relaxing-outdoor-activities-that-offer-peace-of-mind/)
-- [how to focus without adderall](https://lifestyle.allwomenstalk.com/ways-to-get-through-a-study-session-that-dont-involve-adderall/)
-- [oktoberfest drunk fails](https://travel.allwomenstalk.com/ways-to-survive-oktoberfest-to-avoid-burnout/)
 - [dale carnegie anxiety](https://inspiration.allwomenstalk.com/ways-to-stop-worrying-based-on-dale-carnegies-top-tips/)
-- [natural way to calm nerves](https://health.allwomenstalk.com/natural-and-easy-ways-to-calm-your-nerves/)
 - [cure boredom](https://lifestyle.allwomenstalk.com/simple-ways-to-cure-your-boredom-and-make-your-day-exciting-again/)
-- [10 Effective Stress Busters ...](https://allwomenstalk.com/10-effective-stress-busters/)
-- [10 Ways to Stop Stress ...](https://allwomenstalk.com/10-ways-to-stop-stress/)
+- [natural way to calm nerves](https://health.allwomenstalk.com/natural-and-easy-ways-to-calm-your-nerves/)
+- [zazen meditation benefits](https://health.allwomenstalk.com/essential-benefits-of-adopting-the-practice-of-zen-meditation/)
+- [work stress tips](https://money.allwomenstalk.com/useful-tips-on-how-manage-work-stress/)
+- [how to focus without adderall](https://lifestyle.allwomenstalk.com/ways-to-get-through-a-study-session-that-dont-involve-adderall/)
+- [peaceful concerted activities](https://lifestyle.allwomenstalk.com/relaxing-outdoor-activities-that-offer-peace-of-mind/)
+- [post honeymoon blues](https://wedding.allwomenstalk.com/easy-ways-to-beat-the-post-honeymoon-blues/)
+- [oktoberfest drunk fails](https://travel.allwomenstalk.com/ways-to-survive-oktoberfest-to-avoid-burnout/)
+- [stress free living](https://lifestyle.allwomenstalk.com/incredible-ways-to-live-stress-free-in-the-city/)
+- [10 Effective Stress Busters](https://allwomenstalk.com/10-effective-stress-busters/)
+- [10 Ways to Stop Stress](https://allwomenstalk.com/10-ways-to-stop-stress/)
 
 ## Site Information
 

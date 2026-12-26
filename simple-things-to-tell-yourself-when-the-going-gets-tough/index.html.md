@@ -1,12 +1,12 @@
 ---
-title: "7 Simple Things to Tell Yourself when the Going Gets Tough ..."
-description: "It's Nothing Personal; Tomorrow is Another Day; I Can do This; Life is on My Side; Today is Going to Be a Great Day"
+title: "7 Simple Things to Tell Yourself when the Going Gets Tough"
+description: "There are some simple things to tell yourself when the going gets tough."
 url: "https://inspiration.allwomenstalk.com/simple-things-to-tell-yourself-when-the-going-gets-tough/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Simple Things to Tell Yourself when the Going Gets Tough ...
+# 7 Simple Things to Tell Yourself when the Going Gets Tough
 
 There are some simple things to tell yourself when the going gets tough. We all have an internal dialogue when things get tricky in life, but that little person inside can sometimes exacerbate the problem by saying negative things. When we have those days when it all gets a little too much and we feel like retreating into our shells, it's easy to feel sorry for ourselves and have a prance at the pity parade. But by 'talking' to ourselves and telling ourselves certain things, we can actually make ourselves feel better. Positive thinking has so many health benefits, such as lowering stress levels and increasing resistance to colds. It can even lower the risk of cardiovascular disease-related deaths. So in the interests of overall good health and well-being, here are some simple things I tell myself when the going gets tough.
 
@@ -44,18 +44,18 @@ I believe that we often make things happen in our lives by our thought processes
 
 ## Related Posts
 
-- [natural ways to overcome anxiety](https://health.allwomenstalk.com/ways-for-managing-your-anxiety-the-natural-way/)
-- [7 Exercises to Lower Anxiety That You Need to Try ...](https://fitness.allwomenstalk.com/exercises-to-lower-anxiety-that-you-need-to-try/)
-- [13 Easy-to-Achieve Mood Improvers when You're Feel...](https://inspiration.allwomenstalk.com/easy-to-acheive-mood-improvers-when-youre-feeling-low/)
-- [7 STEPS to Overcome Anxiety for a More Calm and Se...](https://health.allwomenstalk.com/ways-to-overcome-anxiety-for-a-more-calm-and-serene-you/)
-- [how to stay sane during the holidays](https://lifestyle.allwomenstalk.com/simple-ways-to-stay-sane-during-the-holidays/)
-- [9 Ways to Pick Yourself up after a Bout of Depress...](https://health.allwomenstalk.com/ways-to-pick-yourself-up-after-a-bout-of-depression/)
+- [7 Exercises to Lower Anxiety That You Need to Try](https://fitness.allwomenstalk.com/exercises-to-lower-anxiety-that-you-need-to-try/)
+- [13 Easy-to-Achieve Mood Improvers when You're Feeling Low](https://inspiration.allwomenstalk.com/easy-to-acheive-mood-improvers-when-youre-feeling-low/)
+- [7 STEPS to Overcome Anxiety for a More Calm and Serene You](https://health.allwomenstalk.com/ways-to-overcome-anxiety-for-a-more-calm-and-serene-you/)
 - [paris color le stylo eye shadow garde azure](https://lifestyle.allwomenstalk.com/tips-to-overcome-social-anxiety-that-work/)
-- [7 Soothing Tactics for Handling a Heavy Workload ....](https://health.allwomenstalk.com/soothing-tactics-for-handling-a-heavy-workload/)
-- [7 Ways to Stop Overthinking Everything You do ...](https://inspiration.allwomenstalk.com/ways-to-stop-overthinking-everything-you-do/)
-- [7 Ways to Make the Holidays Less Stressful ...](https://lifestyle.allwomenstalk.com/ways-to-make-the-holidays-less-stressful/)
-- [7 Ways You Can Motivate Yourself ...](https://allwomenstalk.com/7-ways-you-can-motivate-yourself/)
-- [8 Reasons to Keep Going when You're Feeling down ....](https://health.allwomenstalk.com/reasons-to-keep-going-when-youre-feeling-down/)
+- [how to stay sane during the holidays](https://lifestyle.allwomenstalk.com/simple-ways-to-stay-sane-during-the-holidays/)
+- [7 Soothing Tactics for Handling a Heavy Workload](https://health.allwomenstalk.com/soothing-tactics-for-handling-a-heavy-workload/)
+- [natural ways to overcome anxiety](https://health.allwomenstalk.com/ways-for-managing-your-anxiety-the-natural-way/)
+- [7 Ways to Stop Overthinking Everything You do](https://inspiration.allwomenstalk.com/ways-to-stop-overthinking-everything-you-do/)
+- [9 Ways to Pick Yourself up after a Bout of Depression](https://health.allwomenstalk.com/ways-to-pick-yourself-up-after-a-bout-of-depression/)
+- [7 Ways to Make the Holidays Less Stressful](https://lifestyle.allwomenstalk.com/ways-to-make-the-holidays-less-stressful/)
+- [7 Ways You Can Motivate Yourself](https://allwomenstalk.com/7-ways-you-can-motivate-yourself/)
+- [8 Reasons to Keep Going when You're Feeling down](https://health.allwomenstalk.com/reasons-to-keep-going-when-youre-feeling-down/)
 
 ## Site Information
 

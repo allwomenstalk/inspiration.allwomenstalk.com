@@ -1,12 +1,12 @@
 ---
-title: "17 Realistic New Year's Resolutions for ..."
-description: "Pet as Many Animals as You Can; Lose Some Weight; ...then Gain It Back Again; Think up an Excuse for Not Starting Yoga"
+title: "17 Realistic New Year's Resolutions for"
+description: "New Year's resolutions are terrible. I won't say they're the worst because, you know, they're not, but they're still pretty heinous."
 url: "https://inspiration.allwomenstalk.com/realistic-new-years-resolutions/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2021-12-28"
 ---
 
-# 17 Realistic New Year's Resolutions for ...
+# 17 Realistic New Year's Resolutions for
 
 New Year's resolutions are terrible. I won't say they're the worst because, you know, they're not, but they're still pretty heinous. Everyone automatically expects you to make them and you probably just expect yourself to make them, too. The thing is, everyone makes the same sorts of resolutions every year – lose weight, eat healthy, stop smoking, join the gym, stop wasting money – and by February, if not sooner, they're already failed endeavors. Then you just spend the rest of the winter feeling terrible about yourself for not having any willpower or goals. What would happen if we made the resolutions we really wanted to, instead of the ones we're supposed to make? I think it'd go a little something like these **realistic New Year's resolutions** …
 
@@ -116,18 +116,18 @@ So what are your New Year's goals, stalkers? Are you going for realistic or idea
 
 ## Related Posts
 
+- [Make a Difference in 2019 with These Meaningful Resolutions](https://inspiration.allwomenstalk.com/make-a-difference-in-with-these-meaningful-resolutions/)
+- [17 New Year's Resolutions That'll Make You Happier](https://inspiration.allwomenstalk.com/new-years-resolutions-thatll-make-you-happier/)
+- [Rules for Setting New Year's Resolutions That You'll Actually Keep](https://inspiration.allwomenstalk.com/rules-for-setting-new-years-resolutions-that-youll-actually-keep/)
+- [Websites That Will Help You Keep Your New Year's Resolutions](https://lifestyle.allwomenstalk.com/websites-that-will-help-keep-your-new-years-resolutions/)
+- [The Science of Motivation](https://inspiration.allwomenstalk.com/the-science-of-motivation/)
+- [10 Habits That'll Start Your Year off the Right Way](https://health.allwomenstalk.com/habits-thatll-start-your-year-off-the-right-way/)
+- [Check out These Websites to Boost Brain Power 🤓](https://7fun.net/want-to-be-smarter-check-out-these-websites/)
 - [energy makeover](https://health.allwomenstalk.com/the-total-energy-makeover-thatll-change-your-life/)
-- [Make a Difference in 2019 with These Meaningful Re...](https://inspiration.allwomenstalk.com/make-a-difference-in-with-these-meaningful-resolutions/)
-- [The Best Ways to Develop Mental Strength ...](https://vityle.com/the-best-ways-to-develop-mental-strength/)
-- [17 New Year's Resolutions That'll Make You Happier...](https://inspiration.allwomenstalk.com/new-years-resolutions-thatll-make-you-happier/)
-- [Rules for Setting New Year's Resolutions That You'...](https://inspiration.allwomenstalk.com/rules-for-setting-new-years-resolutions-that-youll-actually-keep/)
-- [Check out These Websites to Boost Brain Power 🤓 ....](https://7fun.net/want-to-be-smarter-check-out-these-websites/)
-- [Websites That Will Help You Keep Your New Year's R...](https://lifestyle.allwomenstalk.com/websites-that-will-help-keep-your-new-years-resolutions/)
 - [best list maker](https://lifestyle.allwomenstalk.com/become-a-list-maker-and-reap-the-rewards/)
-- [The Science of Motivation ...](https://inspiration.allwomenstalk.com/the-science-of-motivation/)
-- [10 Habits That'll Start Your Year off the Right Wa...](https://health.allwomenstalk.com/habits-thatll-start-your-year-off-the-right-way/)
-- [8 Best Calendar Ideas for 2011 ...](https://allwomenstalk.com/best-calendar-ideas-for/)
-- [11 Ways to Bring in the New Year ...](https://allwomenstalk.com/7-ways-to-bring-in-the-new-year/)
+- [The Best Ways to Develop Mental Strength](https://vityle.com/the-best-ways-to-develop-mental-strength/)
+- [8 Best Calendar Ideas for 2011](https://allwomenstalk.com/best-calendar-ideas-for/)
+- [11 Ways to Bring in the New Year](https://allwomenstalk.com/7-ways-to-bring-in-the-new-year/)
 
 ## Site Information
 

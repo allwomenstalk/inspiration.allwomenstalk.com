@@ -1,12 +1,12 @@
 ---
-title: "7 Sure Signs All Free Thinkers Have in Common ..."
-description: "You Aren’t Limited by the Rules; You Avoid Group Mentality; You Think Creativity is Almost as Essential as Breathing; You Are a Visionary"
+title: "7 Sure Signs All Free Thinkers Have in Common"
+description: "Ever wonder what some common traits of free thinkers are? Free thinkers tend to shape our world."
 url: "https://inspiration.allwomenstalk.com/are-you-a-free-thinker/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Sure Signs All Free Thinkers Have in Common ...
+# 7 Sure Signs All Free Thinkers Have in Common
 
 Ever wonder what some **common traits of free thinkers** are?
 
@@ -44,18 +44,18 @@ I think I’m creative, not sure that I’m a free thinker. Is this something yo
 
 ## Related Posts
 
-- [37aa shoe size in us](https://inspiration.allwomenstalk.com/making-the-most-of-being-different/)
 - [why you should talk to strangers](https://lifestyle.allwomenstalk.com/heres-why-talking-to-strangers-can-actually-be-good-for-you/)
-- [khloe kardashian bigger the hoop](https://inspiration.allwomenstalk.com/afraid-of-missing-out-dont-be/)
-- [THESE Are the Things Your 20-Something Self Wants ...](https://teen.allwomenstalk.com/this-is-what-your-year-old-self-wants-to-tell-your-teen-self/)
-- [what is the colour of kindness](https://lifestyle.allwomenstalk.com/what-does-your-favorite-color-say-about-you/)
-- [post grad life](https://lifestyle.allwomenstalk.com/the-downside-to-life-as-a-post-grad/)
-- [how to read people](https://lifestyle.allwomenstalk.com/how-to-read-people/)
 - [does popularity matter](https://teen.allwomenstalk.com/things-to-remember-if-youre-not-a-popular-kid/)
 - [types of vices and virtues](https://lifestyle.allwomenstalk.com/the-deadly-vices-and-how-to-overcome-them-with-7-virtues/)
 - [exercise habits](https://fitness.allwomenstalk.com/habits-of-highly-effective-exercisers/)
-- [7 Common Beliefs All Religions Share ...](https://allwomenstalk.com/7-common-beliefs-all-religions-share/)
-- [7 Great Qualities to Possess ...](https://allwomenstalk.com/7-great-qualities-to-possess/)
+- [khloe kardashian bigger the hoop](https://inspiration.allwomenstalk.com/afraid-of-missing-out-dont-be/)
+- [what is the colour of kindness](https://lifestyle.allwomenstalk.com/what-does-your-favorite-color-say-about-you/)
+- [THESE Are the Things Your 20-Something Self Wants to Tell Your Teen Self](https://teen.allwomenstalk.com/this-is-what-your-year-old-self-wants-to-tell-your-teen-self/)
+- [37aa shoe size in us](https://inspiration.allwomenstalk.com/making-the-most-of-being-different/)
+- [how to read people](https://lifestyle.allwomenstalk.com/how-to-read-people/)
+- [post grad life](https://lifestyle.allwomenstalk.com/the-downside-to-life-as-a-post-grad/)
+- [7 Common Beliefs All Religions Share](https://allwomenstalk.com/7-common-beliefs-all-religions-share/)
+- [7 Great Qualities to Possess](https://allwomenstalk.com/7-great-qualities-to-possess/)
 
 ## Site Information
 

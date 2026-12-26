@@ -1,12 +1,12 @@
 ---
-title: "Fictional Women That Bring a Whole New Meaning to Badass ..."
-description: "Dana Scully (X-Files); Ellen Ripley (Aliens); Aeryn Sun (Farscape); Olivia Pope (Scandal); Catherine Janeway (Star Trek Voyager)"
+title: "Fictional Women That Bring a Whole New Meaning to Badass"
+description: "Let’s not get into the geek culture and pop culture argument when it comes to female role models."
 url: "https://inspiration.allwomenstalk.com/fictional-women-that-are-viciously-good-role-models/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# Fictional Women That Bring a Whole New Meaning to Badass ...
+# Fictional Women That Bring a Whole New Meaning to Badass
 
 Let’s not get into the geek culture and pop culture argument when it comes to female role models. Both cultures have their negative sides, but you have to admit that pop culture seems to be bursting at the seams with terrible female role models. It is hardly surprising that the new age of geek culture is starting to attract as many women as it does men. Here are 15 great female role models from fiction (TV and movies). Due to the fact that so many characters are re-written and re-cast in modern TV shows and movies, I have stipulated which characters and from what.
 
@@ -128,18 +128,18 @@ This article was updated by Sabrina Yates.
 
 ## Related Posts
 
-- [denise key and peele actress](https://funny.allwomenstalk.com/hilarious-women-who-are-killing-the-comedy-game/)
+- [feminist pop songs](https://music.allwomenstalk.com/fierce-feminist-anthems-for-when-you-want-to-feel-empowered/)
 - [elegant female movie characters](https://movies.allwomenstalk.com/fierce-female-movie-characters-who-dont-need-to-be-rescued/)
+- [types of womans](https://inspiration.allwomenstalk.com/basic-types-of-women-which-one-are-you/)
+- [denise key and peele actress](https://funny.allwomenstalk.com/hilarious-women-who-are-killing-the-comedy-game/)
+- [muslim engagement rings](https://wedding.allwomenstalk.com/beyond-stunning-muslim-brides-we-can-all-be-envious-of/)
 - [epitome of class](https://fashion.allwomenstalk.com/check-out-this-woman-for-the-epitome-of-class-and-beauty/)
-- [internet chick](https://fashion.allwomenstalk.com/the-hottest-chick-on-the-internet-for-black-girls-to-check-out/)
 - [hottest ballet dancers](https://lifestyle.allwomenstalk.com/ballet-dancers-who-are-talented-af/)
 - [mother nature](https://lifestyle.allwomenstalk.com/heres-a-proof-that-mother-nature-is-stronger-than-any-man/)
+- [internet chick](https://fashion.allwomenstalk.com/the-hottest-chick-on-the-internet-for-black-girls-to-check-out/)
 - [youtubeig](https://makeup.allwomenstalk.com/this-youtubeig-queen-is-an-inspiration-to-women-of-colour-everywhere/)
-- [types of womans](https://inspiration.allwomenstalk.com/basic-types-of-women-which-one-are-you/)
-- [muslim engagement rings](https://wedding.allwomenstalk.com/beyond-stunning-muslim-brides-we-can-all-be-envious-of/)
-- [feminist pop songs](https://music.allwomenstalk.com/fierce-feminist-anthems-for-when-you-want-to-feel-empowered/)
-- [8 Female Bond Villains ...](https://movies.allwomenstalk.com/female-bond-villains/)
-- [9 Female Movie Superheroes ...](https://movies.allwomenstalk.com/female-movie-superheroes/)
+- [8 Female Bond Villains](https://movies.allwomenstalk.com/female-bond-villains/)
+- [9 Female Movie Superheroes](https://movies.allwomenstalk.com/female-movie-superheroes/)
 
 ## Site Information
 

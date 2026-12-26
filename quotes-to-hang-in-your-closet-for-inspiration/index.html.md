@@ -1,12 +1,12 @@
 ---
-title: "7 Quotes to Hang in Your Closet for Inspiration ..."
-description: "Life’s Too Short to Wear Boring Clothes - Anonymous; If Your Hair is Done Properly and You’re Wearing Good Shoes, You Can Get Away with Anything - Iris Apfel"
+title: "7 Quotes to Hang in Your Closet for Inspiration"
+description: "If you ever fall in a style rut, and stare blankly into your closet looking for inspiration, how about considering some quotes to hang in your closet to…"
 url: "https://inspiration.allwomenstalk.com/quotes-to-hang-in-your-closet-for-inspiration/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-08-02"
 ---
 
-# 7 Quotes to Hang in Your Closet for Inspiration ...
+# 7 Quotes to Hang in Your Closet for Inspiration
 
 If you ever fall in a style rut, and stare blankly into your closet looking for inspiration, how about considering some quotes to hang in your closet to help inspire you? When I walk into my closet I occasionally get a case of "style block" and need some help to dress myself. I thought some inspiring quotes might help us all when having these moments. Here are 7 stylish quotes to hang in your closet for inspiration.
 
@@ -42,18 +42,18 @@ I feel like this list is sparkling with inspiration. It’s a set of quotes that
 
 ## Related Posts
 
-- [mosby ted](https://inspiration.allwomenstalk.com/amazing-pieces-of-advice-from-ted-mosby/)
-- [quotes himym](https://inspiration.allwomenstalk.com/inspirational-quotes-from-how-i-met-your-mother/)
-- [inspirational quotes for a tough day](https://inspiration.allwomenstalk.com/inspirational-quotes-to-get-you-through-a-tough-day/)
-- [charles manson funny quotes](https://inspiration.allwomenstalk.com/thought-provoking-marilyn-manson-quotes-thatll-make-you-change-the-way-you-think-about-him/)
-- [sayings related to education](https://inspiration.allwomenstalk.com/inspiring-quotes-that-explain-the-importance-of-education/)
-- [and in that moment we were infinite](https://books.allwomenstalk.com/meaningful-quotes-from-perks-of-being-a-wallflower/)
-- [one's dignity may be assaulted quote](https://inspiration.allwomenstalk.com/inspirational-quotes-from-michael-j-fox-that-you-cant-help-but-love/)
 - [love quotes about dreams](https://inspiration.allwomenstalk.com/great-inspirational-quotes-about-following-your-dreams/)
-- [ellen degeneres quotes be kind to one another](https://inspiration.allwomenstalk.com/of-the-best-ellen-degeneres-quotes-that-are-totally-inspirational/)
+- [one's dignity may be assaulted quote](https://inspiration.allwomenstalk.com/inspirational-quotes-from-michael-j-fox-that-you-cant-help-but-love/)
+- [charles manson funny quotes](https://inspiration.allwomenstalk.com/thought-provoking-marilyn-manson-quotes-thatll-make-you-change-the-way-you-think-about-him/)
+- [quotes himym](https://inspiration.allwomenstalk.com/inspirational-quotes-from-how-i-met-your-mother/)
+- [mosby ted](https://inspiration.allwomenstalk.com/amazing-pieces-of-advice-from-ted-mosby/)
+- [inspirational quotes for a tough day](https://inspiration.allwomenstalk.com/inspirational-quotes-to-get-you-through-a-tough-day/)
 - [quote about mermaids](https://inspiration.allwomenstalk.com/intense-and-beautiful-quotes-inspired-by-mermaids/)
-- [8 Bargain Ways to Revamp Your Wardrobe ...](https://allwomenstalk.com/8-bargain-ways-to-revamp-your-wardrobe/)
-- [10 Accessories to Boost Any Outfit ...](https://allwomenstalk.com/10-accessories-to-boost-any-outfit/)
+- [and in that moment we were infinite](https://books.allwomenstalk.com/meaningful-quotes-from-perks-of-being-a-wallflower/)
+- [ellen degeneres quotes be kind to one another](https://inspiration.allwomenstalk.com/of-the-best-ellen-degeneres-quotes-that-are-totally-inspirational/)
+- [sayings related to education](https://inspiration.allwomenstalk.com/inspiring-quotes-that-explain-the-importance-of-education/)
+- [8 Bargain Ways to Revamp Your Wardrobe](https://allwomenstalk.com/8-bargain-ways-to-revamp-your-wardrobe/)
+- [10 Accessories to Boost Any Outfit](https://allwomenstalk.com/10-accessories-to-boost-any-outfit/)
 
 ## Site Information
 

@@ -1,9 +1,9 @@
 ---
 title: "7 Effective Ways to Deal with Selfish People (and Protect Your Boundaries)"
-description: "Understand Where They Are Coming from; Don’t Take It Personally!; Don’t Be Defensive; Don’t Assume; A Certain Amount of Selfishness is Healthy"
+description: "If you feel like you’re constantly surrounded by self-centered individuals and don’t know how to respond, learning effective ways on how to deal with…"
 url: "https://inspiration.allwomenstalk.com/ways-to-deal-with-selfish-people/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2026-08-07"
 ---
 
 # 7 Effective Ways to Deal with Selfish People \(and Protect Your Boundaries\)
@@ -60,18 +60,18 @@ Navigating relationships with self-centered friends, coworkers, or family member
 
 ## Related Posts
 
-- [How Can You Deal with a Boss Who Criticises You? ....](https://money.allwomenstalk.com/ways-to-deal-with-a-boss-who-criticises-you/)
-- [How to Handle Online Harassment Safely and Success...](https://lifestyle.allwomenstalk.com/ways-to-handle-online-harassment/)
-- [7 Ways to Complain and Get What You Want ...](https://lifestyle.allwomenstalk.com/ways-to-complain-and-get-what-you-want/)
-- [The Simplest Ways to Make People like You ...](https://inspiration.allwomenstalk.com/simple-ways-to-make-people-like-you/)
-- [how to break shyness](https://lifestyle.allwomenstalk.com/ways-to-overcome-shyness/)
 - [maintaining long distance friendships](https://lifestyle.allwomenstalk.com/ways-to-maintain-friendships-with-long-distance-friends/)
-- [7 Ways to Express Anger without Ruining Your Relat...](https://love.allwomenstalk.com/ways-to-express-anger-without-ruining-your-relationship/)
-- [7 Ways to Help Yourself when You're Jealous of You...](https://inspiration.allwomenstalk.com/ways-to-help-yourself-when-youre-jealous-of-your-friends/)
-- [7 Tips for Dealing with Public Catcalls ...](https://lifestyle.allwomenstalk.com/tips-for-dealing-with-public-catcalls/)
+- [7 Ways to Complain and Get What You Want](https://lifestyle.allwomenstalk.com/ways-to-complain-and-get-what-you-want/)
+- [7 Ways to Express Anger without Ruining Your Relationship](https://love.allwomenstalk.com/ways-to-express-anger-without-ruining-your-relationship/)
 - [riche shadow amber rush](https://inspiration.allwomenstalk.com/communication-tips-to-win-people-over/)
-- [7 Ways to Deal with Annoying Co-Passengers ...](https://travel.allwomenstalk.com/ways-to-deal-with-annoying-co-passengers/)
-- [7 Ways to Annoy People ...](https://allwomenstalk.com/7-ways-to-annoy-people/)
+- [7 Tips for Dealing with Public Catcalls](https://lifestyle.allwomenstalk.com/tips-for-dealing-with-public-catcalls/)
+- [How Can You Deal with a Boss Who Criticises You?](https://money.allwomenstalk.com/ways-to-deal-with-a-boss-who-criticises-you/)
+- [The Simplest Ways to Make People like You](https://inspiration.allwomenstalk.com/simple-ways-to-make-people-like-you/)
+- [How to Handle Online Harassment Safely and Successfully](https://lifestyle.allwomenstalk.com/ways-to-handle-online-harassment/)
+- [how to break shyness](https://lifestyle.allwomenstalk.com/ways-to-overcome-shyness/)
+- [7 Ways to Help Yourself when You're Jealous of Your Friends](https://inspiration.allwomenstalk.com/ways-to-help-yourself-when-youre-jealous-of-your-friends/)
+- [7 Ways to Deal with Annoying Co-Passengers](https://travel.allwomenstalk.com/ways-to-deal-with-annoying-co-passengers/)
+- [7 Ways to Annoy People](https://allwomenstalk.com/7-ways-to-annoy-people/)
 
 ## Site Information
 

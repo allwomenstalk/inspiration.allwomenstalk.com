@@ -1,12 +1,12 @@
 ---
-title: "These Are the Perfect Comebacks to Backhanded Compliments ..."
-description: "Hair Color; \"Too Tall\"; Racism Much?; \"still\" Single; Style Sense"
+title: "These Are the Perfect Comebacks to Backhanded Compliments"
+description: "She may be young in years, but 19-year-old Vanessa Papastavros already knows the agony of being \"paid\" a backhanded, sexist compliment."
 url: "https://inspiration.allwomenstalk.com/these-are-the-perfect-comebacks-to-backhanded-compliments/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# These Are the Perfect Comebacks to Backhanded Compliments ...
+# These Are the Perfect Comebacks to Backhanded Compliments
 
 She may be young in years, but 19-year-old Vanessa Papastavros already knows the agony of being "paid" a backhanded, sexist compliment. So she's drawn the perfect responses to the passive-aggressive body-shaming anti-compliments we've all heard - and they're awesome. Here's a sampling.
 
@@ -148,18 +148,18 @@ To see more of Vanessa's amazingly fabulous work, follow her on Tumblr at [vansc
 
 ## Related Posts
 
-- [british slang for goodbye](https://lifestyle.allwomenstalk.com/british-slang-words-that-should-be-used-all-around-the-world/)
 - [self deprecating quotes](https://inspiration.allwomenstalk.com/here-are-most-self-deprecating-phrases-people-say-but-shouldnt-ever/)
-- [words aesthetic](https://lifestyle.allwomenstalk.com/aesthetically-pleasing-words-youll-love-to-say/)
-- [hawaii saying](https://lifestyle.allwomenstalk.com/hawaiian-words-to-learn-besides-aloha/)
-- [catcall examples](https://funny.allwomenstalk.com/its-time-to-take-a-stand-the-ultimate-list-of-comebacks-to-catcalls/)
 - [cute smooth pick up lines](https://funny.allwomenstalk.com/the-fast-track-to-a-fling-pickup-lines-that-are-perfect-for-the-beach/)
+- [catcall examples](https://funny.allwomenstalk.com/its-time-to-take-a-stand-the-ultimate-list-of-comebacks-to-catcalls/)
 - [el emoji nervioso](https://lifestyle.allwomenstalk.com/emojis-you-didnt-know-you-were-using-wrong/)
-- [flow chart quizzes](https://funny.allwomenstalk.com/need-a-laugh-these-funny-flow-charts-can-help/)
 - [feel like royalty](https://lifestyle.allwomenstalk.com/fancy-words-to-use-thatll-make-you-feel-like-royalty/)
+- [hawaii saying](https://lifestyle.allwomenstalk.com/hawaiian-words-to-learn-besides-aloha/)
+- [british slang for goodbye](https://lifestyle.allwomenstalk.com/british-slang-words-that-should-be-used-all-around-the-world/)
+- [words aesthetic](https://lifestyle.allwomenstalk.com/aesthetically-pleasing-words-youll-love-to-say/)
 - [substitute cuss words](https://lifestyle.allwomenstalk.com/stop-cursing-by-using-these-alternative-insult-words-instead/)
-- [10 Subtle Flirtatious Moves You Can Make ...](https://love.allwomenstalk.com/subtle-flirtatious-moves-you-can-make/)
-- [9 Wonderfully Effective Ways to Boost Your Self-Es...](https://lifestyle.allwomenstalk.com/wonderfully-effective-ways-to-boost-your-self-esteem/)
+- [flow chart quizzes](https://funny.allwomenstalk.com/need-a-laugh-these-funny-flow-charts-can-help/)
+- [10 Subtle Flirtatious Moves You Can Make](https://love.allwomenstalk.com/subtle-flirtatious-moves-you-can-make/)
+- [9 Wonderfully Effective Ways to Boost Your Self-Esteem](https://lifestyle.allwomenstalk.com/wonderfully-effective-ways-to-boost-your-self-esteem/)
 
 ## Site Information
 

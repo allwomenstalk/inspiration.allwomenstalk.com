@@ -1,12 +1,12 @@
 ---
-title: "Inspiring Quotes to Boost You up when You're Feeling Blue ..."
-description: "Even the Strongest Have a Breaking Point; We've All Been There; Hang in There; That's Good Advice; Cry if You Need to"
+title: "Inspiring Quotes to Boost You up when You're Feeling Blue"
+description: "M, everybody hurts sometimes."
 url: "https://inspiration.allwomenstalk.com/quotes-for-when-youre-sad/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-10-31"
 ---
 
-# Inspiring Quotes to Boost You up when You're Feeling Blue ...
+# Inspiring Quotes to Boost You up when You're Feeling Blue
 
 In the words of R.E.M, everybody hurts sometimes. Maybe you're going through a breakup or a tough time financially, maybe your career doesn't seem to be heading anywhere or maybe you're just having a bad day. Just remember that this too shall pass. Here are some quotes and a virtual hug if you're sad right now.
 
@@ -112,18 +112,18 @@ In the words of R.E.M, everybody hurts sometimes. Maybe you're going through a b
 
 ## Related Posts
 
-- [not feeling beautiful](https://beauty.allwomenstalk.com/this-short-story-will-make-you-feel-beautiful/)
-- [quotes about overwork](https://parenting.allwomenstalk.com/encouraging-quotes-for-overworked-parents/)
-- [small steps in right direction](https://inspiration.allwomenstalk.com/quotes-about-small-steps-that-will-inspire-your-personal-journey/)
-- [mirror lies quotes](https://beauty.allwomenstalk.com/kick-ass-quotes-about-body-image/)
-- [girl fashion quotes](https://funny.allwomenstalk.com/funny-fashion-quotes-every-woman-will-understand/)
 - [site:allwomenstalk.com](https://lifestyle.allwomenstalk.com/quotes-for-your-bff-and-you/)
-- [create the highest grandest vision possible](https://inspiration.allwomenstalk.com/empowering-quotes-from-oprah-herself/)
+- [girl fashion quotes](https://funny.allwomenstalk.com/funny-fashion-quotes-every-woman-will-understand/)
+- [small steps in right direction](https://inspiration.allwomenstalk.com/quotes-about-small-steps-that-will-inspire-your-personal-journey/)
+- [not feeling beautiful](https://beauty.allwomenstalk.com/this-short-story-will-make-you-feel-beautiful/)
+- [mirror lies quotes](https://beauty.allwomenstalk.com/kick-ass-quotes-about-body-image/)
 - [roald dahl famous quote](https://inspiration.allwomenstalk.com/quotes-from-roald-dahl-to-inspire-you-today/)
-- [julia roberts personality type](https://inspiration.allwomenstalk.com/empowering-quotes-from-julia-roberts/)
 - [quarter life crisis instagram captions](https://inspiration.allwomenstalk.com/quotes-to-help-you-survive-your-quarter-life-crisis/)
-- [30 Motivational Quotes for when You're Feeling dow...](https://health.allwomenstalk.com/motivational-quotes-for-when-youre-feeling-down/)
-- [12 Inspirational Life Quotes to Get You through An...](https://lifestyle.allwomenstalk.com/inspirational-life-quotes/)
+- [quotes about overwork](https://parenting.allwomenstalk.com/encouraging-quotes-for-overworked-parents/)
+- [julia roberts personality type](https://inspiration.allwomenstalk.com/empowering-quotes-from-julia-roberts/)
+- [create the highest grandest vision possible](https://inspiration.allwomenstalk.com/empowering-quotes-from-oprah-herself/)
+- [30 Motivational Quotes for when You're Feeling down](https://health.allwomenstalk.com/motivational-quotes-for-when-youre-feeling-down/)
+- [12 Inspirational Life Quotes to Get You through Anything](https://lifestyle.allwomenstalk.com/inspirational-life-quotes/)
 
 ## Site Information
 

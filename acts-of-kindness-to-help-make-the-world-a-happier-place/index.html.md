@@ -1,12 +1,12 @@
 ---
-title: "35 Kind Acts That Will Make the World a Better Place ..."
-description: "Volunteer; Offer to Help with Shopping; Tell Someone How Much They Mean to You; Make Someone New Feel Welcome; Give a Compliment"
+title: "35 Kind Acts That Will Make the World a Better Place"
+description: "We all know that the world needs some TLC and there are some acts of kindness to help make the world a happier place that I would like to share."
 url: "https://inspiration.allwomenstalk.com/acts-of-kindness-to-help-make-the-world-a-happier-place/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 35 Kind Acts That Will Make the World a Better Place ...
+# 35 Kind Acts That Will Make the World a Better Place
 
 We all know that the world needs some TLC and there are some acts of kindness to help make the world a happier place that I would like to share. Unfortunately, these random acts of kindness won't stop the wars and the fighting but they might help to spread a little love and goodwill, which is really what the world needs right now.
 
@@ -154,18 +154,18 @@ These are just some of the little things we can do for each other to create a mi
 
 ## Related Posts
 
-- [7 Ways to Make Your Life a Little Better ...](https://inspiration.allwomenstalk.com/ways-to-make-your-life-a-little-better/)
-- [7 Ways to Become a Self Validator ...](https://inspiration.allwomenstalk.com/ways-to-become-a-self-validator/)
-- [Centenarians Share Secrets for a Longer, Fuller Li...](https://lifestyle.allwomenstalk.com/life-secrets-of-centenarians/)
-- [Pick a Random Act of Kindness to Perform Today ...](https://lifestyle.allwomenstalk.com/random-acts-of-kindness-to-perform-today/)
-- [How to Make Sure Every Day is a Good Day ...](https://lifestyle.allwomenstalk.com/how-to-make-sure-every-day-is-a-good-day/)
-- [39 Powerful Affirmations to Help Shift Your Mind-s...](https://inspiration.allwomenstalk.com/powerful-affirmations-to-help-shift-your-mind-set/)
 - [how to become strong leader](https://inspiration.allwomenstalk.com/ways-to-be-a-strong-leader/)
-- [7 Ways to Change Your Luck and Start Living a Happ...](https://inspiration.allwomenstalk.com/ways-to-change-your-luck-and-start-living-a-happier-life/)
+- [39 Powerful Affirmations to Help Shift Your Mind-set](https://inspiration.allwomenstalk.com/powerful-affirmations-to-help-shift-your-mind-set/)
+- [How to Make Sure Every Day is a Good Day](https://lifestyle.allwomenstalk.com/how-to-make-sure-every-day-is-a-good-day/)
+- [7 Steps to Writing Awesome Affirmations](https://inspiration.allwomenstalk.com/steps-to-writing-awesome-affirmations/)
+- [Centenarians Share Secrets for a Longer, Fuller Life](https://lifestyle.allwomenstalk.com/life-secrets-of-centenarians/)
+- [7 Ways to Change Your Luck and Start Living a Happier Life](https://inspiration.allwomenstalk.com/ways-to-change-your-luck-and-start-living-a-happier-life/)
+- [7 Ways to Make Your Life a Little Better](https://inspiration.allwomenstalk.com/ways-to-make-your-life-a-little-better/)
 - [le stylo spark](https://inspiration.allwomenstalk.com/creative-ways-to-spark-new-ideas/)
-- [7 Steps to Writing Awesome Affirmations ...](https://inspiration.allwomenstalk.com/steps-to-writing-awesome-affirmations/)
-- [7 Ways to Make a Difference in Someone's Life ...](https://allwomenstalk.com/7-ways-to-make-a-difference-in-someones-life/)
-- [7 Great Acts of Kindness You Can Copy ...](https://allwomenstalk.com/7-great-acts-of-kindness-you-can-copy/)
+- [7 Ways to Become a Self Validator](https://inspiration.allwomenstalk.com/ways-to-become-a-self-validator/)
+- [Pick a Random Act of Kindness to Perform Today](https://lifestyle.allwomenstalk.com/random-acts-of-kindness-to-perform-today/)
+- [7 Ways to Make a Difference in Someone's Life](https://allwomenstalk.com/7-ways-to-make-a-difference-in-someones-life/)
+- [7 Great Acts of Kindness You Can Copy](https://allwomenstalk.com/7-great-acts-of-kindness-you-can-copy/)
 
 ## Site Information
 

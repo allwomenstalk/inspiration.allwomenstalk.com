@@ -1,12 +1,12 @@
 ---
-title: "7 Things Being a Perfectionist Robs You of ..."
-description: "Satisfaction; Relaxation; Enjoying Life; Self-Confidence; Compliments"
+title: "7 Things Being a Perfectionist Robs You of"
+description: "Being a perfectionist can rob you of things. It’s good to have high standards but you want to be careful that you don’t get too focused on them."
 url: "https://inspiration.allwomenstalk.com/things-being-a-perfectionist-robs-you-of/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things Being a Perfectionist Robs You of ...
+# 7 Things Being a Perfectionist Robs You of
 
 Being a perfectionist can rob you of things. It’s good to have high standards but you want to be careful that you don’t get too focused on them. That’s when you become a perfectionist, which isn’t always a good thing. These are some things that being a perfectionist can rob you of.
 
@@ -42,18 +42,18 @@ Are you a perfectionist? How have you learned to deal with it? I’d love to hea
 
 ## Related Posts
 
-- [It's Time to Stop Caring about What Other People T...](https://inspiration.allwomenstalk.com/reasons-why-you-shouldnt-care-what-others-think-about-you/)
-- [Your Choices Can Cause You to Live a Lie ...](https://lifestyle.allwomenstalk.com/reasons-you-might-be-living-a-lie/)
-- [common traits of millionaires](https://teen.allwomenstalk.com/traits-that-young-millionaires-have-in-common/)
+- [It's Time to Stop Caring about What Other People Think of You](https://inspiration.allwomenstalk.com/reasons-why-you-shouldnt-care-what-others-think-about-you/)
+- [Your Choices Can Cause You to Live a Lie](https://lifestyle.allwomenstalk.com/reasons-you-might-be-living-a-lie/)
+- [More Laughter Leads to Greater Happiness](https://inspiration.allwomenstalk.com/reasons-to-laugh-more-often-thatll-increase-your-happiness/)
+- [Things That Happen when You've Been Friends with Someone for, Literally, Ever](https://inspiration.allwomenstalk.com/things-that-happen-when-youve-been-friends-with-someone-for-literally-ever/)
 - [chris guillebeau](https://books.allwomenstalk.com/life-lessons-from-chris-guillebeau/)
-- [More Laughter Leads to Greater Happiness ...](https://inspiration.allwomenstalk.com/reasons-to-laugh-more-often-thatll-increase-your-happiness/)
-- [7 Important Things to Thank Your Teacher for ...](https://teen.allwomenstalk.com/important-things-to-thank-your-teacher-for/)
-- [If You Don't Talk to Yourself, You Should Start .....](https://lifestyle.allwomenstalk.com/great-reasons-to-talk-to-yourself/)
+- [common traits of millionaires](https://teen.allwomenstalk.com/traits-that-young-millionaires-have-in-common/)
+- [7 Important Things to Thank Your Teacher for](https://teen.allwomenstalk.com/important-things-to-thank-your-teacher-for/)
 - [it's okay to be sad quotes](https://inspiration.allwomenstalk.com/reasons-its-okay-to-be-sad-about-silly-things/)
-- [7 Ways to Benefit from Failure ...](https://inspiration.allwomenstalk.com/ways-to-benefit-from-failure/)
-- [Things That Happen when You've Been Friends with S...](https://inspiration.allwomenstalk.com/things-that-happen-when-youve-been-friends-with-someone-for-literally-ever/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
-- [8 Things That Waste Your Precious Time ...](https://allwomenstalk.com/8-things-that-waste-your-precious-time/)
+- [If You Don't Talk to Yourself, You Should Start](https://lifestyle.allwomenstalk.com/great-reasons-to-talk-to-yourself/)
+- [7 Ways to Benefit from Failure](https://inspiration.allwomenstalk.com/ways-to-benefit-from-failure/)
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [8 Things That Waste Your Precious Time](https://allwomenstalk.com/8-things-that-waste-your-precious-time/)
 
 ## Site Information
 

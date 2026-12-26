@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Handle Unwanted Advice ..."
-description: "Pick Your Battles; Pick Your People; Deflect and Change the Subject; Have a “go-to” Response; Try Not to Argue"
+title: "7 Ways to Handle Unwanted Advice"
+description: "I think all of us could use some ways to handle unwanted advice. I have this friend who likes to tell other people how they should handle their problems."
 url: "https://inspiration.allwomenstalk.com/ways-to-handle-unwanted-advice/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 7 Ways to Handle Unwanted Advice ...
+# 7 Ways to Handle Unwanted Advice
 
 I think all of us could use some ways to handle unwanted advice. I have this friend who likes to tell other people how they should handle their problems. She means well and sometimes gives good advice, but she's been prone to lecture me on things I haven't asked for help with. I'm sure you have at least one person in your life who does the same thing. You love them, but you don't love their lectures. To that end, here are some ways to handle unwanted advice that I've found helpful. They might not work in all situations with all people, but they're a good start.
 
@@ -42,18 +42,18 @@ Like I said before, we probably all have people in our lives who give us advice 
 
 ## Related Posts
 
-- [how to deal with controlling parents as a teenager](https://lifestyle.allwomenstalk.com/helpful-tips-on-dealing-with-a-controlling-parent/)
-- [arguing in the alternative](https://love.allwomenstalk.com/alternatives-to-arguing-with-your-boyfriend/)
-- [bad fights](https://love.allwomenstalk.com/worst-ways-to-handle-a-fight-with-your-partner/)
-- [harassed in public](https://lifestyle.allwomenstalk.com/ways-to-deal-with-public-harassment/)
-- [how to write peaceful without family](https://lifestyle.allwomenstalk.com/tips-to-make-peace-with-your-chaotic-family/)
-- [why do my parents treat my siblings better than me](https://parenting.allwomenstalk.com/tips-if-your-parents-treat-you-and-your-brother-differently/)
-- [can't forgive someone](https://lifestyle.allwomenstalk.com/steps-to-take-when-you-cant-forgive-a-friend/)
-- [how to not hold a grudge](https://lifestyle.allwomenstalk.com/ways-to-stop-holding-grudges/)
 - [how to tell if someone is a liar](https://lifestyle.allwomenstalk.com/ways-to-tell-if-someone-is-lying/)
+- [how to deal with controlling parents as a teenager](https://lifestyle.allwomenstalk.com/helpful-tips-on-dealing-with-a-controlling-parent/)
+- [how to not hold a grudge](https://lifestyle.allwomenstalk.com/ways-to-stop-holding-grudges/)
+- [arguing in the alternative](https://love.allwomenstalk.com/alternatives-to-arguing-with-your-boyfriend/)
+- [can't forgive someone](https://lifestyle.allwomenstalk.com/steps-to-take-when-you-cant-forgive-a-friend/)
+- [harassed in public](https://lifestyle.allwomenstalk.com/ways-to-deal-with-public-harassment/)
+- [bad fights](https://love.allwomenstalk.com/worst-ways-to-handle-a-fight-with-your-partner/)
+- [why do my parents treat my siblings better than me](https://parenting.allwomenstalk.com/tips-if-your-parents-treat-you-and-your-brother-differently/)
+- [how to write peaceful without family](https://lifestyle.allwomenstalk.com/tips-to-make-peace-with-your-chaotic-family/)
 - [my mother in law hates me quotes](https://parenting.allwomenstalk.com/tips-for-when-your-mother-in-law-doesnt-like-you/)
-- [7 Ways to Handle an Insult ...](https://lifestyle.allwomenstalk.com/ways-to-handle-an-insult/)
-- [7 Tips for Giving up Gossip ...](https://allwomenstalk.com/7-tips-for-giving-up-gossip/)
+- [7 Ways to Handle an Insult](https://lifestyle.allwomenstalk.com/ways-to-handle-an-insult/)
+- [7 Tips for Giving up Gossip](https://allwomenstalk.com/7-tips-for-giving-up-gossip/)
 
 ## Site Information
 

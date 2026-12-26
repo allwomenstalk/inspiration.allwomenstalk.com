@@ -1,12 +1,12 @@
 ---
-title: "7 Inspirational Quotes from Michael J. Fox That You Can't Help but Love ..."
-description: "No Negativity; Live in the Present; Family Fun; You’re in Charge; Ignore Opinions"
+title: "7 Inspirational Quotes from Michael J. Fox That You Can't Help but Love"
+description: "There are unlimited quotes from Michael J. Fox interviews and autobiographies that are worthy of remembering."
 url: "https://inspiration.allwomenstalk.com/inspirational-quotes-from-michael-j-fox-that-you-cant-help-but-love/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2013-08-14"
 ---
 
-# 7 Inspirational Quotes from Michael J. Fox That You Can't Help but Love ...
+# 7 Inspirational Quotes from Michael J. Fox That You Can't Help but Love
 
 There are unlimited quotes from Michael J. Fox interviews and autobiographies that are worthy of remembering. Fox has been blessed with fame and an amazing career, but cursed with young onset Parkinson’s disease. Despite his struggles, he doesn’t view his illness as purely negative. There are quotes from Michael J. Fox that exude positivity and give great advice on how to live.
 
@@ -42,18 +42,18 @@ Michael J. Fox is not only a phenomenal actor, but a wise man as well. His quote
 
 ## Related Posts
 
-- [sayings related to education](https://inspiration.allwomenstalk.com/inspiring-quotes-that-explain-the-importance-of-education/)
-- [inspirational quotes for a tough day](https://inspiration.allwomenstalk.com/inspirational-quotes-to-get-you-through-a-tough-day/)
-- [proverbs of life](https://inspiration.allwomenstalk.com/meaningful-and-beautiful-proverbs-to-live-by/)
-- [quote about mermaids](https://inspiration.allwomenstalk.com/intense-and-beautiful-quotes-inspired-by-mermaids/)
-- [ellen degeneres quotes be kind to one another](https://inspiration.allwomenstalk.com/of-the-best-ellen-degeneres-quotes-that-are-totally-inspirational/)
-- [mosby ted](https://inspiration.allwomenstalk.com/amazing-pieces-of-advice-from-ted-mosby/)
-- [and in that moment we were infinite](https://books.allwomenstalk.com/meaningful-quotes-from-perks-of-being-a-wallflower/)
-- [quotes himym](https://inspiration.allwomenstalk.com/inspirational-quotes-from-how-i-met-your-mother/)
-- [friends tv show quotes short](https://movies.allwomenstalk.com/funny-and-unique-quotes-from-friends-to-remember/)
 - [charles manson funny quotes](https://inspiration.allwomenstalk.com/thought-provoking-marilyn-manson-quotes-thatll-make-you-change-the-way-you-think-about-him/)
-- [9 Amazing Quotes from Movies That I Can Relate to ...](https://movies.allwomenstalk.com/amazing-quotes-from-movies-that-i-can-relate-to/)
-- [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)
+- [quotes himym](https://inspiration.allwomenstalk.com/inspirational-quotes-from-how-i-met-your-mother/)
+- [mosby ted](https://inspiration.allwomenstalk.com/amazing-pieces-of-advice-from-ted-mosby/)
+- [inspirational quotes for a tough day](https://inspiration.allwomenstalk.com/inspirational-quotes-to-get-you-through-a-tough-day/)
+- [quote about mermaids](https://inspiration.allwomenstalk.com/intense-and-beautiful-quotes-inspired-by-mermaids/)
+- [and in that moment we were infinite](https://books.allwomenstalk.com/meaningful-quotes-from-perks-of-being-a-wallflower/)
+- [ellen degeneres quotes be kind to one another](https://inspiration.allwomenstalk.com/of-the-best-ellen-degeneres-quotes-that-are-totally-inspirational/)
+- [sayings related to education](https://inspiration.allwomenstalk.com/inspiring-quotes-that-explain-the-importance-of-education/)
+- [friends tv show quotes short](https://movies.allwomenstalk.com/funny-and-unique-quotes-from-friends-to-remember/)
+- [proverbs of life](https://inspiration.allwomenstalk.com/meaningful-and-beautiful-proverbs-to-live-by/)
+- [9 Amazing Quotes from Movies That I Can Relate to](https://movies.allwomenstalk.com/amazing-quotes-from-movies-that-i-can-relate-to/)
+- [7 Interesting Quotes](https://allwomenstalk.com/interesting-quotes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons You Are Who You Are ..."
-description: "Your Reaction to Criticism and Your Longing to Be Liked; We All Change Every Seven Years; How Quickly You Learn from Your Mistakes"
+title: "7 Reasons You Are Who You Are"
+description: "As a woman it’s easy to spend a lot of time analyzing yourself, wanting to better yourself and looking to change things you don’t like about yourself…"
 url: "https://inspiration.allwomenstalk.com/reasons-you-are-who-you-are/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-02-17"
 ---
 
-# 7 Reasons You Are Who You Are ...
+# 7 Reasons You Are Who You Are
 
 As a woman it’s easy to spend a lot of time analyzing yourself, wanting to better yourself and looking to change things you don’t like about yourself, and I think that in doing this it’s easy to overlook the reasons you are who you are. It’s right that any of us is on a quest for self improvement, but maybe it’s not focusing on the right things and that sometimes the reasons that you are who you are glossed over or not given due consideration. That isn’t to say those reasons mean things can’t change or shouldn’t be changed. Au contraire, if you understand the reasons you are who you are, it makes it easier to work on what you might want to change and how. Don’t they always say you should tackle at the source?
 
@@ -46,18 +46,18 @@ There are other over-reaching factors that contribute to the reasons you are who
 
 ## Related Posts
 
-- [how to get over your mistakes](https://lifestyle.allwomenstalk.com/feelings-you-go-through-when-you-make-a-mistake/)
-- [lifestyle skills](https://lifestyle.allwomenstalk.com/crucial-life-skills-all-of-us-need-to-have/)
-- [why greece is unique](https://travel.allwomenstalk.com/unique-greek-things-that-a-stranger-living-in-greece-has-to-get-used-to/)
-- [a good team member qualities](https://lifestyle.allwomenstalk.com/vital-characteristics-of-a-good-team-player/)
-- [how to expect less from others](https://inspiration.allwomenstalk.com/important-things-you-should-stop-expecting-from-others/)
-- [what would you tell your childhood self](https://inspiration.allwomenstalk.com/things-your-childhood-self-would-love-about-you-now/)
 - [a fairytale should always have](https://lifestyle.allwomenstalk.com/ways-your-life-is-like-a-fairy-tale/)
+- [why greece is unique](https://travel.allwomenstalk.com/unique-greek-things-that-a-stranger-living-in-greece-has-to-get-used-to/)
+- [how to get over your mistakes](https://lifestyle.allwomenstalk.com/feelings-you-go-through-when-you-make-a-mistake/)
 - [reasons why i appreciate you](https://lifestyle.allwomenstalk.com/wonderful-reasons-to-appreciate-life-no-matter-what/)
-- [perks of being introvert](https://lifestyle.allwomenstalk.com/perks-of-being-an-introvert-at-times/)
+- [how to expect less from others](https://inspiration.allwomenstalk.com/important-things-you-should-stop-expecting-from-others/)
+- [lifestyle skills](https://lifestyle.allwomenstalk.com/crucial-life-skills-all-of-us-need-to-have/)
+- [a good team member qualities](https://lifestyle.allwomenstalk.com/vital-characteristics-of-a-good-team-player/)
 - [paris color stylo smoky shadow bottomless](https://lifestyle.allwomenstalk.com/desired-stages-of-life-we-all-hope-to-eventually-go-through/)
-- [7 Reasons People Lie ...](https://allwomenstalk.com/7-reasons-people-lie/)
-- [8 Reasons to Embrace Growing Older ...](https://allwomenstalk.com/8-reasons-to-embrace-growing-older/)
+- [perks of being introvert](https://lifestyle.allwomenstalk.com/perks-of-being-an-introvert-at-times/)
+- [what would you tell your childhood self](https://inspiration.allwomenstalk.com/things-your-childhood-self-would-love-about-you-now/)
+- [7 Reasons People Lie](https://allwomenstalk.com/7-reasons-people-lie/)
+- [8 Reasons to Embrace Growing Older](https://allwomenstalk.com/8-reasons-to-embrace-growing-older/)
 
 ## Site Information
 

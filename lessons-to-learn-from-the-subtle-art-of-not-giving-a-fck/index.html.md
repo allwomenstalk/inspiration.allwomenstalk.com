@@ -1,12 +1,12 @@
 ---
-title: "9 Lessons to Learn from the Subtle Art of Not Giving a F*ck ..."
-description: "Your Best; Less is More; Don’t Compare; Wanting Isn’t Making; Accept Your Experience"
+title: "9 Lessons to Learn from the Subtle Art of Not Giving a F*ck"
+description: "If you are anything like me, then you will have read and loved Mark Manson’s The Subtle Art Of Not Giving A F*ck when it originally was published in 2016."
 url: "https://inspiration.allwomenstalk.com/lessons-to-learn-from-the-subtle-art-of-not-giving-a-fck/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 9 Lessons to Learn from the Subtle Art of Not Giving a F\*ck ...
+# 9 Lessons to Learn from the Subtle Art of Not Giving a F\*ck
 
 If you are anything like me, then you will have read and loved Mark Manson’s The Subtle Art Of Not Giving A F*ck when it originally was published in 2016. Three years since that time, the book is still picking up speed and popularity for its general message of there being big benefits from taking a more casual, laid back approach to life that doesn’t involve getting so caught up in every single ounce of business possible. If it passed you by the first time around, then here are the best **lessons to learn from The Subtle Art Of Not Giving A F*ck**!
 
@@ -48,18 +48,18 @@ It might sound morbid, but the fact of the matter is that we are all on the same
 
 ## Related Posts
 
-- [habit breaker bracelet](https://inspiration.allwomenstalk.com/habits-to-learn-from-self-made-people/)
-- [You Can Handle It ...](https://allwomenstalk.com/you-can-handle-it/)
 - [top ten stressful life events](https://lifestyle.allwomenstalk.com/the-most-stressful-events-youll-face-in-life/)
-- [Jessica Faces Her Fears...and so Should You ...](https://allwomenstalk.com/jessica-faces-her-fearsand-so-should-you/)
-- [Things That Make Me Go Mmm - and Think ...](https://allwomenstalk.com/things-that-make-me-go-mmm-and-think/)
-- [sober curious retreat](https://health.allwomenstalk.com/the-rise-of-sober-curious-and-why-we-should-all-be-taking-it-on-board/)
-- [sad depressing memes](https://funny.allwomenstalk.com/depression-memes/)
+- [habit breaker bracelet](https://inspiration.allwomenstalk.com/habits-to-learn-from-self-made-people/)
 - [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/the-psychology-behind-gossip/)
+- [sad depressing memes](https://funny.allwomenstalk.com/depression-memes/)
+- [sober curious retreat](https://health.allwomenstalk.com/the-rise-of-sober-curious-and-why-we-should-all-be-taking-it-on-board/)
+- [If I Only Knew then What I Know Now](https://allwomenstalk.com/if-i-only-knew-then-what-i-know-now/)
+- [Things That Make Me Go Mmm - and Think](https://allwomenstalk.com/things-that-make-me-go-mmm-and-think/)
+- [You Can Handle It](https://allwomenstalk.com/you-can-handle-it/)
 - [7 Things about Me](https://allwomenstalk.com/7-things-about-me/)
-- [If I Only Knew then What I Know Now ...](https://allwomenstalk.com/if-i-only-knew-then-what-i-know-now/)
-- [9 Ways to Stay True to Yourself ...](https://allwomenstalk.com/9-ways-to-stay-true-to-yourself/)
-- [9 Steps to Mature Behaviour ...](https://allwomenstalk.com/9-steps-to-mature-behaviour/)
+- [Jessica Faces Her Fears...and so Should You](https://allwomenstalk.com/jessica-faces-her-fearsand-so-should-you/)
+- [9 Ways to Stay True to Yourself](https://allwomenstalk.com/9-ways-to-stay-true-to-yourself/)
+- [9 Steps to Mature Behaviour](https://allwomenstalk.com/9-steps-to-mature-behaviour/)
 
 ## Site Information
 

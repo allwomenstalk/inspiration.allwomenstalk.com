@@ -1,12 +1,12 @@
 ---
-title: "Writing from the Heart ..."
-description: "When discussing the intricate craft of writing, people often ask me, “Where do I start?” I always respond the same way, “Start at the beginning.” It sounds…"
+title: "Writing from the Heart"
+description: "When discussing the intricate craft of writing, people often ask me, “Where do I start?” I always respond the same way, “Start at the beginning.”"
 url: "https://inspiration.allwomenstalk.com/writing-from-the-heart/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
-# Writing from the Heart ...
+# Writing from the Heart
 
 When discussing the intricate craft of writing, people often ask me, “Where do I start?” I always respond the same way, “Start at the beginning.” It sounds cliché, but in the purest sense, it stands true. A book is never perfect on the first try. Keeping that in mind, a writer’s brain isn’t the only factor that goes into their work. Our heart is our greatest inspiration. When we have writer's block it propels us forward when we can’t think of the perfect word it inspires us, and when we don’t know where to start it engages us. Our book is like our baby, as it grows our emotional attachment grows with it.
 
@@ -16,18 +16,18 @@ The result may not be perfect on the first try, but then again it never is. This
 
 ## Related Posts
 
-- [things to do in paris romantic](https://travel.allwomenstalk.com/the-most-romantic-things-to-do-in-paris/)
-- [planning a romantic getaway](https://travel.allwomenstalk.com/tips-on-how-to-plan-a-perfect-romantic-getaway/)
-- [show ur bff](https://lifestyle.allwomenstalk.com/genius-ways-to-show-your-bff-your-appreciation/)
-- [homemade valentines gifts for her](https://diy.allwomenstalk.com/homemade-valentines-day-gift-ideas-for-your-other-half/)
 - [happy birthday secret keeper](https://lifestyle.allwomenstalk.com/best-friend-birthday-quotes-to-show-your-bestie-love/)
-- [play kissing](https://love.allwomenstalk.com/fun-kissing-games-to-play/)
-- [what to give your boyfriend for valentines day](https://love.allwomenstalk.com/creative-valentines-day-gifts-for-your-boyfriend/)
+- [show ur bff](https://lifestyle.allwomenstalk.com/genius-ways-to-show-your-bff-your-appreciation/)
+- [planning a romantic getaway](https://travel.allwomenstalk.com/tips-on-how-to-plan-a-perfect-romantic-getaway/)
+- [things to do in paris romantic](https://travel.allwomenstalk.com/the-most-romantic-things-to-do-in-paris/)
 - [late night date night ideas](https://love.allwomenstalk.com/best-date-ideas-for-late-night-owls/)
+- [play kissing](https://love.allwomenstalk.com/fun-kissing-games-to-play/)
 - [couple kissing under the mistletoe](https://love.allwomenstalk.com/mistletoe-rules-for-a-kiss-under-the-decoration/)
+- [homemade valentines gifts for her](https://diy.allwomenstalk.com/homemade-valentines-day-gift-ideas-for-your-other-half/)
+- [what to give your boyfriend for valentines day](https://love.allwomenstalk.com/creative-valentines-day-gifts-for-your-boyfriend/)
 - [woman like to get for valentine's day](https://love.allwomenstalk.com/things-women-really-want-for-valentines-day/)
-- [The Scent of Love ...](https://allwomenstalk.com/the-scent-of-love/)
-- [Valentine's Day Roses That Speak to You ...](https://allwomenstalk.com/valentines-day-roses-that-speak-to-you/)
+- [The Scent of Love](https://allwomenstalk.com/the-scent-of-love/)
+- [Valentine's Day Roses That Speak to You](https://allwomenstalk.com/valentines-day-roses-that-speak-to-you/)
 
 ## Site Information
 

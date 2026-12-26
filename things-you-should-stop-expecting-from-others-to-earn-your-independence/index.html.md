@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Should Stop Expecting from Others to Earn Your Independence ..."
-description: "Agreement; More Respect than You Give Yourself; To Be Liked; Expectations of Others; Reading Thoughts"
+title: "7 Things You Should Stop Expecting from Others to Earn Your Independence"
+description: "One key feature of passing into adulthood is learning to become more independent, standing on your own two feet and accepting there are more things now…"
 url: "https://inspiration.allwomenstalk.com/things-you-should-stop-expecting-from-others-to-earn-your-independence/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2019-03-14"
 ---
 
-# 7 Things You Should Stop Expecting from Others to Earn Your Independence ...
+# 7 Things You Should Stop Expecting from Others to Earn Your Independence
 
 One key feature of passing into adulthood is learning to become more independent, standing on your own two feet and accepting there are more things now in your own personal remit. Being responsible means relying less on others and making things happen more for yourself. Becoming more independent is totally a good thing, but it can sometimes be hard to get out of the mind set of expecting other people to do things for you or expecting people to behave in a certain way. To help you see what I’m trying to get at, here are seven **things you should stop expecting from others** that will make you more independent and self-reliant.
 
@@ -40,18 +40,18 @@ You need to stop expecting that people are going be ‘okay’. It’s our job t
 
 ## Related Posts
 
-- [10 Surprising Ways Weather Swings Influence Your E...](https://mindfulness.allwomenstalk.com/weather-mood/)
-- [Preventing Pandemic-Induced Isolation from Getting...](https://health.allwomenstalk.com/preventing-pandemic-induced-isolation-from-getting-the-best-of-you/)
-- [5 Things from the Wiccan Rede You Need to Pay Atte...](https://twilight.allwomenstalk.com/5-things-from-the-wiccan-rede-you-need-to-pay-attention-to/)
-- [7 Types of Negativity You Don't Need in Your Life ...](https://inspiration.allwomenstalk.com/types-of-negativity-you-dont-need-in-your-life/)
-- [7 Questions to Ask Yourself before Changing Your L...](https://inspiration.allwomenstalk.com/questions-to-ask-yourself-before-changing-your-life/)
-- [is astral projection dangerous](https://twilight.allwomenstalk.com/5-qas-of-astral-projection/)
 - [personality speaks louder than appearance](https://money.allwomenstalk.com/who-you-are-speaks-louder-than-what-you-say/)
-- [what teenagers need](https://parenting.allwomenstalk.com/8-vital-things-every-teenager-needs-to-know/)
 - [color riche le stylo eye blinged brilliant](https://inspiration.allwomenstalk.com/important-life-decisions-you-need-to-make-on-your-own/)
-- [How Art Helps You Become Educated ...](https://lifestyle.allwomenstalk.com/how-art-helps-you-become-educated/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
-- [7 Things to Stop Doing Right Now ...](https://health.allwomenstalk.com/things-to-stop-doing-right-now/)
+- [7 Types of Negativity You Don't Need in Your Life](https://inspiration.allwomenstalk.com/types-of-negativity-you-dont-need-in-your-life/)
+- [7 Questions to Ask Yourself before Changing Your Life](https://inspiration.allwomenstalk.com/questions-to-ask-yourself-before-changing-your-life/)
+- [How Art Helps You Become Educated](https://lifestyle.allwomenstalk.com/how-art-helps-you-become-educated/)
+- [Preventing Pandemic-Induced Isolation from Getting the Best of You](https://health.allwomenstalk.com/preventing-pandemic-induced-isolation-from-getting-the-best-of-you/)
+- [10 Surprising Ways Weather Swings Influence Your Emotions](https://mindfulness.allwomenstalk.com/weather-mood/)
+- [5 Things from the Wiccan Rede You Need to Pay Attention to](https://twilight.allwomenstalk.com/5-things-from-the-wiccan-rede-you-need-to-pay-attention-to/)
+- [is astral projection dangerous](https://twilight.allwomenstalk.com/5-qas-of-astral-projection/)
+- [what teenagers need](https://parenting.allwomenstalk.com/8-vital-things-every-teenager-needs-to-know/)
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [7 Things to Stop Doing Right Now](https://health.allwomenstalk.com/things-to-stop-doing-right-now/)
 
 ## Site Information
 

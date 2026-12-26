@@ -1,12 +1,12 @@
 ---
-title: "7 Simple Things That Impress People around You ..."
-description: "You Keep Your Promises; You Arrive on Time; You Care about Other People; You Show Other People Respect; You Are Very Polite"
+title: "7 Simple Things That Impress People around You"
+description: "There are a lot of things that impress people around you and most of the time, you are not even aware of them."
 url: "https://inspiration.allwomenstalk.com/simple-things-that-impress-people-around-you/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Simple Things That Impress People around You ...
+# 7 Simple Things That Impress People around You
 
 There are a lot of things that impress people around you and most of the time, you are not even aware of them. I’m sure you do know that the little things are the ones that matter the most, because they are the ones that shape us into who we are. In this chaotic world, few people take the time to get to know you better. You can still impress them and show them who you really are with the use of those small gestures that characterize you. Even though these gestures are pretty simple, they do have a big impact and they do create a long-lasting impression. Despite the fact that we don’t like to admit it, sometimes our actions are influenced by our desire to please other people. Here are a few very simple things that impress people around you, things you are not even aware of most of the times:
 
@@ -48,18 +48,18 @@ There are a lot of simple things you don’t realize you do that impress the peo
 
 ## Related Posts
 
-- [7 TED Talks about the Self That You Won't Stop Rav...](https://inspiration.allwomenstalk.com/ted-talks-about-the-self-that-you-wont-stop-raving-about/)
-- [highly sensitive person benefits](https://inspiration.allwomenstalk.com/benefits-of-being-a-sensitive-person/)
-- [7 Things Immigrants from Struggling Countries Can ...](https://lifestyle.allwomenstalk.com/things-immigrants-from-struggling-countries-can-appreciate/)
-- [paris color riche stylo smoky bottomless java](https://lifestyle.allwomenstalk.com/colors-and-what-they-say-about-you/)
 - [never feel guilty](https://inspiration.allwomenstalk.com/things-you-should-never-feel-guilty-about/)
-- [7 Important Things Everyone Should Know about Ther...](https://health.allwomenstalk.com/important-things-everyone-should-know-about-therapy/)
-- [7 Awful and Amazing Feelings Teenagers Understand ...](https://teen.allwomenstalk.com/awful-and-amazing-feelings-teenagers-understand/)
-- [7 Important Things to Remember when You Feel Lost ...](https://inspiration.allwomenstalk.com/important-things-to-remember-when-you-feel-lost/)
-- [9 Everyday Things That Mess with Your Mind ...](https://health.allwomenstalk.com/everyday-things-that-mess-with-your-mind/)
+- [9 Everyday Things That Mess with Your Mind](https://health.allwomenstalk.com/everyday-things-that-mess-with-your-mind/)
 - [loreal color riche le stylo smoky shadow avant](https://lifestyle.allwomenstalk.com/wonderful-things-about-being-a-twin/)
-- [7 Ways to Make a Good First Impression at an Inter...](https://allwomenstalk.com/7-ways-to-make-a-good-first-impression-at-an-interview/)
-- [7 Ways to Show Respect to Others ...](https://allwomenstalk.com/7-ways-to-show-respect-to-others/)
+- [7 TED Talks about the Self That You Won't Stop Raving about](https://inspiration.allwomenstalk.com/ted-talks-about-the-self-that-you-wont-stop-raving-about/)
+- [7 Things Immigrants from Struggling Countries Can Appreciate](https://lifestyle.allwomenstalk.com/things-immigrants-from-struggling-countries-can-appreciate/)
+- [7 Important Things Everyone Should Know about Therapy](https://health.allwomenstalk.com/important-things-everyone-should-know-about-therapy/)
+- [7 Awful and Amazing Feelings Teenagers Understand](https://teen.allwomenstalk.com/awful-and-amazing-feelings-teenagers-understand/)
+- [highly sensitive person benefits](https://inspiration.allwomenstalk.com/benefits-of-being-a-sensitive-person/)
+- [7 Important Things to Remember when You Feel Lost](https://inspiration.allwomenstalk.com/important-things-to-remember-when-you-feel-lost/)
+- [paris color riche stylo smoky bottomless java](https://lifestyle.allwomenstalk.com/colors-and-what-they-say-about-you/)
+- [7 Ways to Make a Good First Impression at an Interview](https://allwomenstalk.com/7-ways-to-make-a-good-first-impression-at-an-interview/)
+- [7 Ways to Show Respect to Others](https://allwomenstalk.com/7-ways-to-show-respect-to-others/)
 
 ## Site Information
 

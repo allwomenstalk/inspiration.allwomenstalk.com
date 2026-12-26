@@ -1,12 +1,12 @@
 ---
-title: "For Tall Girls, the Struggle is Real ..."
-description: "Jeans Are an Issue; Dresses Aren’t Dresses Anymore; You Get a Lot of Attention; You Have Guilt at the Movies; Hugging a Girlfriend is Awkward"
+title: "For Tall Girls, the Struggle is Real"
+description: "The struggles of being a tall girl are real, people. And only other tall girls are really going to get what you go through."
 url: "https://inspiration.allwomenstalk.com/struggles-of-being-a-tall-girl/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2014-12-13"
 ---
 
-# For Tall Girls, the Struggle is Real ...
+# For Tall Girls, the Struggle is Real
 
 The struggles of being a tall girl are real, people. And only other tall girls are really going to get what you go through. Although being tall has its advantages, it isn’t without problems. These are some of the common struggles of being a tall girl.
 
@@ -44,16 +44,16 @@ These are 7 problems tall girls can probably relate to. What tall girl problems 
 
 - [things we do once a week](https://inspiration.allwomenstalk.com/things-every-woman-should-do-at-least-once-a-week/)
 - [how to have a happy wife](https://love.allwomenstalk.com/habits-of-very-happy-wives/)
-- [lip kiss black and white](https://love.allwomenstalk.com/lessons-in-kissing-ways-to-lock-lips-like-a-pro-with-kisses-every-girl-should-know/)
-- [riot rose name meaning](https://gardening.allwomenstalk.com/january-to-december-months-of-birth-flowers-whats-yours/)
-- [how to spread positivity](https://inspiration.allwomenstalk.com/simple-ways-to-spread-positivity-everywhere-you-go/)
-- [a lady should be two things](https://inspiration.allwomenstalk.com/things-women-should-take-more-pride-in-to-be-happier/)
 - [aeroplane girl](https://travel.allwomenstalk.com/ways-to-be-a-lady-on-a-plane/)
-- [feminine skills to learn](https://lifestyle.allwomenstalk.com/traditionally-female-skills-you-dont-actually-need-to-have/)
-- [deruking classy lady](https://lifestyle.allwomenstalk.com/heres-how-a-true-lady-can-remain-classy-while-drunk/)
 - [single gifs](https://funny.allwomenstalk.com/gifs-that-only-single-ladies-will-understand/)
-- [Fashion's Tall Tale ...](https://allwomenstalk.com/fashions-tall-tale/)
-- [Tall Girls, Short Girls, Everyone's Looking for th...](https://allwomenstalk.com/tall-girls-short-girls-everyones-looking-for-the-perfect-jean-length/)
+- [feminine skills to learn](https://lifestyle.allwomenstalk.com/traditionally-female-skills-you-dont-actually-need-to-have/)
+- [riot rose name meaning](https://gardening.allwomenstalk.com/january-to-december-months-of-birth-flowers-whats-yours/)
+- [a lady should be two things](https://inspiration.allwomenstalk.com/things-women-should-take-more-pride-in-to-be-happier/)
+- [how to spread positivity](https://inspiration.allwomenstalk.com/simple-ways-to-spread-positivity-everywhere-you-go/)
+- [lip kiss black and white](https://love.allwomenstalk.com/lessons-in-kissing-ways-to-lock-lips-like-a-pro-with-kisses-every-girl-should-know/)
+- [deruking classy lady](https://lifestyle.allwomenstalk.com/heres-how-a-true-lady-can-remain-classy-while-drunk/)
+- [Fashion's Tall Tale](https://allwomenstalk.com/fashions-tall-tale/)
+- [Tall Girls, Short Girls, Everyone's Looking for the Perfect Jean Length](https://allwomenstalk.com/tall-girls-short-girls-everyones-looking-for-the-perfect-jean-length/)
 
 ## Site Information
 

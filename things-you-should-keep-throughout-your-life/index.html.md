@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Should Keep Throughout Your Life ..."
-description: "Important Documents; Instruments; Love Letters; Childhood Photos; Good Friends"
+title: "7 Things You Should Keep Throughout Your Life"
+description: "There are several things you should keep throughout your life."
 url: "https://inspiration.allwomenstalk.com/things-you-should-keep-throughout-your-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things You Should Keep Throughout Your Life ...
+# 7 Things You Should Keep Throughout Your Life
 
 There are several things you should keep throughout your life. I always ask my grandmother in her old age what items she appreciates the most after all of these years. She is always getting rid of knick knacks and trinkets that people gave to her over the years, but there are a few things that she refuses to get rid of. I’m about 60 years younger than my grandmother, but I see her point, and I think that these are some of the things you should keep throughout your life.
 
@@ -42,18 +42,18 @@ Sometimes it’s nice to go through your home and get rid of everything that you
 
 ## Related Posts
 
+- [跨越难的信心](https://inspiration.allwomenstalk.com/societal-messages-you-shouldnt-let-knock-your-confidence/)
 - [time to make a change](https://inspiration.allwomenstalk.com/things-you-should-never-want-to-change-about-your-life/)
+- [things to do with your older sister at home](https://teen.allwomenstalk.com/perks-of-having-an-older-sibling/)
+- [what are the things that keep you from living up to your potential](https://inspiration.allwomenstalk.com/things-that-are-stopping-you-from-reaching-your-full-potential/)
+- [types of friendships](https://lifestyle.allwomenstalk.com/types-of-friendships-to-value-and-cherish/)
+- [im responsible for](https://lifestyle.allwomenstalk.com/things-you-are-responsible-for/)
+- [similarities and differences between generations](https://inspiration.allwomenstalk.com/differences-between-generations-that-we-cant-seem-to-accept/)
 - [not a teen anymore](https://teen.allwomenstalk.com/things-not-to-stress-about-anymore/)
 - [how to stop telling yourself negative things](https://inspiration.allwomenstalk.com/things-to-stop-telling-yourself-if-you-want-to-be-successful/)
-- [跨越难的信心](https://inspiration.allwomenstalk.com/societal-messages-you-shouldnt-let-knock-your-confidence/)
-- [im responsible for](https://lifestyle.allwomenstalk.com/things-you-are-responsible-for/)
-- [things to do with your older sister at home](https://teen.allwomenstalk.com/perks-of-having-an-older-sibling/)
-- [types of friendships](https://lifestyle.allwomenstalk.com/types-of-friendships-to-value-and-cherish/)
 - [money is the only thing that matters](https://money.allwomenstalk.com/things-that-matter-more-than-money/)
-- [similarities and differences between generations](https://inspiration.allwomenstalk.com/differences-between-generations-that-we-cant-seem-to-accept/)
-- [what are the things that keep you from living up t...](https://inspiration.allwomenstalk.com/things-that-are-stopping-you-from-reaching-your-full-potential/)
-- [7 Things to Ponder about Life ...](https://allwomenstalk.com/things-to-ponder-about-life/)
-- [8 Things You Shouldn't Give up While Growing up .....](https://lifestyle.allwomenstalk.com/things-you-shouldnt-give-up-while-growing-up/)
+- [7 Things to Ponder about Life](https://allwomenstalk.com/things-to-ponder-about-life/)
+- [8 Things You Shouldn't Give up While Growing up](https://lifestyle.allwomenstalk.com/things-you-shouldnt-give-up-while-growing-up/)
 
 ## Site Information
 

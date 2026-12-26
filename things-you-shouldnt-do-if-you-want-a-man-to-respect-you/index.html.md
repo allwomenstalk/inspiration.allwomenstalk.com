@@ -1,12 +1,12 @@
 ---
-title: "13 Things You Shouldn't do if You Want a Man to Respect You ..."
-description: "Do Not Put EVERYBODY First!; Do Not Tease a Man if He is Too Immature to Understand It; Do Not Wear Too Much Makeup; Do Not Cry if You Want to Be Respected"
+title: "13 Things You Shouldn't do if You Want a Man to Respect You"
+description: "Respect should be high up your list of priorities and expectations of what you want from your boyfriend/husband. But you can’t just expect it by right."
 url: "https://inspiration.allwomenstalk.com/things-you-shouldnt-do-if-you-want-a-man-to-respect-you/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 13 Things You Shouldn't do if You Want a Man to Respect You ...
+# 13 Things You Shouldn't do if You Want a Man to Respect You
 
 Respect should be high up your list of priorities and expectations of what you want from your boyfriend/husband. But you can’t just expect it by right. You need to earn it through your actions and personality and not just demand it because you think you deserve it. Of course, this goes both ways, but let’s take a look at some the things you shouldn’t do if you want a man to respect you.
 
@@ -92,18 +92,18 @@ You should have realized by now that many of these relate not just to having res
 
 ## Related Posts
 
-- [hotel mistakes](https://funny.allwomenstalk.com/hotel-mistakes-that-everybody-makes/)
-- [wish i didnt but i do](https://teen.allwomenstalk.com/things-i-wish-i-didnt-do-as-a-teenager/)
-- [what makes a woman look desperate](https://love.allwomenstalk.com/things-thatll-make-you-look-desperate-and-undesirable/)
-- [3 things your man won't do if he is really in love...](https://love.allwomenstalk.com/things-your-boyfriend-doesnt-want-you-to-know/)
-- [annoying meaning](https://lifestyle.allwomenstalk.com/here-are-of-the-most-irritating-habits-people-have/)
 - [superficial stuff](https://inspiration.allwomenstalk.com/superficial-things-that-wont-actually-make-you-happier/)
+- [hotel mistakes](https://funny.allwomenstalk.com/hotel-mistakes-that-everybody-makes/)
 - [what clothes should not go in the dryer](https://fashion.allwomenstalk.com/clothing-items-you-should-never-put-in-the-dryer/)
+- [3 things your man won't do if he is really in love with you](https://love.allwomenstalk.com/things-your-boyfriend-doesnt-want-you-to-know/)
+- [what makes a woman look desperate](https://love.allwomenstalk.com/things-thatll-make-you-look-desperate-and-undesirable/)
+- [annoying meaning](https://lifestyle.allwomenstalk.com/here-are-of-the-most-irritating-habits-people-have/)
 - [staring across the room meme](https://funny.allwomenstalk.com/the-absolute-worst-ways-to-hit-on-a-woman/)
-- [in this movie](https://health.allwomenstalk.com/a-cock-and-balls-story-things-you-should-never-do-to-a-mans-privates/)
 - [selfie amsterdam](https://travel.allwomenstalk.com/gasp-places-where-you-cannot-use-your-selfie-stick/)
-- [11 Things to Never Tell Your Man ...](https://allwomenstalk.com/11-things-to-never-tell-your-man/)
-- [6 Things You Should Never Say to a Man ...](https://allwomenstalk.com/6-things-you-should-never-say-to-a-man/)
+- [in this movie](https://health.allwomenstalk.com/a-cock-and-balls-story-things-you-should-never-do-to-a-mans-privates/)
+- [wish i didnt but i do](https://teen.allwomenstalk.com/things-i-wish-i-didnt-do-as-a-teenager/)
+- [11 Things to Never Tell Your Man](https://allwomenstalk.com/11-things-to-never-tell-your-man/)
+- [6 Things You Should Never Say to a Man](https://allwomenstalk.com/6-things-you-should-never-say-to-a-man/)
 
 ## Site Information
 

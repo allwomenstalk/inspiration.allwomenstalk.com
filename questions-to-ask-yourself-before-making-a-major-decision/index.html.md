@@ -1,12 +1,12 @@
 ---
-title: "9 Questions to Ask Yourself before Making a Major Decision ..."
-description: "What Are the Major Pros and Cons?; How Will the Decision Make Me Feel about Myself?; What is Guiding My Decision: Mind or Heart?"
+title: "9 Questions to Ask Yourself before Making a Major Decision"
+description: "Life is full of hard choices, so it’s extremely important to contemplate the questions to ask yourself before making a major decision."
 url: "https://inspiration.allwomenstalk.com/questions-to-ask-yourself-before-making-a-major-decision/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 9 Questions to Ask Yourself before Making a Major Decision ...
+# 9 Questions to Ask Yourself before Making a Major Decision
 
 Life is full of hard choices, so it’s extremely important to contemplate the questions to ask yourself before making a major decision. Whether it’s a decision to buy a house or break up with your boyfriend, you have to think long and hard about the effects the decision will have on your life and the lives of those around you. Below are 9 questions to ask yourself before making a major decision; they’ll help guide you through the process of making a good and well thought out decision.
 
@@ -50,18 +50,18 @@ Making a good decision requires a lot of thought and I’m sure if you think abo
 
 ## Related Posts
 
-- [how to restore your faith in humanity](https://inspiration.allwomenstalk.com/things-that-will-restore-your-faith-in-humanity/)
-- [never take for granted quotes](https://inspiration.allwomenstalk.com/things-you-should-never-take-for-granted/)
 - [someone who is always right](https://parenting.allwomenstalk.com/things-my-dad-is-always-right-about/)
-- [should i speak up or let it go](https://inspiration.allwomenstalk.com/times-you-should-speak-up/)
-- [advantages and disadvantages of being kind](https://inspiration.allwomenstalk.com/advantages-of-being-nice-to-other-people-that-you-must-always-consider/)
-- [lessons](https://movies.allwomenstalk.com/lessons-i-learned-from-buffy-the-vampire-slayer/)
-- [creative talents decoupage paper](https://diy.allwomenstalk.com/things-i-learned-from-pinterest/)
-- [don't judge a book by its cover movie cast](https://lifestyle.allwomenstalk.com/disney-life-lessons-we-should-all-learn/)
+- [never take for granted quotes](https://inspiration.allwomenstalk.com/things-you-should-never-take-for-granted/)
+- [how to restore your faith in humanity](https://inspiration.allwomenstalk.com/things-that-will-restore-your-faith-in-humanity/)
 - [movies like clueless](https://movies.allwomenstalk.com/lessons-clueless-taught-me/)
+- [creative talents decoupage paper](https://diy.allwomenstalk.com/things-i-learned-from-pinterest/)
+- [should i speak up or let it go](https://inspiration.allwomenstalk.com/times-you-should-speak-up/)
 - [truths for kids](https://parenting.allwomenstalk.com/adult-truths-that-kids-never-believe/)
-- [10 Questions to Ask Yourself before Starting a Bus...](https://allwomenstalk.com/10-questions-to-ask-yourself-before-starting-a-business/)
-- [10 Ways to Help You Decide What You Want to do wit...](https://inspiration.allwomenstalk.com/ways-to-help-you-decide-what-you-want-to-do-with-your-life/)
+- [lessons](https://movies.allwomenstalk.com/lessons-i-learned-from-buffy-the-vampire-slayer/)
+- [don't judge a book by its cover movie cast](https://lifestyle.allwomenstalk.com/disney-life-lessons-we-should-all-learn/)
+- [advantages and disadvantages of being kind](https://inspiration.allwomenstalk.com/advantages-of-being-nice-to-other-people-that-you-must-always-consider/)
+- [10 Questions to Ask Yourself before Starting a Business](https://allwomenstalk.com/10-questions-to-ask-yourself-before-starting-a-business/)
+- [10 Ways to Help You Decide What You Want to do with Your Life](https://inspiration.allwomenstalk.com/ways-to-help-you-decide-what-you-want-to-do-with-your-life/)
 
 ## Site Information
 

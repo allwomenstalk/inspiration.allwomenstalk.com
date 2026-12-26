@@ -1,12 +1,12 @@
 ---
-title: "How to Toughen up for People Who Are Very Sensitive ..."
-description: "Stay Steady under Pressure; Let Go of Things That Don't Matter; Cast Self-doubt Aside; Set Goals and Follow through with Them; Bounce Back from Failures"
+title: "How to Toughen up for People Who Are Very Sensitive"
+description: "There’s nothing wrong with being sensitive. It’s a valuable human trait and indeed those who lack sensitivity are criticized for it."
 url: "https://inspiration.allwomenstalk.com/too-sensitive-ways-to-toughen-up/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-21"
 ---
 
-# How to Toughen up for People Who Are Very Sensitive ...
+# How to Toughen up for People Who Are Very Sensitive
 
 There’s nothing wrong with being sensitive. It’s a valuable human trait and indeed those who lack sensitivity are criticized for it. However, you can be too sensitive. Being too sensitive can stop you moving past obstacles, building strong relationships and achieving your goals. If you want to persevere in the face of obstacles and stand tall when people cut you down, and just want to be tougher, you need hone your best qualities and reduce your negativity. Are you ready to find out how?
 
@@ -44,18 +44,18 @@ Do you think you are mentally tough enough for today’s challenges?
 
 ## Related Posts
 
-- [genuinely sweet](https://love.allwomenstalk.com/genuinely-sweet-ways-to-apologize/)
-- [other ways of saying am fine](https://funny.allwomenstalk.com/alternatives-to-saying-im-fine-when-youre-upset/)
-- [if you don't want to](https://love.allwomenstalk.com/things-to-say-when-you-dont-want-the-convo-to-end/)
-- [i get along with people](https://lifestyle.allwomenstalk.com/how-to-handle-someone-you-just-cant-get-along-with/)
 - [non-confrontational meaning](https://love.allwomenstalk.com/tips-for-talking-to-your-non-confrontational-partner/)
-- [shutting people out](https://lifestyle.allwomenstalk.com/ways-youre-accidentally-shutting-others-out/)
-- [friends sabotaging relationships](https://lifestyle.allwomenstalk.com/ways-youre-sabotaging-your-friendships/)
 - [peace offering ideas](https://love.allwomenstalk.com/how-to-apologize-without-actually-saying-youre-sorry/)
+- [friends sabotaging relationships](https://lifestyle.allwomenstalk.com/ways-youre-sabotaging-your-friendships/)
+- [i get along with people](https://lifestyle.allwomenstalk.com/how-to-handle-someone-you-just-cant-get-along-with/)
+- [genuinely sweet](https://love.allwomenstalk.com/genuinely-sweet-ways-to-apologize/)
 - [how to handle a coworker who doesn't like you](https://lifestyle.allwomenstalk.com/ways-to-deal-with-a-coworker-who-hates-you/)
 - [how to handle flaky friends](https://lifestyle.allwomenstalk.com/how-should-you-deal-with-flaky-friends/)
-- [7 Simple Things to Tell Yourself when the Going Ge...](https://inspiration.allwomenstalk.com/simple-things-to-tell-yourself-when-the-going-gets-tough/)
-- [7 Ways to Stop Insulting Yourself when You're Upse...](https://inspiration.allwomenstalk.com/ways-to-stop-insulting-yourself-when-youre-upset/)
+- [other ways of saying am fine](https://funny.allwomenstalk.com/alternatives-to-saying-im-fine-when-youre-upset/)
+- [shutting people out](https://lifestyle.allwomenstalk.com/ways-youre-accidentally-shutting-others-out/)
+- [if you don't want to](https://love.allwomenstalk.com/things-to-say-when-you-dont-want-the-convo-to-end/)
+- [7 Simple Things to Tell Yourself when the Going Gets Tough](https://inspiration.allwomenstalk.com/simple-things-to-tell-yourself-when-the-going-gets-tough/)
+- [7 Ways to Stop Insulting Yourself when You're Upset](https://inspiration.allwomenstalk.com/ways-to-stop-insulting-yourself-when-youre-upset/)
 
 ## Site Information
 

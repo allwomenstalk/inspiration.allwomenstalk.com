@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Never Take for Granted ..."
-description: "Family; Friends; Walking; Your Body; Health"
+title: "7 Things to Never Take for Granted"
+description: "There are a few basic things to never take for granted. The last few years of my life have brought many changes."
 url: "https://inspiration.allwomenstalk.com/things-to-never-take-for-granted/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Things to Never Take for Granted ...
+# 7 Things to Never Take for Granted
 
 There are a few basic things to never take for granted. The last few years of my life have brought many changes. As a result of all of these changes, I learned that I was taking some very basic things for granted. I actually always thought I appreciated everything in my life very much prior to experiencing all of these changes, but I now know that I wasn’t appreciating everything as much as I should have. Most of the things to never take for granted are very basic, but it is because they are so basic that they should be greatly appreciated.
 
@@ -42,18 +42,18 @@ There are many things that are easy to take for granted. Sitting down every so o
 
 ## Related Posts
 
-- [impossible vs improbable](https://inspiration.allwomenstalk.com/reasons-why-anything-is-possible-the-difference-between-improbable-and-impossible/)
-- [things parents teach you](https://parenting.allwomenstalk.com/things-your-parents-cant-teach-you-about-life/)
-- [important values to have](https://inspiration.allwomenstalk.com/important-values-to-live-by/)
-- [glennon doyle ted talk](https://health.allwomenstalk.com/ted-talks-about-mental-health-that-will-change-your-perspective/)
-- [you have enough](https://lifestyle.allwomenstalk.com/things-we-never-seem-to-have-enough-of/)
-- [instinct examples in humans](https://lifestyle.allwomenstalk.com/base-instincts-you-didnt-know-you-had/)
-- [things to keep](https://inspiration.allwomenstalk.com/things-you-should-keep-throughout-your-life/)
-- [why i talk less](https://inspiration.allwomenstalk.com/interesting-benefits-of-speaking-less-and-listening-more/)
 - [life skills that can help you save money](https://lifestyle.allwomenstalk.com/valuable-skills-that-could-save-your-life-in-an-emergency/)
+- [glennon doyle ted talk](https://health.allwomenstalk.com/ted-talks-about-mental-health-that-will-change-your-perspective/)
+- [things parents teach you](https://parenting.allwomenstalk.com/things-your-parents-cant-teach-you-about-life/)
+- [impossible vs improbable](https://inspiration.allwomenstalk.com/reasons-why-anything-is-possible-the-difference-between-improbable-and-impossible/)
+- [why i talk less](https://inspiration.allwomenstalk.com/interesting-benefits-of-speaking-less-and-listening-more/)
+- [important values to have](https://inspiration.allwomenstalk.com/important-values-to-live-by/)
 - [elementary lessons](https://inspiration.allwomenstalk.com/life-lessons-that-you-learned-in-elementary-school/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
-- [7 Things to Be Serious about ...](https://7fun.net/7-things-to-be-serious-about/)
+- [instinct examples in humans](https://lifestyle.allwomenstalk.com/base-instincts-you-didnt-know-you-had/)
+- [you have enough](https://lifestyle.allwomenstalk.com/things-we-never-seem-to-have-enough-of/)
+- [things to keep](https://inspiration.allwomenstalk.com/things-you-should-keep-throughout-your-life/)
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [7 Things to Be Serious about](https://7fun.net/7-things-to-be-serious-about/)
 
 ## Site Information
 

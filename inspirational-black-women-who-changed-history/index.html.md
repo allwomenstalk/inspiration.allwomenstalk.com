@@ -1,12 +1,12 @@
 ---
-title: "7 Inspirational Black Women Who Changed History ..."
-description: "Ellen Johnson Sirleaf; Madam C. J. Walker; Josephine Baker; Rosa Parks; Oprah Winfrey"
+title: "7 Inspirational Black Women Who Changed History"
+description: "Women are amazing and among them are some incredible black women who changed history."
 url: "https://inspiration.allwomenstalk.com/inspirational-black-women-who-changed-history/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2022-11-11"
 ---
 
-# 7 Inspirational Black Women Who Changed History ...
+# 7 Inspirational Black Women Who Changed History
 
 Women are amazing and among them are some incredible black women who changed history. Without some of the inspirational women of the past and present, the world would be a very different (and much bleaker) place. But enough is not said about inspirational women in the discussion of key historical figures, and black women especially rarely get a look in, so here are 7 inspirational black women who changed history!
 
@@ -56,18 +56,18 @@ There are so many black female role models in history and alive today, too, so m
 
 ## Related Posts
 
-- [bridezillas purple and zebra](https://wedding.allwomenstalk.com/well-known-bridezillas-and-their-superpowers/)
-- [old school girl games](https://lifestyle.allwomenstalk.com/old-school-video-games-that-will-inspire-your-inner-gamer-girl/)
-- [black female singers of the 60s](https://music.allwomenstalk.com/lovely-female-blues-singers-you-should-know/)
-- [soroptimist clubs](https://travel.allwomenstalk.com/of-the-worlds-most-feminist-countries/)
-- [inspirational fictional characters](https://inspiration.allwomenstalk.com/amazing-fictional-women-who-are-inspirational-in-my-life/)
-- [women fashion icons](https://fashion.allwomenstalk.com/fabulous-female-style-icons-that-the-world-loves/)
-- [most famous female poets](https://books.allwomenstalk.com/amazing-female-poets-i-love-to-read-again-and-again/)
-- [wear it to flaunt it.](https://fashion.allwomenstalk.com/women-who-wear-what-they-want-and-flaunt-it/)
-- [funny lady actors](https://celebs.allwomenstalk.com/hilarious-female-celebrities-who-should-be-comedians/)
 - [janet esteves mickey mouse](https://lifestyle.allwomenstalk.com/women-with-huge-collections/)
-- [10 Influential Women Throughout History ...](https://lifestyle.allwomenstalk.com/influential-women-throughout-history/)
-- [5 Great Women to Admire...](https://allwomenstalk.com/5-great-women-to-admire/)
+- [inspirational fictional characters](https://inspiration.allwomenstalk.com/amazing-fictional-women-who-are-inspirational-in-my-life/)
+- [wear it to flaunt it.](https://fashion.allwomenstalk.com/women-who-wear-what-they-want-and-flaunt-it/)
+- [black female singers of the 60s](https://music.allwomenstalk.com/lovely-female-blues-singers-you-should-know/)
+- [women fashion icons](https://fashion.allwomenstalk.com/fabulous-female-style-icons-that-the-world-loves/)
+- [bridezillas purple and zebra](https://wedding.allwomenstalk.com/well-known-bridezillas-and-their-superpowers/)
+- [most famous female poets](https://books.allwomenstalk.com/amazing-female-poets-i-love-to-read-again-and-again/)
+- [old school girl games](https://lifestyle.allwomenstalk.com/old-school-video-games-that-will-inspire-your-inner-gamer-girl/)
+- [funny lady actors](https://celebs.allwomenstalk.com/hilarious-female-celebrities-who-should-be-comedians/)
+- [soroptimist clubs](https://travel.allwomenstalk.com/of-the-worlds-most-feminist-countries/)
+- [10 Influential Women Throughout History](https://lifestyle.allwomenstalk.com/influential-women-throughout-history/)
+- [5 Great Women to Admire](https://allwomenstalk.com/5-great-women-to-admire/)
 
 ## Site Information
 

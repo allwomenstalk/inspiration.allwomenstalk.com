@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Stop Getting Walked over ..."
-description: "Learn to Say \"No\"; Follow through; Know What You Deserve; Find New Friends; Not Everyone Will like You"
+title: "7 Ways to Stop Getting Walked over"
+description: "If you're sick of being pushed around, there are ways to stop getting walked over."
 url: "https://inspiration.allwomenstalk.com/ways-to-stop-getting-walked-over/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Stop Getting Walked over ...
+# 7 Ways to Stop Getting Walked over
 
 If you're sick of being pushed around, there are ways to stop getting walked over. You don't deserve to be treated poorly by a boyfriend, friend, or family member. You're a valuable human being that deserves just as much respect as everyone around you does. If you're having trouble standing up for yourself, here are a few simple ways to stop getting walked over:
 
@@ -42,18 +42,18 @@ It's never fun to be walked on by your friends and family, because you deserve t
 
 ## Related Posts
 
-- [remove toxic people](https://inspiration.allwomenstalk.com/tips-and-reasons-to-remove-the-toxic-people-from-your-life/)
-- [how to be friends with your boss](https://money.allwomenstalk.com/tips-for-when-your-boss-is-also-your-friend/)
-- [how to deal with awkward situations](https://inspiration.allwomenstalk.com/classy-ways-to-handle-awkward-situations-like-a-lady/)
-- [how to respond bullying](https://inspiration.allwomenstalk.com/ways-to-respond-to-online-bullying/)
 - [hypocrite meaning](https://inspiration.allwomenstalk.com/easy-ways-to-stop-being-a-hypocrite/)
+- [remove toxic people](https://inspiration.allwomenstalk.com/tips-and-reasons-to-remove-the-toxic-people-from-your-life/)
+- [how to respond bullying](https://inspiration.allwomenstalk.com/ways-to-respond-to-online-bullying/)
+- [how to steal the spotlight](https://inspiration.allwomenstalk.com/easy-ways-to-avoid-stealing-your-friends-spotlight/)
+- [how to deal with awkward situations](https://inspiration.allwomenstalk.com/classy-ways-to-handle-awkward-situations-like-a-lady/)
+- [what to do with someone who complains all the time](https://lifestyle.allwomenstalk.com/ways-to-deal-with-someone-whos-always-complaining/)
+- [how to be friends with your boss](https://money.allwomenstalk.com/tips-for-when-your-boss-is-also-your-friend/)
 - [clash steps](https://inspiration.allwomenstalk.com/steps-to-dealing-with-a-personality-clash/)
 - [admitting you were wrong](https://inspiration.allwomenstalk.com/unbelievable-places-of-interest-in-ukraine/)
-- [how to steal the spotlight](https://inspiration.allwomenstalk.com/easy-ways-to-avoid-stealing-your-friends-spotlight/)
 - [how to positively deal with a show off person](https://inspiration.allwomenstalk.com/show-off-friends-how-to-deal-with-one-upmanship/)
-- [what to do with someone who complains all the time](https://lifestyle.allwomenstalk.com/ways-to-deal-with-someone-whos-always-complaining/)
-- [7 Ways to Handle an Insult ...](https://lifestyle.allwomenstalk.com/ways-to-handle-an-insult/)
-- [7 Tips on How to Deal with Rejection ...](https://love.allwomenstalk.com/tips-on-how-to-deal-with-rejection/)
+- [7 Ways to Handle an Insult](https://lifestyle.allwomenstalk.com/ways-to-handle-an-insult/)
+- [7 Tips on How to Deal with Rejection](https://love.allwomenstalk.com/tips-on-how-to-deal-with-rejection/)
 
 ## Site Information
 

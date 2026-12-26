@@ -1,12 +1,12 @@
 ---
-title: "7 SECRETS to LIVING a BALANCED and PURPOSE FILLED LIFE ..."
-description: "IDENTIFY WHAT YOUR TOP PRIOTIES ARE and CLARIFY THEM; Do ONLY THOSE ACTIVITIES THAT ADD VALUE to YOUR LIFE; PLAN DAILY and WEEKLY to SUPPORT YOUR PRIORITY"
+title: "7 SECRETS to LIVING a BALANCED and PURPOSE FILLED LIFE"
+description: "Ever get the feeling that you're not living but simply existing? How do you get out of that rut and really start living?"
 url: "https://inspiration.allwomenstalk.com/secrets-to-living-a-balanced-and-purpose-filled-life/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 SECRETS to LIVING a BALANCED and PURPOSE FILLED LIFE ...
+# 7 SECRETS to LIVING a BALANCED and PURPOSE FILLED LIFE
 
 Ever get the feeling that you're not living but simply existing? How do you get out of that rut and really start living? Maybe guest contributor Wambui's post could help!
 
@@ -46,18 +46,18 @@ Constantly renew yourself by sharpening your saw. I call this self care. Meditat
 
 ## Related Posts
 
-- [keep the memories alive](https://lifestyle.allwomenstalk.com/effective-ways-to-keep-your-memories-alive/)
+- [putting out positive energy](https://inspiration.allwomenstalk.com/ways-to-put-out-positive-energy/)
+- [positive things to tell yourself](https://inspiration.allwomenstalk.com/positive-truths-to-tell-yourself-each-and-every-single-day/)
 - [techniques to improve emotional intelligence](https://inspiration.allwomenstalk.com/extremely-efficient-tips-to-improve-your-emotional-intelligence/)
+- [dulce candy 87](https://lifestyle.allwomenstalk.com/tips-for-taking-notes-thatll-change-your-life/)
+- [principles and practice of yoga](https://fitness.allwomenstalk.com/principles-of-yoga-that-can-make-you-a-better-person/)
+- [how to make yourself more productive](https://inspiration.allwomenstalk.com/useful-ways-to-make-yourself-more-productive/)
+- [how to improve as a person](https://inspiration.allwomenstalk.com/best-ways-to-improve-yourself-as-a-person/)
+- [keep the memories alive](https://lifestyle.allwomenstalk.com/effective-ways-to-keep-your-memories-alive/)
 - [how to start your day off right](https://inspiration.allwomenstalk.com/ways-to-start-your-day-off-right/)
 - [leave yesterday behind](https://lifestyle.allwomenstalk.com/ways-to-jumpstart-your-day-and-leave-yesterday-behind/)
-- [principles and practice of yoga](https://fitness.allwomenstalk.com/principles-of-yoga-that-can-make-you-a-better-person/)
-- [positive things to tell yourself](https://inspiration.allwomenstalk.com/positive-truths-to-tell-yourself-each-and-every-single-day/)
-- [how to make yourself more productive](https://inspiration.allwomenstalk.com/useful-ways-to-make-yourself-more-productive/)
-- [dulce candy 87](https://lifestyle.allwomenstalk.com/tips-for-taking-notes-thatll-change-your-life/)
-- [how to improve as a person](https://inspiration.allwomenstalk.com/best-ways-to-improve-yourself-as-a-person/)
-- [putting out positive energy](https://inspiration.allwomenstalk.com/ways-to-put-out-positive-energy/)
-- [7 Simple Secrets of Success ...](https://lifestyle.allwomenstalk.com/simple-secrets-of-success/)
-- [7 Secret Tips on How to Live a Happy, Long Life .....](https://lifestyle.allwomenstalk.com/secret-tips-on-how-to-live-a-happy-long-life/)
+- [7 Simple Secrets of Success](https://lifestyle.allwomenstalk.com/simple-secrets-of-success/)
+- [7 Secret Tips on How to Live a Happy, Long Life](https://lifestyle.allwomenstalk.com/secret-tips-on-how-to-live-a-happy-long-life/)
 
 ## Site Information
 

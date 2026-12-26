@@ -1,12 +1,12 @@
 ---
-title: "7 Inspirational Quotes by Inspirational Women ..."
-description: "Oprah Winfrey; Queen Elizabeth I; Audrey Hepburn; Dolly Parton; Marilyn Monroe"
+title: "7 Inspirational Quotes by Inspirational Women"
+description: "We all feel a little defeated every now and again, so for when the world knocks you down, remember these inspirational quotes by inspirational women."
 url: "https://inspiration.allwomenstalk.com/inspirational-quotes-by-inspirational-women/"
 category: "inspiration"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Inspirational Quotes by Inspirational Women ...
+# 7 Inspirational Quotes by Inspirational Women
 
 We all feel a little defeated every now and again, so for when the world knocks you down, remember these inspirational quotes by inspirational women. All these women stand out for their own merits, and are women who can help us face the day even on that dreary damp Monday morning! Here are some of my very favorite inspirational quotes by inspirational women.
 
@@ -56,18 +56,18 @@ All these inspirational women have made waves in their lifetimes and the ripples
 
 ## Related Posts
 
-- [aristotle on emotional intelligence](https://inspiration.allwomenstalk.com/quotes-about-emotional-intelligence-to-make-you-think/)
-- [mr feeny quote](https://movies.allwomenstalk.com/of-the-best-boy-meets-world-quotes/)
-- [learn to be patient quotes](https://inspiration.allwomenstalk.com/quotes-about-testing-times-to-give-you-the-power-to-persevere/)
-- [yoga everywhere quotes](https://fitness.allwomenstalk.com/great-yoga-quotes-that-inspire-your-practice/)
 - [love relatable quotes](https://movies.allwomenstalk.com/relatable-quotes-from-girls-that-you-will-love/)
-- [fear is. so are regrets](https://inspiration.allwomenstalk.com/empowering-quotes-from-marilyn-monroe/)
-- [holding a grudge is like drinking poison quote](https://inspiration.allwomenstalk.com/profound-quotes-from-nelson-mandela/)
 - [fantastic quote](https://inspiration.allwomenstalk.com/fantastically-motivational-quotes-to-start-the-new-year/)
 - [never regret the decisions you made](https://inspiration.allwomenstalk.com/inspirational-quotes-that-are-actually-surprisingly-true/)
+- [aristotle on emotional intelligence](https://inspiration.allwomenstalk.com/quotes-about-emotional-intelligence-to-make-you-think/)
+- [fear is. so are regrets](https://inspiration.allwomenstalk.com/empowering-quotes-from-marilyn-monroe/)
+- [mr feeny quote](https://movies.allwomenstalk.com/of-the-best-boy-meets-world-quotes/)
+- [holding a grudge is like drinking poison quote](https://inspiration.allwomenstalk.com/profound-quotes-from-nelson-mandela/)
 - [everything is copy meaning](https://inspiration.allwomenstalk.com/nora-ephron-quotes-to-inspire-you-as-a-woman-and-a-writer/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
-- [50 Quotes to Empower and Inspire Women ...](https://lifestyle.allwomenstalk.com/quotes-to-empower-and-inspire-women/)
+- [learn to be patient quotes](https://inspiration.allwomenstalk.com/quotes-about-testing-times-to-give-you-the-power-to-persevere/)
+- [yoga everywhere quotes](https://fitness.allwomenstalk.com/great-yoga-quotes-that-inspire-your-practice/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [50 Quotes to Empower and Inspire Women](https://lifestyle.allwomenstalk.com/quotes-to-empower-and-inspire-women/)
 
 ## Site Information
 
