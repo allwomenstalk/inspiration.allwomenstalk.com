@@ -3,7 +3,7 @@ title: "How to Stop Being so Depressed around the Holidays"
 description: "Some people say that the holidays are the happiest time of the year. However, for some, it's actually the worst time of the year."
 url: "https://inspiration.allwomenstalk.com/how-to-stop-being-so-depressed-around-the-holidays/"
 category: "inspiration"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # How to Stop Being so Depressed around the Holidays
@@ -28,7 +28,8 @@ If you don't have family to spend time with, you should spend time with your fri
 
 ## 4. Get Enough Sleep
 
-[https://media.giphy.com/media/Eccdry010Mj1m/giphy.gif](https://media.giphy.com/media/Eccdry010Mj1m/giphy.gif)
+![Get Enough Sleep](https://media.giphy.com/media/Eccdry010Mj1m/giphy.gif)
+
 Don't let your visions of sugarplums keep you up at night. Make sure you take a break from shopping and decorating to get enough sleep.
 
 ## 5. Exercise
@@ -69,7 +70,8 @@ Don't agree to extra shifts at your office, agree to babysit, and do volunteer w
 
 ## 12. Listen to Cheery Music
 
-[https://media.giphy.com/media/BF19rpaZL2IJG/giphy.gif](https://media.giphy.com/media/BF19rpaZL2IJG/giphy.gif)
+![Listen to Cheery Music](https://media.giphy.com/media/BF19rpaZL2IJG/giphy.gif)
+
 Don't turn off the Christmas music as soon as you hear it. The cheeriness of it might actually put you in a better mood.
 
 ## 13. Have Modest Expectations
