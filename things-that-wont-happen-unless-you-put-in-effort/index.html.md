@@ -3,7 +3,7 @@ title: "17 Things That Won't Happen Unless You Put in Effort"
 description: "You can't expect your life to change if you're refusing to change. You need to actually make an effort if you want to make progress."
 url: "https://inspiration.allwomenstalk.com/things-that-wont-happen-unless-you-put-in-effort/"
 category: "inspiration"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # 17 Things That Won't Happen Unless You Put in Effort
@@ -30,7 +30,8 @@ You can't travel the world when you're broke. You need to put in effort in the w
 
 ## 4. Lose Weight
 
-[https://media.giphy.com/media/oG5YjTZpOct8Y/giphy.gif](https://media.giphy.com/media/oG5YjTZpOct8Y/giphy.gif)
+![Lose Weight](https://media.giphy.com/media/oG5YjTZpOct8Y/giphy.gif)
+
 You can't lose weight by sitting on the couch. You need to get up and exercise, and you need to change your diet and start eating healthier.
 
 ## 5. Look Good in Makeup
@@ -41,7 +42,8 @@ We're not born as amazing makeup artists. If you want your eyebrows and liner to
 
 ## 6. Get Your Diploma
 
-[https://media.giphy.com/media/gz5oKhml2Rmwg/giphy.gif](https://media.giphy.com/media/gz5oKhml2Rmwg/giphy.gif)
+![Get Your Diploma](https://media.giphy.com/media/gz5oKhml2Rmwg/giphy.gif)
+
 You won't graduate unless you actually attend class and pay attention while you're sitting in that class. A diploma requires you to put in work.
 
 ## 7. Make Friends
@@ -88,7 +90,8 @@ The older you get, the harder it is to learn a language. That means that you'll 
 
 ## 14. Learn an Instrument
 
-[https://media.giphy.com/media/pGl2z0HfIA6ic/giphy.gif](https://media.giphy.com/media/pGl2z0HfIA6ic/giphy.gif)
+![Learn an Instrument](https://media.giphy.com/media/pGl2z0HfIA6ic/giphy.gif)
+
 It doesn't matter if you want to play the piano or the guitar. Either way, you need to practice plenty if you want to sound heavenly.
 
 ## 15. Get Married
