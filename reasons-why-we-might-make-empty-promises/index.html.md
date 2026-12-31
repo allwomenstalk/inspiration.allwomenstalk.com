@@ -10,6 +10,10 @@ last_updated: "2024-03-18"
 
 Empty promises are just that-empty. They have no follow though and are essentially just meaningless words. We've all experienced them, either given them out or received them and hung on to the false hope of their fruition. The reasons behind empty promises are many, and some might even surprise you! Since we've all experienced them in some form, there's no reason to feel bad or guilty but rather be aware of why they happen in the first place!
 
+_We asked [Claude L. King, LCPC](https://www.instagram.com/ckpsych/), a licensed clinical professional counselor and founder of [CK Psych PLLC](https://www.ckpsych.com/), why we say yes to things we can’t follow through on. He explains the urge to please in tip 2 and offers a way to pause before committing in tip 5._
+
+![Claude L. King, LCPC](https://img.allw.mn/uploads/claude-king-headshot-1798675277442_800x1200.jpg)
+
 ## 1. Fear of Disapproval
 
 I would argue that the most common reason people make empty promises is out of fear of disapproval. Fear is a huge motivator and it can cause you to say and do things that are not in line with who you are at the core. Perhaps you agreed to sky diving with a new boss even though you're deathly afraid of heights; maybe you promised your significant other that you're ready to have kids when the reality is you don't know if you'll ever be ready. Remember that it's always best to be your true self and not seek the approval of others!
@@ -17,6 +21,10 @@ I would argue that the most common reason people make empty promises is out of f
 ## 2. Need to Please
 
 While the need to please is similar to fear of rejection, it's still quite different. The need to please comes from a place of always trying to make others happy, even at the expense of your own happiness. People-pleasers will say yes to most anything, including empty promises just to make others happy in the moment! This isn't healthy for anyone in the long run.
+
+People often make promises based on how they feel in the moment without fully considering whether they have the capacity or willingness to follow through. Sometimes, this is driven by a desire to avoid conflict, please others, or avoid disappointing someone, rather than an intentional desire to be dishonest.
+
+— Claude L. King
 
 ## 3. You Have a Problem Saying No
 
@@ -29,6 +37,10 @@ Promises are absolutes because they come with the expectation of follow through.
 ## 5. Speaking without Evaluating
 
 Have you ever got caught up in conversation and forgot to evaluate your needs and schedule? It's easy to do in our busy lives. Sometimes empty promises are made simply because you spoke too soon without first evaluating how realistic it is. Instead of being embarrassed when you can't follow through with your promise, take the time to really evaluate what it means of your time and capabilities.
+
+One of the things I often encourage people, especially my clients, to do is to be more intentional about what they commit to by asking themselves whether they realistically have the time, energy, and willingness to follow through. I also encourage them to become more comfortable communicating their limitations, because temporarily disappointing someone by being honest is often less damaging to a relationship than repeatedly disappointing them by making promises they cannot keep.
+
+— Claude L. King
 
 ## 6. Intentions to Persuade
 
