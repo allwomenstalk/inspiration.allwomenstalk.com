@@ -3,7 +3,7 @@ title: "7 Reasons Why People Tend to Make Empty Promises"
 description: "Empty promises are just that-empty. They have no follow though and are essentially just meaningless words."
 url: "https://inspiration.allwomenstalk.com/reasons-why-we-might-make-empty-promises/"
 category: "inspiration"
-last_updated: "2024-03-18"
+last_updated: "2026-12-31"
 ---
 
 # 7 Reasons Why People Tend to Make Empty Promises
